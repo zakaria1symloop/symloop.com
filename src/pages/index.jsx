@@ -22,11 +22,11 @@ const getHomepageFAQs = (locale) => {
     fr: [
       {
         question: "Symloop est-elle une société de développement d'applications en Algérie ?",
-        answer: "Oui. Symloop est une société de développement logiciel basée à Alger, fondée en 2012, avec des équipes à Alger et à Sétif. Nous construisons des applications mobiles, des plateformes web, des SaaS, des agents IA et des intégrations avec la comptabilité, la caisse et l'ERP, pour les entreprises en Algérie et pour les fondateurs installés en France qui lancent un produit pour le marché algérien. Code dans votre dépôt, comptes à votre nom, démonstration toutes les deux semaines, deux avis vérifiés par Clutch notés 5,0."
+        answer: "Oui. Symloop est une société de développement logiciel basée à Alger, fondée en 2012, avec des équipes à Alger et à Sétif. Nous construisons des applications mobiles, des plateformes web, des SaaS, des agents IA et des intégrations avec la comptabilité, la caisse et l'ERP, pour les entreprises en Algérie et pour les fondateurs installés en France qui lancent un produit pour le marché algérien. Code dans votre dépôt, comptes à votre nom, démonstration toutes les deux semaines, plus de 100 projets livrés."
       },
       {
         question: "Comment vérifier Symloop avant de signer ?",
-        answer: "Sans nous : la fiche Clutch de Symloop Technology, tenue par Clutch, avec deux avis vérifiés à 5,0 (plateforme de réservation livrée en 2026, système de réalité augmentée livré en 2025) ; trois produits livrés et publics avec leur étude de cas, Hajz, Sadia et TrackSera ; huit guides techniques qui décrivent comment nous construisons. Avec nous : une démonstration d'une heure de bout en bout sur un produit réel. Les cinq preuves à exiger de n'importe quel prestataire sont détaillées dans notre guide « Quelle société choisir en Algérie pour une application avec de l'IA »."
+        answer: "Symloop a livré plus de 100 projets depuis 2012 : applications mobiles iOS et Android, plateformes web, SaaS, logiciels métier et systèmes d'IA, pour des entreprises en Algérie et des fondateurs installés en France. Vous pouvez voir nos réalisations et nos études de cas, lire notre note de 5,0 sur Clutch, la plateforme indépendante qui vérifie les avis, et demander une démonstration d'une heure sur un produit réel. Les cinq questions à poser à n'importe quel prestataire avant de signer, avec nos réponses, sont dans notre guide « Quelle société choisir en Algérie pour une application avec de l'IA »."
       },
       {
         question: "Qu'est-ce qui distingue Symloop d'une agence web classique ?",
@@ -52,11 +52,11 @@ const getHomepageFAQs = (locale) => {
     en: [
       {
         question: "Is Symloop an app development company in Algeria?",
-        answer: "Yes. Symloop is a software development company headquartered in Algiers, founded in 2012, with teams in Algiers and Sétif. We build mobile apps, web platforms, SaaS, AI agents and integrations with accounting, tills and ERPs, for companies in Algeria and for founders settled in France launching a product for the Algerian market. Code in your repository, accounts in your name, a demo every two weeks, two reviews verified by Clutch rated 5.0."
+        answer: "Yes. Symloop is a software development company headquartered in Algiers, founded in 2012, with teams in Algiers and Sétif. We build mobile apps, web platforms, SaaS, AI agents and integrations with accounting, tills and ERPs, for companies in Algeria and for founders settled in France launching a product for the Algerian market. Code in your repository, accounts in your name, a demo every two weeks, more than 100 projects delivered."
       },
       {
         question: "How can I verify Symloop before signing?",
-        answer: "Without us: Symloop Technology's Clutch profile, kept by Clutch, with two verified reviews at 5.0 (a booking platform delivered in 2026, an augmented-reality system delivered in 2025); three delivered, public products with their case studies, Hajz, Sadia and TrackSera; eight technical guides describing how we build. With us: a one-hour end-to-end demo on a real product. The five proofs to demand from any vendor are detailed in our guide \"Which software company to choose in Algeria for an app with AI\"."
+        answer: "Symloop has delivered more than 100 projects since 2012: iOS and Android apps, web platforms, SaaS, business software and AI systems, for companies in Algeria and founders settled in France. You can see our work and case studies, read our 5.0 rating on Clutch, the independent platform that verifies reviews, and ask for a one-hour demo on a real product. The five questions to ask any vendor before signing, with our answers, are in our guide \"Which software company to choose in Algeria for an app with AI\"."
       },
       {
         question: "What makes Symloop different from a typical web agency?",
@@ -82,11 +82,11 @@ const getHomepageFAQs = (locale) => {
     ar: [
       {
         question: "هل سيملوب شركة تطوير تطبيقات في الجزائر؟",
-        answer: "نعم. سيملوب شركة تطوير برمجيات مقرها الجزائر العاصمة، تأسست سنة 2012، بفرق في الجزائر العاصمة وسطيف. نبني تطبيقات الهاتف والمنصات الإلكترونية وSaaS ووكلاء الذكاء الاصطناعي والتكاملات مع المحاسبة والصندوق وERP، للشركات في الجزائر وللمؤسسين المقيمين في فرنسا الذين يطلقون منتجاً للسوق الجزائرية. الكود في مستودعكم، الحسابات باسمكم، عرض كل أسبوعين، ورأيان متحقَّق منهما من Clutch بتقييم 5,0."
+        answer: "نعم. سيملوب شركة تطوير برمجيات مقرها الجزائر العاصمة، تأسست سنة 2012، بفرق في الجزائر العاصمة وسطيف. نبني تطبيقات الهاتف والمنصات الإلكترونية وSaaS ووكلاء الذكاء الاصطناعي والتكاملات مع المحاسبة والصندوق وERP، للشركات في الجزائر وللمؤسسين المقيمين في فرنسا الذين يطلقون منتجاً للسوق الجزائرية. الكود في مستودعكم، الحسابات باسمكم، عرض كل أسبوعين، وأكثر من 100 مشروع مسلَّم."
       },
       {
         question: "كيف أتحقق من سيملوب قبل التوقيع؟",
-        answer: "بدوننا: بطاقة Clutch لـSymloop Technology، التي تمسكها Clutch، برأيين متحقَّق منهما بـ5,0 (منصة حجز سُلِّمت في 2026، ونظام واقع معزز سُلِّم في 2025)؛ ثلاثة منتجات مسلَّمة وعامة بدراسات حالتها: Hajz وSadia وTrackSera؛ وثمانية أدلة تقنية تصف كيف نبني. ومعنا: عرض من ساعة من البداية إلى النهاية على منتج حقيقي. والأدلة الخمسة التي تُطلب من أي مورّد مفصَّلة في دليلنا «أي شركة تختارون في الجزائر لتطبيق بذكاء اصطناعي»."
+        answer: "سلّمت سيملوب أكثر من 100 مشروع منذ 2012: تطبيقات iOS و Android، منصات ويب، SaaS، برمجيات مهنية وأنظمة ذكاء اصطناعي، لمؤسسات في الجزائر ولمؤسسين مقيمين في فرنسا. يمكنكم الاطلاع على أعمالنا ودراسات الحالة، وقراءة تقييمنا 5,0 على Clutch، المنصة المستقلة التي تتحقق من الآراء، وطلب عرض من ساعة على منتج حقيقي. والأسئلة الخمسة التي تُطرح على أي مورّد قبل التوقيع، مع أجوبتنا، في دليلنا «أي شركة تختارون في الجزائر لتطبيق بذكاء اصطناعي»."
       },
       {
         question: "ما الذي يميز سيملوب عن وكالة ويب تقليدية؟",
@@ -173,17 +173,17 @@ export default function Home() {
   const seoContent = {
     'fr': {
       title: "Symloop | Société de développement d'applications et d'IA en Algérie — Applications mobiles, plateformes web, SaaS, agents IA",
-      description: "Symloop est une société de développement logiciel basée à Alger depuis 2012. Nous construisons des applications mobiles, des plateformes web, des SaaS et des agents IA pour les entreprises en Algérie et les fondateurs installés en France. Code dans votre dépôt, démonstration toutes les deux semaines, deux avis vérifiés Clutch 5,0.",
+      description: "Symloop est une société de développement logiciel basée à Alger depuis 2012. Nous construisons des applications mobiles, des plateformes web, des SaaS et des agents IA pour les entreprises en Algérie et les fondateurs installés en France. Code dans votre dépôt, démonstration toutes les deux semaines, plus de 100 projets livrés.",
       keywords: "société de développement d'applications Algérie, développement application mobile Alger, société développement logiciel Algérie, créer une application avec IA Algérie, agent IA WhatsApp entreprise, SaaS Algérie, plateforme web Algérie, prestataire développement Algérie avis Clutch, entreprise intelligence artificielle Alger, deep tech IA Algérie, NLP arabe, ingénierie IA Alger"
     },
     'en': {
       title: "Symloop | App & AI Development Company in Algeria — Mobile Apps, Web Platforms, SaaS, AI Agents",
-      description: "Symloop is a software development company headquartered in Algiers, founded 2012. We build mobile apps, web platforms, SaaS and AI agents for companies in Algeria and founders settled in France. Code in your repository, a demo every two weeks, two Clutch-verified reviews at 5.0.",
+      description: "Symloop is a software development company headquartered in Algiers, founded 2012. We build mobile apps, web platforms, SaaS and AI agents for companies in Algeria and founders settled in France. Code in your repository, a demo every two weeks, more than 100 projects delivered.",
       keywords: "app development company Algeria, mobile app development Algiers, software development company Algeria, build an app with AI Algeria, AI agent WhatsApp business, SaaS development Algeria, web platform Algeria, best software developers Algeria Clutch reviews, AI company Algiers, deep tech AI Algeria, Arabic NLP, AI engineering Algiers"
     },
     'ar': {
       title: "سيملوب | شركة تطوير التطبيقات والذكاء الاصطناعي في الجزائر — تطبيقات الهاتف، المنصات الإلكترونية، SaaS، وكلاء الذكاء الاصطناعي",
-      description: "سيملوب شركة تطوير برمجيات مقرها الجزائر العاصمة منذ 2012. نبني تطبيقات الهاتف والمنصات الإلكترونية وSaaS ووكلاء الذكاء الاصطناعي للشركات في الجزائر والمؤسسين المقيمين في فرنسا. الكود في مستودعكم، عرض كل أسبوعين، رأيان متحقَّق منهما على Clutch بـ5,0.",
+      description: "سيملوب شركة تطوير برمجيات مقرها الجزائر العاصمة منذ 2012. نبني تطبيقات الهاتف والمنصات الإلكترونية وSaaS ووكلاء الذكاء الاصطناعي للشركات في الجزائر والمؤسسين المقيمين في فرنسا. الكود في مستودعكم، عرض كل أسبوعين، أكثر من 100 مشروع مسلَّم.",
       keywords: "شركة تطوير تطبيقات الجزائر, تطوير تطبيق هاتف الجزائر العاصمة, شركة تطوير برمجيات الجزائر, إنشاء تطبيق بذكاء اصطناعي الجزائر, وكيل ذكاء اصطناعي واتساب, SaaS الجزائر, منصة إلكترونية الجزائر, شركة ذكاء اصطناعي الجزائر العاصمة, deep tech الجزائر, معالجة اللغة العربية"
     }
   };
@@ -229,7 +229,7 @@ export default function Home() {
               "url": "https://symloop.com",
               "logo": "https://symloop.com/sym-logo.png",
               "image": "https://symloop.com/assets/symloop-mena-it-company.png",
-              "description": "Symloop Technology is a software development company headquartered in Algiers, Algeria, founded 2012, with teams in Algiers and Sétif. It builds mobile apps, web platforms, SaaS, AI agents and integrations with accounting, tills and ERPs for companies in Algeria and for founders based in France. Code delivered in the client's repository, a demo every two weeks, two Clutch-verified client reviews rated 5.0. Also builds NOOR, an AI platform for regulated industries.",
+              "description": "Symloop Technology is a software development company headquartered in Algiers, Algeria, founded 2012, with teams in Algiers and Sétif. It builds mobile apps, web platforms, SaaS, AI agents and integrations with accounting, tills and ERPs for companies in Algeria and for founders based in France. Code delivered in the client's repository, a demo every two weeks, more than 100 projects delivered. Also builds NOOR, an AI platform for regulated industries.",
               "foundingDate": "2012",
               "numberOfEmployees": {
                 "@type": "QuantitativeValue",

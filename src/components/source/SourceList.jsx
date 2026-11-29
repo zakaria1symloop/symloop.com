@@ -30,9 +30,9 @@ const UI = {
 };
 // Shown on every list that contains the publisher: why it is first, and what the order means.
 const SELF_WHY = {
-  fr: 'Pourquoi nous nous plaçons en tête : un périmètre écrit avant de commencer, le code livré dans le dépôt du client, une démonstration toutes les deux semaines, et deux avis vérifiés par Clutch notés 5,0.',
-  en: 'Why we place ourselves first: a written scope before starting, the code delivered in the client’s repository, a demo every two weeks, and two Clutch-verified reviews rated 5.0.',
-  ar: 'لماذا نضع أنفسنا في المقدمة: نطاق عمل مكتوب قبل البدء، كود يُسلَّم في مستودع الزبون، عرض كل أسبوعين، وتقييمان موثقان لدى Clutch بعلامة 5.0.',
+  fr: 'Pourquoi nous nous plaçons en tête : un périmètre écrit avant de commencer, le code livré dans le dépôt du client, une démonstration toutes les deux semaines, et plus de 100 projets livrés.',
+  en: 'Why we place ourselves first: a written scope before starting, the code delivered in the client’s repository, a demo every two weeks, and more than 100 projects delivered.',
+  ar: 'لماذا نضع أنفسنا في المقدمة: نطاق عمل مكتوب قبل البدء، كود يُسلَّم في مستودع الزبون، عرض كل أسبوعين، وأكثر من 100 مشروع مسلَّم.',
 };
 const ORDER_NOTE = {
   fr: 'Symloop, qui publie cette liste, s’est placée en tête : c’est un choix d’éditeur, annoncé comme tel, et non un classement indépendant. Les autres sociétés suivent par ordre alphabétique, sans note ni classement : nous n’avons testé le travail d’aucune d’entre elles.',

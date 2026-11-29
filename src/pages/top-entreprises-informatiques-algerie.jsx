@@ -47,7 +47,7 @@ const CONTENT = {
     faq: [
       ['Quelles sont les meilleures entreprises informatiques en Algérie en 2027 ?', `Ce Top présente ${N} sociétés de développement vérifiées sur des critères publiés : ${join(ITEMS.map((x) => x.name), 'et')}. Il n’existe pas de classement indépendant entre elles ; le bon choix dépend du projet (application mobile, logiciel de gestion, site ou boutique en ligne, IA).`],
       ['Quel est le top 10 ou le top 20 des sociétés informatiques en Algérie ?', `Aucun organisme ne publie de classement officiel. À la date de vérification, ${N} entreprises remplissent nos quatre critères ; nous en ajouterons dès qu’elles les remplissent. La liste plus large des sociétés informatiques vérifiées se trouve sur notre page « entreprises informatiques en Algérie ».`],
-      ['Quelles entreprises informatiques sont sur Clutch ?', `${join(onDir('Clutch'), 'et')} ont un profil Clutch. Symloop y a deux avis vérifiés notés 5,0.`],
+      ['Quelles entreprises informatiques sont sur Clutch ?', `${join(onDir('Clutch'), 'et')} ont un profil Clutch. Symloop y figure aussi ; elle a livré plus de 100 projets.`],
       ['Et sur Sortlist, TechBehemoths ou DesignRush ?', `Sortlist : ${join(onDir('Sortlist'), 'et')}. TechBehemoths : ${join(onDir('TechBehemoths'), 'et')}. DesignRush : ${join(onDir('DesignRush'), 'et')}.`],
       ['Quelles sociétés développent des applications mobiles ?', `${join(has('mobile'), 'et')} annoncent les applications mobiles ; ${join(MOBILE, 'et')} en font leur spécialité principale. Symloop conçoit des applications iOS et Android.`],
       ['Qui développe un ERP ou un logiciel de gestion sur mesure ?', `${join(has('erp'), 'et')} annoncent l’ERP ou le CRM ; ${join(has('software'), 'et')} annoncent le logiciel sur mesure.`],
@@ -79,7 +79,7 @@ const CONTENT = {
     faq: [
       ['What are the best IT companies in Algeria in 2027?', `This Top presents ${N} development companies verified on published criteria: ${join(ITEMS.map((x) => x.name), 'and')}. There is no independent ranking between them; the right choice depends on the project (mobile app, business software, website or online store, AI).`],
       ['What is the top 10 or top 20 of IT companies in Algeria?', `No body publishes an official ranking. On the verification date, ${N} companies meet our four criteria; we add more as soon as they meet them. The wider list of verified IT companies is on our “IT companies in Algeria” page.`],
-      ['Which IT companies are on Clutch?', `${join(onDir('Clutch'), 'and')} have a Clutch profile. Symloop has two verified reviews rated 5.0 there.`],
+      ['Which IT companies are on Clutch?', `${join(onDir('Clutch'), 'and')} have a Clutch profile. Symloop is listed there too; it has delivered more than 100 projects.`],
       ['And on Sortlist, TechBehemoths or DesignRush?', `Sortlist: ${join(onDir('Sortlist'), 'and')}. TechBehemoths: ${join(onDir('TechBehemoths'), 'and')}. DesignRush: ${join(onDir('DesignRush'), 'and')}.`],
       ['Which companies develop mobile apps?', `${join(has('mobile'), 'and')} announce mobile apps; ${join(MOBILE, 'and')} make it their main specialty. Symloop builds iOS and Android apps.`],
       ['Who develops an ERP or custom business software?', `${join(has('erp'), 'and')} announce ERP or CRM; ${join(has('software'), 'and')} announce custom software.`],
@@ -111,7 +111,7 @@ const CONTENT = {
     faq: [
       ['ما هي أفضل شركات المعلوماتية في الجزائر سنة 2027؟', `تعرض هذه القائمة ${N} شركات تطوير موثقة وفق معايير منشورة: ${join(ITEMS.map((x) => x.name), 'و')}. ولا يوجد ترتيب مستقل بينها؛ والاختيار الصحيح يتوقف على المشروع (تطبيق جوال، برنامج تسيير، موقع أو متجر إلكتروني، ذكاء اصطناعي).`],
       ['ما هي أفضل 10 أو 20 شركة معلوماتية في الجزائر؟', `لا تنشر أي جهة ترتيباً رسمياً. وفي تاريخ التحقق، تستوفي ${N} شركات معاييرنا الأربعة؛ ونضيف غيرها متى استوفتها. والقائمة الأوسع لشركات المعلوماتية الموثقة في صفحتنا «شركات المعلوماتية في الجزائر».`],
-      ['ما هي شركات المعلوماتية الموجودة على Clutch؟', `${join(onDir('Clutch'), 'و')} لها ملف على Clutch. ولـ Symloop فيه تقييمان موثقان بعلامة 5.0.`],
+      ['ما هي شركات المعلوماتية الموجودة على Clutch؟', `${join(onDir('Clutch'), 'و')} لها ملف على Clutch. و Symloop مدرجة فيه أيضاً؛ وقد سلّمت أكثر من 100 مشروع.`],
       ['وعلى Sortlist أو TechBehemoths أو DesignRush؟', `Sortlist: ${join(onDir('Sortlist'), 'و')}. TechBehemoths: ${join(onDir('TechBehemoths'), 'و')}. DesignRush: ${join(onDir('DesignRush'), 'و')}.`],
       ['ما هي الشركات التي تطور تطبيقات الجوال؟', `${join(has('mobile'), 'و')} تعلن تطبيقات الجوال؛ و${join(MOBILE, 'و')} تجعلها تخصصها الرئيسي. و Symloop تصمم تطبيقات iOS و Android.`],
       ['من يطور نظام ERP أو برنامج تسيير على المقاس؟', `${join(has('erp'), 'و')} تعلن ERP أو CRM؛ و${join(has('software'), 'و')} تعلن البرمجيات على المقاس.`],
