@@ -59,7 +59,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre application manque ? Écrivez-nous avec le lien de sa page officielle, nous corrigeons :',
     faq: [
-      ['Quelle est la meilleure application de livraison en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque opérateur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et n’est pas une application de livraison. Le bon choix dépend de la ville et de ce que vous voulez faire livrer.`],
+      ['Quelle est la meilleure application de livraison en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque opérateur annonce ; Symloop, qui la publie, n’est pas une application de livraison. Le bon choix dépend de la ville et de ce que vous voulez faire livrer.`],
       ['Quelle application de livraison de repas utiliser à Alger ?', `${join(ALGER, 'et')} nomment Alger. ${join(NO_LIST, 'et')} indiquent un service en Algérie sans publier la liste de leurs villes sur la page lue : vérifiez dans l’application.`],
       ['Quelles applications de livraison à Oran, Annaba et Sétif ?', `Pour Oran, ${join(ORAN, 'et')} nomme la ville ; pour Annaba, ${join(ANNABA, 'et')} ; pour Sétif, ${join(SETIF, 'et')}. Makla DZ indique Aïn Témouchent.`],
       ['Quelles applications livrent les courses alimentaires ?', `${join(GROCERIES, 'et')} annoncent la livraison de courses alimentaires ou de produits de supermarché.`],
@@ -91,7 +91,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your app is missing? Write to us with the link to its official page, and we correct it:',
     faq: [
-      ['What is the best delivery app in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each operator announces; Symloop, which publishes it, places itself first as the publisher’s choice and is not a delivery app. The right choice depends on the city and on what you want delivered.`],
+      ['What is the best delivery app in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each operator announces; Symloop, which publishes it, is not a delivery app. The right choice depends on the city and on what you want delivered.`],
       ['Which food delivery app can I use in Algiers?', `${join(ALGER, 'and')} name Algiers. ${join(NO_LIST, 'and')} state a service in Algeria without publishing their list of cities on the page read: check in the app.`],
       ['Which delivery apps in Oran, Annaba and Sétif?', `For Oran, ${join(ORAN, 'and')} names the city; for Annaba, ${join(ANNABA, 'and')}; for Sétif, ${join(SETIF, 'and')}. Makla DZ states Aïn Témouchent.`],
       ['Which apps deliver groceries?', `${join(GROCERIES, 'and')} announce delivery of groceries or supermarket items.`],
@@ -123,7 +123,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو تطبيقكم غير مدرج؟ راسلونا مع رابط صفحته الرسمية، ونصحّح:',
     faq: [
-      ['ما هو أفضل تطبيق توصيل في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل متعامل؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر وليست تطبيق توصيل. والاختيار الصحيح يتوقف على المدينة وما تريدون توصيله.`],
+      ['ما هو أفضل تطبيق توصيل في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل متعامل؛ و Symloop، التي تنشرها، ليست تطبيق توصيل. والاختيار الصحيح يتوقف على المدينة وما تريدون توصيله.`],
       ['أي تطبيق لتوصيل الوجبات أستعمل في الجزائر العاصمة؟', `${join(ALGER, 'و')} تذكر الجزائر العاصمة. و${join(NO_LIST, 'و')} تذكر خدمة في الجزائر دون نشر قائمة مدنها في الصفحة المقروءة: تحققوا في التطبيق.`],
       ['ما هي تطبيقات التوصيل في وهران، عنابة وسطيف؟', `لوهران، ${join(ORAN, 'و')} يذكر المدينة؛ ولعنابة، ${join(ANNABA, 'و')}؛ ولسطيف، ${join(SETIF, 'و')}. ويذكر Makla DZ عين تموشنت.`],
       ['ما هي التطبيقات التي توصّل المشتريات الغذائية؟', `${join(GROCERIES, 'و')} تعلن توصيل المشتريات الغذائية أو منتجات السوبرماركت.`],

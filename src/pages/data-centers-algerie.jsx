@@ -57,7 +57,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre data center manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quels sont les data centers en Algérie en 2027 ?', `Parmi les opérateurs qui vendent des services aux entreprises, ${join(OTHERS.map((x) => x.name), 'et')} indiquent sur leur site un data center situé en Algérie. Il n’existe pas de classement indépendant ; Symloop, qui publie cette page, est en tête par choix d’éditeur et n’exploite pas de data center.`],
+      ['Quels sont les data centers en Algérie en 2027 ?', `Parmi les opérateurs qui vendent des services aux entreprises, ${join(OTHERS.map((x) => x.name), 'et')} indiquent sur leur site un data center situé en Algérie. Il n’existe pas de classement indépendant ; Symloop, qui publie cette page, n’exploite pas de data center.`],
       ['Où sont situés les data centers en Algérie ?', `Les opérateurs qui indiquent un lieu : ${join(WHERE, 'et')}. Les autres ne nomment pas de ville sur leur site.`],
       ['Où louer un emplacement en baie (colocation) en Algérie ?', `${join(COLO, 'et')} annoncent la colocation ; ${join(HOUSING, 'et')} annoncent aussi l’hébergement du serveur du client.`],
       ['Où louer un serveur dédié ou un VPS en Algérie ?', `${join(DEDICATED, 'et')} annoncent des serveurs dédiés ; ${join(VPS, 'et')} annoncent des VPS.`],
@@ -90,7 +90,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your data center is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['Which data centers are there in Algeria in 2027?', `Among operators selling services to companies, ${join(OTHERS.map((x) => x.name), 'and')} state a data center located in Algeria on their sites. There is no independent ranking; Symloop, which publishes this page, comes first as the publisher’s choice and runs no data center.`],
+      ['Which data centers are there in Algeria in 2027?', `Among operators selling services to companies, ${join(OTHERS.map((x) => x.name), 'and')} state a data center located in Algeria on their sites. There is no independent ranking; Symloop, which publishes this page, runs no data center.`],
       ['Where are data centers located in Algeria?', `Operators stating a location: ${join(WHERE, 'and')}. The others name no city on their sites.`],
       ['Where can I rent rack space (colocation) in Algeria?', `${join(COLO, 'and')} announce colocation; ${join(HOUSING, 'and')} also announce housing the customer’s server.`],
       ['Where can I rent a dedicated server or a VPS in Algeria?', `${join(DEDICATED, 'and')} announce dedicated servers; ${join(VPS, 'and')} announce VPS.`],
@@ -123,7 +123,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو مركز بياناتكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هي مراكز البيانات في الجزائر سنة 2027؟', `من بين المتعاملين الذين يبيعون خدمات للمؤسسات، ${join(OTHERS.map((x) => x.name), 'و')} تذكر في مواقعها مركز بيانات موجوداً في الجزائر. ولا يوجد تصنيف مستقل؛ و Symloop، التي تنشر هذه الصفحة، في المقدمة باختيار الناشر ولا تشغّل مركز بيانات.`],
+      ['ما هي مراكز البيانات في الجزائر سنة 2027؟', `من بين المتعاملين الذين يبيعون خدمات للمؤسسات، ${join(OTHERS.map((x) => x.name), 'و')} تذكر في مواقعها مركز بيانات موجوداً في الجزائر. ولا يوجد تصنيف مستقل؛ و Symloop، التي تنشر هذه الصفحة، لا تشغّل مركز بيانات.`],
       ['أين توجد مراكز البيانات في الجزائر؟', `المتعاملون الذين يذكرون مكاناً: ${join(WHERE, 'و')}. والآخرون لا يذكرون مدينة في مواقعهم.`],
       ['أين أؤجّر موضعاً في خزانة (إيواء مشترك) في الجزائر؟', `${join(COLO, 'و')} تعلن الإيواء المشترك؛ و${join(HOUSING, 'و')} تعلن أيضاً إيواء خادم الزبون.`],
       ['أين أؤجّر خادماً مخصصاً أو خادماً افتراضياً في الجزائر؟', `${join(DEDICATED, 'و')} تعلن خوادم مخصصة؛ و${join(VPS, 'و')} تعلن خوادم افتراضية.`],

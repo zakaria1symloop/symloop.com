@@ -50,7 +50,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre offre manque ? Écrivez-nous avec le lien de la page qui la décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur hébergeur web en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque hébergeur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur. Le bon choix dépend de ce que vous hébergez (un site vitrine, une boutique, une application), de l’emplacement voulu pour les serveurs, et du mode de paiement.`],
+      ['Quel est le meilleur hébergeur web en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque hébergeur annonce . Le bon choix dépend de ce que vous hébergez (un site vitrine, une boutique, une application), de l’emplacement voulu pour les serveurs, et du mode de paiement.`],
       ['Quels hébergeurs ont des serveurs en Algérie ?', `${join(IN_ALGERIA, 'et')} indiquent sur leur site des serveurs ou un centre de données en Algérie, pour tout ou partie de leurs offres.`],
       ['Où enregistrer un nom de domaine .dz ?', `${join(DOMAINS_DZ, 'et')} indiquent l’enregistrement de noms de domaine .dz.`],
       ['Quels hébergeurs algériens acceptent le paiement en dinars ?', `${join(PAY_LOCAL, 'et')} indiquent un paiement en dinars, par carte CIB ou Edahabia, CCP ou BaridiMob selon le cas.`],
@@ -78,7 +78,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your offer is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best web hosting provider in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each provider announces; Symloop, which publishes it, places itself first as the publisher’s choice. The right choice depends on what you host (a showcase site, a shop, an application), where you want the servers, and how you pay.`],
+      ['What is the best web hosting provider in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each provider announces. The right choice depends on what you host (a showcase site, a shop, an application), where you want the servers, and how you pay.`],
       ['Which hosting providers have servers in Algeria?', `${join(IN_ALGERIA, 'and')} state on their sites servers or a data centre in Algeria, for all or part of their offers.`],
       ['Where can I register a .dz domain name?', `${join(DOMAINS_DZ, 'and')} state .dz domain name registration.`],
       ['Which Algerian hosting providers accept payment in dinars?', `${join(PAY_LOCAL, 'and')} state payment in dinars, by CIB or Edahabia card, CCP or BaridiMob depending on the provider.`],
@@ -106,7 +106,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو عرضكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هي أفضل شركة استضافة مواقع في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل مزوّد؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر. والاختيار الصحيح يتوقف على ما تستضيفونه (موقع تعريفي، متجر، تطبيق)، المكان المطلوب للخوادم وطريقة الدفع.`],
+      ['ما هي أفضل شركة استضافة مواقع في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل مزوّد. والاختيار الصحيح يتوقف على ما تستضيفونه (موقع تعريفي، متجر، تطبيق)، المكان المطلوب للخوادم وطريقة الدفع.`],
       ['ما هي شركات الاستضافة التي لها خوادم في الجزائر؟', `${join(IN_ALGERIA, 'و')} تذكر في مواقعها خوادم أو مركز بيانات في الجزائر، لكل عروضها أو لبعضها.`],
       ['أين أسجّل اسم نطاق .dz؟', `${join(DOMAINS_DZ, 'و')} تذكر تسجيل أسماء النطاقات .dz.`],
       ['ما هي شركات الاستضافة الجزائرية التي تقبل الدفع بالدينار؟', `${join(PAY_LOCAL, 'و')} تذكر الدفع بالدينار، ببطاقة CIB أو الذهبية أو CCP أو بريدي موب حسب المزوّد.`],

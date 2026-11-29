@@ -57,7 +57,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou une application manque ? Écrivez-nous avec le lien de sa page officielle, nous corrigeons :',
     faq: [
-      ['Quelle est la meilleure application bancaire en Algérie en 2027 ?', `Il n’existe pas de classement indépendant, et cette page n’est pas un conseil financier. Elle présente ${N} entrées avec ce que chaque banque annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et n’est pas une banque. L’application qui vous concerne est celle de la banque où vous avez votre compte.`],
+      ['Quelle est la meilleure application bancaire en Algérie en 2027 ?', `Il n’existe pas de classement indépendant, et cette page n’est pas un conseil financier. Elle présente ${N} entrées avec ce que chaque banque annonce ; Symloop, qui la publie, n’est pas une banque. L’application qui vous concerne est celle de la banque où vous avez votre compte.`],
       ['Quelles banques ont une application mobile en Algérie ?', `Nous avons lu une application pour ces ${BANKS.length} établissements : ${join(BANKS, 'et')}.`],
       ['Peut-on ouvrir un compte bancaire en ligne en Algérie ?', `Parmi les applications vérifiées, ${join(OPEN, 'et')} indique l’ouverture de compte dans l’application. Les autres indiquent une activation en agence, une activation par un client déjà titulaire d’un compte, ou ne le précisent pas.`],
       ['Quelles applications permettent de payer par QR code ?', `${join(QR, 'et')} annoncent le paiement par QR code chez les commerçants.`],
@@ -89,7 +89,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or an app is missing? Write to us with the link to its official page, and we correct it:',
     faq: [
-      ['What is the best banking app in Algeria in 2027?', `There is no independent ranking, and this page is not financial advice. It presents ${N} entries with what each bank announces; Symloop, which publishes it, places itself first as the publisher’s choice and is not a bank. The app that concerns you is the one from the bank where you hold your account.`],
+      ['What is the best banking app in Algeria in 2027?', `There is no independent ranking, and this page is not financial advice. It presents ${N} entries with what each bank announces; Symloop, which publishes it, is not a bank. The app that concerns you is the one from the bank where you hold your account.`],
       ['Which banks have a mobile app in Algeria?', `We read an app for these ${BANKS.length} institutions: ${join(BANKS, 'and')}.`],
       ['Can I open a bank account online in Algeria?', `Among the apps verified, ${join(OPEN, 'and')} states in-app account opening. The others state activation at a branch, activation by a customer who already holds an account, or do not say.`],
       ['Which apps let me pay by QR code?', `${join(QR, 'and')} announce QR code payment at merchants.`],
@@ -121,7 +121,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو تطبيق غير مدرج؟ راسلونا مع رابط صفحته الرسمية، ونصحّح:',
     faq: [
-      ['ما هو أفضل تطبيق بنكي في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل، وهذه الصفحة ليست نصيحة مالية. تعرض ${N} مدخلات مع ما يعلنه كل بنك؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر وليست بنكاً. والتطبيق الذي يعنيكم هو تطبيق البنك الذي لكم فيه حساب.`],
+      ['ما هو أفضل تطبيق بنكي في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل، وهذه الصفحة ليست نصيحة مالية. تعرض ${N} مدخلات مع ما يعلنه كل بنك؛ و Symloop، التي تنشرها، ليست بنكاً. والتطبيق الذي يعنيكم هو تطبيق البنك الذي لكم فيه حساب.`],
       ['ما هي البنوك التي لها تطبيق جوال في الجزائر؟', `قرأنا تطبيقاً لهذه المؤسسات الـ ${BANKS.length}: ${join(BANKS, 'و')}.`],
       ['هل يمكن فتح حساب بنكي عبر الإنترنت في الجزائر؟', `من بين التطبيقات التي تحققنا منها، ${join(OPEN, 'و')} يذكر فتح الحساب داخل التطبيق. والبقية تذكر تفعيلاً في الوكالة، تفعيلاً من طرف زبون له حساب، أو لا تحدد ذلك.`],
       ['ما هي التطبيقات التي تسمح بالدفع برمز QR؟', `${join(QR, 'و')} تعلن الدفع برمز QR عند التجار.`],

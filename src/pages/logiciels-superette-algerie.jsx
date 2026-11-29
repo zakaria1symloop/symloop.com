@@ -57,7 +57,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre logiciel manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur logiciel pour une supérette en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque éditeur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et ne vend pas de logiciel prêt à l’emploi. Le bon choix dépend du nombre de caisses, de la vente au poids et du crédit accordé aux clients.`],
+      ['Quel est le meilleur logiciel pour une supérette en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque éditeur annonce ; Symloop, qui la publie, ne vend pas de logiciel prêt à l’emploi. Le bon choix dépend du nombre de caisses, de la vente au poids et du crédit accordé aux clients.`],
       ['Existe-t-il un logiciel de supérette gratuit en Algérie ?', `${join(TRIAL, 'et')} indiquent une version gratuite, un essai ou une démonstration. DZBuild présente aussi un logiciel de caisse libre et gratuit pour Windows.`],
       ['Quels logiciels se connectent à une balance ?', `${join(SCALE, 'et')} annoncent la balance ou la lecture des codes-barres de balance.`],
       ['Quels logiciels gèrent le crédit des clients (le carnet) ?', `${join(CREDIT, 'et')} annoncent le crédit ou les dettes des clients.`],
@@ -90,7 +90,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your software is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best software for a superette in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each publisher announces; Symloop, which publishes it, places itself first as the publisher’s choice and sells no ready-made software. The right choice depends on the number of tills, sales by weight and the credit given to customers.`],
+      ['What is the best software for a superette in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each publisher announces; Symloop, which publishes it, sells no ready-made software. The right choice depends on the number of tills, sales by weight and the credit given to customers.`],
       ['Is there free superette software in Algeria?', `${join(TRIAL, 'and')} state a free version, a trial or a demo. DZBuild also presents a free, open-source till program for Windows.`],
       ['Which software connects to a scale?', `${join(SCALE, 'and')} announce a scale or reading scale barcodes.`],
       ['Which software manages customer credit (the debt book)?', `${join(CREDIT, 'and')} announce customer credit or debts.`],
@@ -123,7 +123,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو برنامجكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هو أفضل برنامج لسوبيرات في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر ولا تبيع برنامجاً جاهزاً. والاختيار الصحيح يتوقف على عدد الصناديق، البيع بالوزن والديون الممنوحة للزبائن.`],
+      ['ما هو أفضل برنامج لسوبيرات في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، لا تبيع برنامجاً جاهزاً. والاختيار الصحيح يتوقف على عدد الصناديق، البيع بالوزن والديون الممنوحة للزبائن.`],
       ['هل يوجد برنامج سوبيرات مجاني في الجزائر؟', `${join(TRIAL, 'و')} تذكر نسخة مجانية، تجربة أو عرضاً. ويعرض DZBuild أيضاً برنامج صندوق حراً ومجانياً لويندوز.`],
       ['ما هي البرامج التي ترتبط بالميزان؟', `${join(SCALE, 'و')} تعلن الميزان أو قراءة رموز الميزان.`],
       ['ما هي البرامج التي تسيّر ديون الزبائن (الكرني)؟', `${join(CREDIT, 'و')} تعلن ديون الزبائن.`],

@@ -56,7 +56,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre logiciel manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur logiciel CRM en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque éditeur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et ne vend pas de CRM prêt à l’emploi. Le bon choix dépend de votre façon de vendre : demandes entrantes, commerciaux sur le terrain, centre d’appels ou immobilier.`],
+      ['Quel est le meilleur logiciel CRM en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque éditeur annonce ; Symloop, qui la publie, ne vend pas de CRM prêt à l’emploi. Le bon choix dépend de votre façon de vendre : demandes entrantes, commerciaux sur le terrain, centre d’appels ou immobilier.`],
       ['Existe-t-il un CRM gratuit ou à l’essai en Algérie ?', `${join(TRIAL, 'et')} indiquent une version gratuite, un essai ou une démonstration.`],
       ['Quels CRM sont reliés à WhatsApp ?', `${join(WHATSAPP, 'et')} annoncent un lien avec WhatsApp.`],
       ['Quel CRM pour une agence ou un promoteur immobilier ?', `${join(REAL, 'et')} se présentent comme des CRM pour l’immobilier.`],
@@ -90,7 +90,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your product is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best CRM software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each publisher announces; Symloop, which publishes it, places itself first as the publisher’s choice and sells no ready-made CRM. The right choice depends on how you sell: inbound requests, field reps, call centre or real estate.`],
+      ['What is the best CRM software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each publisher announces; Symloop, which publishes it, sells no ready-made CRM. The right choice depends on how you sell: inbound requests, field reps, call centre or real estate.`],
       ['Is there a free or trial CRM in Algeria?', `${join(TRIAL, 'and')} state a free version, a trial or a demonstration.`],
       ['Which CRMs connect to WhatsApp?', `${join(WHATSAPP, 'and')} announce a WhatsApp connection.`],
       ['Which CRM for a property agency or developer?', `${join(REAL, 'and')} present themselves as CRMs for real estate.`],
@@ -124,7 +124,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو برنامجكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هو أفضل برنامج CRM في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر ولا تبيع CRM جاهزاً. والاختيار الصحيح يتوقف على طريقة بيعكم: طلبات واردة، مندوبون ميدانيون، مركز اتصال أو عقار.`],
+      ['ما هو أفضل برنامج CRM في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، لا تبيع CRM جاهزاً. والاختيار الصحيح يتوقف على طريقة بيعكم: طلبات واردة، مندوبون ميدانيون، مركز اتصال أو عقار.`],
       ['هل يوجد CRM مجاني أو تجريبي في الجزائر؟', `${join(TRIAL, 'و')} تذكر نسخة مجانية، تجربة أو عرضاً.`],
       ['ما هي أنظمة CRM المربوطة بواتساب؟', `${join(WHATSAPP, 'و')} تعلن الربط بواتساب.`],
       ['أي CRM لوكالة أو مرقّ عقاري؟', `${join(REAL, 'و')} تقدّم نفسها كأنظمة CRM للعقار.`],

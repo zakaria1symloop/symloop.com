@@ -55,7 +55,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre société manque ? Écrivez-nous avec le lien de la page qui décrit vos services, nous corrigeons :',
     faq: [
-      ['Quelle est la meilleure société de livraison en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque transporteur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et n’est pas un transporteur. Le bon choix dépend des wilayas où vous vendez, du volume de colis et des outils dont vous avez besoin.`],
+      ['Quelle est la meilleure société de livraison en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque transporteur annonce ; Symloop, qui la publie, n’est pas un transporteur. Le bon choix dépend des wilayas où vous vendez, du volume de colis et des outils dont vous avez besoin.`],
       ['Quelles sociétés livrent avec paiement à la livraison ?', `${join(COD, 'et')} annoncent le paiement à la livraison, avec l’encaissement pour le compte du vendeur.`],
       ['Combien de wilayas chaque société couvre-t-elle ?', `Nombre de wilayas annoncé par chaque site : ${WILAYAS.join(', ')}. Elogistia dit être présente dans toutes les wilayas sans donner de nombre ; EMS Champion Post indique 43 wilayas pour son offre web-marchands.`],
       ['Quelles sociétés proposent le retrait en stop desk ou en point relais ?', `${join(STOPDESK, 'et')} annoncent un retrait en stop desk, en agence ou en point relais.`],
@@ -85,7 +85,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your company is missing? Write to us with the link to the page describing your services, and we correct it:',
     faq: [
-      ['What is the best delivery company in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each carrier announces; Symloop, which publishes it, places itself first as the publisher’s choice and is not a carrier. The right choice depends on the wilayas you sell in, your parcel volume and the tools you need.`],
+      ['What is the best delivery company in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each carrier announces; Symloop, which publishes it, is not a carrier. The right choice depends on the wilayas you sell in, your parcel volume and the tools you need.`],
       ['Which companies deliver with cash on delivery?', `${join(COD, 'and')} announce cash on delivery, with collection on the seller’s behalf.`],
       ['How many wilayas does each company cover?', `Number of wilayas announced by each site: ${WILAYAS.join(', ')}. Elogistia says it is present in all wilayas without giving a number; EMS Champion Post states 43 wilayas for its web-merchant offer.`],
       ['Which companies offer collection at a stop desk or relay point?', `${join(STOPDESK, 'and')} announce collection at a stop desk, agency or relay point.`],
@@ -115,7 +115,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو شركتكم غير مدرجة؟ راسلونا مع رابط الصفحة التي تصف خدماتكم، ونصحّح:',
     faq: [
-      ['ما هي أفضل شركة توصيل في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما تعلنه كل شركة؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر وليست شركة توصيل. والاختيار الصحيح يتوقف على الولايات التي تبيعون فيها، حجم الطرود والأدوات التي تحتاجونها.`],
+      ['ما هي أفضل شركة توصيل في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما تعلنه كل شركة؛ و Symloop، التي تنشرها، ليست شركة توصيل. والاختيار الصحيح يتوقف على الولايات التي تبيعون فيها، حجم الطرود والأدوات التي تحتاجونها.`],
       ['ما هي الشركات التي توصّل مع الدفع عند الاستلام؟', `${join(COD, 'و')} تعلن الدفع عند الاستلام، مع التحصيل لحساب البائع.`],
       ['كم ولاية تغطي كل شركة؟', `عدد الولايات المعلن في كل موقع: ${WILAYAS.join('، ')}. وتذكر Elogistia أنها حاضرة في كل الولايات دون إعطاء عدد؛ ويذكر EMS Champion Post 43 ولاية لعرضه الخاص بتجار الويب.`],
       ['ما هي الشركات التي تقترح الاستلام من مكتب أو نقطة ترحيل؟', `${join(STOPDESK, 'و')} تعلن الاستلام من مكتب، وكالة أو نقطة ترحيل.`],

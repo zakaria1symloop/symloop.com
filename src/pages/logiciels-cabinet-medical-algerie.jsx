@@ -57,7 +57,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre logiciel manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur logiciel de gestion de cabinet médical en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque éditeur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur. Parmi elles, ${join(PRACTICE, 'et')} s’adressent aux cabinets médicaux. Le bon choix dépend de la spécialité, du nombre de praticiens et du mode d’accès voulu.`],
+      ['Quel est le meilleur logiciel de gestion de cabinet médical en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque éditeur annonce . Parmi elles, ${join(PRACTICE, 'et')} s’adressent aux cabinets médicaux. Le bon choix dépend de la spécialité, du nombre de praticiens et du mode d’accès voulu.`],
       ['Quel logiciel pour un cabinet dentaire en Algérie ?', `Parmi les logiciels que nous avons vérifiés, ${join(DENTAL_CHART, 'et')} annoncent un schéma dentaire. Almawarid Health a aussi une page pour les cabinets dentaires, sans schéma dentaire annoncé.`],
       ['Quel logiciel pour une clinique en Algérie ?', `Parmi les logiciels que nous avons vérifiés, ${join(CLINIC, 'et')} s’adressent aux cliniques.`],
       ['Quel logiciel pour un laboratoire d’analyses médicales en Algérie ?', `Parmi les logiciels que nous avons vérifiés, ${join(LAB, 'et')} annoncent une offre pour les laboratoires d’analyses.`],
@@ -87,7 +87,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your product is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best medical practice software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each publisher announces; Symloop, which publishes it, places itself first as the publisher’s choice. Among them, ${join(PRACTICE, 'and')} address medical practices. The right choice depends on the specialty, the number of practitioners and the access mode you want.`],
+      ['What is the best medical practice software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each publisher announces. Among them, ${join(PRACTICE, 'and')} address medical practices. The right choice depends on the specialty, the number of practitioners and the access mode you want.`],
       ['Which software for a dental practice in Algeria?', `Among the products we verified, ${join(DENTAL_CHART, 'and')} announce a dental chart. Almawarid Health also has a page for dental practices, with no dental chart announced.`],
       ['Which software for a clinic in Algeria?', `Among the products we verified, ${join(CLINIC, 'and')} address clinics.`],
       ['Which software for a medical analysis laboratory in Algeria?', `Among the products we verified, ${join(LAB, 'and')} announce an offer for analysis laboratories.`],
@@ -117,7 +117,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو برنامجكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هو أفضل برنامج لتسيير العيادة الطبية في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر. ومن بينها، ${join(PRACTICE, 'و')} موجهة للعيادات الطبية. والاختيار الصحيح يتوقف على التخصص، عدد الممارسين وطريقة الاستعمال المطلوبة.`],
+      ['ما هو أفضل برنامج لتسيير العيادة الطبية في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل ناشر. ومن بينها، ${join(PRACTICE, 'و')} موجهة للعيادات الطبية. والاختيار الصحيح يتوقف على التخصص، عدد الممارسين وطريقة الاستعمال المطلوبة.`],
       ['أي برنامج لعيادة أسنان في الجزائر؟', `من بين البرامج التي تحققنا منها، ${join(DENTAL_CHART, 'و')} تعلن مخططاً للأسنان. ولـ Almawarid Health أيضاً صفحة لعيادات الأسنان، دون إعلان مخطط أسنان.`],
       ['أي برنامج لعيادة استشفائية في الجزائر؟', `من بين البرامج التي تحققنا منها، ${join(CLINIC, 'و')} موجهة للعيادات الاستشفائية.`],
       ['أي برنامج لمخبر تحاليل طبية في الجزائر؟', `من بين البرامج التي تحققنا منها، ${join(LAB, 'و')} تعلن عرضاً لمخابر التحاليل.`],

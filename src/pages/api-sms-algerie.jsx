@@ -59,7 +59,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre service manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel fournisseur d’API SMS choisir en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque fournisseur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et n’envoie pas de SMS pour des tiers. Le bon choix dépend de l’usage : codes de connexion, notifications de commande ou campagnes.`],
+      ['Quel fournisseur d’API SMS choisir en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque fournisseur annonce ; Symloop, qui la publie, n’envoie pas de SMS pour des tiers. Le bon choix dépend de l’usage : codes de connexion, notifications de commande ou campagnes.`],
       ['Quels fournisseurs ont une API SMS ?', `${join(API, 'et')} annoncent une API.`],
       ['Où envoyer des codes OTP par SMS en Algérie ?', `${join(OTP, 'et')} annoncent l’envoi de codes OTP ou une API de vérification.`],
       ['Quels opérateurs proposent l’envoi de SMS aux entreprises ?', 'Mobilis présente B-SMS, une plateforme web d’envoi en masse avec nom d’expéditeur. Les pages pour les entreprises de Djezzy et d’Ooredoo ne présentaient pas d’offre d’envoi de SMS à la date de vérification.'],
@@ -93,7 +93,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your service is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['Which SMS API provider should I choose in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each provider announces; Symloop, which publishes it, places itself first as the publisher’s choice and sends no SMS for others. The right choice depends on the use: login codes, order notifications or campaigns.`],
+      ['Which SMS API provider should I choose in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each provider announces; Symloop, which publishes it, sends no SMS for others. The right choice depends on the use: login codes, order notifications or campaigns.`],
       ['Which providers have an SMS API?', `${join(API, 'and')} announce an API.`],
       ['Where can I send OTP codes by SMS in Algeria?', `${join(OTP, 'and')} announce OTP codes or a verification API.`],
       ['Which operators offer SMS sending to businesses?', 'Mobilis presents B-SMS, a web platform for bulk sending with a sender name. Djezzy’s and Ooredoo’s business pages showed no SMS-sending offer on the verification date.'],
@@ -127,7 +127,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو خدمتكم غير مدرجة؟ راسلونا مع رابط الصفحة التي تصفها، ونصحّح:',
     faq: [
-      ['أي مزوّد لواجهة الرسائل القصيرة أختار في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل مزوّد؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر ولا ترسل رسائل لحساب الغير. والاختيار الصحيح يتوقف على الاستعمال: رموز الدخول، إشعارات الطلبيات أو الحملات.`],
+      ['أي مزوّد لواجهة الرسائل القصيرة أختار في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل مزوّد؛ و Symloop، التي تنشرها، لا ترسل رسائل لحساب الغير. والاختيار الصحيح يتوقف على الاستعمال: رموز الدخول، إشعارات الطلبيات أو الحملات.`],
       ['ما هم المزوّدون الذين لهم واجهة برمجية؟', `${join(API, 'و')} تعلن واجهة برمجية.`],
       ['أين أرسل رموز OTP برسالة قصيرة في الجزائر؟', `${join(OTP, 'و')} تعلن إرسال رموز OTP أو واجهة للتحقق.`],
       ['ما هم المتعاملون الذين يقترحون إرسال الرسائل للمؤسسات؟', 'تعرض موبيليس B-SMS، منصة ويب للإرسال الجماعي باسم مرسل. وصفحات المؤسسات لدى جازي وأوريدو لم تعرض عرضاً لإرسال الرسائل في تاريخ التحقق.'],

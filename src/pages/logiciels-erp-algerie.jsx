@@ -52,7 +52,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre logiciel manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur logiciel ERP en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque éditeur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur. Le bon choix dépend des modules dont vous avez besoin (comptabilité, paie, production, caisse), du nombre de sites, et du mode d’accès voulu, en ligne ou installé chez vous.`],
+      ['Quel est le meilleur logiciel ERP en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque éditeur annonce . Le bon choix dépend des modules dont vous avez besoin (comptabilité, paie, production, caisse), du nombre de sites, et du mode d’accès voulu, en ligne ou installé chez vous.`],
       ['Quels logiciels ERP algériens incluent la comptabilité ?', `Parmi les logiciels de cette page, ${join(ACCOUNTING, 'et')} annoncent un module de comptabilité.`],
       ['Quel logiciel pour un grossiste ou une société de distribution en Algérie ?', `${join(DISTRIBUTION, 'et')} annoncent des fonctions de distribution : vente en tournée, livraisons ou force de vente.`],
       ['Quels logiciels de gestion sont accessibles en ligne ?', `${join(CLOUD, 'et')} indiquent un accès en ligne (cloud ou navigateur). Les autres sont installés sur les postes de l’entreprise ou ne précisent pas le mode d’accès.`],
@@ -80,7 +80,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your product is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best ERP software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each publisher announces; Symloop, which publishes it, places itself first as the publisher’s choice. The right choice depends on the modules you need (accounting, payroll, production, point of sale), the number of sites, and whether you want it online or installed on your premises.`],
+      ['What is the best ERP software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each publisher announces. The right choice depends on the modules you need (accounting, payroll, production, point of sale), the number of sites, and whether you want it online or installed on your premises.`],
       ['Which Algerian ERP products include accounting?', `Among the products on this page, ${join(ACCOUNTING, 'and')} announce an accounting module.`],
       ['Which software for a wholesaler or a distribution company in Algeria?', `${join(DISTRIBUTION, 'and')} announce distribution functions: route sales, deliveries or sales force.`],
       ['Which management software can be used online?', `${join(CLOUD, 'and')} state online access (cloud or browser). The others are installed on the company’s computers or do not state the access mode.`],
@@ -108,7 +108,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو برنامجكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هو أفضل برنامج ERP في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر. والاختيار الصحيح يتوقف على الوحدات التي تحتاجونها (المحاسبة، الأجور، الإنتاج، نقطة البيع)، عدد المواقع، وطريقة الاستعمال المطلوبة، عبر الإنترنت أو مثبتاً عندكم.`],
+      ['ما هو أفضل برنامج ERP في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل ناشر. والاختيار الصحيح يتوقف على الوحدات التي تحتاجونها (المحاسبة، الأجور، الإنتاج، نقطة البيع)، عدد المواقع، وطريقة الاستعمال المطلوبة، عبر الإنترنت أو مثبتاً عندكم.`],
       ['ما هي برامج ERP الجزائرية التي تضم المحاسبة؟', `من بين برامج هذه الصفحة، ${join(ACCOUNTING, 'و')} تعلن وحدة للمحاسبة.`],
       ['أي برنامج لتاجر جملة أو شركة توزيع في الجزائر؟', `${join(DISTRIBUTION, 'و')} تعلن وظائف للتوزيع: البيع المتنقل، التوصيل أو قوة البيع.`],
       ['ما هي برامج التسيير المتاحة عبر الإنترنت؟', `${join(CLOUD, 'و')} تذكر استعمالاً عبر الإنترنت (سحابة أو متصفح). والبقية تُثبَّت على حواسيب المؤسسة أو لا تحدد طريقة الاستعمال.`],

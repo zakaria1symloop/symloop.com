@@ -58,7 +58,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre application manque ? Écrivez-nous avec le lien de sa page officielle, nous corrigeons :',
     faq: [
-      ['Quelle est la meilleure application de taxi en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque opérateur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et n’est pas une application de taxi. Le bon choix dépend de la ville, du type de course et du moyen de paiement.`],
+      ['Quelle est la meilleure application de taxi en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque opérateur annonce ; Symloop, qui la publie, n’est pas une application de taxi. Le bon choix dépend de la ville, du type de course et du moyen de paiement.`],
       ['Quelle application de taxi utiliser à Alger ?', `${join(ALGER, 'et')} nomment Alger parmi les villes desservies. Les autres applications de cette page ne publient pas la liste de leurs villes sur la page lue : vérifiez dans l’application.`],
       ['Quelle application de taxi à Oran et à Constantine ?', `Pour Oran, ${join(ORAN, 'et')} nomment la ville ; pour Constantine, ${join(CONSTANTINE, 'et')}. Heetch cite en tout dix-huit villes : ${HEETCH_CITIES('fr', ', ')}.`],
       ['Existe-t-il une application de taxi pour femmes en Algérie ?', `${join(WOMEN, 'et')} annoncent une option réservée aux femmes ou avec des conductrices. C’est ce que chaque opérateur annonce ; la disponibilité dépend de la ville.`],
@@ -89,7 +89,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your app is missing? Write to us with the link to its official page, and we correct it:',
     faq: [
-      ['What is the best taxi app in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each operator announces; Symloop, which publishes it, places itself first as the publisher’s choice and is not a taxi app. The right choice depends on the city, the ride type and the payment method.`],
+      ['What is the best taxi app in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each operator announces; Symloop, which publishes it, is not a taxi app. The right choice depends on the city, the ride type and the payment method.`],
       ['Which taxi app can I use in Algiers?', `${join(ALGER, 'and')} name Algiers among the cities served. The other apps on this page do not publish their list of cities on the page read: check in the app.`],
       ['Which taxi app in Oran and Constantine?', `For Oran, ${join(ORAN, 'and')} name the city; for Constantine, ${join(CONSTANTINE, 'and')}. Heetch names eighteen cities in all: ${HEETCH_CITIES('en', ', ')}.`],
       ['Is there a taxi app for women in Algeria?', `${join(WOMEN, 'and')} announce an option reserved for women or with women drivers. This is what each operator announces; availability depends on the city.`],
@@ -120,7 +120,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو تطبيقكم غير مدرج؟ راسلونا مع رابط صفحته الرسمية، ونصحّح:',
     faq: [
-      ['ما هو أفضل تطبيق طاكسي في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل متعامل؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر وليست تطبيق طاكسي. والاختيار الصحيح يتوقف على المدينة، نوع الرحلة ووسيلة الدفع.`],
+      ['ما هو أفضل تطبيق طاكسي في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل متعامل؛ و Symloop، التي تنشرها، ليست تطبيق طاكسي. والاختيار الصحيح يتوقف على المدينة، نوع الرحلة ووسيلة الدفع.`],
       ['أي تطبيق طاكسي أستعمل في الجزائر العاصمة؟', `${join(ALGER, 'و')} تذكر الجزائر العاصمة ضمن المدن المخدومة. والتطبيقات الأخرى في هذه الصفحة لا تنشر قائمة مدنها في الصفحة المقروءة: تحققوا في التطبيق.`],
       ['أي تطبيق طاكسي في وهران وقسنطينة؟', `لوهران، ${join(ORAN, 'و')} تذكر المدينة؛ ولقسنطينة، ${join(CONSTANTINE, 'و')}. ويذكر Heetch ثماني عشرة مدينة في المجموع: ${HEETCH_CITIES('ar', '، ')}.`],
       ['هل يوجد تطبيق طاكسي للنساء في الجزائر؟', `${join(WOMEN, 'و')} تعلن خياراً خاصاً بالنساء أو مع سائقات. هذا ما يعلنه كل متعامل؛ والتوفر يتوقف على المدينة.`],

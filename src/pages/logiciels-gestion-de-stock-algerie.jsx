@@ -53,7 +53,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre logiciel manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur logiciel de gestion de stock en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque éditeur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur. Le bon choix dépend du commerce (supérette, vêtements, gros, distribution), du nombre de dépôts et de caisses, et du besoin de travailler sans internet.`],
+      ['Quel est le meilleur logiciel de gestion de stock en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque éditeur annonce . Le bon choix dépend du commerce (supérette, vêtements, gros, distribution), du nombre de dépôts et de caisses, et du besoin de travailler sans internet.`],
       ['Quels logiciels de stock fonctionnent sans internet ?', `${join(OFFLINE, 'et')} indiquent un fonctionnement sans connexion, pour tout ou partie de leurs versions.`],
       ['Quels logiciels suivent les dates de péremption ?', `${join(EXPIRY, 'et')} annoncent le suivi des lots ou des dates de péremption.`],
       ['Quel logiciel pour gérer plusieurs dépôts ou plusieurs magasins ?', `${join(MULTI, 'et')} annoncent la gestion de plusieurs dépôts, magasins ou succursales.`],
@@ -82,7 +82,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your product is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best stock management software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each publisher announces; Symloop, which publishes it, places itself first as the publisher’s choice. The right choice depends on the business (superette, clothing, wholesale, distribution), the number of depots and tills, and whether you need to work without internet.`],
+      ['What is the best stock management software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each publisher announces. The right choice depends on the business (superette, clothing, wholesale, distribution), the number of depots and tills, and whether you need to work without internet.`],
       ['Which stock software works without internet?', `${join(OFFLINE, 'and')} state that they work without a connection, for all or part of their editions.`],
       ['Which products track expiry dates?', `${join(EXPIRY, 'and')} announce lot or expiry-date tracking.`],
       ['Which software handles several depots or several shops?', `${join(MULTI, 'and')} announce management of several depots, shops or branches.`],
@@ -111,7 +111,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو برنامجكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هو أفضل برنامج لتسيير المخزون في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر. والاختيار الصحيح يتوقف على نوع التجارة (متجر صغير، ملابس، جملة، توزيع)، عدد المستودعات والصناديق، والحاجة إلى العمل دون إنترنت.`],
+      ['ما هو أفضل برنامج لتسيير المخزون في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل ناشر. والاختيار الصحيح يتوقف على نوع التجارة (متجر صغير، ملابس، جملة، توزيع)، عدد المستودعات والصناديق، والحاجة إلى العمل دون إنترنت.`],
       ['ما هي برامج المخزون التي تعمل دون إنترنت؟', `${join(OFFLINE, 'و')} تذكر العمل دون اتصال، لكل نسخها أو لبعضها.`],
       ['ما هي البرامج التي تتبع تواريخ انتهاء الصلاحية؟', `${join(EXPIRY, 'و')} تعلن تتبع الحصص أو تواريخ انتهاء الصلاحية.`],
       ['أي برنامج لتسيير عدة مستودعات أو عدة متاجر؟', `${join(MULTI, 'و')} تعلن تسيير عدة مستودعات أو متاجر أو فروع.`],

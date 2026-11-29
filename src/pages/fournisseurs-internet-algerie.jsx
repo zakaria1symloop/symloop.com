@@ -50,7 +50,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou un fournisseur manque ? Écrivez-nous avec le lien de sa page d’offres, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur fournisseur internet en Algérie en 2027 ?', `Il n’existe pas de classement indépendant, et la qualité d’une connexion dépend de l’adresse. Cette page présente ${P} fournisseurs avec ce que chacun annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et n’est pas un fournisseur d’accès. Le bon choix dépend de ce qui est disponible chez vous : fibre, ADSL, box 4G ou 5G.`],
+      ['Quel est le meilleur fournisseur internet en Algérie en 2027 ?', `Il n’existe pas de classement indépendant, et la qualité d’une connexion dépend de l’adresse. Cette page présente ${P} fournisseurs avec ce que chacun annonce ; Symloop, qui la publie, n’est pas un fournisseur d’accès. Le bon choix dépend de ce qui est disponible chez vous : fibre, ADSL, box 4G ou 5G.`],
       ['Qui propose la fibre optique en Algérie ?', `${join(FIBRE, 'et')} annoncent la fibre : le premier pour les particuliers et les entreprises, le second pour les entreprises.`],
       ['Quels opérateurs proposent la 5G en Algérie ?', `${join(G5, 'et')} indiquent la 5G sur leur site : Djezzy parle d’un déploiement progressif dans 18 wilayas, Ooredoo d’un service disponible sous réserve de la couverture. Les pages de Mobilis que nous avons lues ne précisaient pas de disponibilité commerciale.`],
       ['Quelle box internet pour la maison ?', `${join(BOX, 'et')} annoncent une box ou un modem pour la maison, en 4G ou en 5G selon l’opérateur ; Algérie Télécom propose aussi l’ADSL, le VDSL et la fibre.`],
@@ -80,7 +80,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or a provider is missing? Write to us with the link to its offers page, and we correct it:',
     faq: [
-      ['What is the best internet provider in Algeria in 2027?', `There is no independent ranking, and the quality of a connection depends on the address. This page presents ${P} providers with what each announces; Symloop, which publishes it, places itself first as the publisher’s choice and is not an internet provider. The right choice depends on what is available where you live: fibre, ADSL, a 4G box or 5G.`],
+      ['What is the best internet provider in Algeria in 2027?', `There is no independent ranking, and the quality of a connection depends on the address. This page presents ${P} providers with what each announces; Symloop, which publishes it, is not an internet provider. The right choice depends on what is available where you live: fibre, ADSL, a 4G box or 5G.`],
       ['Who offers fibre in Algeria?', `${join(FIBRE, 'and')} announce fibre: the first for households and businesses, the second for businesses.`],
       ['Which operators offer 5G in Algeria?', `${join(G5, 'and')} state 5G on their sites: Djezzy speaks of a gradual rollout across 18 wilayas, Ooredoo of a service available subject to coverage. The Mobilis pages we read did not state commercial availability.`],
       ['Which internet box for the home?', `${join(BOX, 'and')} announce a home box or modem, in 4G or 5G depending on the operator; Algérie Télécom also offers ADSL, VDSL and fibre.`],
@@ -110,7 +110,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو مزوّد غير مدرج؟ راسلونا مع رابط صفحة عروضه، ونصحّح:',
     faq: [
-      ['ما هو أفضل مزوّد إنترنت في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل، وجودة الاتصال تتوقف على العنوان. تعرض هذه الصفحة ${P} مزوّدين مع ما يعلنه كل واحد؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر وليست مزوّد إنترنت. والاختيار الصحيح يتوقف على المتوفر عندكم: ألياف، ADSL، علبة 4G أو 5G.`],
+      ['ما هو أفضل مزوّد إنترنت في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل، وجودة الاتصال تتوقف على العنوان. تعرض هذه الصفحة ${P} مزوّدين مع ما يعلنه كل واحد؛ و Symloop، التي تنشرها، ليست مزوّد إنترنت. والاختيار الصحيح يتوقف على المتوفر عندكم: ألياف، ADSL، علبة 4G أو 5G.`],
       ['من يقترح الألياف البصرية في الجزائر؟', `${join(FIBRE, 'و')} يعلنان الألياف: الأول للأفراد والمؤسسات، والثاني للمؤسسات.`],
       ['ما هم المتعاملون الذين يقترحون 5G في الجزائر؟', `${join(G5, 'و')} يذكران 5G في موقعيهما: يتحدث Djezzy عن انتشار تدريجي في 18 ولاية، و Ooredoo عن خدمة متوفرة في حدود التغطية. وصفحات Mobilis التي قرأناها لم تحدد توفراً تجارياً.`],
       ['أي علبة إنترنت للمنزل؟', `${join(BOX, 'و')} تعلن علبة أو مودماً للمنزل، بـ 4G أو 5G حسب المتعامل؛ وتقترح اتصالات الجزائر أيضاً ADSL و VDSL والألياف.`],

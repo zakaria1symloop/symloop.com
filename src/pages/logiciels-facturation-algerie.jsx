@@ -55,7 +55,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre logiciel manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur logiciel de facturation en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque éditeur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur. Le bon choix dépend de ce que vous facturez, du nombre de postes, du besoin de stock et du mode d’accès.`],
+      ['Quel est le meilleur logiciel de facturation en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque éditeur annonce . Le bon choix dépend de ce que vous facturez, du nombre de postes, du besoin de stock et du mode d’accès.`],
       ['Existe-t-il un logiciel de facturation gratuit en Algérie ?', `${join(TRIAL, 'et')} indiquent sur leur site une version gratuite, un essai ou une démo à télécharger. Les conditions changent d’un éditeur à l’autre : lisez-les sur la page du logiciel.`],
       ['Quels logiciels de facturation fonctionnent en ligne ?', `${join(ONLINE, 'et')} indiquent un accès en ligne ou par navigateur.`],
       ['Quel logiciel de facturation sur Android ?', `${join(ANDROID, 'et')} indiquent une application Android.`],
@@ -87,7 +87,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your product is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best invoicing software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each publisher announces; Symloop, which publishes it, places itself first as the publisher’s choice. The right choice depends on what you invoice, the number of users, whether you need stock and the access mode.`],
+      ['What is the best invoicing software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each publisher announces. The right choice depends on what you invoice, the number of users, whether you need stock and the access mode.`],
       ['Is there free invoicing software in Algeria?', `${join(TRIAL, 'and')} state a free version, a trial or a downloadable demo on their sites. Conditions differ from one publisher to another: read them on the product’s page.`],
       ['Which invoicing software works online?', `${join(ONLINE, 'and')} state online or browser access.`],
       ['Which invoicing software on Android?', `${join(ANDROID, 'and')} state an Android app.`],
@@ -119,7 +119,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو برنامجكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هو أفضل برنامج فوترة في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر. والاختيار الصحيح يتوقف على ما تفوترونه، عدد المستخدمين، الحاجة إلى المخزون وطريقة الاستعمال.`],
+      ['ما هو أفضل برنامج فوترة في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل ناشر. والاختيار الصحيح يتوقف على ما تفوترونه، عدد المستخدمين، الحاجة إلى المخزون وطريقة الاستعمال.`],
       ['هل يوجد برنامج فوترة مجاني في الجزائر؟', `${join(TRIAL, 'و')} تذكر في مواقعها نسخة مجانية، تجربة أو نسخة تجريبية للتحميل. والشروط تختلف من ناشر إلى آخر: اقرؤوها في صفحة البرنامج.`],
       ['ما هي برامج الفوترة التي تعمل عبر الإنترنت؟', `${join(ONLINE, 'و')} تذكر استعمالاً عبر الإنترنت أو المتصفح.`],
       ['أي برنامج فوترة على أندرويد؟', `${join(ANDROID, 'و')} تذكر تطبيق أندرويد.`],

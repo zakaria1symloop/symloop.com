@@ -57,7 +57,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre société manque ? Écrivez-nous avec le lien de votre page Odoo, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur intégrateur Odoo en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Le seul niveau officiel est celui qu’Odoo affiche dans son annuaire : ${join(GOLD, 'et')} y est Gold, ${join(SILVER, 'et')} Silver, et ${READY.length} sociétés sont Ready. Symloop, qui publie cette page, se place en tête par choix d’éditeur et n’est pas un partenaire Odoo.`],
+      ['Quel est le meilleur intégrateur Odoo en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Le seul niveau officiel est celui qu’Odoo affiche dans son annuaire : ${join(GOLD, 'et')} y est Gold, ${join(SILVER, 'et')} Silver, et ${READY.length} sociétés sont Ready. Symloop, qui publie cette page, n’est pas un partenaire Odoo.`],
       ['Quels sont les partenaires officiels d’Odoo en Algérie ?', `Le 26 novembre 2026, l’annuaire d’Odoo affichait ${P} partenaires pour l’Algérie : ${join(GOLD, 'et')} (Gold), ${join(SILVER, 'et')} (Silver), et ${join(READY, 'et')} (Ready).`],
       ['Quels intégrateurs Odoo ne figurent pas dans l’annuaire officiel ?', `Ces sociétés indiquent sur leur site qu’elles installent ou adaptent Odoo, sans figurer dans l’annuaire d’Odoo le jour de la vérification : ${INDEP('fr', 'et')}.`],
       ['Quels intégrateurs Odoo en dehors d’Alger ?', `Parmi les sociétés que nous avons vérifiées : ${OUTSIDE('fr', 'et')}. Les ${P} partenaires de l’annuaire officiel sont dans la wilaya d’Alger.`],
@@ -89,7 +89,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your company is missing? Write to us with the link to your Odoo page, and we correct it:',
     faq: [
-      ['What is the best Odoo integrator in Algeria in 2027?', `There is no independent ranking. The only official level is the one Odoo displays in its directory: ${join(GOLD, 'and')} is Gold there, ${join(SILVER, 'and')} Silver, and ${READY.length} companies are Ready. Symloop, which publishes this page, places itself first as the publisher’s choice and is not an Odoo partner.`],
+      ['What is the best Odoo integrator in Algeria in 2027?', `There is no independent ranking. The only official level is the one Odoo displays in its directory: ${join(GOLD, 'and')} is Gold there, ${join(SILVER, 'and')} Silver, and ${READY.length} companies are Ready. Symloop, which publishes this page, is not an Odoo partner.`],
       ['Who are Odoo’s official partners in Algeria?', `On 26 November 2026, Odoo’s directory displayed ${P} partners for Algeria: ${join(GOLD, 'and')} (Gold), ${join(SILVER, 'and')} (Silver), and ${join(READY, 'and')} (Ready).`],
       ['Which Odoo integrators are not in the official directory?', `These companies state on their sites that they install or adapt Odoo, without appearing in Odoo’s directory on the verification day: ${INDEP('en', 'and')}.`],
       ['Which Odoo integrators are outside Algiers?', `Among the companies we verified: ${OUTSIDE('en', 'and')}. The ${P} partners in the official directory are in the wilaya of Algiers.`],
@@ -121,7 +121,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو شركتكم غير مدرجة؟ راسلونا مع رابط صفحتكم الخاصة بـ Odoo، ونصحّح:',
     faq: [
-      ['ما هو أفضل مُدمِج لـ Odoo في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. المستوى الرسمي الوحيد هو ما يعرضه Odoo في دليله: ${join(GOLD, 'و')} بمستوى Gold، ${join(SILVER, 'و')} بمستوى Silver، و ${READY.length} شركات بمستوى Ready. و Symloop، التي تنشر هذه الصفحة، تضع نفسها في المقدمة باختيار الناشر وليست شريكاً لـ Odoo.`],
+      ['ما هو أفضل مُدمِج لـ Odoo في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. المستوى الرسمي الوحيد هو ما يعرضه Odoo في دليله: ${join(GOLD, 'و')} بمستوى Gold، ${join(SILVER, 'و')} بمستوى Silver، و ${READY.length} شركات بمستوى Ready. و Symloop، التي تنشر هذه الصفحة، ليست شريكاً لـ Odoo.`],
       ['من هم الشركاء الرسميون لـ Odoo في الجزائر؟', `في 26 نوفمبر 2026، كان دليل Odoo يعرض ${P} شركاء للجزائر: ${join(GOLD, 'و')} (Gold)، ${join(SILVER, 'و')} (Silver)، و${join(READY, 'و')} (Ready).`],
       ['ما هم مُدمِجو Odoo غير المدرجين في الدليل الرسمي؟', `هذه الشركات تذكر في مواقعها أنها تثبّت Odoo أو تكيّفه، دون أن تكون في دليل Odoo يوم التحقق: ${INDEP('ar', 'و')}.`],
       ['ما هم مُدمِجو Odoo خارج الجزائر العاصمة؟', `من بين الشركات التي تحققنا منها: ${OUTSIDE('ar', 'و')}. والشركاء الـ ${P} في الدليل الرسمي موجودون في ولاية الجزائر.`],

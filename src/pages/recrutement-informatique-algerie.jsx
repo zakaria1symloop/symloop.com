@@ -57,7 +57,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre site ou cabinet manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur site pour trouver un emploi en informatique en Algérie ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque site annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur. Le bon choix dépend de ce que vous cherchez : un poste salarié, un stage ou des missions en freelance.`],
+      ['Quel est le meilleur site pour trouver un emploi en informatique en Algérie ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque site annonce . Le bon choix dépend de ce que vous cherchez : un poste salarié, un stage ou des missions en freelance.`],
       ['Quels sites d’emploi ont une catégorie informatique ?', `${join(IT_CAT, 'et')} indiquent une catégorie ou un filtre informatique.`],
       ['Où trouver des missions en freelance en informatique en Algérie ?', `${join(FREELANCE, 'et')} annoncent des missions en freelance.`],
       ['Où trouver un stage en informatique à Alger ?', `Parmi les sites que nous avons vérifiés, ${join(INTERNSHIPS, 'et')} annonce des stages. Les écoles de notre liste des formations informatiques à Alger en citent aussi dans leurs cursus.`],
@@ -90,7 +90,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your site or firm is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best site to find an IT job in Algeria?', `There is no independent ranking. This page presents ${N} entries with what each site announces; Symloop, which publishes it, places itself first as the publisher’s choice. The right choice depends on what you are looking for: a salaried position, an internship or freelance missions.`],
+      ['What is the best site to find an IT job in Algeria?', `There is no independent ranking. This page presents ${N} entries with what each site announces. The right choice depends on what you are looking for: a salaried position, an internship or freelance missions.`],
       ['Which job sites have an IT category?', `${join(IT_CAT, 'and')} state an IT category or filter.`],
       ['Where can I find IT freelance missions in Algeria?', `${join(FREELANCE, 'and')} announce freelance missions.`],
       ['Where can I find an IT internship in Algiers?', `Among the sites we verified, ${join(INTERNSHIPS, 'and')} announces internships. Schools on our list of IT training in Algiers also mention them in their programmes.`],
@@ -123,7 +123,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو موقعكم أو مكتبكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هو أفضل موقع لإيجاد عمل في المعلوماتية بالجزائر؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل موقع؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر. والاختيار الصحيح يتوقف على ما تبحثون عنه: منصب أجير، تربص أو مهام حرة.`],
+      ['ما هو أفضل موقع لإيجاد عمل في المعلوماتية بالجزائر؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل موقع. والاختيار الصحيح يتوقف على ما تبحثون عنه: منصب أجير، تربص أو مهام حرة.`],
       ['ما هي مواقع التوظيف التي لها فئة المعلوماتية؟', `${join(IT_CAT, 'و')} تذكر فئة أو مصفاة للمعلوماتية.`],
       ['أين أجد مهاماً حرة في المعلوماتية بالجزائر؟', `${join(FREELANCE, 'و')} تعلن مهاماً حرة.`],
       ['أين أجد تربصاً في المعلوماتية بالجزائر العاصمة؟', `من بين المواقع التي تحققنا منها، ${join(INTERNSHIPS, 'و')} تعلن تربصات. والمدارس المذكورة في قائمتنا لتكوينات الإعلام الآلي بالجزائر العاصمة تذكرها أيضاً في مساراتها.`],

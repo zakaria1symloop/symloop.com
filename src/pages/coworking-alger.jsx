@@ -55,7 +55,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre espace manque ? Écrivez-nous avec le lien de votre site, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur espace de coworking à Alger en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque espace annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et n’est pas un espace de coworking. Le bon choix dépend de votre commune, de ce que vous louez (un poste, un bureau, une salle) et des horaires dont vous avez besoin.`],
+      ['Quel est le meilleur espace de coworking à Alger en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque espace annonce ; Symloop, qui la publie, n’est pas un espace de coworking. Le bon choix dépend de votre commune, de ce que vous louez (un poste, un bureau, une salle) et des horaires dont vous avez besoin.`],
       ['Quel coworking à Alger Centre ?', 'DjazairIA est à Alger Centre et Capcowork à Sidi M’Hamed, la commune voisine.'],
       ['Quel coworking à Hydra ?', 'KeepWork Space est à Hydra ; Regus y indique deux centres, et THE ADDRESS un site à Sidi Yahia.'],
       ['Quel coworking à Dely Ibrahim ?', `Parmi les espaces que nous avons vérifiés, ${join(DELY, 'et')} sont à Dely Ibrahim.`],
@@ -88,7 +88,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your space is missing? Write to us with the link to your site, and we correct it:',
     faq: [
-      ['What is the best coworking space in Algiers in 2027?', `There is no independent ranking. This page presents ${N} entries with what each space announces; Symloop, which publishes it, places itself first as the publisher’s choice and is not a coworking space. The right choice depends on your commune, on what you rent (a desk, an office, a room) and on the hours you need.`],
+      ['What is the best coworking space in Algiers in 2027?', `There is no independent ranking. This page presents ${N} entries with what each space announces; Symloop, which publishes it, is not a coworking space. The right choice depends on your commune, on what you rent (a desk, an office, a room) and on the hours you need.`],
       ['Which coworking in Alger Centre?', 'DjazairIA is in Alger Centre and Capcowork in Sidi M’Hamed, the neighbouring commune.'],
       ['Which coworking in Hydra?', 'KeepWork Space is in Hydra; Regus states two centres there, and THE ADDRESS a site in Sidi Yahia.'],
       ['Which coworking in Dely Ibrahim?', `Among the spaces we verified, ${join(DELY, 'and')} are in Dely Ibrahim.`],
@@ -121,7 +121,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو فضاؤكم غير مدرج؟ راسلونا مع رابط موقعكم، ونصحّح:',
     faq: [
-      ['ما هو أفضل فضاء عمل مشترك في الجزائر العاصمة سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل فضاء؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر وليست فضاء عمل مشترك. والاختيار الصحيح يتوقف على بلديتكم، ما تؤجّرونه (مكتب، مكتب خاص، قاعة) والأوقات التي تحتاجونها.`],
+      ['ما هو أفضل فضاء عمل مشترك في الجزائر العاصمة سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل فضاء؛ و Symloop، التي تنشرها، ليست فضاء عمل مشترك. والاختيار الصحيح يتوقف على بلديتكم، ما تؤجّرونه (مكتب، مكتب خاص، قاعة) والأوقات التي تحتاجونها.`],
       ['أي فضاء عمل مشترك في الجزائر الوسطى؟', 'DjazairIA في الجزائر الوسطى و Capcowork في سيدي امحمد، البلدية المجاورة.'],
       ['أي فضاء عمل مشترك في حيدرة؟', 'KeepWork Space في حيدرة؛ ويذكر Regus مركزين فيها، و THE ADDRESS موقعاً في سيدي يحيى.'],
       ['أي فضاء عمل مشترك في دالي ابراهيم؟', `من بين الفضاءات التي تحققنا منها، ${join(DELY, 'و')} في دالي ابراهيم.`],

@@ -59,7 +59,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre agence manque ? Écrivez-nous avec le lien de votre page de services, nous corrigeons :',
     faq: [
-      ['Quelle est la meilleure agence de communication à Alger en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque agence annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et n’est pas une agence de communication. Le bon choix dépend du besoin : identité, campagne, événement ou réseaux sociaux.`],
+      ['Quelle est la meilleure agence de communication à Alger en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque agence annonce ; Symloop, qui la publie, n’est pas une agence de communication. Le bon choix dépend du besoin : identité, campagne, événement ou réseaux sociaux.`],
       ['Quelles agences gèrent les réseaux sociaux à Alger ?', `${join(SOCIAL, 'et')} annoncent la gestion des réseaux sociaux.`],
       ['Quelle agence pour organiser un événement à Alger ?', `${join(EVENTS, 'et')} annoncent l’organisation d’événements ; COM EVENT’AL et South & North se présentent d’abord comme des agences événementielles.`],
       ['Quelle agence pour une identité visuelle ou un logo ?', `${join(BRANDING, 'et')} annoncent la création d’identité visuelle.`],
@@ -93,7 +93,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your agency is missing? Write to us with the link to your services page, and we correct it:',
     faq: [
-      ['What is the best communication agency in Algiers in 2027?', `There is no independent ranking. This page presents ${N} entries with what each agency announces; Symloop, which publishes it, places itself first as the publisher’s choice and is not a communication agency. The right choice depends on the need: identity, campaign, event or social media.`],
+      ['What is the best communication agency in Algiers in 2027?', `There is no independent ranking. This page presents ${N} entries with what each agency announces; Symloop, which publishes it, is not a communication agency. The right choice depends on the need: identity, campaign, event or social media.`],
       ['Which agencies manage social media in Algiers?', `${join(SOCIAL, 'and')} announce social media management.`],
       ['Which agency to organise an event in Algiers?', `${join(EVENTS, 'and')} announce event organisation; COM EVENT’AL and South & North present themselves first as events agencies.`],
       ['Which agency for a visual identity or a logo?', `${join(BRANDING, 'and')} announce visual identity design.`],
@@ -127,7 +127,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو وكالتكم غير مدرجة؟ راسلونا مع رابط صفحة خدماتكم، ونصحّح:',
     faq: [
-      ['ما هي أفضل وكالة اتصال في الجزائر العاصمة سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما تعلنه كل وكالة؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر وليست وكالة اتصال. والاختيار الصحيح يتوقف على الحاجة: هوية، حملة، فعالية أو شبكات تواصل.`],
+      ['ما هي أفضل وكالة اتصال في الجزائر العاصمة سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما تعلنه كل وكالة؛ و Symloop، التي تنشرها، ليست وكالة اتصال. والاختيار الصحيح يتوقف على الحاجة: هوية، حملة، فعالية أو شبكات تواصل.`],
       ['ما هي الوكالات التي تسيّر شبكات التواصل في العاصمة؟', `${join(SOCIAL, 'و')} تعلن تسيير شبكات التواصل.`],
       ['أي وكالة لتنظيم فعالية في الجزائر العاصمة؟', `${join(EVENTS, 'و')} تعلن تنظيم الفعاليات؛ و COM EVENT’AL و South & North تقدّمان نفسيهما أولاً كوكالتي فعاليات.`],
       ['أي وكالة لهوية بصرية أو شعار؟', `${join(BRANDING, 'و')} تعلن تصميم الهوية البصرية.`],

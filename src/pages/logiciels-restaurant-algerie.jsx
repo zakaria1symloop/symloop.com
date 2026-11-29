@@ -53,7 +53,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre logiciel manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur logiciel de restaurant en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque éditeur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur. Le bon choix dépend du type d’établissement (service à table, restauration rapide, café, livraison), du nombre de points de vente et des fonctions attendues.`],
+      ['Quel est le meilleur logiciel de restaurant en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque éditeur annonce . Le bon choix dépend du type d’établissement (service à table, restauration rapide, café, livraison), du nombre de points de vente et des fonctions attendues.`],
       ['Quels logiciels gèrent les tables et envoient les commandes en cuisine ?', `${join(TABLE_KITCHEN, 'et')} annoncent à la fois la gestion des tables et l’envoi des commandes en cuisine, sur écran ou par impression.`],
       ['Quels outils proposent un menu QR code pour restaurant en Algérie ?', `${join(QR, 'et')} annoncent un menu numérique ou une commande par QR code.`],
       ['Quels logiciels gèrent la livraison et la vente à emporter ?', `${join(DELIVERY, 'et')} annoncent la gestion des commandes en livraison ou à emporter.`],
@@ -83,7 +83,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your product is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best restaurant software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each publisher announces; Symloop, which publishes it, places itself first as the publisher’s choice. The right choice depends on the kind of outlet (table service, fast food, café, delivery), the number of outlets and the features expected.`],
+      ['What is the best restaurant software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each publisher announces. The right choice depends on the kind of outlet (table service, fast food, café, delivery), the number of outlets and the features expected.`],
       ['Which products handle tables and send orders to the kitchen?', `${join(TABLE_KITCHEN, 'and')} announce both table management and sending orders to the kitchen, on a screen or by printing.`],
       ['Which tools offer a QR-code menu for restaurants in Algeria?', `${join(QR, 'and')} announce a digital menu or QR-code ordering.`],
       ['Which products handle delivery and takeaway?', `${join(DELIVERY, 'and')} announce handling of delivery or takeaway orders.`],
@@ -113,7 +113,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو برنامجكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هو أفضل برنامج لتسيير المطاعم في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر. والاختيار الصحيح يتوقف على نوع المحل (خدمة على الطاولة، أكل سريع، مقهى، توصيل)، عدد نقاط البيع والوظائف المطلوبة.`],
+      ['ما هو أفضل برنامج لتسيير المطاعم في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل ناشر. والاختيار الصحيح يتوقف على نوع المحل (خدمة على الطاولة، أكل سريع، مقهى، توصيل)، عدد نقاط البيع والوظائف المطلوبة.`],
       ['ما هي البرامج التي تسيّر الطاولات وترسل الطلبات إلى المطبخ؟', `${join(TABLE_KITCHEN, 'و')} تعلن تسيير الطاولات وإرسال الطلبات إلى المطبخ معاً، على شاشة أو بالطباعة.`],
       ['ما هي الأدوات التي تقترح قائمة QR للمطاعم في الجزائر؟', `${join(QR, 'و')} تعلن قائمة رقمية أو طلباً برمز QR.`],
       ['ما هي البرامج التي تسيّر التوصيل والبيع المحمول؟', `${join(DELIVERY, 'و')} تعلن تسيير طلبات التوصيل أو البيع المحمول.`],

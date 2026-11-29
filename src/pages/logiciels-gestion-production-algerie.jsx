@@ -57,7 +57,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre logiciel manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur logiciel de gestion de production en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque éditeur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et ne vend pas de GPAO prête à l’emploi. Le bon choix dépend du type de fabrication (recettes, assemblage, à la commande) et du besoin de suivi à l’atelier.`],
+      ['Quel est le meilleur logiciel de gestion de production en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque éditeur annonce ; Symloop, qui la publie, ne vend pas de GPAO prête à l’emploi. Le bon choix dépend du type de fabrication (recettes, assemblage, à la commande) et du besoin de suivi à l’atelier.`],
       ['Quels logiciels assurent la traçabilité des lots ?', `${join(LOTS, 'et')} annoncent la traçabilité des lots.`],
       ['Quels logiciels enregistrent les arrêts machine ?', `${join(DOWN, 'et')} annoncent l’enregistrement des arrêts.`],
       ['Quels logiciels permettent la saisie directement à l’atelier ?', `${join(SHOP, 'et')} annoncent une saisie à l’atelier ou au poste.`],
@@ -92,7 +92,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your product is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best production management software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each publisher announces; Symloop, which publishes it, places itself first as the publisher’s choice and sells no ready-made GPAO. The right choice depends on the type of manufacturing (recipes, assembly, made to order) and the need for shop-floor tracking.`],
+      ['What is the best production management software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each publisher announces; Symloop, which publishes it, sells no ready-made GPAO. The right choice depends on the type of manufacturing (recipes, assembly, made to order) and the need for shop-floor tracking.`],
       ['Which software ensures lot traceability?', `${join(LOTS, 'and')} announce lot traceability.`],
       ['Which software records machine stops?', `${join(DOWN, 'and')} announce stop recording.`],
       ['Which software allows entry directly on the shop floor?', `${join(SHOP, 'and')} announce shop-floor or workstation entry.`],
@@ -127,7 +127,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو برنامجكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هو أفضل برنامج لتسيير الإنتاج في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر ولا تبيع برنامجاً جاهزاً. والاختيار الصحيح يتوقف على نوع التصنيع (وصفات، تجميع، حسب الطلب) والحاجة إلى المتابعة في الورشة.`],
+      ['ما هو أفضل برنامج لتسيير الإنتاج في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، لا تبيع برنامجاً جاهزاً. والاختيار الصحيح يتوقف على نوع التصنيع (وصفات، تجميع، حسب الطلب) والحاجة إلى المتابعة في الورشة.`],
       ['ما هي البرامج التي تضمن تتبع الدفعات؟', `${join(LOTS, 'و')} تعلن تتبع الدفعات.`],
       ['ما هي البرامج التي تسجل توقفات الآلات؟', `${join(DOWN, 'و')} تعلن تسجيل التوقفات.`],
       ['ما هي البرامج التي تسمح بالإدخال مباشرة في الورشة؟', `${join(SHOP, 'و')} تعلن الإدخال في الورشة أو عند المنصب.`],

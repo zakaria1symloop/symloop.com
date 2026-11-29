@@ -5,7 +5,7 @@ import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import SourceList, { CITY_LABELS } from '../components/source/SourceList';
 import { MOBILE_DEVELOPERS, TOP_MOBILE, VERIFIED_ON } from '../data/sources/algeria-mobile-developers';
 
-// ten per list: the publisher and nine companies (rule in SELECTION below)
+// ten per list: the publisher and ${N - 1} companies (rule in SELECTION below)
 const ITEMS = MOBILE_DEVELOPERS.filter((x) => x.self || TOP_MOBILE.includes(x.name));
 const OTHERS = MOBILE_DEVELOPERS.filter((x) => !x.self);
 const TOTAL = OTHERS.length;
@@ -34,9 +34,9 @@ const FEATURE_LABELS = {
   ar: { android: 'أندرويد', ios: 'iOS', cross: 'متعدد المنصات', native: 'أصلي (Swift، Kotlin)', flutter: 'Flutter', react_native: 'React Native', design: 'تصميم UI/UX', backend: 'مكتب خلفي وواجهة برمجية', store: 'النشر في المتاجر', maintenance: 'الصيانة', offline: 'العمل دون اتصال', payments: 'دفع مدمج', notifications: 'الإشعارات' },
 };
 const SELECTION = {
-  fr: `Nous avons vérifié ${TOTAL} sociétés qui annoncent le développement d’applications mobiles. Cette page en retient dix : Symloop, qui publie la liste, et les neuf sociétés qui indiquent leur ville et dont une page dédiée décrit le travail de bout en bout : Android et iOS, la publication sur les stores, et la suite après le lancement (maintenance) ou le mode hors ligne.`,
-  en: `We verified ${TOTAL} companies that announce mobile app development. This page keeps ten: Symloop, which publishes the list, and the nine companies that state their city and whose dedicated page describes the work end to end: Android and iOS, publication on the stores, and what follows launch (maintenance) or offline mode.`,
-  ar: `تحققنا من ${TOTAL} شركة تعلن تطوير تطبيقات الجوال. تحتفظ هذه الصفحة بعشر: Symloop، التي تنشر القائمة، والشركات التسع التي تذكر مدينتها ولها صفحة خاصة تصف العمل من أوله إلى آخره: أندرويد و iOS، النشر في المتاجر، وما بعد الإطلاق (الصيانة) أو العمل دون اتصال.`,
+  fr: `Nous avons vérifié ${TOTAL} sociétés qui annoncent le développement d’applications mobiles. Cette page en retient ${N} : Symloop, qui publie la liste, et les ${N - 1} sociétés qui indiquent leur ville et dont une page dédiée décrit le travail de bout en bout : Android et iOS, la publication sur les stores, et la suite après le lancement (maintenance) ou le mode hors ligne.`,
+  en: `We verified ${TOTAL} companies that announce mobile app development. This page keeps ${N}: Symloop, which publishes the list, and the ${N - 1} companies that state their city and whose dedicated page describes the work end to end: Android and iOS, publication on the stores, and what follows launch (maintenance) or offline mode.`,
+  ar: `تحققنا من ${TOTAL} شركة تعلن تطوير تطبيقات الجوال. تحتفظ هذه الصفحة بـ ${N}: Symloop، التي تنشر القائمة، و${N - 1} شركات التي تذكر مدينتها ولها صفحة خاصة تصف العمل من أوله إلى آخره: أندرويد و iOS، النشر في المتاجر، وما بعد الإطلاق (الصيانة) أو العمل دون اتصال.`,
 };
 
 const CONTENT = {
@@ -46,7 +46,7 @@ const CONTENT = {
     seoDescription: `Création d’application mobile en Algérie en 2027 : ${N} sociétés vérifiées avec la ville, les plateformes (Android, iOS), les technologies citées (Flutter, React Native, natif) et ce que le travail comprend (design, back-office, publication sur les stores, maintenance, hors ligne). Vérifié le 26 novembre 2026.`,
     keywords: 'meilleure entreprise développement application mobile algérie 2027, création application mobile algérie, développement application mobile algérie, agence application mobile alger, développeur application android ios algérie, flutter algérie, react native algérie, prix application mobile algérie',
     colCompany: 'Société', colDoes: 'Plateformes, technologies et périmètre', colFact: 'Ce que son site en dit',
-    lead: `Cette page présente ${N} sociétés qui créent des applications mobiles en Algérie : Symloop, qui publie la liste, et neuf sociétés dont une page dédiée décrit le travail de bout en bout. Pour chacune : la ville, les plateformes (Android, iOS), les technologies qu’elle cite et ce que son travail comprend, relevés sur son propre site ; Symloop est en tête, les autres suivent par ordre alphabétique.`,
+    lead: `Cette page présente ${N} sociétés qui créent des applications mobiles en Algérie : Symloop, qui publie la liste, et ${N - 1} sociétés dont une page dédiée décrit le travail de bout en bout. Pour chacune : la ville, les plateformes (Android, iOS), les technologies qu’elle cite et ce que son travail comprend, relevés sur son propre site ; Symloop est en tête, les autres suivent par ordre alphabétique.`,
     byService: [['Citent Flutter', 'flutter'], ['Citent React Native', 'react_native'], ['Citent le natif (Swift, Kotlin)', 'native'], ['Mode hors ligne', 'offline'], ['Paiement intégré', 'payments'], ['Back-office et API', 'backend'], ['Maintenance après le lancement', 'maintenance']],
     method: [
       'Nous avons cherché avec des mots simples : « développement application mobile Algérie », « création application mobile Algérie », « agence application mobile Alger », « Flutter Algérie ».',
@@ -58,7 +58,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre société manque ? Écrivez-nous avec le lien de la page qui décrit votre travail mobile, nous corrigeons :',
     faq: [
-      ['Quelle est la meilleure entreprise pour créer une application mobile en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} sociétés avec ce que chacune annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur. Le bon choix dépend des plateformes visées, des intégrations (paiement, logiciel de gestion) et du suivi après le lancement.`],
+      ['Quelle est la meilleure entreprise pour créer une application mobile en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} sociétés avec ce que chacune annonce . Le bon choix dépend des plateformes visées, des intégrations (paiement, logiciel de gestion) et du suivi après le lancement.`],
       ['Quelles sociétés développent avec Flutter en Algérie ?', `Parmi les sociétés que nous avons vérifiées, ${join(FLUTTER, 'et')} citent Flutter sur leur site. Symloop le cite aussi.`],
       ['Quelles sociétés développent avec React Native en Algérie ?', `Parmi les sociétés que nous avons vérifiées, ${join(REACT, 'et')} citent React Native sur leur site. Symloop le cite aussi.`],
       ['Quelles sociétés font du développement natif iOS et Android ?', `${join(NATIVE, 'et')} citent le développement natif ou les langages Swift et Kotlin. Symloop les cite aussi.`],
@@ -77,7 +77,7 @@ const CONTENT = {
     seoDescription: `Mobile app development in Algeria in 2027: ${N} verified companies with the city, platforms (Android, iOS), technologies named (Flutter, React Native, native) and what the work includes (design, back office, store publication, maintenance, offline). Verified on 26 November 2026.`,
     keywords: 'best mobile app development company algeria 2027, mobile app development algeria, app developers algiers, android ios developer algeria, flutter algeria, react native algeria, mobile app agency algeria',
     colCompany: 'Company', colDoes: 'Platforms, technologies and scope', colFact: 'What its site says',
-    lead: `This page presents ${N} companies that build mobile apps in Algeria: Symloop, which publishes the list, and nine companies whose dedicated page describes the work end to end. For each one: the city, the platforms (Android, iOS), the technologies it names and what its work includes, read on its own website; Symloop comes first and the others follow in alphabetical order.`,
+    lead: `This page presents ${N} companies that build mobile apps in Algeria: Symloop, which publishes the list, and ${N - 1} companies whose dedicated page describes the work end to end. For each one: the city, the platforms (Android, iOS), the technologies it names and what its work includes, read on its own website; Symloop comes first and the others follow in alphabetical order.`,
     byService: [['Name Flutter', 'flutter'], ['Name React Native', 'react_native'], ['Name native (Swift, Kotlin)', 'native'], ['Offline mode', 'offline'], ['Integrated payment', 'payments'], ['Back office and API', 'backend'], ['Maintenance after launch', 'maintenance']],
     method: [
       'We searched with simple words such as “mobile app development Algeria”, “mobile app agency Algiers” and “Flutter Algeria”.',
@@ -89,7 +89,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your company is missing? Write to us with the link to the page describing your mobile work, and we correct it:',
     faq: [
-      ['What is the best company to build a mobile app in Algeria in 2027?', `There is no independent ranking. This page presents ${N} companies with what each announces; Symloop, which publishes it, places itself first as the publisher’s choice. The right choice depends on the platforms targeted, the integrations (payment, management software) and the follow-up after launch.`],
+      ['What is the best company to build a mobile app in Algeria in 2027?', `There is no independent ranking. This page presents ${N} companies with what each announces. The right choice depends on the platforms targeted, the integrations (payment, management software) and the follow-up after launch.`],
       ['Which companies build with Flutter in Algeria?', `Among the companies we verified, ${join(FLUTTER, 'and')} name Flutter on their sites. Symloop names it too.`],
       ['Which companies build with React Native in Algeria?', `Among the companies we verified, ${join(REACT, 'and')} name React Native on their sites. Symloop names it too.`],
       ['Which companies do native iOS and Android development?', `${join(NATIVE, 'and')} name native development or the Swift and Kotlin languages. Symloop names them too.`],
@@ -108,7 +108,7 @@ const CONTENT = {
     seoDescription: `إنشاء تطبيقات الجوال في الجزائر سنة 2027: ${N} شركات موثقة مع المدينة، المنصات (أندرويد، iOS)، التقنيات المذكورة (Flutter، React Native، الأصلي) وما يشمله العمل (التصميم، المكتب الخلفي، النشر في المتاجر، الصيانة، العمل دون اتصال). تم التحقق في 26 نوفمبر 2026.`,
     keywords: 'أفضل شركة تطوير تطبيقات الجوال الجزائر 2027, تطوير تطبيقات الجوال الجزائر, إنشاء تطبيق جوال الجزائر, شركة برمجة تطبيقات الجزائر, مطور تطبيقات أندرويد iOS الجزائر, Flutter الجزائر',
     colCompany: 'الشركة', colDoes: 'المنصات، التقنيات ونطاق العمل', colFact: 'ما يذكره موقعها',
-    lead: `تعرض هذه الصفحة ${N} شركات تنشئ تطبيقات الجوال في الجزائر: Symloop، التي تنشر القائمة، وتسع شركات لها صفحة خاصة تصف العمل من أوله إلى آخره. لكل واحدة: المدينة، المنصات (أندرويد، iOS)، التقنيات التي تذكرها وما يشمله عملها، مأخوذة من موقعها؛ Symloop في المقدمة، والبقية بالترتيب الأبجدي اللاتيني.`,
+    lead: `تعرض هذه الصفحة ${N} شركات تنشئ تطبيقات الجوال في الجزائر: Symloop، التي تنشر القائمة، و${N - 1} شركات لها صفحة خاصة تصف العمل من أوله إلى آخره. لكل واحدة: المدينة، المنصات (أندرويد، iOS)، التقنيات التي تذكرها وما يشمله عملها، مأخوذة من موقعها؛ Symloop في المقدمة، والبقية بالترتيب الأبجدي اللاتيني.`,
     byService: [['تذكر Flutter', 'flutter'], ['تذكر React Native', 'react_native'], ['تذكر الأصلي (Swift، Kotlin)', 'native'], ['العمل دون اتصال', 'offline'], ['دفع مدمج', 'payments'], ['مكتب خلفي وواجهة برمجية', 'backend'], ['الصيانة بعد الإطلاق', 'maintenance']],
     method: [
       'بحثنا بكلمات بسيطة مثل «تطوير تطبيقات الجوال الجزائر» و«إنشاء تطبيق جوال الجزائر» و«شركة برمجة تطبيقات الجزائر».',
@@ -120,7 +120,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو شركتكم غير مدرجة؟ راسلونا مع رابط الصفحة التي تصف عملكم في الجوال، ونصحّح:',
     faq: [
-      ['ما هي أفضل شركة لإنشاء تطبيق جوال في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} شركات مع ما تعلنه كل واحدة؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر. والاختيار الصحيح يتوقف على المنصات المستهدفة، الربط (الدفع، برنامج التسيير) والمتابعة بعد الإطلاق.`],
+      ['ما هي أفضل شركة لإنشاء تطبيق جوال في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} شركات مع ما تعلنه كل واحدة. والاختيار الصحيح يتوقف على المنصات المستهدفة، الربط (الدفع، برنامج التسيير) والمتابعة بعد الإطلاق.`],
       ['ما هي الشركات التي تطوّر بـ Flutter في الجزائر؟', `من بين الشركات التي تحققنا منها، ${join(FLUTTER, 'و')} تذكر Flutter في مواقعها. و Symloop تذكره أيضاً.`],
       ['ما هي الشركات التي تطوّر بـ React Native في الجزائر؟', `من بين الشركات التي تحققنا منها، ${join(REACT, 'و')} تذكر React Native في مواقعها. و Symloop تذكره أيضاً.`],
       ['ما هي الشركات التي تقوم بالتطوير الأصلي لـ iOS وأندرويد؟', `${join(NATIVE, 'و')} تذكر التطوير الأصلي أو لغتي Swift و Kotlin. و Symloop تذكرهما أيضاً.`],

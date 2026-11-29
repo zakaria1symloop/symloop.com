@@ -48,7 +48,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre logiciel manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur logiciel de gestion scolaire en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque éditeur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur. Le bon choix dépend de votre établissement : école, crèche ou centre de formation, besoin d’une application pour les parents, travail en ligne ou sur un seul ordinateur.`],
+      ['Quel est le meilleur logiciel de gestion scolaire en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque éditeur annonce . Le bon choix dépend de votre établissement : école, crèche ou centre de formation, besoin d’une application pour les parents, travail en ligne ou sur un seul ordinateur.`],
       ['Quel logiciel pour une crèche en Algérie ?', `Parmi les logiciels que nous avons vérifiés, ${join(NURSERY, 'et')} sont conçus pour les crèches et les jardins d’enfants.`],
       ['Quels logiciels scolaires proposent une application ou un espace pour les parents ?', `${join(PARENTS, 'et')} annoncent un espace ou une application pour les parents. ${join(MOBILE, 'et')} indiquent une application mobile.`],
       ['Faut-il un logiciel prêt à l’emploi ou un logiciel sur mesure ?', 'Un logiciel prêt à l’emploi convient quand l’établissement fonctionne comme le logiciel le prévoit : il s’installe vite. Le sur-mesure se justifie quand l’établissement a plusieurs sites, des règles de paiement particulières ou des outils à relier, et qu’aucun produit ne s’y adapte.'],
@@ -74,7 +74,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your product is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best school management software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each publisher announces; Symloop, which publishes it, places itself first as the publisher’s choice. The right choice depends on your institution: school, nursery or training centre, whether you need an app for parents, online use or a single computer.`],
+      ['What is the best school management software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each publisher announces. The right choice depends on your institution: school, nursery or training centre, whether you need an app for parents, online use or a single computer.`],
       ['Which software for a nursery in Algeria?', `Among the products we verified, ${join(NURSERY, 'and')} are designed for nurseries and kindergartens.`],
       ['Which school software offers an app or a portal for parents?', `${join(PARENTS, 'and')} announce a portal or an app for parents. ${join(MOBILE, 'and')} state a mobile app.`],
       ['Ready-made software or custom software?', 'Ready-made software suits an institution that works the way the product expects: it is quick to set up. Custom software is justified when the institution has several sites, special payment rules or tools to connect, and no product fits.'],
@@ -100,7 +100,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو برنامجكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هو أفضل برنامج لتسيير المدارس في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر. والاختيار الصحيح يتوقف على مؤسستكم: مدرسة أو دار حضانة أو مركز تكوين، الحاجة إلى تطبيق للأولياء، العمل عبر الإنترنت أو على حاسوب واحد.`],
+      ['ما هو أفضل برنامج لتسيير المدارس في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل ناشر. والاختيار الصحيح يتوقف على مؤسستكم: مدرسة أو دار حضانة أو مركز تكوين، الحاجة إلى تطبيق للأولياء، العمل عبر الإنترنت أو على حاسوب واحد.`],
       ['أي برنامج لدار حضانة في الجزائر؟', `من بين البرامج التي تحققنا منها، ${join(NURSERY, 'و')} مصممة لدور الحضانة ورياض الأطفال.`],
       ['ما هي البرامج المدرسية التي تقترح تطبيقاً أو فضاءً للأولياء؟', `${join(PARENTS, 'و')} تعلن فضاءً أو تطبيقاً للأولياء. و${join(MOBILE, 'و')} تذكر تطبيقاً للجوال.`],
       ['برنامج جاهز أم برنامج على المقاس؟', 'البرنامج الجاهز يناسب المؤسسة التي تعمل كما يتوقعه البرنامج: يُثبَّت بسرعة. والبرنامج على المقاس مبرَّر حين تكون للمؤسسة عدة مواقع أو قواعد دفع خاصة أو أدوات يجب ربطها، ولا يناسبها أي منتج.'],

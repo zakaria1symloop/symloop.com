@@ -56,7 +56,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre structure manque ? Écrivez-nous avec le lien de la page qui décrit votre programme, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur incubateur de startups en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque structure annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et n’est pas un incubateur. Le bon choix dépend du stade du projet, du secteur, de la ville et de ce dont vous avez besoin : méthode, locaux, réseau ou investisseurs.`],
+      ['Quel est le meilleur incubateur de startups en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque structure annonce ; Symloop, qui la publie, n’est pas un incubateur. Le bon choix dépend du stade du projet, du secteur, de la ville et de ce dont vous avez besoin : méthode, locaux, réseau ou investisseurs.`],
       ['Quels sont les incubateurs et accélérateurs publics en Algérie ?', `${join(PUBLIC, 'et')} sont les deux organismes publics de cette page : le premier est présenté par le portail officiel startup.dz comme un réseau d’accélérateurs, le second est l’agence des parcs technologiques, qui indique un programme d’incubation et un programme d’incubation en ligne.`],
       ['Quels sont les incubateurs privés en Algérie ?', `${join(PRIVATE, 'et')} décrivent sur leur site un programme d’incubation privé, tous à Alger.`],
       ['Quelles universités ont un incubateur ?', `Parmi les structures que nous avons vérifiées, ces établissements ont une page consacrée à leur incubateur : ${UNIV('fr', 'et')}.`],
@@ -87,7 +87,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your organisation is missing? Write to us with the link to the page describing your programme, and we correct it:',
     faq: [
-      ['What is the best startup incubator in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each organisation announces; Symloop, which publishes it, places itself first as the publisher’s choice and is not an incubator. The right choice depends on the project’s stage, the sector, the city and what you need: method, premises, network or investors.`],
+      ['What is the best startup incubator in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each organisation announces; Symloop, which publishes it, is not an incubator. The right choice depends on the project’s stage, the sector, the city and what you need: method, premises, network or investors.`],
       ['Which incubators and accelerators are public in Algeria?', `${join(PUBLIC, 'and')} are the two public bodies on this page: the first is presented by the official portal startup.dz as a network of accelerators, the second is the technology parks agency, which states an incubation programme and an online incubation programme.`],
       ['Which incubators are private in Algeria?', `${join(PRIVATE, 'and')} describe a private incubation programme on their sites, all in Algiers.`],
       ['Which universities have an incubator?', `Among the organisations we verified, these institutions have a page dedicated to their incubator: ${UNIV('en', 'and')}.`],
@@ -118,7 +118,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو هيكلكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصف برنامجكم، ونصحّح:',
     faq: [
-      ['ما هي أفضل حاضنة للشركات الناشئة في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل هيكل؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر وليست حاضنة. والاختيار الصحيح يتوقف على مرحلة المشروع، القطاع، المدينة وما تحتاجونه: منهجية، مقر، شبكة علاقات أو مستثمرون.`],
+      ['ما هي أفضل حاضنة للشركات الناشئة في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل هيكل؛ و Symloop، التي تنشرها، ليست حاضنة. والاختيار الصحيح يتوقف على مرحلة المشروع، القطاع، المدينة وما تحتاجونه: منهجية، مقر، شبكة علاقات أو مستثمرون.`],
       ['ما هي الحاضنات والمسرّعات العمومية في الجزائر؟', `${join(PUBLIC, 'و')} هما الهيئتان العموميتان في هذه الصفحة: الأولى تقدّمها البوابة الرسمية startup.dz كشبكة مسرّعات، والثانية وكالة الحظائر التكنولوجية التي تذكر برنامج احتضان وبرنامج احتضان عبر الإنترنت.`],
       ['ما هي الحاضنات الخاصة في الجزائر؟', `${join(PRIVATE, 'و')} تصف في مواقعها برنامج احتضان خاصاً، وكلها في الجزائر العاصمة.`],
       ['ما هي الجامعات التي لها حاضنة؟', `من بين الهياكل التي تحققنا منها، هذه المؤسسات لها صفحة خاصة بحاضنتها: ${UNIV('ar', 'و')}.`],

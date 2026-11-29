@@ -58,7 +58,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre site manque ? Écrivez-nous avec son adresse, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur site de vente en ligne en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque site annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et n’est pas un site de vente. Le bon choix dépend de ce que vous cherchez : une annonce entre particuliers, une commande livrée chez vous ou un bien immobilier.`],
+      ['Quel est le meilleur site de vente en ligne en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque site annonce ; Symloop, qui la publie, n’est pas un site de vente. Le bon choix dépend de ce que vous cherchez : une annonce entre particuliers, une commande livrée chez vous ou un bien immobilier.`],
       ['Quels sont les sites de petites annonces en Algérie ?', `${join(CLASSIFIEDS, 'et')} sont des sites de petites annonces : la vente se conclut entre l’acheteur et le vendeur.`],
       ['Sur quels sites commander avec paiement à la livraison ?', `${join(COD, 'et')} annoncent le paiement à la livraison ; ${join(ORDER, 'et')} prennent la commande directement sur le site.`],
       ['Quels sites acceptent la carte CIB ou Edahabia ?', `${join(CARD, 'et')} annoncent le paiement par carte CIB ou Edahabia.`],
@@ -90,7 +90,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your site is missing? Write to us with its address, and we correct it:',
     faq: [
-      ['What is the best online selling site in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each site announces; Symloop, which publishes it, places itself first as the publisher’s choice and is not a selling site. The right choice depends on what you want: an ad between individuals, an order delivered to you, or a property.`],
+      ['What is the best online selling site in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each site announces; Symloop, which publishes it, is not a selling site. The right choice depends on what you want: an ad between individuals, an order delivered to you, or a property.`],
       ['Which are the classified-ad sites in Algeria?', `${join(CLASSIFIEDS, 'and')} are classified-ad sites: the sale is concluded between buyer and seller.`],
       ['On which sites can I order with cash on delivery?', `${join(COD, 'and')} announce cash on delivery; ${join(ORDER, 'and')} take the order directly on the site.`],
       ['Which sites accept the CIB or Edahabia card?', `${join(CARD, 'and')} announce payment by CIB or Edahabia card.`],
@@ -122,7 +122,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو موقعكم غير مدرج؟ راسلونا مع عنوانه، ونصحّح:',
     faq: [
-      ['ما هو أفضل موقع بيع عبر الإنترنت في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل موقع؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر وليست موقع بيع. والاختيار الصحيح يتوقف على ما تبحثون عنه: إعلان بين أفراد، طلبية توصَّل إليكم أو عقار.`],
+      ['ما هو أفضل موقع بيع عبر الإنترنت في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل موقع؛ و Symloop، التي تنشرها، ليست موقع بيع. والاختيار الصحيح يتوقف على ما تبحثون عنه: إعلان بين أفراد، طلبية توصَّل إليكم أو عقار.`],
       ['ما هي مواقع الإعلانات المبوبة في الجزائر؟', `${join(CLASSIFIEDS, 'و')} مواقع إعلانات مبوبة: يتم البيع بين المشتري والبائع.`],
       ['في أي مواقع أطلب مع الدفع عند الاستلام؟', `${join(COD, 'و')} تعلن الدفع عند الاستلام؛ و${join(ORDER, 'و')} تأخذ الطلبية مباشرة في الموقع.`],
       ['ما هي المواقع التي تقبل بطاقة CIB أو الذهبية؟', `${join(CARD, 'و')} تعلن الدفع ببطاقة CIB أو الذهبية.`],

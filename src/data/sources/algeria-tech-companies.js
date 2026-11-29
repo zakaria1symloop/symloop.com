@@ -23,8 +23,6 @@ export const COMPANIES = [
     note: { fr: 'Se présente comme une société de services informatiques et fabrique aussi des bornes tactiles.', en: 'Presents itself as an IT services company and also builds touch-screen kiosks.', ar: 'تقدّم نفسها كشركة خدمات معلوماتية وتصنع أيضاً أكشاكاً باللمس.' } },
   { name: 'Codecton', url: 'https://codecton.com/fr/', city: 'alger', focus: 'software', founded: 2024, services: ['software', 'mobile', 'design', 'saas'], langs: ['fr', 'en'],
     note: { fr: 'Société d’El Achour qui propose du logiciel sur mesure, des plateformes SaaS et des applications mobiles.', en: 'El Achour company offering custom software, SaaS platforms and mobile apps.', ar: 'شركة من العاشور تقترح برمجيات على المقاس، منصات SaaS وتطبيقات جوال.' } },
-  { name: 'Codex', url: 'https://codexalgerie.com/en', city: 'alger', focus: 'software', founded: 2014, foundedNote: { fr: 'selon son site ; un annuaire indique 2018', en: 'per its site; a directory gives 2018', ar: 'حسب موقعها؛ ودليل يذكر 2018' }, services: ['software', 'web', 'mobile', 'devops', 'security'], langs: ['fr', 'ar', 'en'],
-    note: { fr: 'Indique des bureaux à Alger, Doha et Marseille, et cite le commerce, l’industrie, la santé, l’éducation et la logistique comme secteurs.', en: 'Lists offices in Algiers, Doha and Marseille, and names retail, industry, healthcare, education and logistics as sectors.', ar: 'تذكر مكاتب في الجزائر العاصمة، الدوحة ومرسيليا، وتسمّي التجارة، الصناعة، الصحة، التعليم واللوجستيك كقطاعات.' } },
   { name: 'Create DZ', url: 'https://www.createdz.com/en/home/', city: 'constantine', focus: 'software', services: ['erp', 'web', 'mobile', 'it', 'marketing'], langs: ['fr', 'en', 'ar'],
     note: { fr: 'Liste neuf logiciels par secteur, dont des produits pour les pharmacies, les crèches, les écoles, les cabinets dentaires et le bâtiment.', en: 'Lists nine sector software products, including ones for pharmacies, nurseries, schools, dental practices and construction.', ar: 'تعرض تسعة برامج حسب القطاع، منها منتجات للصيدليات، دور الحضانة، المدارس، عيادات الأسنان والبناء.' } },
   { name: 'Createch Dz', url: 'https://createch-dz.com/', city: 'djelfa', focus: 'it', services: ['it', 'cloud', 'erp', 'web', 'mobile'], langs: ['en'],
@@ -67,4 +65,4 @@ export const COMPANIES = [
 
 // The nine shown beside the publisher on the list pages (user, 25 Nov 2026: ten per list).
 // Rule: companies whose own site names its products or its projects, so a buyer can check.
-export const TOP_COMPANIES = ['BigNova', 'Codex', 'Create DZ', 'Dumble', 'InStack', 'Royon', 'Sindan Solutions', 'WISERTIC', 'Zedkira'];
+export const TOP_COMPANIES = ['BigNova', 'Create DZ', 'Dumble', 'InStack', 'Royon', 'Sindan Solutions', 'WISERTIC', 'Zedkira'];

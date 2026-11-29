@@ -59,7 +59,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre logiciel manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur logiciel de location de voiture en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque éditeur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et ne vend pas de logiciel prêt à l’emploi. Le bon choix dépend du nombre de voitures, d’agences et du besoin de réservation en ligne.`],
+      ['Quel est le meilleur logiciel de location de voiture en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque éditeur annonce ; Symloop, qui la publie, ne vend pas de logiciel prêt à l’emploi. Le bon choix dépend du nombre de voitures, d’agences et du besoin de réservation en ligne.`],
       ['Existe-t-il un logiciel de location de voiture gratuit ou à l’essai ?', `${join(TRIAL, 'et')} indiquent une version gratuite, un essai ou une démonstration.`],
       ['Quels logiciels gèrent la caution ?', `${join(DEPOSIT, 'et')} annoncent le suivi de la caution.`],
       ['Quels logiciels font l’état des lieux au départ et au retour ?', `${join(CONDITION, 'et')} annoncent les états des lieux.`],
@@ -92,7 +92,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your software is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best car rental software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each publisher announces; Symloop, which publishes it, places itself first as the publisher’s choice and sells no ready-made software. The right choice depends on the number of cars, agencies and the need for online booking.`],
+      ['What is the best car rental software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each publisher announces; Symloop, which publishes it, sells no ready-made software. The right choice depends on the number of cars, agencies and the need for online booking.`],
       ['Is there free or trial car rental software?', `${join(TRIAL, 'and')} state a free version, a trial or a demonstration.`],
       ['Which software manages deposits?', `${join(DEPOSIT, 'and')} announce deposit tracking.`],
       ['Which software does check-out and check-in condition reports?', `${join(CONDITION, 'and')} announce condition reports.`],
@@ -125,7 +125,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو برنامجكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هو أفضل برنامج لكراء السيارات في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر ولا تبيع برنامجاً جاهزاً. والاختيار الصحيح يتوقف على عدد السيارات والوكالات والحاجة إلى الحجز عبر الإنترنت.`],
+      ['ما هو أفضل برنامج لكراء السيارات في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، لا تبيع برنامجاً جاهزاً. والاختيار الصحيح يتوقف على عدد السيارات والوكالات والحاجة إلى الحجز عبر الإنترنت.`],
       ['هل يوجد برنامج كراء سيارات مجاني أو تجريبي؟', `${join(TRIAL, 'و')} تذكر نسخة مجانية، تجربة أو عرضاً.`],
       ['ما هي البرامج التي تسيّر الكفالة؟', `${join(DEPOSIT, 'و')} تعلن متابعة الكفالة.`],
       ['ما هي البرامج التي تنجز معاينة الحالة عند الخروج والعودة؟', `${join(CONDITION, 'و')} تعلن معاينة الحالة.`],

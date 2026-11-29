@@ -56,7 +56,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre école manque ? Écrivez-nous avec le lien de votre page de formations, nous corrigeons :',
     faq: [
-      ['Quelle est la meilleure formation informatique à Alger en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque organisme annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur. Le bon choix dépend de votre objectif : un diplôme sur plusieurs années, une formation courte, ou une certification.`],
+      ['Quelle est la meilleure formation informatique à Alger en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque organisme annonce . Le bon choix dépend de votre objectif : un diplôme sur plusieurs années, une formation courte, ou une certification.`],
       ['Quelles écoles d’informatique préparent un diplôme à Alger ?', `${join(SCHOOLS, 'et')} présentent des cursus diplômants (BTS, licence, MBA ou cursus de trente mois).`],
       ['Où suivre une formation en développement web à Alger ?', `${join(WEB, 'et')} annoncent des formations en développement web.`],
       ['Où suivre une formation en cybersécurité à Alger ?', `${join(CYBER, 'et')} annoncent des formations en cybersécurité.`],
@@ -89,7 +89,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your school is missing? Write to us with the link to your courses page, and we correct it:',
     faq: [
-      ['What is the best IT training in Algiers in 2027?', `There is no independent ranking. This page presents ${N} entries with what each provider announces; Symloop, which publishes it, places itself first as the publisher’s choice. The right choice depends on your goal: a multi-year diploma, a short course, or a certification.`],
+      ['What is the best IT training in Algiers in 2027?', `There is no independent ranking. This page presents ${N} entries with what each provider announces. The right choice depends on your goal: a multi-year diploma, a short course, or a certification.`],
       ['Which IT schools in Algiers prepare a diploma?', `${join(SCHOOLS, 'and')} present diploma programmes (BTS, licence, MBA or thirty-month tracks).`],
       ['Where can I take a web development course in Algiers?', `${join(WEB, 'and')} announce web development courses.`],
       ['Where can I take a cybersecurity course in Algiers?', `${join(CYBER, 'and')} announce cybersecurity courses.`],
@@ -122,7 +122,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو مدرستكم غير مدرجة؟ راسلونا مع رابط صفحة تكويناتكم، ونصحّح:',
     faq: [
-      ['ما هو أفضل تكوين في الإعلام الآلي بالجزائر العاصمة سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما تعلنه كل هيئة؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر. والاختيار الصحيح يتوقف على هدفكم: شهادة على عدة سنوات، تكوين قصير أو شهادة احترافية.`],
+      ['ما هو أفضل تكوين في الإعلام الآلي بالجزائر العاصمة سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما تعلنه كل هيئة. والاختيار الصحيح يتوقف على هدفكم: شهادة على عدة سنوات، تكوين قصير أو شهادة احترافية.`],
       ['ما هي مدارس الإعلام الآلي التي تحضّر لشهادة في الجزائر العاصمة؟', `${join(SCHOOLS, 'و')} تعرض مسارات شهادية (BTS، ليسانس، ماجستير إدارة أعمال أو مسارات من ثلاثين شهراً).`],
       ['أين أتابع تكويناً في تطوير الويب بالجزائر العاصمة؟', `${join(WEB, 'و')} تعلن تكوينات في تطوير الويب.`],
       ['أين أتابع تكويناً في الأمن السيبراني بالجزائر العاصمة؟', `${join(CYBER, 'و')} تعلن تكوينات في الأمن السيبراني.`],

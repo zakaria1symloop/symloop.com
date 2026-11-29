@@ -57,7 +57,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre société manque ? Écrivez-nous avec le lien de la page qui décrit votre offre, nous corrigeons :',
     faq: [
-      ['Quelle est la meilleure société de suivi GPS des véhicules en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque société annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et ne vend pas de traceurs. Le bon choix dépend des fonctions utiles : carburant, coupure du moteur, chaîne du froid ou entretien.`],
+      ['Quelle est la meilleure société de suivi GPS des véhicules en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque société annonce ; Symloop, qui la publie, ne vend pas de traceurs. Le bon choix dépend des fonctions utiles : carburant, coupure du moteur, chaîne du froid ou entretien.`],
       ['Où sont ces sociétés de géolocalisation ?', `Celles qui indiquent une ville : ${join(WHERE, 'et')}.`],
       ['Quelles sociétés suivent la consommation de carburant ?', `${join(FUEL, 'et')} annoncent le suivi du carburant.`],
       ['Peut-on couper le moteur à distance ?', `${join(CUT, 'et')} annoncent la coupure du moteur à distance.`],
@@ -92,7 +92,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your company is missing? Write to us with the link to the page describing your offer, and we correct it:',
     faq: [
-      ['What is the best GPS vehicle tracking company in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each company announces; Symloop, which publishes it, places itself first as the publisher’s choice and sells no trackers. The right choice depends on the features you need: fuel, engine cut-off, cold chain or maintenance.`],
+      ['What is the best GPS vehicle tracking company in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each company announces; Symloop, which publishes it, sells no trackers. The right choice depends on the features you need: fuel, engine cut-off, cold chain or maintenance.`],
       ['Where are these tracking companies?', `Those stating a city: ${join(WHERE, 'and')}.`],
       ['Which companies monitor fuel consumption?', `${join(FUEL, 'and')} announce fuel monitoring.`],
       ['Can the engine be cut off remotely?', `${join(CUT, 'and')} announce remote engine cut-off.`],
@@ -127,7 +127,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو شركتكم غير مدرجة؟ راسلونا مع رابط الصفحة التي تصف عرضكم، ونصحّح:',
     faq: [
-      ['ما هي أفضل شركة لتتبع المركبات بـ GPS في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما تعلنه كل شركة؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر ولا تبيع أجهزة تتبع. والاختيار الصحيح يتوقف على الوظائف المفيدة: الوقود، قطع المحرك، سلسلة التبريد أو الصيانة.`],
+      ['ما هي أفضل شركة لتتبع المركبات بـ GPS في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما تعلنه كل شركة؛ و Symloop، التي تنشرها، لا تبيع أجهزة تتبع. والاختيار الصحيح يتوقف على الوظائف المفيدة: الوقود، قطع المحرك، سلسلة التبريد أو الصيانة.`],
       ['أين توجد هذه الشركات؟', `التي تذكر مدينة: ${join(WHERE, 'و')}.`],
       ['ما هي الشركات التي تتابع استهلاك الوقود؟', `${join(FUEL, 'و')} تعلن متابعة الوقود.`],
       ['هل يمكن قطع المحرك عن بعد؟', `${join(CUT, 'و')} تعلن قطع المحرك عن بعد.`],

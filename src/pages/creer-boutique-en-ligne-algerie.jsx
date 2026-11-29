@@ -58,7 +58,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre plateforme manque ? Écrivez-nous avec le lien de la page qui la décrit, nous corrigeons :',
     faq: [
-      ['Quelle est la meilleure plateforme pour créer une boutique en ligne en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque plateforme annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et ne loue pas de boutique toute faite. Le bon choix dépend du nombre de produits, du volume de commandes et du besoin de paiement en ligne.`],
+      ['Quelle est la meilleure plateforme pour créer une boutique en ligne en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque plateforme annonce ; Symloop, qui la publie, ne loue pas de boutique toute faite. Le bon choix dépend du nombre de produits, du volume de commandes et du besoin de paiement en ligne.`],
       ['Quelles plateformes gèrent le paiement à la livraison ?', `${join(COD, 'et')} annoncent le paiement à la livraison.`],
       ['Quelles plateformes confirment les commandes avant l’envoi ?', `${join(CONFIRM, 'et')} annoncent la confirmation des commandes, par une équipe, des agents ou une file d’appels.`],
       ['Quelles plateformes sont reliées à Yalidine ou ZR Express ?', `${join(carrier('Yalidine'), 'et')} nomment Yalidine ; ${join(carrier('ZR Express'), 'et')} nomment ZR Express parmi les sociétés de livraison intégrées.`],
@@ -94,7 +94,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your platform is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best platform to create an online store in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each platform announces; Symloop, which publishes it, places itself first as the publisher’s choice and rents no ready-made store. The right choice depends on the number of products, the order volume and the need for online payment.`],
+      ['What is the best platform to create an online store in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each platform announces; Symloop, which publishes it, rents no ready-made store. The right choice depends on the number of products, the order volume and the need for online payment.`],
       ['Which platforms handle cash on delivery?', `${join(COD, 'and')} announce cash on delivery.`],
       ['Which platforms confirm orders before shipping?', `${join(CONFIRM, 'and')} announce order confirmation, by a team, agents or a call queue.`],
       ['Which platforms connect to Yalidine or ZR Express?', `${join(carrier('Yalidine'), 'and')} name Yalidine; ${join(carrier('ZR Express'), 'and')} name ZR Express among the integrated delivery companies.`],
@@ -130,7 +130,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو منصتكم غير مدرجة؟ راسلونا مع رابط الصفحة التي تصفها، ونصحّح:',
     faq: [
-      ['ما هي أفضل منصة لإنشاء متجر إلكتروني في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما تعلنه كل منصة؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر ولا تؤجّر متجراً جاهزاً. والاختيار الصحيح يتوقف على عدد المنتجات، حجم الطلبيات والحاجة إلى الدفع عبر الإنترنت.`],
+      ['ما هي أفضل منصة لإنشاء متجر إلكتروني في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما تعلنه كل منصة؛ و Symloop، التي تنشرها، لا تؤجّر متجراً جاهزاً. والاختيار الصحيح يتوقف على عدد المنتجات، حجم الطلبيات والحاجة إلى الدفع عبر الإنترنت.`],
       ['ما هي المنصات التي تسيّر الدفع عند التسليم؟', `${join(COD, 'و')} تعلن الدفع عند التسليم.`],
       ['ما هي المنصات التي تؤكد الطلبيات قبل الإرسال؟', `${join(CONFIRM, 'و')} تعلن تأكيد الطلبيات، بفريق أو أعوان أو طابور مكالمات.`],
       ['ما هي المنصات المربوطة بـ Yalidine أو ZR Express؟', `${join(carrier('Yalidine'), 'و')} تذكر Yalidine؛ و${join(carrier('ZR Express'), 'و')} تذكر ZR Express ضمن شركات التوصيل المدمجة.`],

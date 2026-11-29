@@ -61,7 +61,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre logiciel manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur logiciel RH en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque éditeur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et ne vend pas de logiciel RH prêt à l’emploi. Le bon choix dépend de l’effectif, du nombre de sites, des pointeuses en place et du besoin de paie.`],
+      ['Quel est le meilleur logiciel RH en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque éditeur annonce ; Symloop, qui la publie, ne vend pas de logiciel RH prêt à l’emploi. Le bon choix dépend de l’effectif, du nombre de sites, des pointeuses en place et du besoin de paie.`],
       ['Existe-t-il un logiciel RH gratuit en Algérie ?', `${join(TRIAL, 'et')} indiquent sur leur site une version gratuite, un essai ou une démonstration. Les conditions changent d’un éditeur à l’autre.`],
       ['Quel logiciel pour gérer les congés et les absences ?', `${join(LEAVE, 'et')} annoncent la gestion des congés et des absences.`],
       ['Quel logiciel se connecte aux pointeuses biométriques ?', `${join(DEVICES, 'et')} annoncent la connexion à des pointeuses biométriques (ZKTeco ou autres) ; ${join(ATTEND, 'et')} annoncent le pointage.`],
@@ -95,7 +95,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your product is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best HR software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each publisher announces; Symloop, which publishes it, places itself first as the publisher’s choice and sells no ready-made HR software. The right choice depends on headcount, number of sites, the time clocks in place and the payroll need.`],
+      ['What is the best HR software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each publisher announces; Symloop, which publishes it, sells no ready-made HR software. The right choice depends on headcount, number of sites, the time clocks in place and the payroll need.`],
       ['Is there free HR software in Algeria?', `${join(TRIAL, 'and')} state a free version, a trial or a demonstration on their sites. Conditions differ from one publisher to another.`],
       ['Which software manages leave and absences?', `${join(LEAVE, 'and')} announce leave and absence management.`],
       ['Which software connects to biometric time clocks?', `${join(DEVICES, 'and')} announce connection to biometric time clocks (ZKTeco or others); ${join(ATTEND, 'and')} announce attendance tracking.`],
@@ -129,7 +129,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو برنامجكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هو أفضل برنامج موارد بشرية في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر ولا تبيع برنامجاً جاهزاً. والاختيار الصحيح يتوقف على عدد المستخدمين، عدد المواقع، أجهزة التوقيت الموجودة والحاجة إلى الأجور.`],
+      ['ما هو أفضل برنامج موارد بشرية في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، لا تبيع برنامجاً جاهزاً. والاختيار الصحيح يتوقف على عدد المستخدمين، عدد المواقع، أجهزة التوقيت الموجودة والحاجة إلى الأجور.`],
       ['هل يوجد برنامج موارد بشرية مجاني في الجزائر؟', `${join(TRIAL, 'و')} تذكر في مواقعها نسخة مجانية، تجربة أو عرضاً. والشروط تختلف من ناشر إلى آخر.`],
       ['أي برنامج لتسيير العطل والغيابات؟', `${join(LEAVE, 'و')} تعلن تسيير العطل والغيابات.`],
       ['أي برنامج يرتبط بأجهزة التوقيت البيومترية؟', `${join(DEVICES, 'و')} تعلن الربط بأجهزة توقيت بيومترية (ZKTeco أو غيرها)؛ و${join(ATTEND, 'و')} تعلن تسجيل الحضور.`],

@@ -13,9 +13,9 @@ const CITIES = new Set(ITEMS.map((x) => x.city)).size;
 const join = (list, and) => (list.length > 1 ? `${list.slice(0, -1).join(', ')} ${and} ${list[list.length - 1]}` : list[0]);
 const cityNames = (L) => [...new Set(ITEMS.map((x) => CITY_LABELS[L][x.city]))];
 const SELECTION = {
-  fr: `Nous avons vérifié ${TOTAL} sociétés. Cette page en retient dix : Symloop, qui publie la liste, et les neuf sociétés dont le site nomme ses propres produits ou ses projets, ce qu’un acheteur peut vérifier par lui-même.`,
-  en: `We verified ${TOTAL} companies. This page keeps ten: Symloop, which publishes the list, and the nine companies whose site names its own products or projects, which a buyer can check alone.`,
-  ar: `تحققنا من ${TOTAL} شركة. تحتفظ هذه الصفحة بعشر: Symloop، التي تنشر القائمة، والشركات التسع التي يسمّي موقعها منتجاتها أو مشاريعها، وهو ما يستطيع المشتري التحقق منه بنفسه.`,
+  fr: `Nous avons vérifié ${TOTAL} sociétés. Cette page en retient ${N} : Symloop, qui publie la liste, et les ${N - 1} sociétés dont le site nomme ses propres produits ou ses projets, ce qu’un acheteur peut vérifier par lui-même.`,
+  en: `We verified ${TOTAL} companies. This page keeps ${N}: Symloop, which publishes the list, and the ${N - 1} companies whose site names its own products or projects, which a buyer can check alone.`,
+  ar: `تحققنا من ${TOTAL} شركة. تحتفظ هذه الصفحة بـ ${N}: Symloop، التي تنشر القائمة، و${N - 1} شركات التي يسمّي موقعها منتجاتها أو مشاريعها، وهو ما يستطيع المشتري التحقق منه بنفسه.`,
 };
 
 const CONTENT = {
@@ -37,7 +37,7 @@ const CONTENT = {
     fix: 'Une information est fausse, ou votre société manque ? Écrivez-nous avec le lien de la page qui donne l’information, nous corrigeons :',
     faq: [
       ['Combien y a-t-il d’entreprises informatiques en Algérie ?', `Il n’existe pas de chiffre officiel unique. Cette page en recense ${N} qui ont un site web actif indiquant une ville en Algérie ; le nombre réel est bien plus élevé.`],
-      ['Dans quelles villes se trouvent les sociétés informatiques algériennes ?', `Les dix sociétés de cette page sont à ${join(cityNames('fr'), 'et')}. Nos pages par wilaya en présentent d’autres, à Oran, Sétif, Blida ou Batna par exemple.`],
+      ['Dans quelles villes se trouvent les sociétés informatiques algériennes ?', `Les ${N} sociétés de cette page sont à ${join(cityNames('fr'), 'et')}. Nos pages par wilaya en présentent d’autres, à Oran, Sétif, Blida ou Batna par exemple.`],
       ['Quelle est la différence entre une agence web et une société de logiciel ?', 'Une agence web réalise surtout des sites, des boutiques en ligne et du marketing digital. Une société de logiciel construit des applications métier : gestion, ERP, plateformes, applications mobiles. Beaucoup de sociétés font les deux, c’est pourquoi la liste indique les services de chacune.'],
       ['Comment choisir une entreprise informatique en Algérie ?', 'Demandez des preuves vérifiables : un produit en ligne que vous pouvez ouvrir, un client que vous pouvez appeler, un périmètre écrit avant le début du travail, et la propriété du code dans le contrat.'],
       ['Comment ajouter ma société à cette liste ?', 'Écrivez à contact@symloop.com avec l’adresse de votre site. L’inscription est gratuite ; le site doit s’ouvrir et indiquer une ville en Algérie.'],
@@ -62,7 +62,7 @@ const CONTENT = {
     fix: 'Something is wrong, or your company is missing? Write to us with the link to the page that states the fact, and we correct it:',
     faq: [
       ['How many IT companies are there in Algeria?', `There is no single official figure. This page lists ${N} that have a working website stating a city in Algeria; the real number is far higher.`],
-      ['Which cities host Algerian software companies?', `The ten companies on this page are in ${join(cityNames('en'), 'and')}. Our pages by wilaya show others, in Oran, Sétif, Blida or Batna for example.`],
+      ['Which cities host Algerian software companies?', `The ${N} companies on this page are in ${join(cityNames('en'), 'and')}. Our pages by wilaya show others, in Oran, Sétif, Blida or Batna for example.`],
       ['What is the difference between a web agency and a software company?', 'A web agency mostly builds websites, online shops and digital marketing. A software company builds business applications: management tools, ERP, platforms, mobile apps. Many companies do both, which is why the list shows each one’s services.'],
       ['How do I choose a software company in Algeria?', 'Ask for proof you can check yourself: a live product you can open, a client you can call, a written scope before work starts, and code ownership in the contract.'],
       ['How do I add my company to this list?', 'Write to contact@symloop.com with your website address. Listing is free; the site must load and state a city in Algeria.'],
@@ -87,7 +87,7 @@ const CONTENT = {
     fix: 'معلومة خاطئة أو شركتكم غير مدرجة؟ راسلونا مع رابط الصفحة التي تذكر المعلومة، ونصحّح:',
     faq: [
       ['كم عدد شركات المعلوماتية في الجزائر؟', `لا يوجد رقم رسمي واحد. تحصي هذه الصفحة ${N} شركة لها موقع يعمل ويذكر مدينة في الجزائر؛ والعدد الحقيقي أكبر بكثير.`],
-      ['في أي مدن توجد شركات البرمجيات الجزائرية؟', `شركات هذه الصفحة العشر توجد في ${join(cityNames('ar'), 'و')}. وصفحاتنا حسب الولاية تعرض شركات أخرى، في وهران أو سطيف أو البليدة أو باتنة مثلاً.`],
+      ['في أي مدن توجد شركات البرمجيات الجزائرية؟', `شركات هذه الصفحة الـ ${N} توجد في ${join(cityNames('ar'), 'و')}. وصفحاتنا حسب الولاية تعرض شركات أخرى، في وهران أو سطيف أو البليدة أو باتنة مثلاً.`],
       ['ما الفرق بين وكالة ويب وشركة برمجيات؟', 'وكالة الويب تنجز خاصة المواقع والمتاجر الإلكترونية والتسويق الرقمي. وشركة البرمجيات تبني تطبيقات مهنية: تسيير، ERP، منصات، تطبيقات جوال. وكثير من الشركات تجمع الاثنين، لذلك تذكر القائمة خدمات كل واحدة.'],
       ['كيف أختار شركة معلوماتية في الجزائر؟', 'اطلبوا أدلة تتحققون منها بأنفسكم: منتج على الخط تستطيعون فتحه، زبون تستطيعون الاتصال به، نطاق عمل مكتوب قبل البدء، وملكية الكود في العقد.'],
       ['كيف أضيف شركتي إلى هذه القائمة؟', 'راسلوا contact@symloop.com مع عنوان موقعكم. الإدراج مجاني؛ ويجب أن يفتح الموقع ويذكر مدينة في الجزائر.'],

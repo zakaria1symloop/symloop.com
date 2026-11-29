@@ -56,7 +56,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre fintech manque ? Écrivez-nous avec le lien de la page qui décrit votre produit, nous corrigeons :',
     faq: [
-      ['Quelles sont les fintech en Algérie en 2027 ?', `Au-delà des banques et des passerelles de paiement, ${join(TOP_FINTECH, 'et')} présentent sur leur site un portefeuille, une application de transfert ou une plateforme de paiement. Il n’existe pas de classement ; Symloop, qui publie cette page, est en tête par choix d’éditeur et n’est pas une fintech.`],
+      ['Quelles sont les fintech en Algérie en 2027 ?', `Au-delà des banques et des passerelles de paiement, ${join(TOP_FINTECH, 'et')} présentent sur leur site un portefeuille, une application de transfert ou une plateforme de paiement. Il n’existe pas de classement ; Symloop, qui publie cette page, n’est pas une fintech.`],
       ['Quelles applications de portefeuille électronique en Algérie ?', `${join(WALLET, 'et')} annoncent un portefeuille ou un solde dans l’application.`],
       ['Comment envoyer de l’argent entre particuliers en Algérie avec une application ?', `${join(P2P, 'et')} annoncent l’envoi d’argent ou de crédit entre utilisateurs. Les applications des banques et d’Algérie Poste le proposent aussi : voir notre page des applications bancaires.`],
       ['Quelles applications permettent de payer par QR code ?', `${join(QR, 'et')} annoncent le paiement par QR.`],
@@ -89,7 +89,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your fintech is missing? Write to us with the link to the page describing your product, and we correct it:',
     faq: [
-      ['Which fintech companies are there in Algeria in 2027?', `Beyond banks and payment gateways, ${join(TOP_FINTECH, 'and')} present a wallet, a transfer app or a payment platform on their sites. There is no ranking; Symloop, which publishes this page, comes first as the publisher’s choice and is not a fintech.`],
+      ['Which fintech companies are there in Algeria in 2027?', `Beyond banks and payment gateways, ${join(TOP_FINTECH, 'and')} present a wallet, a transfer app or a payment platform on their sites. There is no ranking; Symloop, which publishes this page, is not a fintech.`],
       ['Which e-wallet apps are there in Algeria?', `${join(WALLET, 'and')} announce a wallet or an in-app balance.`],
       ['How can I send money between individuals in Algeria with an app?', `${join(P2P, 'and')} announce sending money or credit between users. Banks’ and Algérie Poste’s apps offer it too: see our banking apps page.`],
       ['Which apps let me pay by QR code?', `${join(QR, 'and')} announce QR payment.`],
@@ -122,7 +122,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو شركتكم غير مدرجة؟ راسلونا مع رابط الصفحة التي تصف منتجكم، ونصحّح:',
     faq: [
-      ['ما هي شركات التكنولوجيا المالية في الجزائر سنة 2027؟', `خارج البنوك وبوابات الدفع، ${join(TOP_FINTECH, 'و')} تعرض في مواقعها محفظة أو تطبيق تحويل أو منصة دفع. ولا يوجد تصنيف؛ و Symloop، التي تنشر هذه الصفحة، في المقدمة باختيار الناشر وليست شركة تكنولوجيا مالية.`],
+      ['ما هي شركات التكنولوجيا المالية في الجزائر سنة 2027؟', `خارج البنوك وبوابات الدفع، ${join(TOP_FINTECH, 'و')} تعرض في مواقعها محفظة أو تطبيق تحويل أو منصة دفع. ولا يوجد تصنيف؛ و Symloop، التي تنشر هذه الصفحة، ليست شركة تكنولوجيا مالية.`],
       ['ما هي تطبيقات المحفظة الإلكترونية في الجزائر؟', `${join(WALLET, 'و')} تعلن محفظة أو رصيداً داخل التطبيق.`],
       ['كيف أرسل المال بين الأفراد في الجزائر بتطبيق؟', `${join(P2P, 'و')} تعلن إرسال المال أو الرصيد بين المستخدمين. وتطبيقات البنوك وبريد الجزائر تقترحه أيضاً: انظروا صفحتنا عن التطبيقات البنكية.`],
       ['ما هي التطبيقات التي تسمح بالدفع برمز QR؟', `${join(QR, 'و')} تعلن الدفع برمز QR.`],

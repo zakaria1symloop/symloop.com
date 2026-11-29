@@ -61,7 +61,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre plateforme manque ? Écrivez-nous avec le lien de la page qui décrit vos cours, nous corrigeons :',
     faq: [
-      ['Quelle est la meilleure plateforme de cours en ligne en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque plateforme annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur et ne vend pas de cours. Le bon choix dépend du niveau, de la matière et du format préféré (vidéos, direct ou exercices).`],
+      ['Quelle est la meilleure plateforme de cours en ligne en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} entrées avec ce que chaque plateforme annonce ; Symloop, qui la publie, ne vend pas de cours. Le bon choix dépend du niveau, de la matière et du format préféré (vidéos, direct ou exercices).`],
       ['Où trouver des cours en ligne pour le BAC ou le BEM ?', `${join(BAC, 'et')} annoncent la préparation au BEM ou au BAC.`],
       ['Existe-t-il des cours en ligne gratuits en Algérie ?', `${join(FREE, 'et')} indiquent une partie gratuite ; ${join(PUBLIC, 'et')} sont des plateformes publiques.`],
       ['Quelles plateformes proposent des cours en direct ?', `${join(LIVE, 'et')} annoncent des cours ou des séances en direct.`],
@@ -95,7 +95,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your platform is missing? Write to us with the link to the page describing your courses, and we correct it:',
     faq: [
-      ['What is the best online course platform in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each platform announces; Symloop, which publishes it, places itself first as the publisher’s choice and sells no courses. The right choice depends on the level, the subject and the preferred format (videos, live or exercises).`],
+      ['What is the best online course platform in Algeria in 2027?', `There is no independent ranking. This page presents ${N} entries with what each platform announces; Symloop, which publishes it, sells no courses. The right choice depends on the level, the subject and the preferred format (videos, live or exercises).`],
       ['Where can I find online courses for the BAC or BEM?', `${join(BAC, 'and')} announce BEM or BAC preparation.`],
       ['Are there free online courses in Algeria?', `${join(FREE, 'and')} state a free part; ${join(PUBLIC, 'and')} are public platforms.`],
       ['Which platforms offer live classes?', `${join(LIVE, 'and')} announce live classes or sessions.`],
@@ -129,7 +129,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو منصتكم غير مدرجة؟ راسلونا مع رابط الصفحة التي تصف دروسكم، ونصحّح:',
     faq: [
-      ['ما هي أفضل منصة دروس عبر الإنترنت في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما تعلنه كل منصة؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر ولا تبيع دروساً. والاختيار الصحيح يتوقف على المستوى، المادة والصيغة المفضلة (فيديو، مباشر أو تمارين).`],
+      ['ما هي أفضل منصة دروس عبر الإنترنت في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} مدخلات مع ما تعلنه كل منصة؛ و Symloop، التي تنشرها، لا تبيع دروساً. والاختيار الصحيح يتوقف على المستوى، المادة والصيغة المفضلة (فيديو، مباشر أو تمارين).`],
       ['أين أجد دروساً عبر الإنترنت للبكالوريا أو المتوسط؟', `${join(BAC, 'و')} تعلن التحضير لشهادة التعليم المتوسط أو البكالوريا.`],
       ['هل توجد دروس مجانية عبر الإنترنت في الجزائر؟', `${join(FREE, 'و')} تذكر جزءاً مجانياً؛ و${join(PUBLIC, 'و')} منصات عمومية.`],
       ['ما هي المنصات التي تقترح حصصاً مباشرة؟', `${join(LIVE, 'و')} تعلن دروساً أو حصصاً مباشرة.`],

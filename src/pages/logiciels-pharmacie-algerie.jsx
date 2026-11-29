@@ -55,7 +55,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre logiciel manque ? Écrivez-nous avec le lien de la page qui le décrit, nous corrigeons :',
     faq: [
-      ['Quel est le meilleur logiciel de gestion de pharmacie en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque éditeur annonce ; Symloop, qui la publie, se place en tête par choix d’éditeur. Le bon choix dépend de l’activité (officine, plusieurs officines, distribution), des fonctions attendues et du besoin de travailler sans internet.`],
+      ['Quel est le meilleur logiciel de gestion de pharmacie en Algérie en 2027 ?', `Il n’existe pas de classement indépendant. Cette page présente ${N} solutions avec ce que chaque éditeur annonce . Le bon choix dépend de l’activité (officine, plusieurs officines, distribution), des fonctions attendues et du besoin de travailler sans internet.`],
       ['Quels logiciels de pharmacie annoncent les ventes Chifa ?', `${join(CHIFA, 'et')} mentionnent sur leur site les ventes Chifa ou le tiers payant. C’est ce que chaque éditeur annonce : nous n’avons vérifié aucun agrément.`],
       ['Quels logiciels suivent les lots et les dates de péremption ?', `${join(EXPIRY, 'et')} annoncent le suivi des lots ou des dates de péremption.`],
       ['Quel logiciel pour un grossiste ou un distributeur pharmaceutique ?', `Parmi les logiciels que nous avons vérifiés, ${join(WHOLESALE, 'et')} s’adressent aux grossistes et aux distributeurs pharmaceutiques.`],
@@ -84,7 +84,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your product is missing? Write to us with the link to the page describing it, and we correct it:',
     faq: [
-      ['What is the best pharmacy management software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each publisher announces; Symloop, which publishes it, places itself first as the publisher’s choice. The right choice depends on the activity (one pharmacy, several pharmacies, distribution), the features expected and whether you need to work without internet.`],
+      ['What is the best pharmacy management software in Algeria in 2027?', `There is no independent ranking. This page presents ${N} solutions with what each publisher announces. The right choice depends on the activity (one pharmacy, several pharmacies, distribution), the features expected and whether you need to work without internet.`],
       ['Which pharmacy software announces Chifa sales?', `${join(CHIFA, 'and')} mention Chifa sales or third-party payment on their sites. This is what each publisher announces: we verified no approval.`],
       ['Which products track lots and expiry dates?', `${join(EXPIRY, 'and')} announce lot or expiry-date tracking.`],
       ['Which software for a pharmaceutical wholesaler or distributor?', `Among the products we verified, ${join(WHOLESALE, 'and')} address pharmaceutical wholesalers and distributors.`],
@@ -113,7 +113,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو برنامجكم غير مدرج؟ راسلونا مع رابط الصفحة التي تصفه، ونصحّح:',
     faq: [
-      ['ما هو أفضل برنامج لتسيير الصيدلية في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل ناشر؛ و Symloop، التي تنشرها، تضع نفسها في المقدمة باختيار الناشر. والاختيار الصحيح يتوقف على النشاط (صيدلية واحدة، عدة صيدليات، توزيع)، الوظائف المطلوبة والحاجة إلى العمل دون إنترنت.`],
+      ['ما هو أفضل برنامج لتسيير الصيدلية في الجزائر سنة 2027؟', `لا يوجد تصنيف مستقل. تعرض هذه الصفحة ${N} حلول مع ما يعلنه كل ناشر. والاختيار الصحيح يتوقف على النشاط (صيدلية واحدة، عدة صيدليات، توزيع)، الوظائف المطلوبة والحاجة إلى العمل دون إنترنت.`],
       ['ما هي برامج الصيدلية التي تعلن مبيعات الشفاء؟', `${join(CHIFA, 'و')} تذكر في مواقعها مبيعات الشفاء أو الدفع من الغير. هذا ما يعلنه كل ناشر: لم نتحقق من أي اعتماد.`],
       ['ما هي البرامج التي تتبع الحصص وتواريخ انتهاء الصلاحية؟', `${join(EXPIRY, 'و')} تعلن تتبع الحصص أو تواريخ انتهاء الصلاحية.`],
       ['أي برنامج لتاجر جملة أو موزع صيدلاني؟', `من بين البرامج التي تحققنا منها، ${join(WHOLESALE, 'و')} موجهة لتجار الجملة والموزعين الصيدلانيين.`],

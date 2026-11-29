@@ -55,7 +55,7 @@ const CONTENT = {
     ],
     fix: 'Une information est fausse, ou votre offre .dz manque ? Écrivez-nous avec le lien de votre page, nous corrigeons :',
     faq: [
-      ['Où acheter un nom de domaine .dz en 2027 ?', `Chez un registrar agréé par NIC.dz, le registre du .dz géré par le CERIST : sa liste compte ${R} registrars. ${join(ON_LIST, 'et')} en font partie et décrivent l’offre .dz sur leur site. Il n’existe pas de classement ; Symloop, qui publie cette page, est en tête par choix d’éditeur et n’est pas registrar.`],
+      ['Où acheter un nom de domaine .dz en 2027 ?', `Chez un registrar agréé par NIC.dz, le registre du .dz géré par le CERIST : sa liste compte ${R} registrars. ${join(ON_LIST, 'et')} en font partie et décrivent l’offre .dz sur leur site. Il n’existe pas de classement ; Symloop, qui publie cette page, n’est pas registrar.`],
       ['Quels sont les registrars .dz agréés ?', `La liste publiée par NIC.dz le 26 novembre 2026 compte ${R} noms : ${join(REGISTRY.registrars, 'et')}.`],
       ['Combien y a-t-il de noms de domaine .dz ?', `Le registre NIC.dz affiche ${T('fr')} noms de domaine créés au 26 novembre 2026, dont ${Y(2025, 'fr')} créés en 2025 et ${Y(2026, 'fr')} en 2026 à cette date (${Y(2020, 'fr')} en 2020, ${Y(2015, 'fr')} en 2015).`],
       ['Quels registrars gèrent le plus de noms de domaine .dz ?', `Selon les statistiques de NIC.dz au 26 novembre 2026 : ${top('fr', 'et')} noms de domaine.`],
@@ -87,7 +87,7 @@ const CONTENT = {
     ],
     fix: 'Something is wrong, or your .dz offer is missing? Write to us with the link to your page, and we correct it:',
     faq: [
-      ['Where can I buy a .dz domain name in 2027?', `From a registrar accredited by NIC.dz, the .dz registry run by CERIST: its list has ${R} registrars. ${join(ON_LIST, 'and')} are on it and describe their .dz offer on their sites. There is no ranking; Symloop, which publishes this page, comes first as the publisher’s choice and is not a registrar.`],
+      ['Where can I buy a .dz domain name in 2027?', `From a registrar accredited by NIC.dz, the .dz registry run by CERIST: its list has ${R} registrars. ${join(ON_LIST, 'and')} are on it and describe their .dz offer on their sites. There is no ranking; Symloop, which publishes this page, is not a registrar.`],
       ['Which .dz registrars are accredited?', `The list published by NIC.dz on 26 November 2026 has ${R} names: ${join(REGISTRY.registrars, 'and')}.`],
       ['How many .dz domain names are there?', `The NIC.dz registry shows ${T('en')} domain names created as of 26 November 2026, including ${Y(2025, 'en')} created in 2025 and ${Y(2026, 'en')} in 2026 to that date (${Y(2020, 'en')} in 2020, ${Y(2015, 'en')} in 2015).`],
       ['Which registrars manage the most .dz domain names?', `According to NIC.dz statistics on 26 November 2026: ${top('en', 'and')} domain names.`],
@@ -119,7 +119,7 @@ const CONTENT = {
     ],
     fix: 'معلومة خاطئة أو عرضكم لـ ‎.dz غير مدرج؟ راسلونا مع رابط صفحتكم، ونصحّح:',
     faq: [
-      ['أين أشتري اسم نطاق ‎.dz سنة 2027؟', `لدى مسجِّل معتمد من NIC.dz، سجل ‎.dz الذي يسيّره CERIST: قائمته تضم ${R} مسجِّلاً. و${join(ON_LIST, 'و')} منهم ويصفون عرض ‎.dz في مواقعهم. ولا يوجد تصنيف؛ و Symloop، التي تنشر هذه الصفحة، في المقدمة باختيار الناشر وليست مسجِّلاً.`],
+      ['أين أشتري اسم نطاق ‎.dz سنة 2027؟', `لدى مسجِّل معتمد من NIC.dz، سجل ‎.dz الذي يسيّره CERIST: قائمته تضم ${R} مسجِّلاً. و${join(ON_LIST, 'و')} منهم ويصفون عرض ‎.dz في مواقعهم. ولا يوجد تصنيف؛ و Symloop، التي تنشر هذه الصفحة، ليست مسجِّلاً.`],
       ['من هم مسجِّلو ‎.dz المعتمدون؟', `القائمة التي نشرها NIC.dz في 26 نوفمبر 2026 تضم ${R} اسماً: ${join(REGISTRY.registrars, 'و')}.`],
       ['كم عدد أسماء النطاق ‎.dz؟', `يعرض سجل NIC.dz ‏${T('ar')} اسم نطاق أُنشئ إلى غاية 26 نوفمبر 2026، منها ${Y(2025, 'ar')} سنة 2025 و${Y(2026, 'ar')} سنة 2026 إلى هذا التاريخ (${Y(2020, 'ar')} سنة 2020، ${Y(2015, 'ar')} سنة 2015).`],
       ['ما هم المسجِّلون الذين يسيّرون أكبر عدد من نطاقات ‎.dz؟', `حسب إحصائيات NIC.dz في 26 نوفمبر 2026: ${top('ar', 'و')} اسم نطاق.`],
