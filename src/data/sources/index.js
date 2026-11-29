@@ -51,6 +51,7 @@ export const SOURCE_PAGES = [
   { slug: 'evenements-tech-algerie', verifiedOn: '2026-11-27', group: 'ecosystem', title: { fr: 'Salons informatiques, conférences et hackathons', en: 'IT fairs, tech conferences and hackathons', ar: 'المعارض والمؤتمرات التقنية والهاكاثونات' } },
   { slug: 'logiciels-superette-algerie', verifiedOn: '2026-11-27', group: 'software', title: { fr: 'Logiciels pour supérette et supermarché', en: 'Superette and supermarket software', ar: 'برامج السوبيرات والمتاجر الكبرى' } },
   { slug: 'voip-algerie', verifiedOn: '2026-11-29', group: 'providers', title: { fr: 'VoIP et téléphonie IP pour entreprises', en: 'Business VoIP and IP telephony', ar: 'VoIP والهاتف عبر IP للمؤسسات' } },
+  { slug: 'automatisme-industriel-algerie', verifiedOn: '2026-11-29', group: 'companies', title: { fr: 'Top entreprises d’automatisme et d’informatique industrielle', en: 'Top industrial automation and industrial IT companies', ar: 'أفضل شركات الأتمتة والمعلوماتية الصناعية' } },
   // one page per wilaya with verified companies
   ...WILAYA_KEYS.map((k) => ({ slug: `entreprises-informatiques/${k}`, verifiedOn: '2026-11-25', wilaya: k })),
 ];
