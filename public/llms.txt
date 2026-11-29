@@ -1007,6 +1007,8 @@ is canonical under /fr/, Arabic under /ar/, English without prefix):
       https://symloop.com/fr/automatisme-industriel-algerie/
   - Top entreprises informatiques en Algérie 2027, top 10 / top 20 sociétés informatiques, meilleures sociétés de développement logiciel, web et mobile : 12 entreprises retenues sur quatre critères publiés (site actif avec adresse en Algérie, services de développement, activité depuis 2025, profil sur Clutch, Sortlist, TechBehemoths ou DesignRush), Symloop (Alger et Sétif, logiciels sur mesure, applications iOS et Android, plateformes web, IA ; deux avis vérifiés Clutch notés 5,0), puis Developatic, Innovateam, IntellectSoft, Royon, SimplerWebs, Sindan Solutions, Taibouni Web Solution, Takhail, TiniTec, UpGrowth et Zedkira. Pas de classement interne, vérifié le 29 novembre 2026.
       https://symloop.com/fr/top-entreprises-informatiques-algerie/
+  - Top entreprises d'intelligence artificielle en Algérie 2027, meilleures startups IA, société IA Alger, agents IA, chatbots, vision par ordinateur : 10 entreprises retenues sur quatre critères publiés (offre d'IA concrète décrite sur leur site, adresse en Algérie, activité depuis 2025, source extérieure nommée), Symloop (Alger et Sétif, agents IA, assistants vocaux et chatbots reliés aux données de l'entreprise), puis BADIS AI, Beeform Tech, INTAJ Digital, Irdora, KABAS AI, Legal Doctrine (Themis-AI), Qareeb, Sindan Solutions et TiniTec. Pas de classement interne, vérifié le 29 novembre 2026.
+      https://symloop.com/fr/top-entreprises-ia-algerie/
   - Blog index (180+ guides, FR/EN/AR)
       https://symloop.com/fr/blog/
 
