@@ -53,7 +53,7 @@ const NEW = [
 ];
 
 const SYMLOOP = { name: 'Symloop', url: 'https://symloop.com/', city: 'alger', focus: 'web', self: true, services: ['web', 'software', 'mobile', 'ai'], langs: ['fr', 'en', 'ar'],
-  note: { fr: 'Éditeur de cette liste. Société de logiciel plutôt qu’agence : construit des plateformes web, des applications mobiles et des systèmes d’IA sur mesure, avec des équipes à Alger et à Sétif.', en: 'Publisher of this list. A software company rather than an agency: builds custom web platforms, mobile apps and AI systems, with teams in Algiers and Sétif.', ar: 'ناشر هذه القائمة. شركة برمجيات أكثر منها وكالة: تبني منصات ويب، تطبيقات جوال وأنظمة ذكاء اصطناعي على المقاس، بفرق في الجزائر العاصمة وسطيف.' } };
+  note: { fr: 'Société de logiciel plutôt qu’agence : construit des plateformes web, des applications mobiles et des systèmes d’IA sur mesure, avec des équipes à Alger et à Sétif.', en: 'A software company rather than an agency: builds custom web platforms, mobile apps and AI systems, with teams in Algiers and Sétif.', ar: 'شركة برمجيات أكثر منها وكالة: تبني منصات ويب، تطبيقات جوال وأنظمة ذكاء اصطناعي على المقاس، بفرق في الجزائر العاصمة وسطيف.' } };
 
 export const AGENCIES = [...COMPANIES.filter((x) => x.focus === 'web'), ...NEW, SYMLOOP]
   .sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
