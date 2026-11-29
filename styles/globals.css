@@ -526,3 +526,6 @@ html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3, html[lang="ar"] h4, 
 @media (max-width: 1023px) {
   .wa-fab { display: none !important; }
 }
+
+/* Blog figures: animations wait until the reader scrolls to the figure (see src/components/blog/Visual.jsx). */
+[data-wait] svg, [data-wait] svg * { animation-play-state: paused !important; }

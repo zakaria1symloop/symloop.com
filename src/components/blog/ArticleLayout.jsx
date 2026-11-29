@@ -72,7 +72,7 @@ export default function ArticleLayout({ slug, locale, content: c, visuals, figur
                 </div>
               </motion.section>
 
-              {s.visual && v.figures[s.visual] && <div className="lg:-mx-16 xl:-mx-32"><Visual svg={v.figures[s.visual].svg} caption={v.figures[s.visual].caption} alt={v.figures[s.visual].alt} /></div>}
+              {s.visual && v.figures[s.visual] && <div className="lg:-mx-16 xl:-mx-32"><Visual svg={v.figures[s.visual].svg} caption={v.figures[s.visual].caption} alt={v.figures[s.visual].alt} controls={v.figures[s.visual].controls} /></div>}
 
               {(s.after || s.ordered || s.faq) && (
                 <motion.section initial={false} animate="show" variants={stagger} className="mb-12 lg:mb-16 space-y-5 ps-0 lg:ps-10">
