@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "352",
+    slug: "entreprise-developpement-logiciel-algerie-2027-sur-mesure-ou-logiciel-existant-comment-choisir",
+    title: "Entreprise de développement logiciel en Algérie (2027) : sur mesure ou logiciel existant, comment choisir",
+    subtitle: "Une semaine pour noter chaque contournement, trier entre acheter, relier et construire, le premier processus à construire, ce que la société doit montrer avant la signature, quand ne pas faire de sur-mesure, huit questions",
+    excerpt: "Entreprise de développement logiciel ou logiciel existant : notez d'abord, pendant une semaine, tout ce que votre équipe fait à côté du logiciel ; si ces contournements portent sur ce qui vous distingue, faites construire cette partie, sinon achetez. Choisissez ensuite une société de développement logiciel qui commence par un seul processus, avec un périmètre écrit, le code et les comptes à votre nom, et une version que vous ouvrez toutes les deux semaines.",
+    category: "Software", author: "Symloop Team", date: "2026-12-02", readTime: "11 min", featured: true,
+    tags: ["entreprise de développement logiciel", "société de développement logiciel", "logiciel sur mesure", "logiciel sur mesure entreprise", "agence de développement logiciel"],
+    metaTitle: "Entreprise de développement logiciel en Algérie 2027 : sur mesure ou logiciel existant | Symloop",
+    metaDescription: "Entreprise de développement logiciel en Algérie : notez une semaine de contournements (tableurs, ressaisies, messages), triez-les entre acheter, relier et construire, puis choisissez une société de développement logiciel qui commence par un seul processus. Ce qu'elle doit montrer avant la signature, et quand ne pas faire de logiciel sur mesure.",
+    translations: {
+      en: { title: "Software development company in Algeria (2027): custom or existing software, how to choose", subtitle: "One week to note every workaround, sorting between buy, connect and build, the first process to build, what the company must show before you sign, when not to build custom, eight questions", excerpt: "Software development company or existing software: first note, for one week, everything your team does beside the software; if those workarounds sit on what makes your business different, have that part built, otherwise buy. Then choose a company that starts with a single process, with a written scope, the code and the accounts in your name, and a version you open every two weeks." },
+      ar: { title: "شركة تطوير برمجيات في الجزائر (2027): برنامج على المقاس أم برنامج جاهز، كيف تختارون", subtitle: "أسبوع لتسجيل كل حل جانبي، والتصنيف بين الشراء والربط والبناء، وأول عملية تُبنى، وما يجب أن تُظهره الشركة قبل التوقيع، ومتى لا يُنجز برنامج على المقاس، وثمانية أسئلة", excerpt: "شركة تطوير برمجيات أم برنامج جاهز: سجّلوا أولاً، لمدة أسبوع، كل ما ينجزه فريقكم خارج البرنامج؛ فإذا كانت هذه الحلول الجانبية تمسّ ما يميّزكم فاطلبوا بناء هذا الجزء، وإلا فاشتروا. ثم اختاروا شركة تبدأ بعملية واحدة، بنطاق مكتوب، والكود والحسابات باسمكم، ونسخة تفتحونها كل أسبوعين." }
+    }
+},
+  {
     id: "351",
     slug: "creer-une-plateforme-en-ligne-algerie-2027-marketplace-reservation-formation-saas-par-ou-commencer",
     title: "Créer une plateforme en ligne en Algérie (2027) : marketplace, réservation, formation, mise en relation, SaaS ou billetterie, ce que toutes partagent, quoi construire en premier, comment remplir les deux côtés et qui la développe",
