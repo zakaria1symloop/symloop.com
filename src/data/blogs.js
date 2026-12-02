@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "357",
+    slug: "maquette-application-mobile-algerie-2027-ecrans-etats-oublies-arabe-sans-reseau-avant-le-code",
+    title: "Maquette application mobile en Algérie (2027) : écrans, états oubliés, arabe et sans réseau, à régler avant le code",
+    subtitle: "Un écran vécu sur huit jours, cinq niveaux du croquis au code, quinze états oubliés, l'arabe en miroir, les tailles des pages officielles, un exemple de douze écrans et soixante-quatre états, un test avec cinq personnes, Figma, IA et modèles gratuits, les fichiers à recevoir, dix questions, jusqu'au périmètre écrit",
+    excerpt: "Maquette application mobile : c'est le dessin des écrans avant le code, et elle ne sert que si elle montre aussi les mauvais jours. Voici quinze états oubliés (vide, sans réseau, permission refusée, nom très long, arabe, grandes lettres, soleil, appel au milieu), un exemple construit d'application de commande à un dépôt, un test avec cinq personnes sans code, les fichiers à recevoir à votre nom et les dix questions de celui qui paie.",
+    category: "Mobile", author: "Symloop Team", date: "2026-12-03", readTime: "14 min", featured: true,
+    tags: ["maquette application mobile", "wireframe application mobile", "prototype application mobile", "design application mobile", "maquette application figma", "application mobile algérie"],
+    metaTitle: "Maquette application mobile : 15 états oubliés, Algérie 2027 | Symloop",
+    metaDescription: "Maquette application mobile : ce qu'elle doit répondre avant le code. Wireframe, prototype, quinze états oubliés, arabe de droite à gauche, sans réseau, grandes lettres, exemple rempli de douze écrans, test avec cinq personnes, Figma, IA, modèle gratuit, fichiers à recevoir et dix questions pour lire une maquette.",
+    translations: {
+      en: { title: "Mobile app mockup in Algeria (2027): screens, forgotten states, Arabic and no network, settled before the code", subtitle: "One screen lived over eight days, five levels from sketch to code, fifteen forgotten states, mirrored Arabic, sizes from the official pages, an example of twelve screens and sixty-four states, a test with five people, Figma, AI and free templates, the files to receive, ten questions, up to the written scope", excerpt: "Mobile app mockup: it is the drawing of the screens before the code, and it is only useful if it also shows the bad days. Here are fifteen forgotten states (empty, no network, refused permission, very long name, Arabic, large letters, sunlight, a call in the middle), a constructed depot-order app, a test with five people without code, the files to receive in your name and the ten questions of the person paying." },
+      ar: { title: "تصميم واجهة تطبيق في الجزائر (2027): الشاشات والحالات المنسية والعربية ودون شبكة، تُحسم قبل الكود", subtitle: "شاشة تعيش ثمانية أيام، وخمسة مستويات من الرسم الأولي إلى الكود، وخمس عشرة حالة منسية، والعربية من اليمين، وأحجام من الصفحات الرسمية، ومثال من اثنتي عشرة شاشة وأربع وستين حالة، واختبار مع خمسة أشخاص، وFigma والذكاء الاصطناعي والقوالب المجانية، والملفات التي تستلمها، وعشرة أسئلة، حتى النطاق المكتوب", excerpt: "تصميم واجهة تطبيق هو رسم الشاشات قبل الكود، ولا ينفع إلا إذا أظهر الأيام السيئة أيضاً. إليك خمس عشرة حالة منسية (فارغة، دون شبكة، إذن مرفوض، اسم طويل جداً، العربية، حروف كبيرة، تحت الشمس، مكالمة في الوسط)، ومثالاً افتراضياً لتطبيق طلب من مستودع، واختباراً مع خمسة أشخاص دون كود، والملفات التي تستلمها باسمك، وعشرة أسئلة لمن يدفع." }
+    }
+},
+  {
     id: "356",
     slug: "idee-d-application-mobile-algerie-2027-seize-problemes-a-resoudre-tester-avant-de-developper",
     title: "Idée d'application mobile en Algérie (2027) : seize problèmes à résoudre, et comment tester avant de développer",
