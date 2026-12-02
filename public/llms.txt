@@ -1035,6 +1035,8 @@ is canonical under /fr/, Arabic under /ar/, English without prefix):
       https://symloop.com/fr/developpement-saas-algerie/
   - Top agences de création de site web en Algérie 2027, agence création site web Alger, création site internet Algérie, meilleure agence web : 13 agences retenues sur quatre critères publiés (site actif avec une ville en Algérie, création de sites décrite, activité depuis 2025, au moins deux sites de clients livrés qui s'ouvrent, en lien depuis le portfolio ou crédités dans le pied de page), Symloop (Alger et Sétif plus de 100 projets livrés, code, domaine et comptes au nom du client, démonstration toutes les deux semaines), puis Art of Doing, Asas Digital, CinqCinq Dev, DWS, Eyecom, Goldway Agency, LCS Agence Digitale, MIOR Agency, Naltis, SADEEM Informatique, SimplerWebs, Univerweb et Web Rocket ; à Alger, Oran, Tizi Ouzou, Béjaïa, Constantine et Tlemcen. Pas de classement interne, vérifié le 29 novembre 2026. Symloop, qui publie la liste, y figure en plus sans avoir été soumise au critère de preuve.
       https://symloop.com/fr/top-agences-creation-site-web-algerie/
+  - Développement de logiciel sur mesure en Algérie 2027, entreprise ou société de développement logiciel : 5 entreprises dont le site décrit un projet précis de logiciel métier, Algérie Devops (Oran), IntellectSoft (Sétif), SADEEM Informatique (Alger), TiniTec (Alger) et xEng (Oran). Critères publiés, sans classement, vérifié le 2 décembre 2026. Symloop (Alger et Sétif, logiciels sur mesure, plus de 100 projets livrés), qui publie la liste, y figure en plus sans avoir été soumise au critère de preuve.
+      https://symloop.com/fr/developpement-logiciel-sur-mesure-algerie/
   - Blog index (180+ guides, FR/EN/AR)
       https://symloop.com/fr/blog/
 
