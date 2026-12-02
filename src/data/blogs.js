@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "353",
+    slug: "comment-choisir-son-agence-de-developpement-en-algerie-guide-2027",
+    title: "Comment choisir son agence de développement en Algérie (2027) : le guide, de la page de projet aux trente premiers jours",
+    subtitle: "Pourquoi « la meilleure » ne répond à rien, le projet sur une page, ce que chaque source prouve, vérifier sans l'agence, le premier rendez-vous, comparer les propositions, la petite première étape, les trente premiers jours, dix signes, quand s'en passer, huit questions",
+    excerpt: "Comment choisir son agence de développement en Algérie quand on n'a jamais acheté de logiciel : écrivez le projet sur une page, retenez trois à cinq agences, vérifiez vous-même ce qu'elles ont livré, jugez le premier rendez-vous aux questions qu'elles vous posent, comparez les propositions point par point, puis commencez par une petite étape avant le grand contrat. Ce guide donne les étapes dans l'ordre, pour un site, une application, une plateforme, un logiciel interne ou un projet d'IA.",
+    category: "Software", author: "Symloop Team", date: "2026-12-02", readTime: "11 min", featured: true,
+    tags: ["comment choisir son agence de développement", "agence de développement", "bonne agence web", "meilleure agence web", "agence de développement application mobile", "société de développement logiciel"],
+    metaTitle: "Comment choisir son agence de développement en Algérie : le guide 2027 | Symloop",
+    metaDescription: "Comment choisir son agence de développement en Algérie : le projet sur une page, trois à cinq agences, ce qui se vérifie sans elles, les questions d'une bonne agence, la comparaison des propositions, une petite première étape, dix signes qu'un projet va mal tourner et les trente premiers jours.",
+    translations: {
+      en: { title: "How to choose a development agency in Algeria (2027): the guide, from the one-page project to the first thirty days", subtitle: "Why “the best” answers nothing, the project on one page, what each source proves, checking without the agency, the first meeting, comparing proposals, the small first step, the first thirty days, ten signs, when to do without, eight questions", excerpt: "How to choose a development agency in Algeria when you have never bought software: write the project on one page, keep three to five agencies, check for yourself what they have delivered, judge the first meeting by the questions they ask you, compare the proposals point by point, then start with a small step before the big contract. This guide gives the steps in order, for a website, an app, a platform, internal software or an AI project." },
+      ar: { title: "كيف تختار وكالة تطوير في الجزائر (2027): الدليل من صفحة المشروع إلى أول ثلاثين يوماً", subtitle: "لماذا لا يجيب سؤال «من الأفضل» عن شيء، والمشروع في صفحة واحدة، وما يثبته كل مصدر، والتحقق دون الوكالة، وأول اجتماع، ومقارنة العروض، والخطوة الأولى الصغيرة، وأول ثلاثين يوماً، وعشر علامات، ومتى تستغني عنها، وثمانية أسئلة", excerpt: "كيف تختار وكالة تطوير في الجزائر إذا لم تشترِ برنامجاً من قبل: اكتب المشروع في صفحة واحدة، واحتفظ بثلاث إلى خمس وكالات، وتحقّق بنفسك مما سلّمته، واحكم على أول اجتماع من الأسئلة التي تطرحها عليك، وقارن العروض نقطةً نقطة، ثم ابدأ بخطوة صغيرة قبل العقد الكبير. يقدّم هذا الدليل الخطوات بالترتيب لموقع أو تطبيق أو منصة أو برنامج داخلي أو مشروع ذكاء اصطناعي." }
+    }
+},
+  {
     id: "352",
     slug: "entreprise-developpement-logiciel-algerie-2027-sur-mesure-ou-logiciel-existant-comment-choisir",
     title: "Entreprise de développement logiciel en Algérie (2027) : sur mesure ou logiciel existant, comment choisir",
