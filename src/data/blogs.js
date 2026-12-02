@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "355",
+    slug: "cahier-des-charges-site-web-algerie-2027-exemple-rempli-page-par-page-recette-trois-devis",
+    title: "Cahier des charges site web en Algérie (2027) : un exemple rempli, page par page, jusqu'à la recette et aux trois devis",
+    subtitle: "Trois réponses à une phrase, quelles lignes pour quel site, neuf parties remplies à copier, qui écrit et traduit, l'ancien site adresse par adresse, douze contrôles sur téléphone, sept phrases à effacer, six questions pour trois devis",
+    excerpt: "Cahier des charges site web : le document dit, page par page, ce que le site doit faire arriver, qui fournit les textes, les photos et l'arabe, où vont les demandes, quelles anciennes adresses se redirigent, et quels contrôles déclarent le site fini. Voici un exemple entièrement rempli pour un fournisseur de matériel de boulangerie inventé, à copier partie par partie, avec ce que chaque ligne évite, sept phrases à effacer et six questions pour comparer trois devis.",
+    category: "Web", author: "Symloop Team", date: "2026-12-02", readTime: "11 min", featured: true,
+    tags: ["cahier des charges site web", "exemple cahier des charges site web", "modèle cahier des charges site web", "cahier des charges site e-commerce", "refonte site internet", "création site web algérie"],
+    metaTitle: "Cahier des charges site web : exemple rempli page par page, Algérie 2027 | Symloop",
+    metaDescription: "Cahier des charges site web : un exemple rempli à copier, page par page, pour l'Algérie. Action par visiteur, neuf pages et leur rôle, qui écrit, photographie et traduit, arabe de droite à gauche, formulaires, refonte et anciennes adresses, lignes e-commerce, comptes à votre nom, recette sur téléphone et six questions pour comparer trois devis.",
+    translations: {
+      en: { title: "Website brief in Algeria (2027): a filled example, page by page, up to the acceptance test and the three quotes", subtitle: "Three answers to one sentence, which lines for which site, nine parts to copy, who writes and translates, the old site address by address, twelve checks on a phone, seven sentences to delete, six questions for three quotes", excerpt: "Website brief, or website specification: the document says, page by page, what the site must make happen, who supplies the texts, the photos and the Arabic, where requests go, which old addresses are redirected, and which checks declare the site finished. Here is an example fully filled for an invented bakery equipment supplier, to copy part by part, with what each line avoids, seven sentences to delete and six questions for comparing three quotes." },
+      ar: { title: "دفتر شروط موقع إلكتروني في الجزائر (2027): مثال مملوء، صفحة بصفحة، حتى اختبار الاستلام والعروض الثلاثة", subtitle: "ثلاثة أجوبة عن جملة واحدة، وأي أسطر لأي موقع، وتسعة أجزاء تُنسخ، ومن يكتب ويترجم، والموقع القديم عنواناً بعنوان، واثنتا عشرة نقطة تحقّق على هاتف، وسبع جمل تُحذف، وستة أسئلة لثلاثة عروض", excerpt: "دفتر شروط موقع إلكتروني هو الوثيقة التي تقول، صفحة بصفحة، ما يجب أن يحققه الموقع، ومن يوفر النصوص والصور والعربية، وأين تذهب الطلبات، وأي عناوين قديمة يُعاد توجيهها، وما نقاط التحقّق التي تعلن أنه انتهى. إليك مثالاً مملوءاً بالكامل لمورّد عتاد مخابز مخترع، تنسخه جزءاً جزءاً، مع ما يجنّبك إياه كل سطر، وسبع جمل تُحذف، وستة أسئلة لمقارنة ثلاثة عروض." }
+    }
+},
+  {
     id: "354",
     slug: "creer-une-application-avec-ia-algerie-2027-mobile-claude-prototype-a-application-en-service",
     title: "Créer une application avec IA en Algérie (2027) : du prototype fait avec Claude à l'application en service",
