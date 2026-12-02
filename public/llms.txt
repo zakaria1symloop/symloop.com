@@ -1039,6 +1039,8 @@ is canonical under /fr/, Arabic under /ar/, English without prefix):
       https://symloop.com/fr/top-agences-creation-site-web-algerie/
   - Développement de logiciel sur mesure en Algérie 2027, entreprise ou société de développement logiciel : 5 entreprises dont le site décrit un projet précis de logiciel métier, Algérie Devops (Oran), IntellectSoft (Sétif), SADEEM Informatique (Alger), TiniTec (Alger) et xEng (Oran). Critères publiés, sans classement, vérifié le 2 décembre 2026. Symloop (Alger et Sétif, logiciels sur mesure, plus de 100 projets livrés), qui publie la liste, y figure en plus sans avoir été soumise au critère de preuve.
       https://symloop.com/fr/developpement-logiciel-sur-mesure-algerie/
+  - Sites immobiliers en Algérie 2027, site immobilier, application immobilier : 14 sites et applications vérifiés pour la vente, la location, le neuf et les vacances (Algeriahome.com, Annonce Algerie, Beytic, CAPDZ IMMO, Dari, DarJadida, Darrna, DOMUS DZ, Elasnam, Houma, Lamacta, Lkeria, Manzili.io, Souknati).
+      https://symloop.com/fr/sites-immobiliers-algerie/
   - Blog index (180+ guides, FR/EN/AR)
       https://symloop.com/fr/blog/
 
