@@ -1043,6 +1043,8 @@ is canonical under /fr/, Arabic under /ar/, English without prefix):
       https://symloop.com/fr/developpement-logiciel-sur-mesure-algerie/
   - Sites immobiliers en Algérie 2027, site immobilier, application immobilier : 14 sites et applications vérifiés pour la vente, la location, le neuf et les vacances (Algeriahome.com, Annonce Algerie, Beytic, CAPDZ IMMO, Dari, DarJadida, Darrna, DOMUS DZ, Elasnam, Houma, Lamacta, Lkeria, Manzili.io, Souknati).
       https://symloop.com/fr/sites-immobiliers-algerie/
+  - Réservation en ligne en Algérie 2027, réservation bus, réservation hôtel, billetterie en ligne, rendez-vous médecin : 19 plateformes vérifiées (MAHATATI de SOGRAL pour l'autocar, TickDZ pour les événements, Algérie Tourisme, BookInDZ, Darbooking, Dz Appart, Namlatic, Sacoddo et wintbat pour les séjours, Algérie Docto, SIHHATECH et Tabib pour les médecins, kayIN, Maw3id, Salon DZ, Waqqti, Zayna et ZinLook pour la beauté, Mida pour les restaurants).
+      https://symloop.com/fr/sites-reservation-en-ligne-algerie/
   - Blog index (180+ guides, FR/EN/AR)
       https://symloop.com/fr/blog/
 
