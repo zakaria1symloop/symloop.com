@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "354",
+    slug: "creer-une-application-avec-ia-algerie-2027-mobile-claude-prototype-a-application-en-service",
+    title: "Créer une application avec IA en Algérie (2027) : du prototype fait avec Claude à l'application en service",
+    subtitle: "Le lundi des dix clients, la ligne entre prototype et application, ce que l'IA accélère, huit parties invisibles, le test des deux téléphones, sept contrôles pour la semaine, ce que les stores demandent, trois suites possibles, six questions",
+    excerpt: "Créer une application avec IA donne en un week-end un prototype qui marche sur votre téléphone. Pour qu'il reçoive les données et les commandes de vrais clients, il lui faut des droits vérifiés, des données sauvegardées, des clés hors de l'application, un fonctionnement sans réseau, des comptes à votre nom et quelqu'un qui comprend le code. Voici les contrôles à faire vous-même cette semaine, avec deux téléphones, et trois suites : continuer seul, faire reprendre, ou reconstruire le cœur en gardant les écrans.",
+    category: "Mobile", author: "Symloop Team", date: "2026-12-02", readTime: "11 min", featured: true,
+    tags: ["créer une application avec ia", "créer une application mobile avec ia", "créer une application avec claude", "créer application android avec ia", "vibe coding", "application mobile algérie"],
+    metaTitle: "Créer une application avec IA en Algérie 2027 : du prototype Claude à l'application en service | Symloop",
+    metaDescription: "Créer une application avec IA en Algérie : ce que Claude ou ChatGPT accélère vraiment, la ligne entre un prototype et une application qui reçoit données et commandes, huit parties invisibles, le test des deux téléphones, sept contrôles à faire cette semaine et trois suites : seul, repris, reconstruit.",
+    translations: {
+      en: { title: "Build an app with AI in Algeria (2027): from the prototype made with Claude to the app in service", subtitle: "The Monday of the ten customers, the line between prototype and application, what AI speeds up, eight invisible parts, the two-phones test, seven checks for the week, what the stores ask, three ways forward, six questions", excerpt: "Build an app with AI in Algeria and a weekend gives you a prototype that works on your phone. To take real customers’ data and orders, it needs rights that are checked, data that is backed up, keys kept outside the app, a way to work without network, accounts in your name and someone who understands the code. Here are the checks to run yourself this week, with two phones, and three ways forward: continue alone, have it taken over, or rebuild the core and keep the screens." },
+      ar: { title: "إنشاء تطبيق بالذكاء الاصطناعي في الجزائر (2027): من نموذج أولي مع Claude إلى تطبيق في الخدمة", subtitle: "يوم الزبائن العشرة، والخط بين النموذج الأولي والتطبيق، وما يسرّعه الذكاء الاصطناعي، وثمانية أجزاء لا تُرى، واختبار الهاتفين، وسبع نقاط تحقّق للأسبوع، وما تطلبه المتاجر، وثلاث طرق بعد ذلك، وستة أسئلة", excerpt: "إنشاء تطبيق بالذكاء الاصطناعي في الجزائر يعطيك في نهاية أسبوع نموذجاً أولياً يعمل على هاتفك. ولكي يستقبل بيانات زبائن حقيقيين وطلباتهم يحتاج إلى صلاحيات متحقَّق منها، وبيانات محفوظة احتياطياً، ومفاتيح خارج التطبيق، وعمل دون شبكة، وحسابات باسمك، وشخص يفهم الكود. إليك ما تتحقق منه بنفسك هذا الأسبوع بهاتفين، وثلاث طرق: أن تواصل وحدك، أو يتولاه فريق، أو يُعاد بناء قلبه مع الاحتفاظ بالشاشات." }
+    }
+},
+  {
     id: "353",
     slug: "comment-choisir-son-agence-de-developpement-en-algerie-guide-2027",
     title: "Comment choisir son agence de développement en Algérie (2027) : le guide, de la page de projet aux trente premiers jours",
