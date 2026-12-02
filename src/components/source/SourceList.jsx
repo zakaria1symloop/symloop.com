@@ -47,8 +47,10 @@ const ltr = (s) => <bdi dir="ltr">{s}</bdi>;
 // hideFounded: drops the founding-year column (lists of products). An entry may carry `by` (its
 //   publisher, shown under the name) and `platforms` (web, windows, android, ios).
 // selectionNote: { fr, en, ar } saying how the entries shown were chosen among those verified.
+// itemType: schema.org type of the entries in the structured data (Organization in Algeria by default;
+//   with e.g. 'MobileApplication' the entry carries its `by` publisher and no address).
 // doesFrom:    'services' lists each entry's services; 'focus' shows its group label instead.
-export default function SourceList({ locale, slug, content, items, verifiedOn, groups = ['focus', 'city'], focusLabels = FOCUS_LABELS, serviceLabels = SERVICE_LABELS, doesFrom = 'services', selectionNote = null, hideFounded = false, hideCity = false }) {
+export default function SourceList({ locale, slug, content, items, verifiedOn, groups = ['focus', 'city'], focusLabels = FOCUS_LABELS, serviceLabels = SERVICE_LABELS, doesFrom = 'services', selectionNote = null, hideFounded = false, hideCity = false, itemType = 'Organization' }) {
   const L = ['fr', 'en', 'ar'].includes(locale) ? locale : 'fr';
   const t = UI[L]; const c = content[L]; const rtl = L === 'ar';
   // The publisher's own entry comes first, and says so; every other entry keeps its alphabetical place.
@@ -60,7 +62,7 @@ export default function SourceList({ locale, slug, content, items, verifiedOn, g
 
   const structuredData = [
     { '@context': 'https://schema.org', '@type': 'ItemList', name: c.title, description: c.lead, url: base, numberOfItems: items.length, dateModified: verifiedOn,
-      itemListElement: items.map((x, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Organization', name: x.name, url: x.url, address: { '@type': 'PostalAddress', ...(x.city ? { addressLocality: CITY_LABELS[L][x.city] || x.city } : {}), addressCountry: 'DZ' }, ...(x.founded ? { foundingDate: String(x.founded) } : {}), description: x.note[L] } })) },
+      itemListElement: items.map((x, i) => ({ '@type': 'ListItem', position: i + 1, item: itemType !== 'Organization' && !x.self ? { '@type': itemType, name: x.name, url: x.url, ...(x.by ? { publisher: { '@type': 'Organization', name: x.by } } : {}), description: x.note[L] } : { '@type': 'Organization', name: x.name, url: x.url, address: { '@type': 'PostalAddress', ...(x.city ? { addressLocality: CITY_LABELS[L][x.city] || x.city } : {}), addressCountry: 'DZ' }, ...(x.founded ? { foundingDate: String(x.founded) } : {}), description: x.note[L] } })) },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ];
   const S = {
