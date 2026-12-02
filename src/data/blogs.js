@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "356",
+    slug: "idee-d-application-mobile-algerie-2027-seize-problemes-a-resoudre-tester-avant-de-developper",
+    title: "Idée d'application mobile en Algérie (2027) : seize problèmes à résoudre, et comment tester avant de développer",
+    subtitle: "Cinq conditions pour qu'une idée tienne, seize problèmes à vérifier avec leur première version et leur difficulté cachée, une heure pour savoir si cela existe, dix jours de test sans logiciel, ce qui compte comme un signal, sept façons de mourir, qui possède quoi, jusqu'au périmètre écrit",
+    excerpt: "Idée d'application : la bonne part d'une perte qui se répète, avec quelqu'un qui paie pour qu'elle cesse, des premiers utilisateurs joignables et une première version qui ne fait qu'une chose. Voici seize problèmes concrets en Algérie à vérifier (commerce, chantiers, école, agriculture, transport, immeubles, entreprise, diaspora), avec qui s'en sert, qui paierait, la version 1 et la difficulté que personne ne voit, puis un test de dix jours avant de développer.",
+    category: "Mobile", author: "Symloop Team", date: "2026-12-02", readTime: "14 min", featured: true,
+    tags: ["idée d'application", "idée d'application mobile", "idée d'application qui n'existe pas", "tester une idée d'application", "développement application mobile", "application mobile algérie"],
+    metaTitle: "Idée d'application mobile : 16 problèmes à résoudre, Algérie 2027 | Symloop",
+    metaDescription: "Idée d'application : seize problèmes concrets en Algérie à vérifier, avec qui s'en sert, qui paierait, la première version et la difficulté cachée. Savoir en une heure si l'application existe, tester en dix jours sans développer, reconnaître un vrai signal, protéger l'idée, garder les comptes à votre nom et passer au périmètre écrit.",
+    translations: {
+      en: { title: "App ideas for Algeria (2027): sixteen problems to solve, and how to test before building", subtitle: "Five conditions for an idea to hold, sixteen problems to check with their first version and hidden difficulty, one hour to know whether it exists, ten days of testing without software, what counts as a signal, seven ways to die, who owns what, up to the written scope", excerpt: "App idea: a good one starts from a loss that repeats, with someone who pays for it to stop, first users you can reach and a first version that does one thing. Here are sixteen concrete problems in Algeria to check (shops, worksites, school, farming, transport, buildings, company, diaspora), with who uses it, who would pay, version 1 and the difficulty nobody sees, then a ten-day test before building." },
+      ar: { title: "أفكار تطبيقات في الجزائر (2027): ست عشرة مشكلة تنتظر حلاً، وكيف تختبر قبل التطوير", subtitle: "خمسة شروط لتصمد الفكرة، وست عشرة مشكلة تتحقق منها مع نسختها الأولى وصعوبتها الخفية، وساعة لتعرف هل التطبيق موجود، وعشرة أيام اختبار دون برنامج، وما يُعدّ إشارة، وسبع طرق تموت بها الفكرة، ومن يملك ماذا، حتى النطاق المكتوب", excerpt: "أفكار تطبيقات تستحق البناء تبدأ من خسارة تتكرر، وشخص يدفع لتتوقف، ومستخدمين أوائل تستطيع الوصول إليهم، ونسخة أولى تفعل شيئاً واحداً. إليك ست عشرة مشكلة ملموسة في الجزائر تتحقق منها (التجارة والورشات والمدرسة والفلاحة والنقل والعمارات والمؤسسة والجالية)، مع من يستعمل ومن قد يدفع والنسخة الأولى والصعوبة التي لا يراها أحد، ثم اختبار من عشرة أيام قبل التطوير." }
+    }
+},
+  {
     id: "355",
     slug: "cahier-des-charges-site-web-algerie-2027-exemple-rempli-page-par-page-recette-trois-devis",
     title: "Cahier des charges site web en Algérie (2027) : un exemple rempli, page par page, jusqu'à la recette et aux trois devis",
