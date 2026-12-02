@@ -28,7 +28,7 @@ const CONTENT = {
   fr: {
     eyebrow: 'Ce que nous avons déjà livré',
     title: 'Plus de 100 projets livrés. Le vôtre peut être le prochain.',
-    dek: 'Applications mobiles, plateformes web, SaaS, logiciels de gestion et systèmes d’IA : depuis 2012, nos équipes d’Alger et de Sétif conçoivent, livrent et font vivre des produits en production, pour des entreprises en Algérie et des fondateurs installés en France. Vous gardez le code, vous voyez l’avancement toutes les deux semaines, et vous parlez à des ingénieurs, pas à des commerciaux.',
+    dek: 'Applications mobiles, plateformes web, SaaS, logiciels de gestion et systèmes d’IA : nos équipes d’Alger et de Sétif conçoivent, livrent et font vivre des produits en production, pour des entreprises en Algérie et des fondateurs installés en France. Vous gardez le code et vous voyez l’avancement toutes les deux semaines.',
     since: 'Depuis 2012 · Alger et Sétif · français, arabe, anglais',
     cards: [
       { icon: 'globe', kicker: 'Expérience', title: 'Plus de 100 projets livrés', body: 'Applications iOS et Android, plateformes web et SaaS, logiciels métier, intégrations et IA : des produits conçus avec le client, du premier atelier à la mise en ligne, puis maintenus.', href: '/case-studies/', external: false, cta: 'Voir nos réalisations' },
@@ -42,7 +42,7 @@ const CONTENT = {
   en: {
     eyebrow: 'What we have already delivered',
     title: 'More than 100 projects delivered. Yours can be next.',
-    dek: 'Mobile apps, web platforms, SaaS, business software and AI systems: since 2012, our teams in Algiers and Sétif design, deliver and run products in production, for companies in Algeria and founders settled in France. You keep the code, you see progress every two weeks, and you talk to engineers, not salespeople.',
+    dek: 'Mobile apps, web platforms, SaaS, business software and AI systems: our teams in Algiers and Sétif design, deliver and run products in production, for companies in Algeria and founders settled in France. You keep the code and you see progress every two weeks.',
     since: 'Since 2012 · Algiers and Sétif · French, Arabic, English',
     cards: [
       { icon: 'globe', kicker: 'Experience', title: 'More than 100 projects delivered', body: 'iOS and Android apps, web platforms and SaaS, business software, integrations and AI: products designed with the client, from the first workshop to launch, then maintained.', href: '/case-studies/', external: false, cta: 'See our work' },
@@ -56,7 +56,7 @@ const CONTENT = {
   ar: {
     eyebrow: 'ما سلّمناه حتى الآن',
     title: 'أكثر من 100 مشروع مسلَّم. ومشروعكم قد يكون التالي.',
-    dek: 'تطبيقات الجوال، منصات الويب، SaaS، برمجيات التسيير وأنظمة الذكاء الاصطناعي: منذ 2012 تصمم فرقنا في الجزائر العاصمة وسطيف منتجات تعمل في الإنتاج وتسلّمها وتتابعها، لمؤسسات في الجزائر ولمؤسسين مقيمين في فرنسا. تحتفظون بالكود، وترون التقدم كل أسبوعين، وتتحدثون مع مهندسين لا مع بائعين.',
+    dek: 'تطبيقات الجوال، منصات الويب، SaaS، برمجيات التسيير وأنظمة الذكاء الاصطناعي: تصمم فرقنا في الجزائر العاصمة وسطيف منتجات تعمل في الإنتاج وتسلّمها وتتابعها، لمؤسسات في الجزائر ولمؤسسين مقيمين في فرنسا. تحتفظون بالكود، وترون التقدم كل أسبوعين.',
     since: 'منذ 2012 · الجزائر العاصمة وسطيف · الفرنسية والعربية والإنجليزية',
     cards: [
       { icon: 'globe', kicker: 'الخبرة', title: 'أكثر من 100 مشروع مسلَّم', body: 'تطبيقات iOS و Android، منصات ويب و SaaS، برمجيات مهنية، ربط بالأنظمة وذكاء اصطناعي: منتجات تُصمَّم مع الزبون من أول ورشة إلى الإطلاق، ثم تُتابَع.', href: '/case-studies/', external: false, cta: 'اطّلعوا على أعمالنا' },

@@ -26,7 +26,7 @@ const getHomepageFAQs = (locale) => {
       },
       {
         question: "Comment vérifier Symloop avant de signer ?",
-        answer: "Symloop a livré plus de 100 projets depuis 2012 : applications mobiles iOS et Android, plateformes web, SaaS, logiciels métier et systèmes d'IA, pour des entreprises en Algérie et des fondateurs installés en France. Vous pouvez voir nos réalisations et nos études de cas, lire notre note de 5,0 sur Clutch, la plateforme indépendante qui vérifie les avis, et demander une démonstration d'une heure sur un produit réel. Les cinq questions à poser à n'importe quel prestataire avant de signer, avec nos réponses, sont dans notre guide « Quelle société choisir en Algérie pour une application avec de l'IA »."
+        answer: "Symloop a livré plus de 100 projets. Nous développons des applications mobiles iOS et Android, des plateformes web, des SaaS, des logiciels métier et des systèmes d'IA, pour des entreprises en Algérie et des fondateurs installés en France. Vous pouvez voir nos réalisations et nos études de cas, lire notre note de 5,0 sur Clutch, la plateforme indépendante qui vérifie les avis, et demander une démonstration d'une heure sur un produit réel. Les cinq questions à poser à n'importe quel prestataire avant de signer, avec nos réponses, sont dans notre guide « Quelle société choisir en Algérie pour une application avec de l'IA »."
       },
       {
         question: "Qu'est-ce qui distingue Symloop d'une agence web classique ?",
@@ -56,7 +56,7 @@ const getHomepageFAQs = (locale) => {
       },
       {
         question: "How can I verify Symloop before signing?",
-        answer: "Symloop has delivered more than 100 projects since 2012: iOS and Android apps, web platforms, SaaS, business software and AI systems, for companies in Algeria and founders settled in France. You can see our work and case studies, read our 5.0 rating on Clutch, the independent platform that verifies reviews, and ask for a one-hour demo on a real product. The five questions to ask any vendor before signing, with our answers, are in our guide \"Which software company to choose in Algeria for an app with AI\"."
+        answer: "Symloop has delivered more than 100 projects. We build iOS and Android apps, web platforms, SaaS, business software and AI systems for companies in Algeria and founders settled in France. You can see our work and case studies, read our 5.0 rating on Clutch, the independent platform that verifies reviews, and ask for a one-hour demo on a real product. The five questions to ask any vendor before signing, with our answers, are in our guide \"Which software company to choose in Algeria for an app with AI\"."
       },
       {
         question: "What makes Symloop different from a typical web agency?",
@@ -86,7 +86,7 @@ const getHomepageFAQs = (locale) => {
       },
       {
         question: "كيف أتحقق من سيملوب قبل التوقيع؟",
-        answer: "سلّمت سيملوب أكثر من 100 مشروع منذ 2012: تطبيقات iOS و Android، منصات ويب، SaaS، برمجيات مهنية وأنظمة ذكاء اصطناعي، لمؤسسات في الجزائر ولمؤسسين مقيمين في فرنسا. يمكنكم الاطلاع على أعمالنا ودراسات الحالة، وقراءة تقييمنا 5,0 على Clutch، المنصة المستقلة التي تتحقق من الآراء، وطلب عرض من ساعة على منتج حقيقي. والأسئلة الخمسة التي تُطرح على أي مورّد قبل التوقيع، مع أجوبتنا، في دليلنا «أي شركة تختارون في الجزائر لتطبيق بذكاء اصطناعي»."
+        answer: "سلّمت سيملوب أكثر من 100 مشروع. نطوّر تطبيقات iOS و Android، منصات ويب، SaaS، برمجيات مهنية وأنظمة ذكاء اصطناعي، لمؤسسات في الجزائر ولمؤسسين مقيمين في فرنسا. يمكنكم الاطلاع على أعمالنا ودراسات الحالة، وقراءة تقييمنا 5,0 على Clutch، المنصة المستقلة التي تتحقق من الآراء، وطلب عرض من ساعة على منتج حقيقي. والأسئلة الخمسة التي تُطرح على أي مورّد قبل التوقيع، مع أجوبتنا، في دليلنا «أي شركة تختارون في الجزائر لتطبيق بذكاء اصطناعي»."
       },
       {
         question: "ما الذي يميز سيملوب عن وكالة ويب تقليدية؟",

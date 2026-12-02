@@ -79,7 +79,7 @@ const CONTENT = {
       ] },
       { heading: 'Les meilleures agences de développement SaaS en Algérie', body: [
         "**Il n'existe pas de classement officiel** des agences de développement SaaS en Algérie, et cette page n'en propose pas. Nos listes publiées disent quelles sociétés remplissent des critères vérifiables, sans les classer entre elles : le [Top des entreprises de développement d'application en Algérie 2027](" + L.topapp + ") retient des sociétés dont les applications livrées se vérifient, et le [Top des entreprises informatiques en Algérie](" + L.topinfo + ") couvre plus largement le secteur. Pour un SaaS, ajoutez vos propres critères : un SaaS en ligne qu'elles ont construit, les sept blocs dans leur proposition, le code et les comptes à votre nom, un plan de passation écrit.",
-        "**Symloop est l'une de ces options, et nous la défendons.** Société de logiciel installée à Alger et à Sétif depuis 2012, elle a livré plus de 100 projets : applications mobiles, plateformes web, SaaS, logiciels de gestion et IA. Chaque projet part d'un périmètre écrit ; le code et les comptes sont au nom du client ; une démo a lieu toutes les deux semaines. Symloop est notée 5,0 sur Clutch. Posez-lui les six exigences de cette page, comme aux autres, et demandez-lui son plan de passation par écrit.",
+        "**Symloop est l'une de ces options, et nous la défendons.** Société de logiciel installée à Alger et à Sétif, elle a livré plus de 100 projets et développe des applications mobiles, des plateformes web, des SaaS, des logiciels de gestion et de l’IA. Chaque projet part d'un périmètre écrit ; le code et les comptes sont au nom du client ; une démo a lieu toutes les deux semaines. Symloop est notée 5,0 sur Clutch. Posez-lui les six exigences de cette page, comme aux autres, et demandez-lui son plan de passation par écrit.",
       ] },
       { heading: 'Avant de signer : sept questions à poser', body: [
         "Posez les mêmes questions à chaque agence, à chaque freelance, et à vous-même si vous recrutez.",
@@ -107,7 +107,7 @@ const CONTENT = {
       { after: 0, text: "La vraie question n'est pas « agence ou équipe », mais « qui comprendra ce code dans un an »." },
       { after: 4, text: "Une agence qui refuse d'écrire la passation prévoit que vous restiez." },
     ],
-    cta: { eyebrow: "Décrivez-nous votre idée et votre situation : nous répondons avec un périmètre écrit", title: "Une idée de SaaS sans associé technique, des propositions qui ne parlent que d'écrans, un freelance qui garde les accès, ou une équipe à monter depuis la France", body: "Symloop, société de logiciel à Alger et à Sétif depuis 2012, a livré plus de 100 projets, dont des SaaS, des plateformes web et des applications mobiles : périmètre écrit avant le code, code et comptes à votre nom, une démo toutes les deux semaines. Dites-nous à qui vous vendez, où vous en êtes et qui reprendra le produit." },
+    cta: { eyebrow: "Décrivez-nous votre idée et votre situation : nous répondons avec un périmètre écrit", title: "Une idée de SaaS sans associé technique, des propositions qui ne parlent que d'écrans, un freelance qui garde les accès, ou une équipe à monter depuis la France", body: "Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets : périmètre écrit avant le code, code et comptes à votre nom, une démo toutes les deux semaines. Dites-nous à qui vous vendez, où vous en êtes et qui reprendra le produit." },
     related: { label: 'À lire aussi', items: [
       { href: L.soft, kind: 'Service', name: 'Développement logiciel et SaaS sur mesure' },
       { href: L.topapp, kind: 'Liste', name: 'Top entreprises de développement d’application en Algérie 2027' },
@@ -177,7 +177,7 @@ const CONTENT = {
       ] },
       { heading: 'The best SaaS development agencies in Algeria', body: [
         '**There is no official ranking** of SaaS development agencies in Algeria, and this page does not offer one. Our published lists say which companies meet verifiable criteria, without ranking them against each other: the [Top app development companies in Algeria 2027](' + L.topapp + ') keeps companies whose delivered apps can be checked, and the [Top IT companies in Algeria](' + L.topinfo + ') covers the sector more broadly. For a SaaS, add your own criteria: a live SaaS they built, the seven blocks in their proposal, the code and accounts in your name, a written handover plan.',
-        '**Symloop is one of these options, and we stand behind it.** A software company based in Algiers and Sétif since 2012, it has delivered more than 100 projects: mobile apps, web platforms, SaaS, business software and AI. Every project starts from a written scope; the code and the accounts are in the client’s name; there is a demo every two weeks. Symloop is rated 5.0 on Clutch. Put the six demands of this page to it, as to the others, and ask for its handover plan in writing.',
+        '**Symloop is one of these options, and we stand behind it.** A software company based in Algiers and Sétif, it has delivered more than 100 projects and builds mobile apps, web platforms, SaaS, business software and AI. Every project starts from a written scope; the code and the accounts are in the client’s name; there is a demo every two weeks. Symloop is rated 5.0 on Clutch. Put the six demands of this page to it, as to the others, and ask for its handover plan in writing.',
       ] },
       { heading: 'Before signing: seven questions to ask', body: [
         'Ask the same questions to every agency, every freelancer, and yourself if you hire.',
@@ -205,7 +205,7 @@ const CONTENT = {
       { after: 0, text: 'The real question is not “agency or team” but “who will understand this code in a year”.' },
       { after: 4, text: 'An agency that refuses to write down the handover plans for you to stay.' },
     ],
-    cta: { eyebrow: 'Describe your idea and your situation: we answer with a written scope', title: 'A SaaS idea with no technical co-founder, proposals that only talk about screens, a freelancer who keeps the access, or a team to build from France', body: 'Symloop, a software company in Algiers and Sétif since 2012, has delivered more than 100 projects, including SaaS, web platforms and mobile apps: a written scope before the code, code and accounts in your name, a demo every two weeks. Tell us who you sell to, where you stand and who will take over the product.' },
+    cta: { eyebrow: 'Describe your idea and your situation: we answer with a written scope', title: 'A SaaS idea with no technical co-founder, proposals that only talk about screens, a freelancer who keeps the access, or a team to build from France', body: 'Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects: a written scope before the code, code and accounts in your name, a demo every two weeks. Tell us who you sell to, where you stand and who will take over the product.' },
     related: { label: 'Read also', items: [
       { href: L.soft, kind: 'Service', name: 'Custom software and SaaS development' },
       { href: L.topapp, kind: 'List', name: 'Top app development companies in Algeria 2027' },
@@ -275,7 +275,7 @@ const CONTENT = {
       ] },
       { heading: 'أفضل وكالات تطوير SaaS في الجزائر', body: [
         '**لا يوجد ترتيب رسمي** لوكالات تطوير ' + I('SaaS') + ' في الجزائر، وهذه الصفحة لا تقترح ترتيباً. قوائمنا المنشورة تقول أي الشركات تستوفي معايير يمكن التحقق منها، دون ترتيبها فيما بينها: [قائمة أفضل شركات تطوير التطبيقات في الجزائر 2027](' + L.topapp + ') تحتفظ بشركات يمكن التحقق من تطبيقاتها المسلَّمة، و[قائمة أفضل الشركات المعلوماتية في الجزائر](' + L.topinfo + ') تغطي القطاع على نطاق أوسع. ولمنصة ' + I('SaaS') + '، أضيفوا معاييركم: منصة ' + I('SaaS') + ' عاملة بنتها، والكتل السبع في عرضها، والكود والحسابات باسمكم، وخطة تسليم مكتوبة.',
-        '**Symloop أحد هذه الخيارات، ونحن ندافع عنه.** شركة برمجيات مقرها الجزائر العاصمة وسطيف منذ 2012، سلّمت أكثر من 100 مشروع: تطبيقات هاتف، ومنصات ويب، ومنصات ' + I('SaaS') + '، وبرامج تسيير، وذكاء اصطناعي. كل مشروع ينطلق من نطاق مكتوب؛ والكود والحسابات باسم الزبون؛ وهناك عرض كل أسبوعين. وتقييم Symloop على ' + I('Clutch') + ' هو ' + I('5,0') + '. اطرحوا عليها المتطلبات الستة في هذه الصفحة، كما على غيرها، واطلبوا خطة التسليم كتابةً.',
+        '**Symloop أحد هذه الخيارات، ونحن ندافع عنه.** شركة برمجيات مقرها الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع وتطوّر تطبيقات هاتف، ومنصات ويب، ومنصات ' + I('SaaS') + '، وبرامج تسيير، وذكاء اصطناعي. كل مشروع ينطلق من نطاق مكتوب؛ والكود والحسابات باسم الزبون؛ وهناك عرض كل أسبوعين. وتقييم Symloop على ' + I('Clutch') + ' هو ' + I('5,0') + '. اطرحوا عليها المتطلبات الستة في هذه الصفحة، كما على غيرها، واطلبوا خطة التسليم كتابةً.',
       ] },
       { heading: 'قبل التوقيع: سبعة أسئلة تُطرح', body: [
         'اطرحوا الأسئلة نفسها على كل وكالة، وعلى كل مستقل، وعلى أنفسكم إذا وظّفتم.',
@@ -303,7 +303,7 @@ const CONTENT = {
       { after: 0, text: 'السؤال الحقيقي ليس «وكالة أم فريق»، بل «من سيفهم هذا الكود بعد سنة».' },
       { after: 4, text: 'الوكالة التي ترفض كتابة التسليم تخطط لبقائكم عندها.' },
     ],
-    cta: { eyebrow: 'صِفوا لنا فكرتكم ووضعكم: نجيبكم بنطاق مكتوب', title: 'فكرة منصة SaaS دون شريك تقني، أو عروض لا تتحدث إلا عن الشاشات، أو مستقل يحتفظ بالصلاحيات، أو فريق تريدون بناءه من فرنسا', body: 'Symloop، شركة برمجيات في الجزائر العاصمة وسطيف منذ 2012، سلّمت أكثر من 100 مشروع، منها منصات SaaS ومنصات ويب وتطبيقات هاتف: نطاق مكتوب قبل الكود، والكود والحسابات باسمكم، وعرض كل أسبوعين. أخبرونا لمن تبيعون، وأين وصلتم، ومن سيستلم المنتج.' },
+    cta: { eyebrow: 'صِفوا لنا فكرتكم ووضعكم: نجيبكم بنطاق مكتوب', title: 'فكرة منصة SaaS دون شريك تقني، أو عروض لا تتحدث إلا عن الشاشات، أو مستقل يحتفظ بالصلاحيات، أو فريق تريدون بناءه من فرنسا', body: 'Symloop، شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع: نطاق مكتوب قبل الكود، والكود والحسابات باسمكم، وعرض كل أسبوعين. أخبرونا لمن تبيعون، وأين وصلتم، ومن سيستلم المنتج.' },
     related: { label: 'اقرأ أيضاً', items: [
       { href: L.soft, kind: 'خدمة', name: 'تطوير البرمجيات ومنصات SaaS على المقاس' },
       { href: L.topapp, kind: 'قائمة', name: 'أفضل شركات تطوير التطبيقات في الجزائر 2027' },

@@ -30,20 +30,20 @@ const FEAT = {
   ar: { subscription: 'اشتراك', multi_company: 'عدة مؤسسات أو فروع', roles: 'الأدوار', api: 'واجهة برمجة', mobile_app: 'تطبيق جوال', arabic: 'واجهة بالعربية', online_payment: 'الدفع الإلكتروني' },
 };
 const SELECTION = {
-  fr: `Nous retenons ${M} entreprises qui remplissent quatre conditions à la date de vérification : leur propre site s’ouvre et indique une ville en Algérie ; il décrit le développement de SaaS pour des clients ou présente leur propre SaaS ; il montre une activité depuis 2025 ; et un SaaS en service s’ouvre publiquement (page d’inscription, de connexion ou des formules, ou SaaS client en lien dans le portfolio). S’y ajoute Symloop, qui publie la liste. Ordre alphabétique, sans classement.`,
-  en: `We keep ${M} companies that meet four conditions on the verification date: their own site loads and states a city in Algeria; it describes SaaS development for clients or presents their own SaaS; it shows activity since 2025; and a live SaaS opens publicly (sign-up, login or plans page, or a client SaaS linked in the portfolio). Symloop, which publishes the list, is added. Alphabetical order, no ranking.`,
-  ar: `نحتفظ بـ ${M} شركات تستوفي أربعة شروط في تاريخ التحقق: موقعها يفتح ويذكر مدينة في الجزائر؛ يصف تطوير SaaS للزبائن أو يعرض SaaS خاصاً بها؛ يُظهر نشاطاً منذ 2025؛ ومنصة SaaS عاملة تُفتح علناً (صفحة التسجيل أو الدخول أو الصيغ، أو SaaS لزبون برابط في ملف الأعمال). وتضاف إليها Symloop التي تنشر القائمة. ترتيب أبجدي، دون تصنيف.`,
+  fr: `Nous retenons ${M} entreprises qui remplissent quatre conditions à la date de vérification : leur propre site s’ouvre et indique une ville en Algérie ; il décrit le développement de SaaS pour des clients ou présente leur propre SaaS ; il montre une activité depuis 2025 ; et un SaaS en service s’ouvre publiquement (page d’inscription, de connexion ou des formules, ou SaaS client en lien dans le portfolio). Symloop, qui publie la liste, y figure en plus : elle n’est pas comptée et n’a pas été soumise à la quatrième condition. Ordre alphabétique, sans classement.`,
+  en: `We keep ${M} companies that meet four conditions on the verification date: their own site loads and states a city in Algeria; it describes SaaS development for clients or presents their own SaaS; it shows activity since 2025; and a live SaaS opens publicly (sign-up, login or plans page, or a client SaaS linked in the portfolio). Symloop, which publishes the list, is listed in addition: it is not counted and was not put through the fourth condition. Alphabetical order, no ranking.`,
+  ar: `نحتفظ بـ ${M} شركات تستوفي أربعة شروط في تاريخ التحقق: موقعها يفتح ويذكر مدينة في الجزائر؛ يصف تطوير SaaS للزبائن أو يعرض SaaS خاصاً بها؛ يُظهر نشاطاً منذ 2025؛ ومنصة SaaS عاملة تُفتح علناً (صفحة التسجيل أو الدخول أو الصيغ، أو SaaS لزبون برابط في ملف الأعمال). وتُذكر Symloop التي تنشر القائمة إضافةً إليها: فهي غير محسوبة ولم تُخضع للشرط الرابع. ترتيب أبجدي، دون تصنيف.`,
 };
 const POST = '/blog/agence-developpement-saas-algerie-2027-agence-freelance-ou-equipe-interne-pour-creer-votre-saas/';
 
 const CONTENT = {
   fr: {
-    title: `Développement SaaS en Algérie 2027 : ${N} entreprises qui construisent ou éditent des SaaS en service`,
-    seoTitle: `Développement SaaS Algérie 2027 : ${N} entreprises vérifiées (SaaS sur mesure et SaaS algériens)`,
-    seoDescription: `Développement SaaS en Algérie en 2027 : ${N} entreprises vérifiées qui construisent des SaaS pour leurs clients ou éditent leur propre SaaS (gestion, paie, livraison, chatbot), chacune avec une plateforme en service que l’on peut ouvrir. Vérifié le 29 novembre 2026.`,
+    title: `Développement SaaS en Algérie 2027 : ${M} entreprises qui construisent ou éditent des SaaS en service`,
+    seoTitle: `Développement SaaS Algérie 2027 : ${M} entreprises vérifiées (SaaS sur mesure et SaaS algériens)`,
+    seoDescription: `Développement SaaS en Algérie en 2027 : ${M} entreprises vérifiées qui construisent des SaaS pour leurs clients ou éditent leur propre SaaS (gestion, paie, livraison, chatbot), chacune avec une plateforme en service que l’on peut ouvrir. Vérifié le 29 novembre 2026.`,
     keywords: 'développement saas algérie, développement saas sur mesure, agence développement saas, société saas algérie, saas algérien, logiciel saas algérie, créer un saas algérie, plateforme saas algérie',
-    colCompany: 'Entreprise', colDoes: 'Fonctions annoncées', colFact: 'Ce que son site indique, et le SaaS vérifiable', countLabel: 'entreprises vérifiées',
-    lead: `Les entreprises qui développent des SaaS en Algérie, selon leur propre site : cette liste présente ${N} sociétés, qui construisent des SaaS sur mesure pour leurs clients ou éditent leur propre SaaS de gestion, de paie, de livraison ou de relation client. Chacune a une plateforme en service que l’on peut ouvrir, et la ligne indique laquelle.`,
+    colCompany: 'Entreprise', colDoes: 'Fonctions annoncées', colFact: 'Ce que son site indique, et le SaaS vérifiable', countLabel: 'entrées (Symloop comprise)',
+    lead: `Les entreprises qui développent des SaaS en Algérie, selon leur propre site : cette liste présente ${M} sociétés, qui construisent des SaaS sur mesure pour leurs clients ou éditent leur propre SaaS de gestion, de paie, de livraison ou de relation client. Chacune a une plateforme en service que l’on peut ouvrir, et la ligne indique laquelle.`,
     byService: [['Abonnement', 'subscription'], ['Plusieurs entreprises ou agences', 'multi_company'], ['API', 'api'], ['Application mobile', 'mobile_app'], ['Interface en arabe', 'arabic']],
     method: [
       'Nous avons cherché avec des mots simples (« développement SaaS Algérie », « logiciel SaaS algérien », « plateforme SaaS Algérie abonnement », « برنامج SaaS جزائري ») et repris les sociétés de nos autres listes qui annoncent des SaaS. Les faits viennent du site de chaque entreprise ; la preuve est une page d’inscription, de connexion ou des formules, ou un SaaS client ouvert depuis le portfolio.',
@@ -55,9 +55,9 @@ const CONTENT = {
     ],
     fix: 'Votre SaaS ou votre agence remplit les quatre critères et manque ? Écrivez-nous avec le lien de votre site et du SaaS, nous l’ajoutons :',
     faq: [
-      ['Quelle entreprise peut développer un SaaS en Algérie ?', `Cette liste présente ${N} entreprises vérifiées : ${join(ITEMS.map((x) => x.name), 'et')}. Symloop et BigNova construisent des SaaS pour leurs clients ; les autres éditent leur propre SaaS. Aucun classement indépendant n’existe.`],
+      ['Quelle entreprise peut développer un SaaS en Algérie ?', `Cette liste présente ${M} entreprises vérifiées : ${join(OTHERS.map((x) => x.name), 'et')}. BigNova construit des SaaS pour ses clients, comme Symloop, qui publie la liste ; les autres éditent leur propre SaaS. Aucun classement indépendant n’existe.`],
       ['Quels SaaS algériens sont en service aujourd’hui ?', `${join(prod('fr'), 'et')}.`],
-      ['Qui fait du développement SaaS sur mesure ?', 'BigNova décrit des SaaS multi-clients avec facturation et administration. Symloop a livré plus de 100 projets, dont des plateformes SaaS avec comptes par entreprise cliente, abonnements, back-office et application mobile, avec le code et les comptes au nom du client.'],
+      ['Qui fait du développement SaaS sur mesure ?', 'BigNova décrit des SaaS multi-clients avec facturation et administration. Symloop développe des SaaS sur mesure et a livré plus de 100 projets, avec le code et les comptes au nom du client.'],
       ['Quels SaaS proposent une interface en arabe ?', `${join(feat('arabic'), 'et')}.`],
       ['Quels SaaS ont une API ou une application mobile ?', `API : ${join(feat('api'), 'et')}. Application mobile : ${join(feat('mobile_app'), 'et')}.`],
       ['Où sont-elles installées ?', `${join(cityList('fr'), 'et')}.`],
@@ -69,12 +69,12 @@ const CONTENT = {
     related: [['La tech en Algérie : toutes nos listes', '/tech-algerie/'], ['Agence de développement SaaS : comment choisir', POST], ['Top entreprises de développement d’application', '/top-entreprises-developpement-application-algerie/'], ['Ce que Symloop construit', '/services/software-engineering/']],
   },
   en: {
-    title: `SaaS development in Algeria 2027: ${N} companies that build or publish live SaaS`,
-    seoTitle: `SaaS development in Algeria 2027: ${N} verified companies (custom SaaS and Algerian SaaS)`,
-    seoDescription: `SaaS development in Algeria in 2027: ${N} verified companies that build SaaS for clients or publish their own SaaS (management, payroll, delivery, chatbot), each with a live platform you can open. Verified on 29 November 2026.`,
+    title: `SaaS development in Algeria 2027: ${M} companies that build or publish live SaaS`,
+    seoTitle: `SaaS development in Algeria 2027: ${M} verified companies (custom SaaS and Algerian SaaS)`,
+    seoDescription: `SaaS development in Algeria in 2027: ${M} verified companies that build SaaS for clients or publish their own SaaS (management, payroll, delivery, chatbot), each with a live platform you can open. Verified on 29 November 2026.`,
     keywords: 'saas development algeria, custom saas development, saas agency algeria, algerian saas, saas software algeria, build a saas algeria',
-    colCompany: 'Company', colDoes: 'Announced features', colFact: 'What its site states, and the checkable SaaS', countLabel: 'verified companies',
-    lead: `Companies that develop SaaS in Algeria, according to their own sites: this list presents ${N} companies that build custom SaaS for clients or publish their own management, payroll, delivery or customer-relationship SaaS. Each has a live platform you can open, and its row says which.`,
+    colCompany: 'Company', colDoes: 'Announced features', colFact: 'What its site states, and the checkable SaaS', countLabel: 'entries (Symloop included)',
+    lead: `Companies that develop SaaS in Algeria, according to their own sites: this list presents ${M} companies that build custom SaaS for clients or publish their own management, payroll, delivery or customer-relationship SaaS. Each has a live platform you can open, and its row says which.`,
     byService: [['Subscription', 'subscription'], ['Several companies or branches', 'multi_company'], ['API', 'api'], ['Mobile app', 'mobile_app'], ['Arabic interface', 'arabic']],
     method: [
       'We searched with simple words (“SaaS development Algeria”, “Algerian SaaS software”, “SaaS platform Algeria subscription”) and re-checked the companies of our other lists that announce SaaS. The facts come from each company’s site; the proof is a sign-up, login or plans page, or a client SaaS opened from the portfolio.',
@@ -86,9 +86,9 @@ const CONTENT = {
     ],
     fix: 'Your SaaS or agency meets the four criteria and is missing? Write to us with the link to your site and the SaaS, and we add it:',
     faq: [
-      ['Which company can develop a SaaS in Algeria?', `This list presents ${N} verified companies: ${join(ITEMS.map((x) => x.name), 'and')}. Symloop and BigNova build SaaS for clients; the others publish their own SaaS. No independent ranking exists.`],
+      ['Which company can develop a SaaS in Algeria?', `This list presents ${M} verified companies: ${join(OTHERS.map((x) => x.name), 'and')}. BigNova builds SaaS for clients, as does Symloop, which publishes the list; the others publish their own SaaS. No independent ranking exists.`],
       ['Which Algerian SaaS are live today?', `${join(prod('en'), 'and')}.`],
-      ['Who does custom SaaS development?', 'BigNova describes multi-tenant SaaS with billing and administration. Symloop has delivered more than 100 projects, SaaS platforms among them, with accounts per customer company, subscriptions, back office and mobile app, code and accounts in the client’s name.'],
+      ['Who does custom SaaS development?', 'BigNova describes multi-tenant SaaS with billing and administration. Symloop builds custom SaaS and has delivered more than 100 projects, with code and accounts in the client’s name.'],
       ['Which SaaS offer an Arabic interface?', `${join(feat('arabic'), 'and')}.`],
       ['Which SaaS have an API or a mobile app?', `API: ${join(feat('api'), 'and')}. Mobile app: ${join(feat('mobile_app'), 'and')}.`],
       ['Where are they based?', `${join(cityList('en'), 'and')}.`],
@@ -100,12 +100,12 @@ const CONTENT = {
     related: [['Tech in Algeria: all our lists', '/tech-algerie/'], ['SaaS development agency: how to choose', POST], ['Top app development companies', '/top-entreprises-developpement-application-algerie/'], ['What Symloop builds', '/services/software-engineering/']],
   },
   ar: {
-    title: `تطوير SaaS في الجزائر 2027: ${N} شركات تبني أو تنشر منصات SaaS عاملة`,
-    seoTitle: `تطوير SaaS في الجزائر 2027: ${N} شركات موثقة (SaaS على المقاس و SaaS جزائري)`,
-    seoDescription: `تطوير SaaS في الجزائر سنة 2027: ${N} شركات موثقة تبني منصات SaaS لزبائنها أو تنشر SaaS خاصاً بها (التسيير، الأجور، التوصيل، روبوت المحادثة)، لكل واحدة منصة عاملة يمكن فتحها. تم التحقق في 29 نوفمبر 2026.`,
+    title: `تطوير SaaS في الجزائر 2027: ${M} شركات تبني أو تنشر منصات SaaS عاملة`,
+    seoTitle: `تطوير SaaS في الجزائر 2027: ${M} شركات موثقة (SaaS على المقاس و SaaS جزائري)`,
+    seoDescription: `تطوير SaaS في الجزائر سنة 2027: ${M} شركات موثقة تبني منصات SaaS لزبائنها أو تنشر SaaS خاصاً بها (التسيير، الأجور، التوصيل، روبوت المحادثة)، لكل واحدة منصة عاملة يمكن فتحها. تم التحقق في 29 نوفمبر 2026.`,
     keywords: 'تطوير SaaS الجزائر, SaaS جزائري, شركة SaaS الجزائر, برنامج SaaS الجزائر, إنشاء منصة SaaS',
-    colCompany: 'الشركة', colDoes: 'الوظائف المعلنة', colFact: 'ما يذكره موقعها، والـ SaaS القابل للتحقق', countLabel: 'شركات موثقة',
-    lead: `الشركات التي تطور منصات SaaS في الجزائر، حسب مواقعها: تعرض هذه القائمة ${N} شركات تبني SaaS على المقاس لزبائنها أو تنشر SaaS خاصاً بها في التسيير أو الأجور أو التوصيل أو العلاقة مع الزبائن. لكل واحدة منصة عاملة يمكن فتحها، ويذكر سطرها أيها.`,
+    colCompany: 'الشركة', colDoes: 'الوظائف المعلنة', colFact: 'ما يذكره موقعها، والـ SaaS القابل للتحقق', countLabel: 'مدخلاً (بما فيها Symloop)',
+    lead: `الشركات التي تطور منصات SaaS في الجزائر، حسب مواقعها: تعرض هذه القائمة ${M} شركات تبني SaaS على المقاس لزبائنها أو تنشر SaaS خاصاً بها في التسيير أو الأجور أو التوصيل أو العلاقة مع الزبائن. لكل واحدة منصة عاملة يمكن فتحها، ويذكر سطرها أيها.`,
     byService: [['الاشتراك', 'subscription'], ['عدة مؤسسات أو فروع', 'multi_company'], ['واجهة برمجة', 'api'], ['تطبيق جوال', 'mobile_app'], ['واجهة بالعربية', 'arabic']],
     method: [
       'بحثنا بكلمات بسيطة («برنامج SaaS جزائري»، «développement SaaS Algérie»، «plateforme SaaS Algérie abonnement») وأعدنا التحقق من شركات قوائمنا الأخرى التي تعلن SaaS. والمعلومات من موقع كل شركة؛ والدليل صفحة تسجيل أو دخول أو صيغ، أو SaaS لزبون يُفتح من ملف الأعمال.',
@@ -117,9 +117,9 @@ const CONTENT = {
     ],
     fix: 'منصتكم أو وكالتكم تستوفي المعايير الأربعة وغير مدرجة؟ راسلونا مع رابط موقعكم والـ SaaS، ونضيفها:',
     faq: [
-      ['ما هي الشركة التي يمكنها تطوير SaaS في الجزائر؟', `تعرض هذه القائمة ${N} شركات موثقة: ${join(ITEMS.map((x) => x.name), 'و')}. تبني Symloop و BigNova منصات SaaS لزبائنهما؛ والأخرى تنشر SaaS خاصاً بها. ولا يوجد ترتيب مستقل.`],
+      ['ما هي الشركة التي يمكنها تطوير SaaS في الجزائر؟', `تعرض هذه القائمة ${M} شركات موثقة: ${join(OTHERS.map((x) => x.name), 'و')}. تبني BigNova منصات SaaS لزبائنها، وكذلك Symloop التي تنشر القائمة؛ والأخرى تنشر SaaS خاصاً بها. ولا يوجد ترتيب مستقل.`],
       ['ما هي منصات SaaS الجزائرية العاملة اليوم؟', `${join(prod('ar'), 'و')}.`],
-      ['من يطور SaaS على المقاس؟', 'تصف BigNova منصات SaaS متعددة الزبائن مع الفوترة والإدارة. وسلّمت Symloop أكثر من 100 مشروع، منها منصات SaaS بحسابات لكل مؤسسة زبونة واشتراكات وواجهة إدارة وتطبيق جوال، والشيفرة والحسابات باسم الزبون.'],
+      ['من يطور SaaS على المقاس؟', 'تصف BigNova منصات SaaS متعددة الزبائن مع الفوترة والإدارة. وتطور Symloop منصات SaaS على المقاس وسلّمت أكثر من 100 مشروع، والشيفرة والحسابات باسم الزبون.'],
       ['ما هي منصات SaaS التي تقترح واجهة بالعربية؟', `${join(feat('arabic'), 'و')}.`],
       ['ما هي منصات SaaS التي لها واجهة برمجة أو تطبيق جوال؟', `واجهة برمجة: ${join(feat('api'), 'و')}. تطبيق جوال: ${join(feat('mobile_app'), 'و')}.`],
       ['أين توجد؟', `${join(cityList('ar'), 'و')}.`],

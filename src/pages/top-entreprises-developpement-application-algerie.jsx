@@ -32,19 +32,19 @@ const BUILDS = {
   ar: { android: 'Android', ios: 'iOS', cross_platform: 'متعدد المنصات', web_app: 'تطبيقات الويب', backend: 'الخادم وواجهة الإدارة' },
 };
 const SELECTION = {
-  fr: `Le Top retient ${M} entreprises qui remplissent quatre conditions à la date de vérification : leur propre site s’ouvre et indique une ville en Algérie ; il décrit le développement d’applications mobiles ou web pour des clients ; il montre une activité depuis 2025 ; et au moins une application livrée se vérifie publiquement, sur Google Play ou l’App Store au nom de l’entreprise, ou dans son portfolio avec un lien qui fonctionne. S’y ajoute Symloop, qui publie la liste. À l’intérieur du Top, il n’y a pas de classement.`,
-  en: `The Top keeps ${M} companies that meet four conditions on the verification date: their own site loads and states a city in Algeria; it describes mobile or web application development for clients; it shows activity since 2025; and at least one delivered app can be checked publicly, on Google Play or the App Store under the company’s name, or in its portfolio with a working link. Symloop, which publishes the list, is added. Inside the Top there is no ranking.`,
-  ar: `تحتفظ القائمة بـ ${M} شركات تستوفي أربعة شروط في تاريخ التحقق: موقعها يفتح ويذكر مدينة في الجزائر؛ يصف تطوير تطبيقات الجوال أو الويب للزبائن؛ يُظهر نشاطاً منذ 2025؛ وتطبيق منجز واحد على الأقل يمكن التحقق منه علناً، على Google Play أو App Store باسم الشركة، أو في ملف أعمالها برابط يعمل. وتضاف إليها Symloop التي تنشر القائمة. ولا يوجد ترتيب داخل القائمة.`,
+  fr: `Le Top retient ${M} entreprises qui remplissent quatre conditions à la date de vérification : leur propre site s’ouvre et indique une ville en Algérie ; il décrit le développement d’applications mobiles ou web pour des clients ; il montre une activité depuis 2025 ; et au moins une application livrée se vérifie publiquement, sur Google Play ou l’App Store au nom de l’entreprise, ou dans son portfolio avec un lien qui fonctionne. Symloop, qui publie la liste, y figure en plus : elle n’est pas comptée et n’a pas été soumise à la quatrième condition. À l’intérieur du Top, il n’y a pas de classement.`,
+  en: `The Top keeps ${M} companies that meet four conditions on the verification date: their own site loads and states a city in Algeria; it describes mobile or web application development for clients; it shows activity since 2025; and at least one delivered app can be checked publicly, on Google Play or the App Store under the company’s name, or in its portfolio with a working link. Symloop, which publishes the list, is listed in addition: it is not counted and was not put through the fourth condition. Inside the Top there is no ranking.`,
+  ar: `تحتفظ القائمة بـ ${M} شركات تستوفي أربعة شروط في تاريخ التحقق: موقعها يفتح ويذكر مدينة في الجزائر؛ يصف تطوير تطبيقات الجوال أو الويب للزبائن؛ يُظهر نشاطاً منذ 2025؛ وتطبيق منجز واحد على الأقل يمكن التحقق منه علناً، على Google Play أو App Store باسم الشركة، أو في ملف أعمالها برابط يعمل. وتُذكر Symloop التي تنشر القائمة إضافةً إليها: فهي غير محسوبة ولم تُخضع للشرط الرابع. ولا يوجد ترتيب داخل القائمة.`,
 };
 
 const CONTENT = {
   fr: {
-    title: `Top entreprises de développement d’application en Algérie 2027 : ${N} sociétés avec des applications livrées vérifiables`,
-    seoTitle: `Entreprise développement application Algérie 2027 : Top ${N} sociétés vérifiées (mobile et web)`,
-    seoDescription: `Top des entreprises de développement d’application en Algérie en 2027 : ${N} sociétés qui développent des applications mobiles (Android, iOS) et web, retenues sur des critères publiés dont une application livrée vérifiable sur Google Play, l’App Store ou leur portfolio. Vérifié le 29 novembre 2026.`,
+    title: `Top entreprises de développement d’application en Algérie 2027 : ${M} sociétés avec des applications livrées vérifiables`,
+    seoTitle: `Entreprise développement application Algérie 2027 : Top ${M} sociétés vérifiées (mobile et web)`,
+    seoDescription: `Top des entreprises de développement d’application en Algérie en 2027 : ${M} sociétés qui développent des applications mobiles (Android, iOS) et web, retenues sur des critères publiés dont une application livrée vérifiable sur Google Play, l’App Store ou leur portfolio. Vérifié le 29 novembre 2026.`,
     keywords: 'entreprise développement application algérie, entreprise développement application mobile algérie, entreprise pour développer une application, société développement application alger, développeur application algérie, entreprise développement application web algérie, meilleure entreprise développement application algérie, top développeurs application algérie 2027',
-    colCompany: 'Entreprise', colDoes: 'Ce qu’elle développe', colFact: 'Ce que son site indique, et l’application vérifiable', countLabel: 'entreprises vérifiées',
-    lead: `Les entreprises de développement d’application du Top 2027 en Algérie sont ${N} sociétés qui développent des applications mobiles (Android, iOS) et des applications web pour des clients, retenues sur quatre critères publiés dont une application livrée que chacun peut vérifier. Pour chacune : la ville, ce qu’elle développe, les technologies citées et l’application qui sert de preuve.`,
+    colCompany: 'Entreprise', colDoes: 'Ce qu’elle développe', colFact: 'Ce que son site indique, et l’application vérifiable', countLabel: 'entrées (Symloop comprise)',
+    lead: `Les entreprises de développement d’application du Top 2027 en Algérie sont ${M} sociétés qui développent des applications mobiles (Android, iOS) et des applications web pour des clients, retenues sur quatre critères publiés dont une application livrée que chacun peut vérifier. Pour chacune : la ville, ce qu’elle développe, les technologies citées et l’application qui sert de preuve.`,
     byService: [['Android', 'android'], ['iOS', 'ios'], ['Multiplateforme', 'cross_platform'], ['Applications web', 'web_app']],
     method: [
       'Nous avons cherché avec des mots simples (« entreprise développement application Algérie », « société développement application mobile Alger », « développeur application Oran », « شركة تطوير تطبيقات الجزائر ») et repris les sociétés de nos listes existantes. Les faits viennent du site de chaque entreprise ; la preuve est une fiche Google Play ou App Store au nom de l’entreprise, ou une page de son portfolio avec un lien qui fonctionne.',
@@ -56,7 +56,7 @@ const CONTENT = {
     ],
     fix: 'Votre entreprise remplit les quatre critères et manque ? Écrivez-nous avec le lien de votre site et d’une application livrée, nous l’ajoutons :',
     faq: [
-      ['Quelle est la meilleure entreprise pour développer une application en Algérie ?', `Aucun classement indépendant n’existe. Ce Top présente ${N} entreprises vérifiées, chacune avec une application livrée visible : ${join(ITEMS.map((x) => x.name), 'et')}. Le bon choix dépend de l’application (mobile, web, les deux) et de ce que vous voulez posséder à la fin : le code, les comptes des stores, le serveur.`],
+      ['Quelle est la meilleure entreprise pour développer une application en Algérie ?', `Aucun classement indépendant n’existe. Ce Top présente ${M} entreprises vérifiées, chacune avec une application livrée visible : ${join(OTHERS.map((x) => x.name), 'et')}. Le bon choix dépend de l’application (mobile, web, les deux) et de ce que vous voulez posséder à la fin : le code, les comptes des stores, le serveur.`],
       ['Quelles entreprises développent des applications Android et iOS ?', `Android : ${join(builds('android'), 'et')}. iOS : ${join(builds('ios'), 'et')}. Symloop conçoit des applications iOS et Android.`],
       ['Qui développe en Flutter ou en React Native en Algérie ?', `Flutter : ${join(stack('Flutter'), 'et')}. React Native : ${join(stack('React Native'), 'et')}.`],
       ['Qui développe des applications web et des plateformes ?', `${join(builds('web_app'), 'et')} annoncent des applications web.`],
@@ -70,12 +70,12 @@ const CONTENT = {
     related: [['La tech en Algérie : toutes nos listes', '/tech-algerie/'], ['Développeurs d’applications mobiles (liste complète)', '/entreprises-developpement-application-mobile-algerie/'], ['Top entreprises informatiques', '/top-entreprises-informatiques-algerie/'], ['Choisir une société de développement mobile', '/blog/societe-developpement-application-mobile-algerie-2027-comment-choisir-comptes-stores-tests-90-jours/']],
   },
   en: {
-    title: `Top app development companies in Algeria 2027: ${N} companies with checkable delivered apps`,
-    seoTitle: `App development companies in Algeria 2027: Top ${N} verified (mobile and web)`,
-    seoDescription: `Top app development companies in Algeria in 2027: ${N} companies building mobile (Android, iOS) and web applications, selected on published criteria including a delivered app you can check on Google Play, the App Store or their portfolio. Verified on 29 November 2026.`,
+    title: `Top app development companies in Algeria 2027: ${M} companies with checkable delivered apps`,
+    seoTitle: `App development companies in Algeria 2027: Top ${M} verified (mobile and web)`,
+    seoDescription: `Top app development companies in Algeria in 2027: ${M} companies building mobile (Android, iOS) and web applications, selected on published criteria including a delivered app you can check on Google Play, the App Store or their portfolio. Verified on 29 November 2026.`,
     keywords: 'app development company algeria, mobile app development company algeria, app developers algiers, best app development company algeria, web application development algeria, top app developers algeria 2027',
-    colCompany: 'Company', colDoes: 'What it builds', colFact: 'What its site states, and the checkable app', countLabel: 'verified companies',
-    lead: `The Top 2027 app development companies in Algeria are ${N} companies that build mobile (Android, iOS) and web applications for clients, selected on four published criteria including a delivered app anyone can check. For each one: the city, what it builds, the frameworks named and the app that serves as proof.`,
+    colCompany: 'Company', colDoes: 'What it builds', colFact: 'What its site states, and the checkable app', countLabel: 'entries (Symloop included)',
+    lead: `The Top 2027 app development companies in Algeria are ${M} companies that build mobile (Android, iOS) and web applications for clients, selected on four published criteria including a delivered app anyone can check. For each one: the city, what it builds, the frameworks named and the app that serves as proof.`,
     byService: [['Android', 'android'], ['iOS', 'ios'], ['Cross-platform', 'cross_platform'], ['Web applications', 'web_app']],
     method: [
       'We searched with simple words (“app development company Algeria”, “mobile app development company Algiers”, “app developer Oran”) and re-checked the companies of our existing lists. The facts come from each company’s site; the proof is a Google Play or App Store listing under the company’s name, or a portfolio page with a working link.',
@@ -87,7 +87,7 @@ const CONTENT = {
     ],
     fix: 'Your company meets the four criteria and is missing? Write to us with the link to your site and a delivered app, and we add it:',
     faq: [
-      ['What is the best company to develop an app in Algeria?', `No independent ranking exists. This Top presents ${N} verified companies, each with a visible delivered app: ${join(ITEMS.map((x) => x.name), 'and')}. The right choice depends on the app (mobile, web, both) and on what you want to own at the end: the code, the store accounts, the server.`],
+      ['What is the best company to develop an app in Algeria?', `No independent ranking exists. This Top presents ${M} verified companies, each with a visible delivered app: ${join(OTHERS.map((x) => x.name), 'and')}. The right choice depends on the app (mobile, web, both) and on what you want to own at the end: the code, the store accounts, the server.`],
       ['Which companies build Android and iOS apps?', `Android: ${join(builds('android'), 'and')}. iOS: ${join(builds('ios'), 'and')}. Symloop builds iOS and Android apps.`],
       ['Who develops in Flutter or React Native in Algeria?', `Flutter: ${join(stack('Flutter'), 'and')}. React Native: ${join(stack('React Native'), 'and')}.`],
       ['Who builds web applications and platforms?', `${join(builds('web_app'), 'and')} announce web applications.`],
@@ -101,12 +101,12 @@ const CONTENT = {
     related: [['Tech in Algeria: all our lists', '/tech-algerie/'], ['Mobile app developers (full list)', '/entreprises-developpement-application-mobile-algerie/'], ['Top IT companies', '/top-entreprises-informatiques-algerie/'], ['Choosing a mobile development company', '/blog/societe-developpement-application-mobile-algerie-2027-comment-choisir-comptes-stores-tests-90-jours/']],
   },
   ar: {
-    title: `أفضل شركات تطوير التطبيقات في الجزائر 2027: ${N} شركات بتطبيقات منجزة يمكن التحقق منها`,
-    seoTitle: `شركات تطوير التطبيقات في الجزائر 2027: أفضل ${N} شركات موثقة (جوال وويب)`,
-    seoDescription: `أفضل شركات تطوير التطبيقات في الجزائر سنة 2027: ${N} شركات تطور تطبيقات الجوال (Android، iOS) والويب، مختارة وفق معايير منشورة منها تطبيق منجز يمكن التحقق منه على Google Play أو App Store أو ملف أعمالها. تم التحقق في 29 نوفمبر 2026.`,
+    title: `أفضل شركات تطوير التطبيقات في الجزائر 2027: ${M} شركات بتطبيقات منجزة يمكن التحقق منها`,
+    seoTitle: `شركات تطوير التطبيقات في الجزائر 2027: أفضل ${M} شركات موثقة (جوال وويب)`,
+    seoDescription: `أفضل شركات تطوير التطبيقات في الجزائر سنة 2027: ${M} شركات تطور تطبيقات الجوال (Android، iOS) والويب، مختارة وفق معايير منشورة منها تطبيق منجز يمكن التحقق منه على Google Play أو App Store أو ملف أعمالها. تم التحقق في 29 نوفمبر 2026.`,
     keywords: 'شركة تطوير تطبيقات الجزائر, شركة برمجة تطبيقات الجوال الجزائر, أفضل شركة تطوير تطبيقات الجزائر, مطور تطبيقات الجزائر, تطوير تطبيقات الويب الجزائر',
-    colCompany: 'الشركة', colDoes: 'ما تطوره', colFact: 'ما يذكره موقعها، والتطبيق القابل للتحقق', countLabel: 'شركات موثقة',
-    lead: `شركات تطوير التطبيقات في قائمة 2027 بالجزائر هي ${N} شركات تطور تطبيقات الجوال (Android، iOS) وتطبيقات الويب للزبائن، مختارة وفق أربعة معايير منشورة منها تطبيق منجز يستطيع أي أحد التحقق منه. لكل واحدة: المدينة، ما تطوره، التقنيات المذكورة والتطبيق الذي يُعتمد دليلاً.`,
+    colCompany: 'الشركة', colDoes: 'ما تطوره', colFact: 'ما يذكره موقعها، والتطبيق القابل للتحقق', countLabel: 'مدخلاً (بما فيها Symloop)',
+    lead: `شركات تطوير التطبيقات في قائمة 2027 بالجزائر هي ${M} شركات تطور تطبيقات الجوال (Android، iOS) وتطبيقات الويب للزبائن، مختارة وفق أربعة معايير منشورة منها تطبيق منجز يستطيع أي أحد التحقق منه. لكل واحدة: المدينة، ما تطوره، التقنيات المذكورة والتطبيق الذي يُعتمد دليلاً.`,
     byService: [['Android', 'android'], ['iOS', 'ios'], ['متعدد المنصات', 'cross_platform'], ['تطبيقات الويب', 'web_app']],
     method: [
       'بحثنا بكلمات بسيطة («شركة تطوير تطبيقات الجزائر»، «entreprise développement application Algérie»، «développeur application Oran») وأعدنا التحقق من شركات قوائمنا الحالية. والمعلومات من موقع كل شركة؛ والدليل صفحة على Google Play أو App Store باسم الشركة، أو صفحة من ملف أعمالها برابط يعمل.',
@@ -118,7 +118,7 @@ const CONTENT = {
     ],
     fix: 'شركتكم تستوفي المعايير الأربعة وغير مدرجة؟ راسلونا مع رابط موقعكم وتطبيق منجز، ونضيفها:',
     faq: [
-      ['ما هي أفضل شركة لتطوير تطبيق في الجزائر؟', `لا يوجد ترتيب مستقل. تعرض هذه القائمة ${N} شركات موثقة، لكل واحدة تطبيق منجز ظاهر: ${join(ITEMS.map((x) => x.name), 'و')}. والاختيار الصحيح يتوقف على التطبيق (جوال، ويب، كلاهما) وعلى ما تريدون امتلاكه في النهاية: الشيفرة، حسابات المتاجر، الخادم.`],
+      ['ما هي أفضل شركة لتطوير تطبيق في الجزائر؟', `لا يوجد ترتيب مستقل. تعرض هذه القائمة ${M} شركات موثقة، لكل واحدة تطبيق منجز ظاهر: ${join(OTHERS.map((x) => x.name), 'و')}. والاختيار الصحيح يتوقف على التطبيق (جوال، ويب، كلاهما) وعلى ما تريدون امتلاكه في النهاية: الشيفرة، حسابات المتاجر، الخادم.`],
       ['ما هي الشركات التي تطور تطبيقات Android و iOS؟', `Android: ${join(builds('android'), 'و')}. iOS: ${join(builds('ios'), 'و')}. و Symloop تصمم تطبيقات iOS و Android.`],
       ['من يطور بـ Flutter أو React Native في الجزائر؟', `Flutter: ${join(stack('Flutter'), 'و')}. React Native: ${join(stack('React Native'), 'و')}.`],
       ['من يطور تطبيقات الويب والمنصات؟', `${join(builds('web_app'), 'و')} تعلن تطبيقات الويب.`],
