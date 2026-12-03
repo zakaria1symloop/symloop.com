@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "360",
+    slug: "creer-une-application-comme-uber-yango-vinted-whatsapp-algerie-2027-les-briques-a-construire",
+    title: "Créer une application comme Uber, Yango, Vinted ou WhatsApp en Algérie (2027) : les briques à construire",
+    subtitle: "Trois devis sans rapport, douze briques et une qui décide, sept familles de modèles, ce qui change en Algérie, les deux côtés à faire venir, un quartier d'abord, « comme Glovo » réécrit en une page, l'essai sans application, le script clone, sept sorties, les règles des stores lues, douze questions et huit signes d'un devis faible",
+    excerpt: "Créer une application comme Uber, c'est construire plusieurs produits à la fois : client, chauffeur, salle de contrôle, mise en relation, caisse, alertes, support. Voici comment traduire « comme X » en douze briques, trouver celle qui décide pour sept familles de modèles, choisir ce que l'on construit, ce que l'on prend tout fait et ce qui attend, adapter au cash et aux adresses sans numéro, essayer sans application et comparer trois devis.",
+    category: "Mobile", author: "Symloop Team", date: "2026-12-03", readTime: "17 min", featured: true,
+    tags: ["créer une application comme uber", "créer une application comme yango", "application comme whatsapp", "créer un site comme leboncoin", "application comme uber eats", "créer une application comme tiktok"],
+    metaTitle: "Créer une application comme Uber, Yango, WhatsApp en Algérie (2027) | Symloop",
+    metaDescription: "Créer une application comme Uber, Yango, Uber Eats, Vinted, WhatsApp ou TikTok en Algérie : douze briques, celle qui décide, ce qui se prend tout fait, la première version, un quartier d'abord, l'essai sans application, le script clone, les règles des stores lues et douze questions à poser.",
+    translations: {
+      en: { title: "Create an app like Uber, Yango, Vinted or WhatsApp in Algeria (2027): the bricks to build", subtitle: "Three unrelated quotes, twelve bricks and one that decides, seven families of models, what changes in Algeria, the two sides to bring in, one district first, “like Glovo” rewritten on one page, trying with no app, the clone script, seven releases, the store rules read, twelve questions and eight signs of a weak quote", excerpt: "Create an app like Uber and you build several products at once: customer, driver, control room, matching, cash book, alerts, support. Here is how to translate “like X” into twelve bricks, find the one that decides for seven families of models, choose what is built, what is taken ready-made and what waits, adapt to cash and addresses without numbers, try with no app and compare three quotes." },
+      ar: { title: "إنشاء تطبيق مثل أوبر أو يانغو أو فينتد أو واتساب في الجزائر (2027): اللبنات التي تُبنى", subtitle: "ثلاثة عروض لا يجمعها شيء، واثنتا عشرة لبنة وواحدة تحسم، وسبع عائلات من النماذج، وما يتغير في الجزائر، وطرفان يُجلبان معاً، وحي واحد أولاً، و«مثل غلوفو» في صفحة واحدة، والتجربة دون تطبيق، والسكريبت المستنسخ، وسبعة إصدارات، وقواعد المتاجر المقروءة، واثنا عشر سؤالاً، وثماني علامات لعرض ضعيف", excerpt: "إنشاء تطبيق مثل أوبر هو بناء عدة منتجات في وقت واحد: الزبون والسائق وغرفة المتابعة والإسناد والصندوق والتنبيهات والدعم. إليك كيف تترجم «مثل كذا» إلى اثنتي عشرة لبنة، وتجد اللبنة الحاسمة لسبع عائلات من النماذج، وتختار ما يُبنى وما يُؤخذ جاهزاً وما ينتظر، وتتكيف مع النقد والعناوين بلا أرقام، وتجرّب دون تطبيق، وتقارن ثلاثة عروض." }
+    }
+},
+  {
     id: "359",
     slug: "flutter-ou-react-native-algerie-2027-natif-ou-multiplateforme-choisir-sans-etre-developpeur",
     title: "Flutter ou React Native en Algérie (2027) : natif ou multiplateforme, choisir sans être développeur",
