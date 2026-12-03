@@ -121,6 +121,14 @@ export default function TrustSection() {
           {c.footerLead}{' '}
           <Link href={PROOF_PAGE} className="text-white/80 underline underline-offset-4 decoration-white/30 hover:decoration-white">{c.footerLink}</Link>
         </motion.p>
+
+        {/* TechBehemoths company verification: the link must stay a follow link (no nofollow) for the check to pass. */}
+        <div className="mt-8">
+          <a href="https://techbehemoths.com/company/symloop-ai" target="_blank" rel="noopener" data-techbehemoths-verification="" className="inline-flex opacity-90 hover:opacity-100 transition-opacity">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg" alt="TechBehemoths Verification" loading="lazy" decoding="async" />
+          </a>
+        </div>
       </div>
     </section>
   );
