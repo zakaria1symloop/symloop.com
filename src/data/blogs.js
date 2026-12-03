@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "359",
+    slug: "flutter-ou-react-native-algerie-2027-natif-ou-multiplateforme-choisir-sans-etre-developpeur",
+    title: "Flutter ou React Native en Algérie (2027) : natif ou multiplateforme, choisir sans être développeur",
+    subtitle: "Trois devis qui se contredisent, cinq questions qui décident, ce qui s'écrit une fois, deux fois ou vient tout fait, huit besoins du téléphone, une société de distribution décodée, une preuve de deux jours, trois ans d'entretien, les pages officielles lues, les paquets, douze questions de passation, l'arabe, le changement de cadre et neuf signes d'une réponse faible",
+    excerpt: "Flutter ou React Native : pour la plupart des applications d'entreprise, les deux font le travail. On choisit sur l'équipe, sur ce que le téléphone doit faire et sur ce qui existe déjà ; le natif prend l'avantage au plus près d'un appareil ou sur un seul système. Voici comment lire trois devis sans être développeur, la preuve de deux jours sur le téléphone le plus ancien de l'équipe, les échéances des stores, les paquets à surveiller, douze questions de passation et ce qui reste si vous changez de cadre.",
+    category: "Mobile", author: "Symloop Team", date: "2026-12-03", readTime: "16 min", featured: true,
+    tags: ["flutter ou react native", "flutter vs react native", "flutter vs natif", "application native", "kotlin multiplatform", "framework application mobile"],
+    metaTitle: "Flutter ou React Native : choisir sans être développeur, Algérie 2027 | Symloop",
+    metaDescription: "Flutter ou React Native : les deux font le travail pour la plupart des applications. Flutter vs natif, Kotlin Multiplatform vs Flutter, application native, PWA : huit besoins du téléphone, trois devis décodés, preuve de deux jours, règles des stores 2026, paquets, douze questions de passation, arabe et changement de cadre.",
+    translations: {
+      en: { title: "Flutter or React Native in Algeria (2027): native or cross-platform, choosing without being a developer", subtitle: "Three quotes that contradict one another, five questions that decide, what is written once, twice or comes ready-made, eight needs of the phone, a distribution company decoded, a two-day proof, three years of upkeep, the official pages read, packages, twelve handover questions, Arabic, changing framework and nine signs of a weak answer", excerpt: "Flutter or React Native: for most business apps, both do the job. The choice rests on the team, on what the phone must do and on what already exists; native takes the lead very close to a device or on a single system. Here is how to read three quotes without being a developer, the two-day proof on the oldest phone in the team, store requirements, packages to watch, twelve handover questions and what remains if you change framework." },
+      ar: { title: "Flutter أم React Native في الجزائر (2027): أصلي أم متعدد المنصات، كيف تختار دون أن تكون مبرمجاً", subtitle: "ثلاثة عروض يناقض بعضها بعضاً، وخمسة أسئلة تحسم، وما يُكتب مرة أو مرتين أو يأتي جاهزاً، وثماني حاجات من الهاتف، وشركة توزيع مفككة، وتجربة من يومين، وثلاث سنوات من الصيانة، والصفحات الرسمية المقروءة، والحزم، واثنا عشر سؤالاً للتسليم، والعربية، وتغيير الإطار، وتسع علامات لجواب ضعيف", excerpt: "Flutter أم React Native: في معظم تطبيقات المؤسسات يؤدي كلاهما العمل. يُختار على الفريق وما على الهاتف أن يفعله وما هو موجود؛ ويتقدم الأصلي قريباً من جهاز أو على نظام واحد. إليك كيف تقرأ ثلاثة عروض دون أن تكون مبرمجاً، وتجربة اليومين على أقدم هاتف في الفريق، ومتطلبات المتاجر، والحزم التي تُراقَب، واثنا عشر سؤالاً للتسليم، وما يبقى إذا غيّرت الإطار." }
+    }
+},
+  {
     id: "358",
     slug: "application-no-code-algerie-2027-creer-sans-coder-ce-qui-tient-ou-est-le-mur-sortir-vers-le-code",
     title: "Application no code en Algérie (2027) : créer sans coder, ce qui tient, où est le mur, et comment sortir vers le code",
