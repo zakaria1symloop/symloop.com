@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "358",
+    slug: "application-no-code-algerie-2027-creer-sans-coder-ce-qui-tient-ou-est-le-mur-sortir-vers-le-code",
+    title: "Application no code en Algérie (2027) : créer sans coder, ce qui tient, où est le mur, et comment sortir vers le code",
+    subtitle: "Cinq premières fois, ce que no code, low code, constructeur IA et code vous laissent, huit demandes qui s'empilent, demandent un pont ou rencontrent le mur, six usages où cela suffit, six où cela s'arrête, les règles des stores, l'offre gratuite, douze questions, une journée d'essai, six clés à garder, huit signes et une sortie comptée en huit temps",
+    excerpt: "Application no code : c'est une application montée avec des blocs tout prêts, sans écrire de code, et c'est souvent un bon premier étage. Voici six usages où elle suffit, six où elle s'arrête, l'exemple construit d'un centre de formation, ce que les stores regardent, ce qu'une offre gratuite garde pour plus tard, douze questions à poser à un constructeur, cinq essais durs en une journée, les clés à garder et la sortie vers le code sans perdre ses données.",
+    category: "Mobile", author: "Symloop Team", date: "2026-12-03", readTime: "15 min", featured: true,
+    tags: ["application no code", "créer une application sans coder", "créer une application android sans coder", "application no code gratuit", "no code avec IA", "application mobile algérie"],
+    metaTitle: "Application no code : ce qui tient, où est le mur, Algérie 2027 | Symloop",
+    metaDescription: "Application no code : six usages où elle suffit, six où elle s'arrête. Créer une application mobile ou Android sans coder, offre gratuite, no code avec IA, règles des stores, douze questions à un constructeur, test en une journée, clés à garder et sortie vers le code sans perdre ses données.",
+    translations: {
+      en: { title: "No code app in Algeria (2027): building without coding, what holds, where the wall is, and how to move to code", subtitle: "Five first times, what no code, low code, AI app builders and code leave you, eight requests that stack, need a bridge or meet the wall, six uses where it is enough, six where it stops, store rules, the free plan, twelve questions, a one-day test, six keys to keep, eight signs and a way out counted in eight steps", excerpt: "No code app: it is an app assembled from ready-made blocks, without writing code, and it is often a good first floor. Here are six uses where it is enough, six where it stops, the constructed example of a training centre, what the stores look at, what a free plan keeps for later, twelve questions for a no code app builder, five hard tests in one day, the keys to keep and the way out to code without losing your data." },
+      ar: { title: "إنشاء تطبيق بدون برمجة في الجزائر (2027): ما الذي يصمد، وأين الجدار، وكيف تخرج إلى الكود", subtitle: "خمس مرات أولى، وما يتركه لك كل من بدون برمجة والبرمجة القليلة وأدوات الذكاء الاصطناعي والكود، وثمانية طلبات تُركَّب أو تحتاج إلى جسر أو تصطدم بالجدار، وستة استعمالات يكفي فيها، وستة يتوقف عندها، وقواعد المتاجر، والعرض المجاني، واثنا عشر سؤالاً، ويوم اختبار، وستة مفاتيح، وثماني علامات، وخروج يُعدّ في ثماني مراحل", excerpt: "إنشاء تطبيق بدون برمجة هو تركيب تطبيق من مكعبات جاهزة دون كتابة كود، وكثيراً ما يكون طابقاً أول جيداً. إليك ستة استعمالات يكفي فيها، وستة يتوقف عندها، ومثالاً افتراضياً لمركز تكوين، وما تنظر إليه المتاجر، وما يؤجله العرض المجاني، واثني عشر سؤالاً لأداة البناء، وخمسة اختبارات صعبة في يوم واحد، والمفاتيح التي تحتفظ بها، والخروج إلى الكود دون فقدان البيانات." }
+    }
+},
+  {
     id: "357",
     slug: "maquette-application-mobile-algerie-2027-ecrans-etats-oublies-arabe-sans-reseau-avant-le-code",
     title: "Maquette application mobile en Algérie (2027) : écrans, états oubliés, arabe et sans réseau, à régler avant le code",
