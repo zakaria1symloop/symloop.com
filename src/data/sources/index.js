@@ -57,6 +57,7 @@ export const SOURCE_PAGES = [
   { slug: 'sites-appels-d-offres-algerie', verifiedOn: '2026-12-02', group: 'apps', title: { fr: 'Sites et applications d’appels d’offres', en: 'Tender websites and apps', ar: 'مواقع وتطبيقات المناقصات' } },
   { slug: 'sites-reservation-en-ligne-algerie', verifiedOn: '2026-12-02', group: 'apps', title: { fr: 'Sites de réservation en ligne (bus, hôtels, événements, médecins)', en: 'Online booking sites (coach, hotels, events, doctors)', ar: 'مواقع الحجز عبر الإنترنت (حافلات، فنادق، فعاليات، أطباء)' } },
   { slug: 'freelance-algerie', verifiedOn: '2026-12-03', group: 'ecosystem', title: { fr: 'Plateformes de freelance', en: 'Freelance platforms', ar: 'منصات العمل الحر' } },
+  { slug: 'applications-transport-algerie', verifiedOn: '2026-12-03', group: 'apps', title: { fr: 'Applications de transport', en: 'Transport apps', ar: 'تطبيقات النقل' } },
   { slug: 'sites-emploi-algerie', verifiedOn: '2026-12-03', group: 'apps', title: { fr: 'Sites d’emploi et de recrutement', en: 'Job and recruitment sites', ar: 'مواقع التوظيف' } },
   { slug: 'sites-immobiliers-algerie', verifiedOn: '2026-12-02', group: 'apps', title: { fr: 'Sites et applications immobiliers', en: 'Property websites and apps', ar: 'مواقع وتطبيقات العقارات' } },
   { slug: 'developpement-logiciel-sur-mesure-algerie', verifiedOn: '2026-12-02', group: 'companies', title: { fr: 'Développement de logiciel sur mesure (projets décrits)', en: 'Custom software development (described projects)', ar: 'تطوير البرمجيات على المقاس (مشاريع موصوفة)' } },
