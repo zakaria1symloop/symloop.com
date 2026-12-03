@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "362",
+    slug: "refonte-site-web-algerie-2027-refaire-son-site-sans-perdre-google-redirections-contenu",
+    title: "Refonte site web en Algérie (2027) : refaire son site sans disparaître de Google",
+    subtitle: "Le lundi où le téléphone se tait, refonte, relooking ou réparation, un seul déménagement à la fois, l'inventaire des anciennes adresses, quatre bacs pour trier, la carte des redirections, les chaînes et leurs tampons, ce qui doit survivre, le contenu, la répétition fermée aux moteurs, le matin heure par heure, huit semaines de relevés, WordPress, e-commerce et langues, un cahier des charges rempli et neuf questions à l'agence",
+    excerpt: "Refonte site web : un déménagement, avec une adresse à faire suivre. Ce qui fait perdre des clients n'est pas le nouveau site, ce sont les anciennes adresses qui répondent 404 : celles de Google, du PDF, du QR code et de Facebook. Voici l'inventaire, le tri page par page, la carte des redirections selon la documentation de Google, le contenu, le matin de la mise en ligne, les huit semaines d'après et une page de cahier des charges de refonte remplie.",
+    category: "Web", author: "Symloop Team", date: "2026-12-03", readTime: "17 min", featured: true,
+    tags: ["refonte site web", "refonte de site", "refonte site web seo", "cahier des charges refonte", "redirection 301", "moderniser site internet"],
+    metaTitle: "Refonte site web en Algérie (2027) : sans disparaître de Google | Symloop",
+    metaDescription: "Refonte site web en Algérie : refonte, relooking ou réparation, inventaire des anciennes adresses, redirections permanentes, contenu, noindex oublié, matin de mise en ligne heure par heure, huit semaines à surveiller, cahier des charges de refonte rempli, WordPress et e-commerce.",
+    translations: {
+      en: { title: "Website redesign in Algeria (2027): rebuilding your site without vanishing from Google", subtitle: "The Monday the phone goes silent, redesign, restyling or repair, one move at a time, the inventory of old addresses, four trays for sorting, the redirect map, chains and their postmarks, what must survive, content, the rehearsal closed to search engines, the morning hour by hour, eight weeks of readings, WordPress, shops and languages, a filled-in brief and nine questions for the agency", excerpt: "A website redesign is a house move, with mail to forward. What loses customers is not the new site, it is the old addresses that answer 404: those in Google, the PDF, the QR code and Facebook. Here are the inventory, the page-by-page sorting, the redirect map according to Google's documentation, the content, launch morning, the eight weeks after and a filled-in page of a redesign brief." },
+      ar: { title: "إعادة تصميم موقع إلكتروني في الجزائر (2027): تجديد موقعك دون أن تختفي من Google", subtitle: "الاثنين الذي صمت فيه الهاتف، وإعادة تصميم أم تجميل أم إصلاح، وانتقال واحد في كل مرة، وجرد العناوين القديمة، وأربعة صناديق للفرز، وخريطة التحويلات، والسلاسل وأختامها، وما يجب أن ينجو، والمحتوى، وتجربة مغلقة أمام محركات البحث، والصباح ساعة بساعة، وثمانية أسابيع من القراءة، وWordPress والمتاجر واللغات، ودفتر شروط مملوء، وتسعة أسئلة للوكالة", excerpt: "إعادة تصميم موقع إلكتروني انتقال من بيت إلى بيت، مع بريد يجب تحويله. ما يُضيّع الزبائن ليس الموقع الجديد، بل العناوين القديمة التي تجيب بـ404: في Google وفي ملف PDF ورمز QR وفيسبوك. إليك الجرد، وفرز الصفحات، وخريطة التحويلات حسب وثائق Google، والمحتوى، وصباح الإطلاق، والأسابيع الثمانية الموالية، وصفحة مملوءة من دفتر شروط إعادة التصميم." }
+    }
+},
+  {
     id: "361",
     slug: "idee-de-saas-algerie-2027-micro-saas-ia-quinze-idees-par-metier-tester-avant-de-construire",
     title: "Idée de SaaS en Algérie (2027) : quinze micro SaaS par métier, à tester avant de construire",
