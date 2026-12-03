@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "363",
+    slug: "landing-page-algerie-2027-creer-une-page-de-vente-qui-transforme-le-clic-en-commande",
+    title: "Landing page en Algérie (2027) : créer une page de vente qui transforme le clic en commande",
+    subtitle: "Le tuyau entre le clic payé et le colis livré, landing page, page de vente ou page de capture, quatre sortes de pages et leur terminus, l'annonce et le premier écran, six questions dans l'ordre, le bon de commande, téléphone, wilaya et commune, formulaire ou WhatsApp, arabe ou français, poids de la page, preuves vraies, mesure jusqu'au colis, peu de commandes, IA, WordPress, builder ou sur mesure, un brief rempli, un exemple écran par écran, la liste du lancement et huit questions à l'agence",
+    excerpt: "Landing page : la seconde moitié de la phrase commencée par l'annonce. Vous payez des clics, peu de gens commandent, et personne ne sait à quel endroit ils partent. Voici le tuyau du clic au colis livré, les quatre sortes de pages, le bon de commande pour l'Algérie, l'arabe et le français, la mesure qui ne s'arrête pas au formulaire, un brief rempli et un exemple de landing page écran par écran.",
+    category: "Web", author: "Symloop Team", date: "2026-12-03", readTime: "18 min", featured: true,
+    tags: ["landing page", "créer une landing page", "landing page algérie", "page de vente", "page de capture", "landing page en arabe"],
+    metaTitle: "Landing page en Algérie (2027) : du clic à la commande | Symloop",
+    metaDescription: "Landing page en Algérie : exemple écran par écran, page de vente ou page de capture, bon de commande avec wilaya et commune, arabe ou français, vitesse sur téléphone, mesure jusqu'au colis livré, IA, WordPress, builder ou sur mesure, brief rempli et liste du jour de lancement.",
+    translations: {
+      en: { title: "Landing page in Algeria (2027): building a sales page that turns the click into an order", subtitle: "The pipe between the paid click and the delivered parcel, landing page, sales page or capture page, four kinds of pages and their terminus, the ad and the first screen, six questions in order, the order form, phone, wilaya and commune, form or WhatsApp, Arabic or French, page weight, true proof, measuring up to the parcel, few orders, AI, WordPress, builder or custom, a filled-in brief, an example screen by screen, the launch list and eight questions for the agency", excerpt: "A landing page is the second half of the sentence the ad started. You pay for clicks, few people order, and nobody knows where they leave. Here are the pipe from click to delivered parcel, the four kinds of pages, the order form for Algeria, Arabic and French, measurement that does not stop at the form, a filled-in brief and a landing page example screen by screen." },
+      ar: { title: "صفحة هبوط في الجزائر (2027): تصميم صفحة بيع تحوّل النقرة إلى طلبية", subtitle: "الأنبوب بين النقرة المدفوعة والطرد المسلَّم، وصفحة هبوط أم صفحة بيع أم صفحة جمع العناوين، وأربعة أنواع ومحطاتها الأخيرة، والإعلان والشاشة الأولى، وستة أسئلة بالترتيب، واستمارة الطلب، والهاتف والولاية والبلدية، والاستمارة أم واتساب، والعربية أم الفرنسية، ووزن الصفحة، وأدلة صادقة، والقياس حتى الطرد، والطلبيات القليلة، والذكاء الاصطناعي أو WordPress أو أداة بناء أو على المقاس، وموجز مملوء، ومثال شاشة بعد شاشة، وقائمة الإطلاق، وثمانية أسئلة للوكالة", excerpt: "صفحة الهبوط هي النصف الثاني من الجملة التي بدأها الإعلان. تدفع ثمن النقرات، والطلبيات قليلة، ولا أحد يعرف أين يغادر الناس. إليك الأنبوب من النقرة إلى الطرد المسلَّم، وأنواع الصفحات الأربعة، واستمارة الطلب المناسبة للجزائر، والعربية والفرنسية، والقياس الذي لا يتوقف عند الاستمارة، وموجزاً مملوءاً، ومثال صفحة هبوط شاشة بعد شاشة." }
+    }
+},
+  {
     id: "362",
     slug: "refonte-site-web-algerie-2027-refaire-son-site-sans-perdre-google-redirections-contenu",
     title: "Refonte site web en Algérie (2027) : refaire son site sans disparaître de Google",
