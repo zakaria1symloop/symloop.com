@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "361",
+    slug: "idee-de-saas-algerie-2027-micro-saas-ia-quinze-idees-par-metier-tester-avant-de-construire",
+    title: "Idée de SaaS en Algérie (2027) : quinze micro SaaS par métier, à tester avant de construire",
+    subtitle: "La liste « 100 SaaS ideas » barrée, six familles d'exemples, une semaine de ronds rouges, cinq endroits où récolter, trois filtres, une orange et six bocaux, quinze idées par métier, l'IA honnête, l'outil interne devenu produit, trois semaines d'essai sans code, la conversation mot à mot, six choses derrière la version 1, l'Afrique pays par pays, neuf signes d'une mauvaise idée et douze questions",
+    excerpt: "Idée de SaaS : un travail pénible qui revient chaque semaine, fait de la même façon dans beaucoup d'entreprises, par quelqu'un qui peut décider de s'abonner. Voici ce qu'est un SaaS et un micro SaaS, comment récolter des idées sans espionner personne, les trier, les tester trois semaines sans code, et quinze idées concrètes par métier pour l'Algérie, le Maghreb et l'Afrique francophone, avec leur écran et leur façon d'échouer.",
+    category: "Software", author: "Symloop Team", date: "2026-12-03", readTime: "17 min", featured: true,
+    tags: ["idée de saas", "micro saas", "exemple de saas", "micro saas ia", "comment créer un micro saas", "saas algérie"],
+    metaTitle: "Idée de SaaS en Algérie (2027) : 15 micro SaaS par métier à tester | Symloop",
+    metaDescription: "Idée de SaaS et de micro SaaS en Algérie : définition, exemples, quinze idées par métier avec qui s'abonne, l'écran de la version 1 et le risque, variantes IA, cinq endroits où récolter, trois filtres, test de trois semaines sans code, douze questions avant de construire.",
+    translations: {
+      en: { title: "SaaS ideas for Algeria (2027): fifteen micro SaaS by trade, to test before you build", subtitle: "The “100 SaaS ideas” list crossed out, six families of examples, a week of red rings, five places to collect, three filters, one orange and six jars, fifteen ideas by trade, honest AI, the internal tool turned product, three weeks of testing with no code, the conversation word for word, six things behind version 1, Africa country by country, nine signs of a bad idea and twelve questions", excerpt: "SaaS ideas worth paying for start from a painful job that comes back every week, done the same way in many companies, by someone who can decide to subscribe. Here is what a SaaS and a micro SaaS are, how to collect ideas without spying on anyone, sort them, test them for three weeks with no code, and fifteen concrete ideas by trade for Algeria, the Maghreb and French-speaking Africa, each with its screen and its way to fail." },
+      ar: { title: "فكرة SaaS في الجزائر (2027): خمسة عشر مشروع micro SaaS حسب المهنة، تُجرَّب قبل البناء", subtitle: "قائمة «100 SaaS ideas» مشطوبة، وست عائلات من الأمثلة، وأسبوع من الدوائر الحمراء، وخمسة أماكن للجمع، وثلاث مصافٍ، وبرتقالة وستة برطمانات، وخمس عشرة فكرة حسب المهنة، وذكاء اصطناعي أمين، وأداة داخلية تصير منتجاً، وثلاثة أسابيع تجربة دون برمجة، والمحادثة كلمة بكلمة، وستة أشياء خلف النسخة الأولى، وإفريقيا بلداً بلداً، وتسع علامات لفكرة سيئة، واثنا عشر سؤالاً", excerpt: "فكرة SaaS الجيدة عمل متعب يعود كل أسبوع، يُنجز بالطريقة نفسها في مؤسسات كثيرة، على يد شخص يستطيع أن يقرر الاشتراك. إليك ما هو SaaS وما هو micro SaaS، وكيف تجمع الأفكار دون التجسس على أحد، وتفرزها، وتجربها ثلاثة أسابيع دون برمجة، وخمس عشرة فكرة ملموسة حسب المهنة للجزائر والمغرب العربي وإفريقيا الناطقة بالفرنسية، لكل منها شاشتها وطريقتها في الفشل." }
+    }
+},
+  {
     id: "360",
     slug: "creer-une-application-comme-uber-yango-vinted-whatsapp-algerie-2027-les-briques-a-construire",
     title: "Créer une application comme Uber, Yango, Vinted ou WhatsApp en Algérie (2027) : les briques à construire",
