@@ -27,6 +27,7 @@ export const SOURCE_PAGES = [
   { slug: 'sites-vente-en-ligne-algerie', verifiedOn: '2026-11-26', group: 'apps', title: { fr: 'Sites de vente en ligne et marketplaces', en: 'Online selling sites and marketplaces', ar: 'مواقع البيع عبر الإنترنت والأسواق الإلكترونية' } },
   { slug: 'applications-bancaires-algerie', verifiedOn: '2026-11-26', group: 'apps', title: { fr: 'Applications bancaires', en: 'Banking apps', ar: 'التطبيقات البنكية' } },
   { slug: 'fournisseurs-internet-algerie', verifiedOn: '2026-11-26', group: 'providers', title: { fr: 'Fournisseurs d’accès internet', en: 'Internet providers', ar: 'مزوّدو الإنترنت' } },
+  { slug: 'integrateurs-sap-sage-dynamics-algerie', verifiedOn: '2026-12-03', group: 'companies', title: { fr: 'Intégrateurs SAP, Sage, Dynamics et Oracle', en: 'SAP, Sage, Dynamics and Oracle integrators', ar: 'دامجو SAP و Sage و Dynamics و Oracle' } },
   { slug: 'odoo-algerie', verifiedOn: '2026-11-26', group: 'companies', title: { fr: 'Odoo en Algérie : partenaires et intégrateurs', en: 'Odoo in Algeria: partners and integrators', ar: 'Odoo في الجزائر: الشركاء والمُدمِجون' } },
   { slug: 'coworking-alger', verifiedOn: '2026-11-26', group: 'ecosystem', title: { fr: 'Espaces de coworking à Alger', en: 'Coworking spaces in Algiers', ar: 'فضاءات العمل المشترك في الجزائر العاصمة' } },
   { slug: 'formation-informatique-alger', verifiedOn: '2026-11-26', group: 'ecosystem', title: { fr: 'Formations informatiques à Alger', en: 'IT training in Algiers', ar: 'تكوينات الإعلام الآلي في الجزائر العاصمة' } },
