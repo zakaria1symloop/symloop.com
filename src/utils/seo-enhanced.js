@@ -84,11 +84,11 @@ const SeoEnhanced = ({
         "height": 512
       },
       "sameAs": [
-        "https://www.linkedin.com/company/symloop",
-        "https://twitter.com/symloop",
         "https://www.facebook.com/symloop",
-        "https://www.instagram.com/symloop",
-        "https://github.com/symloop"
+        "https://www.linkedin.com/company/symloop-technology/",
+        "https://clutch.co/profile/symloop-technology",
+        "https://www.sortlist.com/agency/symloop",
+        "https://techbehemoths.com/company/symloop-ai"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -232,41 +232,6 @@ const SeoEnhanced = ({
           "dayOfWeek": "Sunday",
           "opens": "09:00",
           "closes": "17:00"
-        }
-      ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "15",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ahmed Benali"
-          },
-          "datePublished": "2024-01-15",
-          "reviewBody": "Excellent service de développement web. Très professionnel et livraison dans les délais.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Fatima Zahra"
-          },
-          "datePublished": "2024-02-20",
-          "reviewBody": "Meilleure entreprise tech en Algérie. Solutions innovantes et équipe compétente.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
         }
       ],
       "hasOfferCatalog": {

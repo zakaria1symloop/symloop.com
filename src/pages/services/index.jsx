@@ -243,8 +243,11 @@ export default function ServicesPage({ services, locale: pageLocale }) {
     },
     areaServed: { '@type': 'Country', name: 'Algeria' },
     sameAs: [
-      'https://www.linkedin.com/company/symloop',
-      'https://twitter.com/symloop',
+      'https://www.facebook.com/symloop',
+      'https://www.linkedin.com/company/symloop-technology/',
+      'https://clutch.co/profile/symloop-technology',
+      'https://www.sortlist.com/agency/symloop',
+      'https://techbehemoths.com/company/symloop-ai'
     ],
   };
 

@@ -223,12 +223,7 @@ export default function SolutionPage() {
           }
         ],
         "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer", "CIB", "Edahabia"],
-        "currenciesAccepted": "DZD, EUR, USD, MAD, TND",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "127"
-        }
+        "currenciesAccepted": "DZD, EUR, USD, MAD, TND"
       },
       {
         "@type": "FAQPage",

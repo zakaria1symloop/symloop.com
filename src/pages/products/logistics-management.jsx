@@ -382,11 +382,6 @@ export default function LogisticsManagement() {
           "priceCurrency": "USD",
           "offerCount": "3"
         },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "200"
-        },
         "creator": {
           "@type": "Organization",
           "name": "Symloop",

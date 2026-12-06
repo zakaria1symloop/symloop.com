@@ -75,10 +75,11 @@ export default function SEO({
       }
     ],
     sameAs: [
-      'https://www.linkedin.com/company/symloop',
       'https://www.facebook.com/symloop',
-      'https://twitter.com/symloop',
-      'https://www.instagram.com/symloop'
+      'https://www.linkedin.com/company/symloop-technology/',
+      'https://clutch.co/profile/symloop-technology',
+      'https://www.sortlist.com/agency/symloop',
+      'https://techbehemoths.com/company/symloop-ai'
     ],
     areaServed: [
       { '@type': 'Country', name: 'Algeria' },

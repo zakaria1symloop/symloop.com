@@ -231,7 +231,9 @@ export default function Document(props) {
               "sameAs": [
                 "https://www.facebook.com/symloop",
                 "https://www.linkedin.com/company/symloop-technology/",
-                "https://github.com/symloop"
+                "https://clutch.co/profile/symloop-technology",
+                "https://www.sortlist.com/agency/symloop",
+                "https://techbehemoths.com/company/symloop-ai"
               ],
               "contactPoint": {
                 "@type": "ContactPoint",

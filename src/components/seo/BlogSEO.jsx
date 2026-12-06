@@ -178,17 +178,12 @@ export default function BlogSEO({
       }
     ],
     "sameAs": [
-      "https://facebook.com/symloop",
-      "https://instagram.com/symloop",
-      "https://linkedin.com/company/symloop",
-      "https://twitter.com/symloop"
-    ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "150",
-      "bestRating": "5"
-    }
+      "https://www.facebook.com/symloop",
+      "https://www.linkedin.com/company/symloop-technology/",
+      "https://clutch.co/profile/symloop-technology",
+      "https://www.sortlist.com/agency/symloop",
+      "https://techbehemoths.com/company/symloop-ai"
+    ]
   };
 
   // FAQ Schema
@@ -254,11 +249,6 @@ export default function BlogSEO({
         "@type": "Organization",
         "name": "Symloop Technology"
       }
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "reviewCount": "50"
     }
   }));
 

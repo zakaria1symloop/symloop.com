@@ -259,8 +259,9 @@ export default function Home() {
               "email": "contact@symloop.com",
               "sameAs": [
                 "https://www.facebook.com/symloop",
-                "https://www.linkedin.com/company/symloop-technology",
+                "https://www.linkedin.com/company/symloop-technology/",
                 "https://clutch.co/profile/symloop-technology",
+                "https://www.sortlist.com/agency/symloop",
                 "https://techbehemoths.com/company/symloop-ai"
               ],
               "contactPoint": [

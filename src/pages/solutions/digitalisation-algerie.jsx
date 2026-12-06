@@ -469,7 +469,7 @@ export default function DigitalisationAlgerie() {
       "foundingDate": "2012",
       "address": { "@type": "PostalAddress", "addressLocality": "Alger", "addressCountry": "DZ" },
       "contactPoint": { "@type": "ContactPoint", "telephone": "+213-549-57-55-12", "contactType": "sales", "availableLanguage": ["Arabic", "French", "English"] },
-      "sameAs": ["https://facebook.com/symloop", "https://linkedin.com/company/symloop"]
+      "sameAs": ["https://www.facebook.com/symloop", "https://www.linkedin.com/company/symloop-technology/", "https://clutch.co/profile/symloop-technology", "https://www.sortlist.com/agency/symloop", "https://techbehemoths.com/company/symloop-ai"]
     },
     "areaServed": { "@type": "Country", "name": "Algeria" },
     "audience": { "@type": "GovernmentAudience", "audienceType": "Government Agencies" },
@@ -529,7 +529,7 @@ export default function DigitalisationAlgerie() {
     "contactPoint": [
       { "@type": "ContactPoint", "telephone": "+213-549-57-55-12", "contactType": "sales", "areaServed": "DZ", "availableLanguage": ["Arabic", "French", "English"] }
     ],
-    "sameAs": ["https://facebook.com/symloop", "https://linkedin.com/company/symloop", "https://twitter.com/symloop"]
+    "sameAs": ["https://www.facebook.com/symloop", "https://www.linkedin.com/company/symloop-technology/", "https://clutch.co/profile/symloop-technology", "https://www.sortlist.com/agency/symloop", "https://techbehemoths.com/company/symloop-ai"]
   };
 
   return (
