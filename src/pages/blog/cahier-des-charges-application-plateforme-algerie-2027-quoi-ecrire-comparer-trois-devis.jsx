@@ -95,6 +95,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Envoyez-nous votre page de problème', title: "Fondateur installé en France, grossiste, clinique, école, chaîne de magasins ou société de transport : une page sur le problème, les cinq parcours si vous les avez, et vos écrans au crayon. Nous vous rendons le cahier des charges relu et complété, les trois options et leur prix total, avant de signer.", body: "Symloop construit des applications mobiles, des plateformes web, des SaaS et des agents IA pour les entreprises algériennes et les fondateurs de la diaspora : cadrage avec prototype testé, version 1 triée, démonstration toutes les deux semaines, code et comptes au nom de l'entreprise, reprise des données existantes, suite chiffrée par mois." },
     related: { label: 'À lire ensuite', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'Appel d’offres', name: 'Appel d’offres logiciel : le cahier des charges technique d’un organisme public' },
       { href: '/services/product/', kind: 'Service', name: 'Cadrage et conception de produit' },
       { href: '/blog/creer-une-application-mobile-en-algerie-2027-sept-decisions-avant-janvier/', kind: '2027', name: 'Sept décisions avant de créer une application' },
       { href: '/blog/combien-de-temps-pour-developper-application-plateforme-algerie-2027-delais-reels/', kind: '2027', name: 'Combien de temps pour développer une plateforme' },
@@ -188,6 +189,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Send us your problem page', title: 'Founder settled in France, wholesaler, clinic, school, chain of shops or transport company: one page on the problem, the five journeys if you have them, and your pencil screens. We hand you back the specification re-read and completed, the three options and their total price, before signing.', body: 'Symloop builds mobile apps, web platforms, SaaS and AI agents for Algerian companies and diaspora founders: scoping with a tested prototype, sorted version 1, a demo every two weeks, code and accounts in the company’s name, existing data carried over, what comes next priced per month.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'Tender', name: 'Software tender: the technical specification of a public body' },
       { href: '/services/product/', kind: 'Service', name: 'Product scoping and design' },
       { href: '/blog/creer-une-application-mobile-en-algerie-2027-sept-decisions-avant-janvier/', kind: '2027', name: 'Seven decisions before creating an app' },
       { href: '/blog/combien-de-temps-pour-developper-application-plateforme-algerie-2027-delais-reels/', kind: '2027', name: 'How long it takes to build a platform' },
@@ -281,6 +283,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أرسلوا لنا صفحة مشكلتكم', title: 'مؤسس مقيم في فرنسا، تاجر جملة، عيادة، مدرسة، سلسلة متاجر أو شركة نقل: صفحة عن المشكلة، المسارات الخمسة إن كانت عندكم، وشاشاتكم بالقلم. نعيد لكم دفتر الشروط مُراجَعاً ومكمَّلاً، والخيارات الثلاثة وسعرها الإجمالي، قبل التوقيع.', body: 'تبني Symloop تطبيقات هاتف ومنصات ويب وSaaS ووكلاء ذكاء اصطناعي للشركات الجزائرية ومؤسسي الجالية: تأطير بنموذج مختبَر، نسخة أولى مفروزة، عرض تجريبي كل أسبوعين، كود وحسابات باسم الشركة، نقل البيانات الموجودة، ما بعد مسعَّر شهرياً.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'مناقصة', name: 'مناقصة برمجيات: دفتر الشروط التقني لهيئة عمومية' },
       { href: '/services/product/', kind: 'خدمة', name: 'تأطير المنتج وتصميمه' },
       { href: '/blog/creer-une-application-mobile-en-algerie-2027-sept-decisions-avant-janvier/', kind: '2027', name: 'سبعة قرارات قبل إنشاء تطبيق' },
       { href: '/blog/combien-de-temps-pour-developper-application-plateforme-algerie-2027-delais-reels/', kind: '2027', name: 'كم يستغرق تطوير منصة' },

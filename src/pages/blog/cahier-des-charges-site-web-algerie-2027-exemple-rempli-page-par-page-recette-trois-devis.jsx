@@ -226,6 +226,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Un document, ou juste un problème', title: 'Parlons de votre cahier des charges, puis du périmètre écrit', body: "Neuf pages remplies ou trois lignes de problème : les deux sont un bon début. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, code et comptes à votre nom, une démo toutes les deux semaines." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'Appel d’offres', name: 'Appel d’offres logiciel : le cahier des charges technique d’un organisme public' },
       { href: L.soft, kind: 'Services', name: 'Plateformes web et logiciels sur mesure' },
       { href: L.cahierapp, kind: 'Application', name: "Cahier des charges d'une application ou plateforme" },
       { href: L.agenceweb, kind: 'Agence', name: 'Choisir une agence de développement web' },
@@ -431,6 +432,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'A document, or just a problem', title: 'Let us go through your website brief, then the written scope', body: 'Nine filled pages or three lines of problem: both are a good start. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, code and accounts in your name, a demo every two weeks.' },
     related: { label: 'Read also', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'Tender', name: 'Software tender: the technical specification of a public body' },
       { href: L.soft, kind: 'Services', name: 'Web platforms and custom software' },
       { href: L.cahierapp, kind: 'Apps', name: 'Brief for an app or a platform' },
       { href: L.agenceweb, kind: 'Agency', name: 'Choosing a web development agency' },
@@ -636,6 +638,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'وثيقة، أو مجرد مشكلة', title: 'لنتحدث عن دفتر شروطك، ثم عن النطاق المكتوب', body: 'تسع صفحات مملوءة أو ثلاثة أسطر تصف المشكلة: كلاهما بداية جيدة. سلّمت ' + I('Symloop') + '، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ' + I('100') + ' مشروع. نطاق مكتوب قبل البداية، والكود والحسابات باسمك، وعرض كل أسبوعين.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'مناقصة', name: 'مناقصة برمجيات: دفتر الشروط التقني لهيئة عمومية' },
       { href: L.soft, kind: 'خدمات', name: 'منصات الويب والبرمجيات على المقاس' },
       { href: L.cahierapp, kind: 'تطبيق', name: 'دفتر شروط تطبيق أو منصة' },
       { href: L.agenceweb, kind: 'وكالة', name: 'اختيار وكالة تطوير ويب' },

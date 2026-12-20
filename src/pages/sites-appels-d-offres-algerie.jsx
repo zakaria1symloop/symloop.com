@@ -10,6 +10,7 @@ const join = (list, and) => (list.length > 1 ? `${list.slice(0, -1).join(', ')} 
 const kind = (k) => CHECKED.filter((x) => x.focus === k);
 const names = (k, and) => join(kind(k).map((x) => x.name), and);
 const does = (k, and) => join(CHECKED.filter((x) => x.services.includes(k)).map((x) => x.name), and);
+const TENDER = '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/';
 const IA = '/blog/logiciel-appel-d-offres-algerie-2027-ia-veille-des-avis-lecture-du-cahier-des-charges-pieces-a-fournir-memoire-technique-controle-avant-depot/';
 const CHOISIR = '/blog/comment-choisir-son-agence-de-developpement-en-algerie-guide-2027/';
 const PLATEFORME = '/blog/creer-une-plateforme-en-ligne-algerie-2027-marketplace-reservation-formation-saas-par-ou-commencer/';
@@ -59,7 +60,7 @@ const CONTENT = {
       ['Comment suivre les appels d’offres sans tout lire ?', 'Un logiciel peut rassembler les avis que vous avez le droit d’utiliser, les trier selon votre métier, relever les dates limites et lister les pièces à fournir. Symloop, qui publie cette page, construit des logiciels sur mesure et des systèmes d’IA.'],
       ['Comment ajouter mon site ?', 'Écrivez à contact@symloop.com avec le lien de la page des avis et le nom de l’éditeur. L’inscription est gratuite.'],
     ],
-    related: [['La tech en Algérie : toutes nos listes', '/tech-algerie/'], ['Logiciel de réponse aux appels d’offres avec IA', IA], ['Créer une plateforme en ligne', PLATEFORME], ['Choisir son agence de développement', CHOISIR], ['L’arrêté au Journal officiel n° 17 (PDF)', JO], ['Ce que Symloop construit', '/services/software-engineering/']],
+    related: [['La tech en Algérie : toutes nos listes', '/tech-algerie/'], ['Logiciel de réponse aux appels d’offres avec IA', IA], ['Appel d’offres logiciel : le cahier des charges technique d’un organisme public', TENDER], ['Créer une plateforme en ligne', PLATEFORME], ['Choisir son agence de développement', CHOISIR], ['L’arrêté au Journal officiel n° 17 (PDF)', JO], ['Ce que Symloop construit', '/services/software-engineering/']],
   },
   en: {
     title: `Tender websites in Algeria 2027: ${M} verified sites and apps (public procurement, aggregators, buyers)`,
@@ -84,7 +85,7 @@ const CONTENT = {
       ['How can we follow tenders without reading everything?', 'Software can gather the notices you are allowed to use, sort them by your trade, pick up the deadlines and list the documents to provide. Symloop, which publishes this page, builds custom software and AI systems.'],
       ['How do I add my site?', 'Write to contact@symloop.com with the link to the notices page and the publisher’s name. Listing is free.'],
     ],
-    related: [['Tech in Algeria: all our lists', '/tech-algerie/'], ['Tender response software with AI', IA], ['Creating an online platform', PLATEFORME], ['Choosing a development agency', CHOISIR], ['The order in Official Journal no. 17 (PDF, French)', JO], ['What Symloop builds', '/services/software-engineering/']],
+    related: [['Tech in Algeria: all our lists', '/tech-algerie/'], ['Tender response software with AI', IA], ['Software tender: the technical specification of a public body', TENDER], ['Creating an online platform', PLATEFORME], ['Choosing a development agency', CHOISIR], ['The order in Official Journal no. 17 (PDF, French)', JO], ['What Symloop builds', '/services/software-engineering/']],
   },
   ar: {
     title: `مواقع المناقصات في الجزائر 2027: ${M} موقعاً وتطبيقاً موثقاً (صفقات عمومية، مجمّعات، مشترون)`,
@@ -109,7 +110,7 @@ const CONTENT = {
       ['كيف نتابع المناقصات دون قراءة كل شيء؟', 'يمكن لبرنامج أن يجمع الإعلانات التي يحق لكم استعمالها، ويرتبها حسب نشاطكم، ويستخرج الآجال، ويسرد الوثائق المطلوبة. وتبني Symloop التي تنشر هذه الصفحة برمجيات على المقاس وأنظمة ذكاء اصطناعي.'],
       ['كيف أضيف موقعي؟', 'راسلوا contact@symloop.com مع رابط صفحة الإعلانات واسم الناشر. الإدراج مجاني.'],
     ],
-    related: [['التكنولوجيا في الجزائر: كل قوائمنا', '/tech-algerie/'], ['برنامج الرد على المناقصات بالذكاء الاصطناعي', IA], ['إنشاء منصة على الإنترنت', PLATEFORME], ['اختيار وكالة تطوير', CHOISIR], ['القرار في الجريدة الرسمية رقم 17 (PDF بالفرنسية)', JO], ['ما تبنيه Symloop', '/services/software-engineering/']],
+    related: [['التكنولوجيا في الجزائر: كل قوائمنا', '/tech-algerie/'], ['برنامج الرد على المناقصات بالذكاء الاصطناعي', IA], ['مناقصة برمجيات: دفتر الشروط التقني لهيئة عمومية', TENDER], ['إنشاء منصة على الإنترنت', PLATEFORME], ['اختيار وكالة تطوير', CHOISIR], ['القرار في الجريدة الرسمية رقم 17 (PDF بالفرنسية)', JO], ['ما تبنيه Symloop', '/services/software-engineering/']],
   },
 };
 export default function Page({ locale }) {

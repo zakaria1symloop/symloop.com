@@ -88,6 +88,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous combien de courriers par jour, combien de services, et comment vous numérotez aujourd'hui : nous commençons par une semaine de cadrage", title: "Courrier introuvable, réponse hors délai, cahier du bureau d'ordre, classeur par service, ou plusieurs sites à suivre depuis le siège", body: "Symloop construit le registre de courrier qui correspond à votre organisation : enregistrement, numérisation, affectation, rappels, réponse, suivi. Décrivez-nous vos types de courrier, vos délais et vos circuits de validation." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'Appel d’offres', name: 'Appel d’offres logiciel : le cahier des charges technique d’un organisme public' },
       { href: L.archiver, kind: '2027', name: 'Archiver les documents de l’entreprise : plan de classement, numérisation, recherche' },
       { href: L.intranet, kind: '2027', name: 'Créer un intranet : notes de service, demandes internes, accusé de lecture' },
       { href: L.roles, kind: '2027', name: 'Rôles, droits et journal d’audit : qui voit quoi, qui modifie quoi' },
@@ -162,6 +163,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us how many letters a day, how many departments, and how you number them today: we start with a week of scoping", title: "A letter nobody can find, a reply after the deadline, the mail registry ledger, a binder per department, or several sites to follow from head office", body: "Symloop builds the mail register that fits your organisation: registration, scanning, assignment, reminders, reply, tracking. Describe your types of mail to us, your deadlines and your approval circuits." },
     related: { label: 'Also read', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'Tender', name: 'Software tender: the technical specification of a public body' },
       { href: L.archiver, kind: '2027', name: 'Archiving company documents: filing plan, scanning, search' },
       { href: L.intranet, kind: '2027', name: 'Building an intranet: memos, internal requests, read receipts' },
       { href: L.roles, kind: '2027', name: 'Roles, rights and audit log: who sees what, who changes what' },
@@ -236,6 +238,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا كم رسالة في اليوم، كم مصلحة، وكيف ترقّمون اليوم: نبدأ بأسبوع تأطير", title: "رسالة لا يُعثر عليها، ردّ بعد الأجل، دفتر مكتب التنظيم، حافظة لكل مصلحة، أو عدة مواقع تُتابَع من المقر", body: "Symloop تبني سجل البريد الذي يناسب تنظيمكم: التسجيل، الرقمنة، الإحالة، التذكيرات، الردّ، والمتابعة. صِفوا لنا أنواع بريدكم، آجالكم، ومسارات المصادقة عندكم." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'مناقصة', name: 'مناقصة برمجيات: دفتر الشروط التقني لهيئة عمومية' },
       { href: L.archiver, kind: '2027', name: 'أرشفة وثائق المؤسسة: مخطط الترتيب، الرقمنة، والبحث' },
       { href: L.intranet, kind: '2027', name: 'إنشاء شبكة داخلية: المذكّرات، الطلبات الداخلية، وإشعار القراءة' },
       { href: L.roles, kind: '2027', name: 'الأدوار، الحقوق، وسجل التدقيق: من يرى ماذا، ومن يعدّل ماذا' },

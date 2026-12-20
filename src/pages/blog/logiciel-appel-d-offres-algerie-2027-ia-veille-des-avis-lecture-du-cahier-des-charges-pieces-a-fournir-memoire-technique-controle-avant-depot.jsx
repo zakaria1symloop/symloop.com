@@ -89,6 +89,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous combien d'appels d'offres vous traitez par an, d'où viennent les avis, et ce qui a manqué la dernière fois : nous commençons par trois dossiers passés", title: "Avis vus trop tard, cahier des charges de deux cents pages, pièce oubliée, pièce périmée, mémoire recopié, offre écartée pour un document, ou marchés que vous visez en Algérie depuis la France", body: "Symloop construit l'outil de réponse aux appels d'offres qui correspond à vos marchés : veille sur vos sources, lecture avec numéro de page, bibliothèque de pièces et de réponses, tableau du dossier, contrôle avant dépôt. Décrivez-nous vos marchés, vos documents et vos outils." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'Appel d’offres', name: 'Appel d’offres logiciel : le cahier des charges technique d’un organisme public' },
       { href: L.lecture, kind: '2027', name: 'Lire factures et pièces par IA : des champs vérifiés' },
       { href: L.mesure, kind: '2027', name: 'Mesurer qu’une IA marche : jeu d’évaluation, taux d’erreur, seuil de livraison' },
       { href: L.devis, kind: '2027', name: 'Du devis à la facture sans ressaisie' },
@@ -163,6 +164,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us how many tenders you handle a year, where the notices come from, and what was missing last time: we start from three past bids", title: "Notices seen too late, a two-hundred-page tender document, a forgotten document, an expired document, a copied proposal, a bid rejected over one document, or contracts you are aiming at in Algeria from France", body: "Symloop builds the tender-response tool that fits your contracts: a watch on your sources, reading with page numbers, a library of documents and answers, a bid board, a check before submission. Describe your contracts to us, your documents and your tools." },
     related: { label: 'Also read', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'Tender', name: 'Software tender: the technical specification of a public body' },
       { href: L.lecture, kind: '2027', name: 'Reading invoices and documents with AI: verified fields' },
       { href: L.mesure, kind: '2027', name: 'Measuring that an AI works: evaluation set, error rate, release threshold' },
       { href: L.devis, kind: '2027', name: 'From quote to invoice without retyping' },
@@ -237,6 +239,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا كم مناقصة تعالجون في السنة، من أين تأتي الإعلانات، وما الذي نقص آخر مرة: نبدأ بثلاثة ملفات سابقة", title: "إعلانات تُرى متأخرة، دفتر شروط من مئتي صفحة، وثيقة منسية، وثيقة منتهية الصلاحية، مذكرة منسوخة، عرض مقصى بسبب وثيقة، أو صفقات تستهدفونها في الجزائر من فرنسا", body: "Symloop تبني أداة الرد على المناقصات التي تناسب صفقاتكم: رصد على مصادركم، قراءة برقم الصفحة، مكتبة وثائق وأجوبة، لوحة الملف، ومراقبة قبل الإيداع. صِفوا لنا صفقاتكم، وثائقكم، وأدواتكم." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'مناقصة', name: 'مناقصة برمجيات: دفتر الشروط التقني لهيئة عمومية' },
       { href: L.lecture, kind: '2027', name: 'قراءة الفواتير والوثائق بالذكاء الاصطناعي: حقول مُتحقَّق منها' },
       { href: L.mesure, kind: '2027', name: 'قياس أن الذكاء الاصطناعي يشتغل: مجموعة التقييم، نسبة الخطأ، وعتبة التسليم' },
       { href: L.devis, kind: '2027', name: 'من عرض السعر إلى الفاتورة دون إعادة إدخال' },

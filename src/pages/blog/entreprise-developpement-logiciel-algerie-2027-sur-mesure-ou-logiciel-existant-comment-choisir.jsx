@@ -104,6 +104,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Le point de départ : cinq lignes de votre liste', title: "Un logiciel déjà payé, et une partie du travail qui se fait toujours à côté", body: "Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Venez avec vos cinq contournements les plus lourds : parlons du premier processus à construire. Périmètre écrit, code et comptes à votre nom, une démo toutes les deux semaines." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'Appel d’offres', name: 'Appel d’offres logiciel : le cahier des charges technique d’un organisme public' },
       { href: L.soft, kind: 'Service', name: 'Développement de logiciels sur mesure' },
       { href: L.list, kind: 'Liste', name: 'Développement de logiciel sur mesure en Algérie' },
       { href: L.topit, kind: 'Liste', name: 'Entreprises informatiques en Algérie' },
@@ -198,6 +199,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'The starting point: five lines of your list', title: 'Software already paid for, and part of the work still done beside it', body: 'Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Come with your five heaviest workarounds: let us talk about the first process to build. Written scope, code and accounts in your name, a demo every two weeks.' },
     related: { label: 'Further reading', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'Tender', name: 'Software tender: the technical specification of a public body' },
       { href: L.soft, kind: 'Service', name: 'Custom software development' },
       { href: L.list, kind: 'List', name: 'Custom software development in Algeria' },
       { href: L.topit, kind: 'List', name: 'IT companies in Algeria' },
@@ -292,6 +294,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'نقطة الانطلاق: خمسة أسطر من قائمتكم', title: 'برنامج تدفعون مقابله، وجزء من العمل ما زال يُنجز خارجه', body: 'سلّمت Symloop، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ' + I('100') + ' مشروع. احضروا ومعكم أثقل خمسة حلول جانبية عندكم: لنتحدث عن أول عملية تُبنى. نطاق مكتوب، والكود والحسابات باسمكم، وعرض كل أسبوعين.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/appel-d-offres-developpement-logiciel-algerie-2027-cahier-des-charges-technique-organisme-public/', kind: 'مناقصة', name: 'مناقصة برمجيات: دفتر الشروط التقني لهيئة عمومية' },
       { href: L.soft, kind: 'خدمة', name: 'تطوير البرمجيات على المقاس' },
       { href: L.list, kind: 'قائمة', name: 'تطوير البرمجيات على المقاس في الجزائر' },
       { href: L.topit, kind: 'قائمة', name: 'شركات المعلوماتية في الجزائر' },
