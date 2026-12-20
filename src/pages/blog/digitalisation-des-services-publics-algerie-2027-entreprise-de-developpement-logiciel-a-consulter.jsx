@@ -24,6 +24,7 @@ const L = {
   file: '/blog/systeme-de-gestion-de-file-d-attente-algerie-2027-tickets-appel-au-guichet-temps-d-attente-file-virtuelle-par-telephone-nombre-de-guichets/',
   archive: '/blog/comment-archiver-des-documents-en-entreprise-en-algerie-2027-papier-et-numerique-plan-de-classement-nom-des-fichiers-numerisation-recherche/',
   entreprise: '/blog/entreprise-developpement-logiciel-algerie-2027-sur-mesure-ou-logiciel-existant-comment-choisir/',
+  iapublique: '/blog/ia-administration-publique-algerie-2027-usages-concrets-modele-prive-heberge-sur-place/',
 };
 
 const CONTENT = {
@@ -268,6 +269,7 @@ const CONTENT = {
     related: { label: 'À lire aussi', items: [
       { href: L.logiciel, kind: 'Appel d’offres logiciel', name: 'Le cahier des charges technique d’un organisme public' },
       { href: L.siteweb, kind: 'Appel d’offres site web', name: 'Site ou portail d’un organisme public' },
+      { href: L.iapublique, kind: 'IA', name: 'IA dans l’administration publique : usages et modèle privé sur place' },
       { href: L.courrier, kind: 'Organisme', name: 'Courrier et bureau d’ordre' },
       { href: L.file, kind: 'Guichet', name: 'Gestion de file d’attente' },
       { href: L.archive, kind: 'Documents', name: 'Archiver des documents' },
@@ -518,6 +520,7 @@ const CONTENT = {
     related: { label: 'Read next', items: [
       { href: L.logiciel, kind: 'Software tender', name: 'The technical specification of a public body' },
       { href: L.siteweb, kind: 'Website tender', name: 'A public body’s website or portal' },
+      { href: L.iapublique, kind: 'AI', name: 'AI in public administration: uses and a private model on site' },
       { href: L.courrier, kind: 'Public body', name: 'Mail and registry office' },
       { href: L.file, kind: 'Counter', name: 'Queue management' },
       { href: L.archive, kind: 'Documents', name: 'Archiving documents' },
@@ -768,6 +771,7 @@ const CONTENT = {
     related: { label: 'اقرأ أيضاً', items: [
       { href: L.logiciel, kind: 'مناقصة برمجيات', name: 'دفتر الشروط التقني لهيئة عمومية' },
       { href: L.siteweb, kind: 'مناقصة موقع إلكتروني', name: 'موقع أو بوابة هيئة عمومية' },
+      { href: L.iapublique, kind: 'ذكاء اصطناعي', name: 'الذكاء الاصطناعي في الإدارة العمومية: الاستعمالات ونموذج خاص في عين المكان' },
       { href: L.courrier, kind: 'هيئة', name: 'البريد ومكتب التنظيم' },
       { href: L.file, kind: 'الشبّاك', name: 'تسيير الطوابير' },
       { href: L.archive, kind: 'الوثائق', name: 'أرشفة الوثائق' },
