@@ -23,6 +23,7 @@ const L = {
   courrier: '/blog/logiciel-gestion-de-courrier-bureau-d-ordre-algerie-2027-courrier-arrivee-depart-enregistrement-numerisation-affectation-delai-de-reponse/',
   entreprise: '/blog/entreprise-developpement-logiciel-algerie-2027-sur-mesure-ou-logiciel-existant-comment-choisir/',
   siteweb: '/blog/appel-d-offres-site-web-algerie-2027-cahier-des-charges-technique-portail-organisme-public/',
+  digital: '/blog/digitalisation-des-services-publics-algerie-2027-entreprise-de-developpement-logiciel-a-consulter/',
 };
 
 const CONTENT = {
@@ -209,6 +210,7 @@ const CONTENT = {
     cta: { eyebrow: 'Votre consultation, votre cahier', title: 'Parlons de la partie technique', body: 'Envoyez-nous votre besoin en deux pages, ou seulement la liste de vos cas d’usage. C’est assez pour dire comment découper en lots et quoi montrer à la première démonstration. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, code et comptes à votre nom, une démo toutes les deux semaines.' },
     related: { label: 'À lire aussi', items: [
       { href: L.siteweb, kind: 'Appel d’offres site web', name: 'Site ou portail d’un organisme public : le cahier des charges technique' },
+      { href: L.digital, kind: 'Service public en ligne', name: 'Digitalisation des services publics : ce qu’il faut construire' },
       { href: L.cahier, kind: 'Cahier des charges', name: 'Quoi écrire, comparer trois devis' },
       { href: L.entreprise, kind: 'Choisir', name: 'Sur mesure ou logiciel existant' },
       { href: L.courrier, kind: 'Organisme', name: 'Courrier et bureau d’ordre' },
@@ -402,6 +404,7 @@ const CONTENT = {
     cta: { eyebrow: 'Your consultation, your specification', title: 'Let us talk about the technical part', body: 'Send us your need in two pages, or only the list of your use cases. That is enough to say how to split into lots and what to show at the first demonstration. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, code and accounts in your name, a demo every two weeks.' },
     related: { label: 'Read next', items: [
       { href: L.siteweb, kind: 'Website tender', name: 'A public body’s website or portal: the technical specification' },
+      { href: L.digital, kind: 'Online public service', name: 'Digitalisation of public services: what has to be built' },
       { href: L.cahier, kind: 'Specification', name: 'What to write, comparing three quotes' },
       { href: L.entreprise, kind: 'Choosing', name: 'Custom or existing software' },
       { href: L.courrier, kind: 'Public body', name: 'Mail and registry office' },
@@ -595,6 +598,7 @@ const CONTENT = {
     cta: { eyebrow: 'استشارتكم ودفتر شروطكم', title: 'لنتحدث عن الجزء التقني', body: `أرسلوا إلينا حاجتكم في صفحتين، أو قائمة حالات الاستعمال فقط. هذا يكفي لنقول كيف يُقسَّم العمل إلى حصص وما الذي يُعرض في أول عرض تجريبي. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I(100)} مشروع. نطاق مكتوب قبل البداية، والكود والحسابات باسمكم، وعرض تجريبي كل أسبوعين.` },
     related: { label: 'اقرأ أيضاً', items: [
       { href: L.siteweb, kind: 'مناقصة موقع إلكتروني', name: 'موقع أو بوابة هيئة عمومية: دفتر الشروط التقني' },
+      { href: L.digital, kind: 'خدمة عمومية رقمية', name: 'رقمنة الخدمات العمومية: ما الذي يجب بناؤه' },
       { href: L.cahier, kind: 'دفتر الشروط', name: 'ماذا يُكتب، ومقارنة ثلاثة عروض أسعار' },
       { href: L.entreprise, kind: 'الاختيار', name: 'على المقاس أم برمجية موجودة' },
       { href: L.courrier, kind: 'هيئة', name: 'البريد ومكتب التنظيم' },

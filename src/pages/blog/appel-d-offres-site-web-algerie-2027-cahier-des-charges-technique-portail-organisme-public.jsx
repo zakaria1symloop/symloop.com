@@ -25,6 +25,7 @@ const L = {
   refonte: '/blog/refonte-site-web-algerie-2027-refaire-son-site-sans-perdre-google-redirections-contenu/',
   domaine: '/blog/nom-de-domaine-hebergement-site-web-entreprise-algerie-2027-qui-possede-quoi-domaine-expire-ancien-prestataire-reprendre-la-main/',
   formulaire: '/blog/comment-faire-un-formulaire-en-ligne-en-algerie-2027-inscriptions-demandes-de-devis-reponses-dans-un-tableur-doublons-spam-accuse-de-reception/',
+  digital: '/blog/digitalisation-des-services-publics-algerie-2027-entreprise-de-developpement-logiciel-a-consulter/',
 };
 
 const CONTENT = {
@@ -261,6 +262,7 @@ const CONTENT = {
     cta: { eyebrow: 'Votre site, votre cahier', title: 'Parlons de votre site ou de votre portail', body: 'Envoyez-nous la liste de vos rubriques et de vos démarches, ou seulement l’adresse du site actuel. C’est assez pour dire comment découper le travail et quoi montrer à la première démonstration. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, code et comptes à votre nom, une démo toutes les deux semaines.' },
     related: { label: 'À lire aussi', items: [
       { href: L.logiciel, kind: 'Appel d’offres', name: 'Appel d’offres logiciel : le cahier des charges technique' },
+      { href: L.digital, kind: 'Service public en ligne', name: 'Digitalisation des services publics : ce qu’il faut construire' },
       { href: L.cahier, kind: 'Cahier des charges', name: 'Site web : un exemple rempli, page par page' },
       { href: L.refonte, kind: 'Refonte', name: 'Refaire son site sans perdre ses adresses' },
       { href: L.domaine, kind: 'Comptes', name: 'Nom de domaine et hébergement : qui possède quoi' },
@@ -503,6 +505,7 @@ const CONTENT = {
     cta: { eyebrow: 'Your site, your specification', title: 'Let us talk about your website or portal', body: 'Send us the list of your sections and procedures, or only the address of the current site. That is enough to say how to split the work and what to show at the first demonstration. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, code and accounts in your name, a demo every two weeks.' },
     related: { label: 'Read next', items: [
       { href: L.logiciel, kind: 'Tender', name: 'Software tender: the technical specification' },
+      { href: L.digital, kind: 'Online public service', name: 'Digitalisation of public services: what has to be built' },
       { href: L.cahier, kind: 'Brief', name: 'Website: a filled example, page by page' },
       { href: L.refonte, kind: 'Redesign', name: 'Rebuilding a site without losing its addresses' },
       { href: L.domaine, kind: 'Accounts', name: 'Domain name and hosting: who owns what' },
@@ -745,6 +748,7 @@ const CONTENT = {
     cta: { eyebrow: 'موقعكم ودفتر شروطكم', title: 'لنتحدث عن موقعكم أو بوابتكم', body: `أرسلوا إلينا قائمة أقسامكم وإجراءاتكم، أو عنوان الموقع الحالي فقط. هذا يكفي لنقول كيف يُقسَّم العمل وما الذي يُعرض في أول عرض تجريبي. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I(100)} مشروع. نطاق مكتوب قبل البداية، والكود والحسابات باسمكم، وعرض تجريبي كل أسبوعين.` },
     related: { label: 'اقرأ أيضاً', items: [
       { href: L.logiciel, kind: 'مناقصة', name: 'مناقصة برمجيات: دفتر الشروط التقني' },
+      { href: L.digital, kind: 'خدمة عمومية رقمية', name: 'رقمنة الخدمات العمومية: ما الذي يجب بناؤه' },
       { href: L.cahier, kind: 'دفتر الشروط', name: 'موقع إلكتروني: مثال مملوء، صفحة بصفحة' },
       { href: L.refonte, kind: 'إعادة تصميم', name: 'تجديد الموقع دون ضياع عناوينه' },
       { href: L.domaine, kind: 'الحسابات', name: 'اسم النطاق والاستضافة: من يملك ماذا' },
