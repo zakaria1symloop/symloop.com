@@ -21,6 +21,7 @@ const L = {
   choisir: '/blog/comment-choisir-son-agence-de-developpement-en-algerie-guide-2027/',
   cahier: '/blog/cahier-des-charges-application-plateforme-algerie-2027-quoi-ecrire-comparer-trois-devis/',
   existant: '/blog/entreprise-developpement-logiciel-algerie-2027-sur-mesure-ou-logiciel-existant-comment-choisir/',
+  tickets: '/blog/logiciel-gestion-de-tickets-algerie-2027-application-de-ticketing-interne-mobile-tableau-de-bord/',
 };
 
 const CONTENT = {
@@ -180,6 +181,7 @@ const CONTENT = {
       { href: L.choisir, kind: 'Guide', name: 'Comment choisir son agence de développement en Algérie' },
       { href: L.cahier, kind: 'Cahier des charges', name: 'Quoi écrire, et comment comparer trois devis' },
       { href: L.existant, kind: 'Avant de consulter', name: 'Sur mesure ou logiciel existant' },
+      { href: L.tickets, kind: 'Guide', name: 'Logiciel de gestion de tickets : une application de ticketing interne' },
       { href: L.soft, kind: 'Services', name: 'Logiciels sur mesure et plateformes web' },
       { href: L.mobile, kind: 'Services', name: 'Applications mobiles' },
       { href: L.ai, kind: 'Services', name: 'L’IA chez Symloop' },
@@ -344,6 +346,7 @@ const CONTENT = {
       { href: L.choisir, kind: 'Guide', name: 'How to choose a development agency in Algeria' },
       { href: L.cahier, kind: 'Specification', name: 'What to write, and how to compare three quotes' },
       { href: L.existant, kind: 'Before consulting', name: 'Custom or existing software' },
+      { href: L.tickets, kind: 'Guide', name: 'Ticket management application: an internal ticketing platform' },
       { href: L.soft, kind: 'Services', name: 'Custom software and web platforms' },
       { href: L.mobile, kind: 'Services', name: 'Mobile apps' },
       { href: L.ai, kind: 'Services', name: 'AI at Symloop' },
@@ -508,6 +511,7 @@ const CONTENT = {
       { href: L.choisir, kind: 'دليل', name: 'كيف تختار وكالة تطوير في الجزائر' },
       { href: L.cahier, kind: 'دفتر الشروط', name: 'ماذا يُكتب، وكيف تُقارَن ثلاثة عروض أسعار' },
       { href: L.existant, kind: 'قبل الاستشارة', name: 'على المقاس أم برنامج جاهز' },
+      { href: L.tickets, kind: 'دليل', name: 'برنامج إدارة التذاكر: تطبيق داخلي مع تطبيق جوال ولوحة تحكم' },
       { href: L.soft, kind: 'خدمات', name: 'البرمجيات على المقاس ومنصات الويب' },
       { href: L.mobile, kind: 'خدمات', name: 'تطبيقات الجوال' },
       { href: L.ai, kind: 'خدمات', name: `الذكاء الاصطناعي عند ${I('Symloop')}` },
