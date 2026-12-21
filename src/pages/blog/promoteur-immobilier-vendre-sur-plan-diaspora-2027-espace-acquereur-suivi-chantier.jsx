@@ -89,6 +89,7 @@ const CONTENT = {
       { href: '/blog/creer-equivalent-booking-algerie-2027-reservation-hotels-depuis-la-france/', kind: 'Série #06', name: "Créer l'équivalent de Booking en Algérie en 2027" },
       { href: '/blog/gerer-son-commerce-en-algerie-depuis-la-france-2027-caisse-stock-ventes-a-distance/', kind: '2027', name: 'Gérer son commerce en Algérie depuis la France en 2027' },
       { href: '/blog/agent-ia-entreprise-algerie-2027-par-ou-commencer-ce-qui-marche/', kind: '2027', name: 'Agent IA en entreprise en Algérie en 2027' },
+      { href: '/blog/logiciel-syndic-copropriete-algerie-2027-application-residents-appels-de-charges-reclamations/', kind: 'Syndic', name: 'Logiciel syndic : gérer la résidence après la livraison' },
     ] },
   },
   en: {
@@ -172,6 +173,7 @@ const CONTENT = {
       { href: '/blog/creer-equivalent-booking-algerie-2027-reservation-hotels-depuis-la-france/', kind: 'Series #06', name: 'Building the Booking of Algeria in 2027' },
       { href: '/blog/gerer-son-commerce-en-algerie-depuis-la-france-2027-caisse-stock-ventes-a-distance/', kind: '2027', name: 'Running a business in Algeria from France in 2027' },
       { href: '/blog/agent-ia-entreprise-algerie-2027-par-ou-commencer-ce-qui-marche/', kind: '2027', name: 'AI agents in Algerian companies in 2027' },
+      { href: '/blog/logiciel-syndic-copropriete-algerie-2027-application-residents-appels-de-charges-reclamations/', kind: 'Syndic', name: 'Syndic software: managing the residence after delivery' },
     ] },
   },
   ar: {
@@ -255,6 +257,7 @@ const CONTENT = {
       { href: '/blog/creer-equivalent-booking-algerie-2027-reservation-hotels-depuis-la-france/', kind: 'سلسلة #06', name: 'إنشاء مقابل Booking في الجزائر سنة 2027' },
       { href: '/blog/gerer-son-commerce-en-algerie-depuis-la-france-2027-caisse-stock-ventes-a-distance/', kind: '2027', name: 'تسيير تجارتك في الجزائر من فرنسا سنة 2027' },
       { href: '/blog/agent-ia-entreprise-algerie-2027-par-ou-commencer-ce-qui-marche/', kind: '2027', name: 'وكيل الذكاء الاصطناعي في المؤسسة بالجزائر سنة 2027' },
+      { href: '/blog/logiciel-syndic-copropriete-algerie-2027-application-residents-appels-de-charges-reclamations/', kind: 'السانديك', name: 'برنامج السانديك: تسيير الإقامة بعد التسليم' },
     ] },
   },
 };
