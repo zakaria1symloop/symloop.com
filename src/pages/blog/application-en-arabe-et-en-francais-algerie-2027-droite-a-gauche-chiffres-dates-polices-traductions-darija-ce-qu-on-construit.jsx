@@ -125,6 +125,7 @@ const CONTENT = {
       { href: L.notif, kind: '2027', name: 'Notifications : quel canal pour quel message' },
       { href: L.whatsapp, kind: '2027', name: 'Un agent IA sur WhatsApp' },
       { href: L.mobile, kind: '2027', name: 'Mettre à jour une application mobile sans la casser' },
+      { href: '/blog/site-multilingue-algerie-2027-site-web-en-arabe-francais-anglais-une-adresse-par-langue/', kind: '2027', name: 'Site multilingue : une adresse par langue' },
     ] },
   },
   en: {
@@ -227,6 +228,7 @@ const CONTENT = {
       { href: L.notif, kind: '2027', name: 'Notifications: which channel for which message' },
       { href: L.whatsapp, kind: '2027', name: 'An AI agent on WhatsApp' },
       { href: L.mobile, kind: '2027', name: 'Updating a mobile app without breaking it' },
+      { href: '/blog/site-multilingue-algerie-2027-site-web-en-arabe-francais-anglais-une-adresse-par-langue/', kind: '2027', name: 'Multilingual website: one address per language' },
     ] },
   },
   ar: {
@@ -329,6 +331,7 @@ const CONTENT = {
       { href: L.notif, kind: '2027', name: 'الإشعارات: أي قناة لأي رسالة' },
       { href: L.whatsapp, kind: '2027', name: 'وكيل ذكاء اصطناعي على WhatsApp' },
       { href: L.mobile, kind: '2027', name: 'تحديث تطبيق محمول دون كسره' },
+      { href: '/blog/site-multilingue-algerie-2027-site-web-en-arabe-francais-anglais-une-adresse-par-langue/', kind: '2027', name: 'موقع متعدد اللغات: رابط لكل لغة' },
     ] },
   },
 };
