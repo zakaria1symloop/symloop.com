@@ -92,6 +92,7 @@ const CONTENT = {
       { href: L.file, kind: '2027', name: 'Système de gestion de file d’attente : tickets, appel, attente estimée' },
       { href: L.roles, kind: '2027', name: 'Rôles, droits et journal d’audit : qui voit quoi' },
       { href: L.sauvegarde, kind: '2027', name: 'Si le serveur meurt demain : sauvegardes et restauration testée' },
+      { href: '/blog/logiciel-hopital-clinique-algerie-2027-dossier-patient-admissions-bloc-facturation-des-sejours/', kind: '2027', name: 'Logiciel hôpital et clinique : dossier patient, admissions, lits, bloc, facturation des séjours' },
     ] },
   },
   en: {
@@ -166,6 +167,7 @@ const CONTENT = {
       { href: L.file, kind: '2027', name: 'Queue management system: tickets, calling, estimated wait' },
       { href: L.roles, kind: '2027', name: 'Roles, rights and audit log: who sees what' },
       { href: L.sauvegarde, kind: '2027', name: 'If the server dies tomorrow: backups and tested restoration' },
+      { href: '/blog/logiciel-hopital-clinique-algerie-2027-dossier-patient-admissions-bloc-facturation-des-sejours/', kind: '2027', name: 'Hospital and clinic software: patient file, admissions, beds, theatre, billing of stays' },
     ] },
   },
   ar: {
@@ -240,6 +242,7 @@ const CONTENT = {
       { href: L.file, kind: '2027', name: 'نظام تسيير الطوابير: التذاكر، النداء، والانتظار المقدَّر' },
       { href: L.roles, kind: '2027', name: 'الأدوار، الحقوق، وسجل التدقيق: من يرى ماذا' },
       { href: L.sauvegarde, kind: '2027', name: 'إذا مات الخادم غداً: النسخ الاحتياطية والاسترجاع المجرَّب' },
+      { href: '/blog/logiciel-hopital-clinique-algerie-2027-dossier-patient-admissions-bloc-facturation-des-sejours/', kind: '2027', name: 'برنامج المستشفى والمصحّة: ملف المريض، والقبول، والأسرّة، وقاعة العمليات، وفوترة الإقامات' },
     ] },
   },
 };
