@@ -70,6 +70,7 @@ const CONTENT = {
       { href: '/blog/payer-cloud-ia-depuis-algerie-carte-internationale-solutions-2026/', kind: 'Problème', name: "Payer le cloud et l'IA depuis l'Algérie" },
       { href: '/blog/lancer-un-saas-en-algerie-2027-abonnement-paiement-calendrier/', kind: '2027', name: 'Lancer un SaaS en Algérie en 2027' },
       { href: '/blog/agence-immobiliere-whatsapp-google-sheets-organiser-equipe-algerie-2026/', kind: 'Problème', name: 'Une agence immobilière sur WhatsApp et Google Sheets' },
+      { href: '/blog/automatisation-entreprise-algerie-2027-quelles-taches-automatiser-d-abord/', kind: '2027', name: 'Automatisation entreprise : quelles tâches automatiser d’abord' },
     ] },
   },
   en: {
@@ -134,6 +135,7 @@ const CONTENT = {
       { href: '/blog/payer-cloud-ia-depuis-algerie-carte-internationale-solutions-2026/', kind: 'Problem', name: 'Paying for cloud and AI from Algeria' },
       { href: '/blog/lancer-un-saas-en-algerie-2027-abonnement-paiement-calendrier/', kind: '2027', name: 'Launching a SaaS in Algeria in 2027' },
       { href: '/blog/agence-immobiliere-whatsapp-google-sheets-organiser-equipe-algerie-2026/', kind: 'Problem', name: 'A real-estate agency on WhatsApp and Google Sheets' },
+      { href: '/blog/automatisation-entreprise-algerie-2027-quelles-taches-automatiser-d-abord/', kind: '2027', name: 'Business automation: which tasks to automate first' },
     ] },
   },
   ar: {
@@ -198,6 +200,7 @@ const CONTENT = {
       { href: '/blog/payer-cloud-ia-depuis-algerie-carte-internationale-solutions-2026/', kind: 'مشكلة', name: 'الدفع للسحابة والذكاء الاصطناعي من الجزائر' },
       { href: '/blog/lancer-un-saas-en-algerie-2027-abonnement-paiement-calendrier/', kind: '2027', name: 'إطلاق SaaS في الجزائر سنة 2027' },
       { href: '/blog/agence-immobiliere-whatsapp-google-sheets-organiser-equipe-algerie-2026/', kind: 'مشكلة', name: 'وكالة عقارية على واتساب وجوجل شيتس' },
+      { href: '/blog/automatisation-entreprise-algerie-2027-quelles-taches-automatiser-d-abord/', kind: '2027', name: 'أتمتة المؤسسة: أي المهام تُؤتمَت أولاً' },
     ] },
   },
 };
