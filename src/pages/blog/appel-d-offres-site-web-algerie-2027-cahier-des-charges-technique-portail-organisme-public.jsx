@@ -26,6 +26,7 @@ const L = {
   domaine: '/blog/nom-de-domaine-hebergement-site-web-entreprise-algerie-2027-qui-possede-quoi-domaine-expire-ancien-prestataire-reprendre-la-main/',
   formulaire: '/blog/comment-faire-un-formulaire-en-ligne-en-algerie-2027-inscriptions-demandes-de-devis-reponses-dans-un-tableur-doublons-spam-accuse-de-reception/',
   digital: '/blog/digitalisation-des-services-publics-algerie-2027-entreprise-de-developpement-logiciel-a-consulter/',
+  maintenance: '/blog/maintenance-site-web-algerie-2027-mises-a-jour-sauvegardes-surveillance-chaque-mois/',
 };
 
 const CONTENT = {
@@ -266,6 +267,7 @@ const CONTENT = {
       { href: L.cahier, kind: 'Cahier des charges', name: 'Site web : un exemple rempli, page par page' },
       { href: L.refonte, kind: 'Refonte', name: 'Refaire son site sans perdre ses adresses' },
       { href: L.domaine, kind: 'Comptes', name: 'Nom de domaine et hébergement : qui possède quoi' },
+      { href: L.maintenance, kind: 'Après la livraison', name: 'Maintenance site web : ce qu’il faut faire chaque mois' },
       { href: L.topweb, kind: 'Liste', name: 'Agences de création de site web' },
       { href: L.topit, kind: 'Liste', name: 'Entreprises informatiques en Algérie' },
       { href: L.soft, kind: 'Services', name: 'Plateformes web et logiciels sur mesure' },
@@ -509,6 +511,7 @@ const CONTENT = {
       { href: L.cahier, kind: 'Brief', name: 'Website: a filled example, page by page' },
       { href: L.refonte, kind: 'Redesign', name: 'Rebuilding a site without losing its addresses' },
       { href: L.domaine, kind: 'Accounts', name: 'Domain name and hosting: who owns what' },
+      { href: L.maintenance, kind: 'After delivery', name: 'Website maintenance: what has to be done every month' },
       { href: L.topweb, kind: 'List', name: 'Website creation agencies' },
       { href: L.topit, kind: 'List', name: 'IT companies in Algeria' },
       { href: L.soft, kind: 'Services', name: 'Web platforms and custom software' },
@@ -752,6 +755,7 @@ const CONTENT = {
       { href: L.cahier, kind: 'دفتر الشروط', name: 'موقع إلكتروني: مثال مملوء، صفحة بصفحة' },
       { href: L.refonte, kind: 'إعادة تصميم', name: 'تجديد الموقع دون ضياع عناوينه' },
       { href: L.domaine, kind: 'الحسابات', name: 'اسم النطاق والاستضافة: من يملك ماذا' },
+      { href: L.maintenance, kind: 'بعد التسليم', name: 'صيانة الموقع الإلكتروني: ما يجب فعله كل شهر' },
       { href: L.topweb, kind: 'قائمة', name: 'وكالات إنشاء المواقع الإلكترونية' },
       { href: L.topit, kind: 'قائمة', name: 'شركات المعلوماتية في الجزائر' },
       { href: L.soft, kind: 'خدمات', name: 'منصات الويب والبرمجيات على المقاس' },
