@@ -93,6 +93,7 @@ const CONTENT = {
       { href: L.roles, kind: '2027', name: 'Rôles, droits et journal d’audit : qui voit quoi, qui modifie quoi' },
       { href: L.achats, kind: '2027', name: 'Demandes d’achat : approbation, budget engagé, bon de commande' },
       { href: L.offres, kind: '2027', name: 'Logiciel appel d’offres : veille, lecture du cahier des charges, pièces à fournir' },
+      { href: '/blog/logiciel-avocat-algerie-2027-dossiers-audiences-echeances-documents-honoraires-ia-privee/', kind: '2027', name: 'Logiciel avocat : dossiers, audiences, échéances, documents, honoraires, IA privée' },
     ] },
   },
   en: {
@@ -167,6 +168,7 @@ const CONTENT = {
       { href: L.roles, kind: '2027', name: 'Roles, rights and audit log: who sees what, who changes what' },
       { href: L.achats, kind: '2027', name: 'Purchase requests: approval, committed budget, purchase order' },
       { href: L.offres, kind: '2027', name: 'Tender software: watch, reading the tender document, documents to supply' },
+      { href: '/blog/logiciel-avocat-algerie-2027-dossiers-audiences-echeances-documents-honoraires-ia-privee/', kind: '2027', name: 'Law firm software: case files, hearings, deadlines, documents, fees, private AI' },
     ] },
   },
   ar: {
@@ -241,6 +243,7 @@ const CONTENT = {
       { href: L.roles, kind: '2027', name: 'الأدوار، الصلاحيات، وسجل التدقيق: من يرى ماذا، ومن يغيّر ماذا' },
       { href: L.achats, kind: '2027', name: 'طلبات الشراء: المصادقة، الميزانية الملتزَم بها، وأمر الشراء' },
       { href: L.offres, kind: '2027', name: 'برنامج المناقصات: الرصد، قراءة دفتر الشروط، والوثائق المطلوبة' },
+      { href: '/blog/logiciel-avocat-algerie-2027-dossiers-audiences-echeances-documents-honoraires-ia-privee/', kind: '2027', name: 'برنامج المحامي: الملفات، والجلسات، والآجال، والوثائق، والأتعاب، وذكاء اصطناعي خاص' },
     ] },
   },
 };
