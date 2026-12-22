@@ -92,6 +92,7 @@ const CONTENT = {
       { href: L.agro, kind: '2027', name: 'Logiciel agroalimentaire : traçabilité des lots, rendement, contrôles' },
       { href: L.horsligne, kind: '2027', name: 'Application hors ligne : base locale, synchronisation, conflits' },
       { href: L.dashboard, kind: '2027', name: 'Le tableau de bord en temps réel : une définition par chiffre' },
+      { href: '/blog/logiciel-gestion-de-troupeau-algerie-2027-bovin-ovin-identification-reproduction-lait-sante/', kind: '2027', name: 'Logiciel gestion de troupeau : bovins, ovins, reproduction, lait, santé' },
     ] },
   },
   en: {
@@ -166,6 +167,7 @@ const CONTENT = {
       { href: L.agro, kind: '2027', name: 'Food manufacturing software: batch traceability, yield, checks' },
       { href: L.horsligne, kind: '2027', name: 'Offline application: local database, synchronisation, conflicts' },
       { href: L.dashboard, kind: '2027', name: 'The real-time dashboard: one definition per figure' },
+      { href: '/blog/logiciel-gestion-de-troupeau-algerie-2027-bovin-ovin-identification-reproduction-lait-sante/', kind: '2027', name: 'Herd management software: cattle, sheep, breeding, milk, health' },
     ] },
   },
   ar: {
@@ -240,6 +242,7 @@ const CONTENT = {
       { href: L.agro, kind: '2027', name: 'برنامج الصناعة الغذائية: تتبّع الدفعات، المردود، والمراقبات' },
       { href: L.horsligne, kind: '2027', name: 'التطبيق دون اتصال: قاعدة محلية، تزامن، وتعارضات' },
       { href: L.dashboard, kind: '2027', name: 'لوحة القيادة في الزمن الحقيقي: تعريف لكل رقم' },
+      { href: '/blog/logiciel-gestion-de-troupeau-algerie-2027-bovin-ovin-identification-reproduction-lait-sante/', kind: '2027', name: 'برنامج تسيير القطيع: الأبقار، الأغنام، التكاثر، الحليب، الصحة' },
     ] },
   },
 };
