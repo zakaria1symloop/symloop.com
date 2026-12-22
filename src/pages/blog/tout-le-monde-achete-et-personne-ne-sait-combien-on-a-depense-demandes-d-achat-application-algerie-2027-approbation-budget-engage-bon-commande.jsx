@@ -94,6 +94,7 @@ const CONTENT = {
       { href: L.controle, kind: '2027', name: 'Le même défaut revient : contrôle à la réception, facture bloquée' },
       { href: L.roles, kind: '2027', name: 'Rôles, droits, journal d’audit : approbations' },
       { href: L.caisse, kind: '2027', name: 'La caisse ne tombe jamais juste : sessions de caisse, sorties avec motif' },
+      { href: '/blog/logiciel-note-de-frais-algerie-2027-application-mobile-photo-du-recu-validation-remboursement/', kind: '2027', name: 'Logiciel note de frais : application mobile, photo du reçu, validation, remboursement' },
     ] },
   },
   en: {
@@ -164,6 +165,7 @@ const CONTENT = {
       { href: L.controle, kind: '2027', name: 'The same defect comes back: incoming inspection, blocked invoice' },
       { href: L.roles, kind: '2027', name: 'Roles, rights, audit log: approvals' },
       { href: L.caisse, kind: '2027', name: 'The till never balances: cash sessions, paid-outs with reason' },
+      { href: '/blog/logiciel-note-de-frais-algerie-2027-application-mobile-photo-du-recu-validation-remboursement/', kind: '2027', name: 'Expense report software: mobile app, photo of the receipt, approval, payback' },
     ] },
   },
   ar: {
@@ -234,6 +236,7 @@ const CONTENT = {
       { href: L.controle, kind: '2027', name: 'العيب نفسه يعود: مراقبة الاستلام، فاتورة محجوزة' },
       { href: L.roles, kind: '2027', name: 'أدوار، صلاحيات، سجل تدقيق: موافقات' },
       { href: L.caisse, kind: '2027', name: 'الصندوق لا يتوازن أبداً: جلسات صندوق، خروج بسبب' },
+      { href: '/blog/logiciel-note-de-frais-algerie-2027-application-mobile-photo-du-recu-validation-remboursement/', kind: '2027', name: 'برنامج مذكرات المصاريف: تطبيق جوال، تصوير الوصل، مصادقة، تعويض' },
     ] },
   },
 };
