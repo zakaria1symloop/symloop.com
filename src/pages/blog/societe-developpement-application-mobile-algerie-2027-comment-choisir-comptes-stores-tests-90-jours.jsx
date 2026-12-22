@@ -109,6 +109,7 @@ const CONTENT = {
       { href: L.maj, kind: '2027', name: 'Mettre à jour une application sans la casser' },
       { href: L.lente, kind: '2027', name: 'Application lente sur un réseau faible' },
       { href: L.panne, kind: '2027', name: 'Savoir que votre application est en panne avant vos clients' },
+      { href: '/blog/meilleure-societe-de-developpement-en-algerie-2027-10-verifications-certificat-iso-portfolio-avis/', kind: '2027', name: 'Meilleure société de développement en Algérie : 10 vérifications avant de signer' },
     ] },
   },
   en: {
@@ -199,6 +200,7 @@ const CONTENT = {
       { href: L.maj, kind: '2027', name: 'Updating an app without breaking it' },
       { href: L.lente, kind: '2027', name: 'A slow app on a weak network' },
       { href: L.panne, kind: '2027', name: 'Knowing your app is down before your customers do' },
+      { href: '/blog/meilleure-societe-de-developpement-en-algerie-2027-10-verifications-certificat-iso-portfolio-avis/', kind: '2027', name: 'Best software development company in Algeria: 10 checks before signing' },
     ] },
   },
   ar: {
@@ -289,6 +291,7 @@ const CONTENT = {
       { href: L.maj, kind: '2027', name: 'تحديث التطبيق دون كسره' },
       { href: L.lente, kind: '2027', name: 'التطبيق البطيء على شبكة ضعيفة' },
       { href: L.panne, kind: '2027', name: 'معرفة أن تطبيقكم معطَّل قبل زبائنكم' },
+      { href: '/blog/meilleure-societe-de-developpement-en-algerie-2027-10-verifications-certificat-iso-portfolio-avis/', kind: '2027', name: 'أفضل شركة تطوير برمجيات في الجزائر: عشرة تحقّقات قبل التوقيع' },
     ] },
   },
 };
