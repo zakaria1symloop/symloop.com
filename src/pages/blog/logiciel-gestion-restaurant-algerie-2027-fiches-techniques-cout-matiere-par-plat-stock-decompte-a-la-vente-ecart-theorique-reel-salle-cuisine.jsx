@@ -92,6 +92,7 @@ const CONTENT = {
       { href: L.fidelite, kind: '2027', name: 'Programme de fidélité : café, fast-food, chaîne, points à la caisse' },
       { href: L.franchise, kind: '2027', name: 'Créer une franchise : catalogue central, caisse commune, redevances' },
       { href: L.caisse, kind: '2027', name: 'Les sessions de caisse : fond de caisse, comptage, écart, dépôt' },
+      { href: '/blog/logiciel-haccp-algerie-2027-application-mobile-releves-de-temperature-tracabilite-nettoyage/', kind: '2027', name: 'Logiciel HACCP : relevés de température, nettoyage, étiquettes, trace du lot' },
     ] },
   },
   en: {
@@ -166,6 +167,7 @@ const CONTENT = {
       { href: L.fidelite, kind: '2027', name: 'Loyalty programme: café, fast food, chain, points at the till' },
       { href: L.franchise, kind: '2027', name: 'Creating a franchise: central catalogue, common till, royalties' },
       { href: L.caisse, kind: '2027', name: 'Till sessions: float, counting, variance, bank deposit' },
+      { href: '/blog/logiciel-haccp-algerie-2027-application-mobile-releves-de-temperature-tracabilite-nettoyage/', kind: '2027', name: 'HACCP software: temperature readings, cleaning, labels, batch trace' },
     ] },
   },
   ar: {
@@ -240,6 +242,7 @@ const CONTENT = {
       { href: L.fidelite, kind: '2027', name: 'برنامج الوفاء: مقهى، وجبات سريعة، سلسلة، ونقاط عند الصندوق' },
       { href: L.franchise, kind: '2027', name: 'إنشاء امتياز تجاري: كتالوغ مركزي، صندوق موحَّد، وإتاوات' },
       { href: L.caisse, kind: '2027', name: 'جلسات الصندوق: رصيد البداية، العدّ، الفارق، والإيداع' },
+      { href: '/blog/logiciel-haccp-algerie-2027-application-mobile-releves-de-temperature-tracabilite-nettoyage/', kind: '2027', name: 'برنامج HACCP: قراءات الحرارة، والتنظيف، والملصقات، وأثر الدفعة' },
     ] },
   },
 };
