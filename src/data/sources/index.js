@@ -59,6 +59,7 @@ export const SOURCE_PAGES = [
   { slug: 'applications-algeriennes', verifiedOn: '2026-12-02', group: 'apps', title: { fr: 'Applications algériennes par usage', en: 'Algerian apps by use', ar: 'تطبيقات جزائرية حسب الاستعمال' } },
   { slug: 'sites-appels-d-offres-algerie', verifiedOn: '2026-12-02', group: 'apps', title: { fr: 'Sites et applications d’appels d’offres', en: 'Tender websites and apps', ar: 'مواقع وتطبيقات المناقصات' } },
   { slug: 'sites-reservation-en-ligne-algerie', verifiedOn: '2026-12-02', group: 'apps', title: { fr: 'Sites de réservation en ligne (bus, hôtels, événements, médecins)', en: 'Online booking sites (coach, hotels, events, doctors)', ar: 'مواقع الحجز عبر الإنترنت (حافلات، فنادق، فعاليات، أطباء)' } },
+  { slug: 'applications-medicales-algerie', verifiedOn: '2026-12-23', group: 'apps', title: { fr: 'Applications médicales (rendez-vous médecin, téléconsultation)', en: 'Medical apps (doctor appointments, teleconsultation)', ar: 'التطبيقات الطبية (حجز موعد طبيب، استشارة عن بعد)' } },
   { slug: 'freelance-algerie', verifiedOn: '2026-12-03', group: 'ecosystem', title: { fr: 'Plateformes de freelance', en: 'Freelance platforms', ar: 'منصات العمل الحر' } },
   { slug: 'applications-transport-algerie', verifiedOn: '2026-12-03', group: 'apps', title: { fr: 'Applications de transport', en: 'Transport apps', ar: 'تطبيقات النقل' } },
   { slug: 'sites-vente-voiture-algerie', verifiedOn: '2026-12-03', group: 'apps', title: { fr: 'Sites de vente de voitures', en: 'Car-sale sites', ar: 'مواقع بيع السيارات' } },
