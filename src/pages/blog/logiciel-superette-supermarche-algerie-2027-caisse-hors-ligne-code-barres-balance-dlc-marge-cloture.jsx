@@ -93,6 +93,7 @@ const CONTENT = {
       { href: L.stock, kind: '2027', name: 'Stock faux : journal de mouvements, réservations, inventaire tournant, hors ligne' },
       { href: L.promo, kind: '2027', name: 'La promo a marché et on a perdu de l’argent : moteur de promotions, garde de marge' },
       { href: L.distance, kind: '2027', name: 'Gérer son commerce en Algérie depuis la France : caisse, stock, ventes à distance' },
+      { href: '/blog/logiciel-opticien-algerie-2027-ordonnances-montures-verres-commandes-atelier-relances/', kind: '2027', name: 'Logiciel opticien : ordonnances, montures pièce par pièce, commandes de verres, atelier, relances' },
     ] },
   },
   en: {
@@ -163,6 +164,7 @@ const CONTENT = {
       { href: L.stock, kind: '2027', name: 'False stock: movement journal, reservations, cycle count, offline' },
       { href: L.promo, kind: '2027', name: 'The promotion worked and we lost money: promotion engine, margin guard' },
       { href: L.distance, kind: '2027', name: 'Running your store in Algeria from France: till, stock, remote sales' },
+      { href: '/blog/logiciel-opticien-algerie-2027-ordonnances-montures-verres-commandes-atelier-relances/', kind: '2027', name: 'Optician’s software: prescriptions, frames piece by piece, lens orders, workshop, reminders' },
     ] },
   },
   ar: {
@@ -233,6 +235,7 @@ const CONTENT = {
       { href: L.stock, kind: '2027', name: 'مخزون خاطئ: سجل الحركات، الحجوزات، الجرد الدوري، دون شبكة' },
       { href: L.promo, kind: '2027', name: 'نجحت الترقية وخسرنا المال: محرك الترقيات، حارس الهامش' },
       { href: L.distance, kind: '2027', name: 'تسيير محلك في الجزائر من فرنسا: صندوق، مخزون، مبيعات عن بُعد' },
+      { href: '/blog/logiciel-opticien-algerie-2027-ordonnances-montures-verres-commandes-atelier-relances/', kind: '2027', name: 'برنامج محل النظارات: الوصفات، الإطارات قطعة قطعة، طلبيات العدسات، الورشة، التذكيرات' },
     ] },
   },
 };
