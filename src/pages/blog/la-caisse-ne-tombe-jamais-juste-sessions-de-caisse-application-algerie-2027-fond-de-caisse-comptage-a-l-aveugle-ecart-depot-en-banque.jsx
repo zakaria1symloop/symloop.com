@@ -93,6 +93,7 @@ const CONTENT = {
       { href: L.commerce, kind: '2027', name: 'Gérer son commerce en Algérie depuis la France : caisse, stock, ventes à distance' },
       { href: L.offline, kind: '2027', name: 'Application hors ligne : base locale, file d’attente, conflits' },
       { href: L.roles, kind: '2027', name: 'Rôles, droits, journal d’audit : qui a changé ce prix' },
+      { href: '/blog/logiciel-pressing-algerie-2027-application-tickets-suivi-des-articles-retrait-livraison-a-domicile/', kind: '2027', name: 'Logiciel pressing : tickets, étiquette par pièce, retrait sans ticket, livraison à domicile' },
     ] },
   },
   en: {
@@ -163,6 +164,7 @@ const CONTENT = {
       { href: L.commerce, kind: '2027', name: 'Running a shop in Algeria from France: till, stock, remote sales' },
       { href: L.offline, kind: '2027', name: 'Offline application: local database, queue, conflicts' },
       { href: L.roles, kind: '2027', name: 'Roles, rights, audit log: who changed this price' },
+      { href: '/blog/logiciel-pressing-algerie-2027-application-tickets-suivi-des-articles-retrait-livraison-a-domicile/', kind: '2027', name: 'Dry cleaning software: tickets, a tag per item, collection without a ticket, home delivery' },
     ] },
   },
   ar: {
@@ -233,6 +235,7 @@ const CONTENT = {
       { href: L.commerce, kind: '2027', name: 'تسيير تجارتك في الجزائر من فرنسا: صندوق، مخزون، مبيعات عن بعد' },
       { href: L.offline, kind: '2027', name: 'تطبيق دون اتصال: قاعدة محلية، طابور، تعارضات' },
       { href: L.roles, kind: '2027', name: 'أدوار، صلاحيات، سجل تدقيق: من غيّر هذا السعر' },
+      { href: '/blog/logiciel-pressing-algerie-2027-application-tickets-suivi-des-articles-retrait-livraison-a-domicile/', kind: '2027', name: 'برنامج المصبنة: الوصولات، وبطاقة لكل قطعة، والسحب دون وصل، والتوصيل إلى المنزل' },
     ] },
   },
 };
