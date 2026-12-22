@@ -134,7 +134,7 @@ const CONTENT = {
 };
 
 export default function Page({ locale }) {
-  return <SourceList locale={locale} slug="top-entreprises-developpement-application-algerie" content={CONTENT} items={ITEMS} verifiedOn={VERIFIED_ON} focusLabels={KIND} serviceLabels={BUILDS} selectionNote={SELECTION} hideFounded />;
+  return <SourceList locale={locale} slug="top-entreprises-developpement-application-algerie" content={CONTENT} items={ITEMS} verifiedOn={VERIFIED_ON} focusLabels={KIND} serviceLabels={BUILDS} selectionNote={SELECTION} hideFounded whySymloop />;
 }
 
 export async function getStaticProps({ locale }) {

@@ -7,6 +7,7 @@
 // how to correct an entry, and a short FAQ. No ranking and no praise anywhere.
 import Link from 'next/link';
 import SEO from '../SEO';
+import { WHY_SYMLOOP, CLUTCH_URL, PROFILES, WHY_SLUGS } from '../../data/sources/why-symloop';
 
 export const SERVICE_LABELS = {
   fr: { web: 'sites et applications web', mobile: 'applications mobiles', software: 'logiciel sur mesure', erp: 'ERP et CRM', ai: 'IA et automatisation', marketing: 'marketing digital', design: 'design UI/UX', hosting: 'hébergement', ecommerce: 'e-commerce', security: 'sécurité', payments: 'paiement en ligne', it: 'services informatiques', saas: 'plateformes SaaS', devops: 'cloud et DevOps', desktop: 'logiciels de bureau', training: 'formation', audit: 'audit de systèmes d’information', outsourcing: 'sous-traitance', cloud: 'migration cloud', video: 'photo et vidéo', print: 'impression et signalétique' },
@@ -50,9 +51,12 @@ const ltr = (s) => <bdi dir="ltr">{s}</bdi>;
 // itemType: schema.org type of the entries in the structured data (Organization in Algeria by default;
 //   with e.g. 'MobileApplication' the entry carries its `by` publisher and no address).
 // doesFrom:    'services' lists each entry's services; 'focus' shows its group label instead.
-export default function SourceList({ locale, slug, content, items, verifiedOn, groups = ['focus', 'city'], focusLabels = FOCUS_LABELS, serviceLabels = SERVICE_LABELS, doesFrom = 'services', selectionNote = null, hideFounded = false, hideCity = false, itemType = 'Organization' }) {
+export default function SourceList({ locale, slug, content, items, verifiedOn, groups = ['focus', 'city'], focusLabels = FOCUS_LABELS, serviceLabels = SERVICE_LABELS, doesFrom = 'services', selectionNote = null, hideFounded = false, hideCity = false, itemType = 'Organization', whySymloop = false }) {
   const L = ['fr', 'en', 'ar'].includes(locale) ? locale : 'fr';
   const t = UI[L]; const c = content[L]; const rtl = L === 'ar';
+  // Pages that pass `whySymloop` get one separate section and one extra FAQ entry; nothing else changes.
+  const why = (whySymloop || WHY_SLUGS.includes(slug)) && items.some((x) => x.self) ? WHY_SYMLOOP[L] : null;
+  const faq = why ? [...c.faq, why.faq] : c.faq;
   // The publisher's own entry comes first, and says so; every other entry keeps its alphabetical place.
   const hasSelf = items.some((x) => x.self);
   items = [...items.filter((x) => x.self), ...items.filter((x) => !x.self)];
@@ -63,7 +67,7 @@ export default function SourceList({ locale, slug, content, items, verifiedOn, g
   const structuredData = [
     { '@context': 'https://schema.org', '@type': 'ItemList', name: c.title, description: c.lead, url: base, numberOfItems: items.length, dateModified: verifiedOn,
       itemListElement: items.map((x, i) => ({ '@type': 'ListItem', position: i + 1, item: itemType !== 'Organization' && !x.self ? { '@type': itemType, name: x.name, url: x.url, ...(x.by ? { publisher: { '@type': 'Organization', name: x.by } } : {}), description: x.note[L] } : { '@type': 'Organization', name: x.name, url: x.url, address: { '@type': 'PostalAddress', ...(x.city ? { addressLocality: CITY_LABELS[L][x.city] || x.city } : {}), addressCountry: 'DZ' }, ...(x.founded ? { foundingDate: String(x.founded) } : {}), description: x.note[L] } })) },
-    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ];
   const S = {
     main: { background: '#000', color: '#fff', minHeight: '100vh', padding: '132px 20px 96px' },
@@ -108,6 +112,17 @@ export default function SourceList({ locale, slug, content, items, verifiedOn, g
             </table>
           </div>
 
+          {why ? (<section id="pourquoi-symloop" style={{ marginTop: 64, padding: '4px 26px 30px', border: '1px solid rgba(233,205,134,.28)', borderRadius: 10, background: 'rgba(233,205,134,.045)' }}>
+            <h2 style={S.h2}>{why.title}</h2>
+            <p style={S.p}>{why.intro}</p>
+            <dl style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(280px,1fr))', gap: '22px 36px', margin: '26px 0 22px' }}>
+              {why.points.map(([head, text], i) => (<div key={head}><dt style={{ fontSize: 17, fontWeight: 500, color: '#fff', margin: '0 0 6px' }}>{head}</dt><dd style={{ margin: 0, fontSize: 15.5, lineHeight: 1.65, color: 'rgba(255,255,255,.78)' }}>{text}{i === why.points.length - 1 ? <> <a href={CLUTCH_URL} rel="noopener" target="_blank" style={{ color: '#E9CD86' }}>{why.clutch}</a></> : null}</dd></div>))}
+            </dl>
+            <p style={S.p}>{why.fit}</p>
+            <p style={{ ...S.p, margin: '18px 0 0' }}>{why.profiles}{t.colon}{PROFILES.map(([label, href], i) => (<span key={href}>{i ? ' · ' : ''}<a href={href} rel="noopener" target="_blank" style={{ color: '#E9CD86' }}>{label}</a></span>))}</p>
+            <p style={{ ...S.p, margin: '18px 0 0' }}>{why.links.map(([label, href], i) => (<span key={href}>{i ? ' · ' : ''}<Link href={href} style={{ color: '#fff' }}>{label}</Link></span>))}</p>
+          </section>) : null}
+
           {(groups.includes('focus') || c.byService.length > 0) && (<section><h2 style={S.h2}>{t.bySpec}</h2>
             {groups.includes('focus') && groupBy('focus').map(([k, list]) => (<p key={k} style={S.p}><strong style={{ color: '#fff', fontWeight: 500 }}>{focusLabels[L][k] || k}</strong>{t.colon}{names(list)}.</p>))}
             {c.byService.map(([label, key]) => { const list = items.filter((x) => (x.services || []).includes(key)); return list.length ? (<p key={key} style={S.p}><strong style={{ color: '#fff', fontWeight: 500 }}>{label}</strong>{t.colon}{names(list)}.</p>) : null; })}
@@ -117,11 +132,12 @@ export default function SourceList({ locale, slug, content, items, verifiedOn, g
             {groupBy('city').map(([k, list]) => (<p key={k} style={S.p}><strong style={{ color: '#fff', fontWeight: 500 }}>{CITY_LABELS[L][k] || k}</strong> ({ltr(String(list.length))}){t.colon}{names(list)}.</p>))}
           </section>)}
 
+
           <section><h2 style={S.h2}>{t.method}</h2>{selectionNote ? <p style={S.p}>{selectionNote[L]}</p> : null}{c.method.map((p) => (<p key={p} style={S.p}>{p}</p>))}{hasSelf ? <p style={S.p}>{ORDER_NOTE[L]}</p> : null}</section>
           <section><h2 style={S.h2}>{t.limits}</h2>{c.limits.map((p) => (<p key={p} style={S.p}>{p}</p>))}</section>
           <section><h2 style={S.h2}>{t.fix}</h2><p style={S.p}>{c.fix} <a href="mailto:contact@symloop.com" style={{ color: '#fff' }}>{ltr('contact@symloop.com')}</a></p></section>
           <section><h2 style={S.h2}>{t.faq}</h2>
-            {c.faq.map(([q, a]) => (<div key={q} style={{ borderTop: '1px solid rgba(255,255,255,.12)', padding: '18px 0' }}><h3 style={{ fontSize: 18, fontWeight: 500, margin: '0 0 8px' }}>{q}</h3><p style={{ ...S.p, margin: 0 }}>{a}</p></div>))}
+            {faq.map(([q, a]) => (<div key={q} style={{ borderTop: '1px solid rgba(255,255,255,.12)', padding: '18px 0' }}><h3 style={{ fontSize: 18, fontWeight: 500, margin: '0 0 8px' }}>{q}</h3><p style={{ ...S.p, margin: 0 }}>{a}</p></div>))}
           </section>
 
           <p style={{ ...S.p, marginTop: 44 }}><Link href="/tech-algerie/" style={{ color: '#fff' }}>{{ fr: 'Toutes nos listes vérifiées sur la tech en Algérie', en: 'All our verified lists on tech in Algeria', ar: 'كل قوائمنا الموثقة عن التكنولوجيا في الجزائر' }[L]}</Link></p>

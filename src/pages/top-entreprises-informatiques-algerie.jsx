@@ -126,7 +126,7 @@ const CONTENT = {
 };
 
 export default function Page({ locale }) {
-  return <SourceList locale={locale} slug="top-entreprises-informatiques-algerie" content={CONTENT} items={ITEMS} verifiedOn={VERIFIED_ON} selectionNote={SELECTION} hideFounded />;
+  return <SourceList locale={locale} slug="top-entreprises-informatiques-algerie" content={CONTENT} items={ITEMS} verifiedOn={VERIFIED_ON} selectionNote={SELECTION} hideFounded whySymloop />;
 }
 
 export async function getStaticProps({ locale }) {
