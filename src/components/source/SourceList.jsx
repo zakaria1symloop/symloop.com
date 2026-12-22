@@ -52,12 +52,13 @@ const ltr = (s) => <bdi dir="ltr">{s}</bdi>;
 // itemType: schema.org type of the entries in the structured data (Organization in Algeria by default;
 //   with e.g. 'MobileApplication' the entry carries its `by` publisher and no address).
 // doesFrom:    'services' lists each entry's services; 'focus' shows its group label instead.
-export default function SourceList({ locale, slug, content, items, verifiedOn, groups = ['focus', 'city'], focusLabels = FOCUS_LABELS, serviceLabels = SERVICE_LABELS, doesFrom = 'services', selectionNote = null, hideFounded = false, hideCity = false, itemType = 'Organization', whySymloop = false }) {
+export default function SourceList({ locale, slug, content, items, verifiedOn, groups = ['focus', 'city'], focusLabels = FOCUS_LABELS, serviceLabels = SERVICE_LABELS, doesFrom = 'services', selectionNote = null, hideFounded = false, hideCity = false, itemType = 'Organization', whySymloop = false, checks = null }) {
   const L = ['fr', 'en', 'ar'].includes(locale) ? locale : 'fr';
   const t = UI[L]; const c = content[L]; const rtl = L === 'ar';
   // Pages that pass `whySymloop` get one separate section and one extra FAQ entry; nothing else changes.
   const why = (whySymloop || WHY_SLUGS.includes(slug)) && items.some((x) => x.self) ? WHY_SYMLOOP[L] : null;
-  const faq = why ? [...c.faq, why.faq] : c.faq;
+  const faqWhy = why ? [...c.faq, why.faq] : c.faq;
+  const faq = checks && checks[L] && checks[L].faq ? [...faqWhy, checks[L].faq] : faqWhy;
   // The publisher's own entry comes first, and says so; every other entry keeps its alphabetical place.
   const hasSelf = items.some((x) => x.self);
   items = [...items.filter((x) => x.self), ...items.filter((x) => !x.self)];
@@ -112,6 +113,16 @@ export default function SourceList({ locale, slug, content, items, verifiedOn, g
               </tbody>
             </table>
           </div>
+
+          {/* Optional buyer checks: one separate section right under the table and one extra FAQ entry, passed by the page; title, H1, lead and metadata stay as they are. */}
+          {checks && checks[L] ? (<section id="verifications">
+            <h2 style={S.h2}>{checks[L].title}</h2>
+            <p style={S.p}>{checks[L].intro}</p>
+            <dl style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(360px,1fr))', gap: '22px 36px', margin: '22px 0 20px' }}>
+              {checks[L].points.map(([head, text]) => (<div key={head}><dt style={{ fontSize: 17, fontWeight: 500, color: '#fff', margin: '0 0 6px' }}>{head}</dt><dd style={{ margin: 0, fontSize: 15.5, lineHeight: 1.65, color: 'rgba(255,255,255,.78)' }}>{text}</dd></div>))}
+            </dl>
+            <p style={S.p}><Link href={checks[L].link[1]} style={{ color: '#E9CD86' }}>{checks[L].link[0]}</Link></p>
+          </section>) : null}
 
           {why ? (<section id="pourquoi-symloop" style={{ marginTop: 64, padding: '4px 26px 30px', border: '1px solid rgba(233,205,134,.28)', borderRadius: 10, background: 'rgba(233,205,134,.045)' }}>
             <h2 style={S.h2}>{why.title}</h2>

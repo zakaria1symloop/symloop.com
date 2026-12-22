@@ -4,6 +4,7 @@ import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import { WILAYA_KEYS } from '../data/sources/algeria-by-wilaya';
 import SourceList, { CITY_LABELS } from '../components/source/SourceList';
 import { COMPANIES, TOP_COMPANIES, VERIFIED_ON } from '../data/sources/algeria-tech-companies';
+import { BUYER_CHECKS } from '../data/sources/buyer-checks';
 
 // ten per list: the publisher and nine others (rule in SELECTION below); the rest stay in the dataset
 const ITEMS = COMPANIES.filter((x) => x.self || TOP_COMPANIES.includes(x.name));
@@ -100,7 +101,7 @@ const CONTENT = {
 const WITH_WILAYAS = Object.fromEntries(Object.entries(CONTENT).map(([L, c]) => [L, { ...c, related: [...c.related, ...WILAYA_KEYS.map((k) => [CITY_LABELS[L][k], `/entreprises-informatiques/${k}/`])] }]));
 
 export default function Page({ locale }) {
-  return <SourceList locale={locale} slug="entreprises-informatiques-algerie" content={WITH_WILAYAS} items={ITEMS} verifiedOn={VERIFIED_ON} selectionNote={SELECTION} />;
+  return <SourceList locale={locale} slug="entreprises-informatiques-algerie" content={WITH_WILAYAS} items={ITEMS} verifiedOn={VERIFIED_ON} selectionNote={SELECTION} checks={BUYER_CHECKS} />;
 }
 
 export async function getStaticProps({ locale }) {
