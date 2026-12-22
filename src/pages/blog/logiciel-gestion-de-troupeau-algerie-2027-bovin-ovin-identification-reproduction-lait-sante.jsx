@@ -342,6 +342,7 @@ const CONTENT = {
     related: { label: 'À lire aussi', items: [
       { href: L.volaille, kind: 'Élevage avicole', name: 'Gérer une ferme de poulets de chair : carnet de bande, mortalité, coût du kilo' },
       { href: L.connecte, kind: 'Élevage connecté', name: 'Le suivi du bétail par capteurs et colliers GPS' },
+      { href: '/blog/logiciel-veterinaire-algerie-2027-dossier-animal-rappels-de-vaccins-stock-visites-en-elevage/', kind: 'Vétérinaire', name: 'Logiciel vétérinaire : dossier animal, rappels, stock, visites en élevage' },
       { href: L.horsligne, kind: 'Hors ligne', name: 'Application hors ligne : base locale, synchronisation, conflits' },
       { href: L.agro, kind: 'Agroalimentaire', name: 'Logiciel agroalimentaire : traçabilité des lots, rendement, contrôles' },
       { href: L.tableau, kind: 'Tableau de bord', name: 'Le tableau de bord en temps réel : une définition par chiffre' },
@@ -661,6 +662,7 @@ const CONTENT = {
     related: { label: 'Read also', items: [
       { href: L.volaille, kind: 'Poultry farming', name: 'Running a broiler chicken farm: flock log, mortality, cost per kilo' },
       { href: L.connecte, kind: 'Connected farming', name: 'Tracking livestock with sensors and GPS collars' },
+      { href: '/blog/logiciel-veterinaire-algerie-2027-dossier-animal-rappels-de-vaccins-stock-visites-en-elevage/', kind: 'Veterinary', name: 'Veterinary software: animal record, reminders, stock, farm visits' },
       { href: L.horsligne, kind: 'Offline', name: 'Offline app: local database, synchronisation, conflicts' },
       { href: L.agro, kind: 'Food manufacturing', name: 'Food manufacturing software: batch traceability, yield, checks' },
       { href: L.tableau, kind: 'Dashboard', name: 'The real-time dashboard: one definition per figure' },
@@ -980,6 +982,7 @@ const CONTENT = {
     related: { label: 'اقرأ أيضاً', items: [
       { href: L.volaille, kind: 'تربية الدواجن', name: 'تسيير مدجنة الدجاج اللاحم: سجل الفوج، النفوق، كلفة الكيلوغرام' },
       { href: L.connecte, kind: 'التربية المتصلة', name: 'متابعة الماشية بالمستشعرات وأطواق تحديد الموقع' },
+      { href: '/blog/logiciel-veterinaire-algerie-2027-dossier-animal-rappels-de-vaccins-stock-visites-en-elevage/', kind: 'البيطري', name: 'البرنامج البيطري: ملف الحيوان، التذكيرات، المخزون، زيارات المزارع' },
       { href: L.horsligne, kind: 'دون اتصال', name: 'التطبيق دون اتصال: قاعدة محلية، تزامن، وتعارضات' },
       { href: L.agro, kind: 'الصناعة الغذائية', name: 'برنامج الصناعة الغذائية: تتبّع الدفعات، المردود، والمراقبات' },
       { href: L.tableau, kind: 'لوحة القيادة', name: 'لوحة القيادة في الزمن الحقيقي: تعريف لكل رقم' },
