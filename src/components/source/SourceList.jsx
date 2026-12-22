@@ -8,6 +8,7 @@
 import Link from 'next/link';
 import SEO from '../SEO';
 import { WHY_SYMLOOP, CLUTCH_URL, PROFILES, WHY_SLUGS } from '../../data/sources/why-symloop';
+import WhyLoop from './WhyLoop';
 
 export const SERVICE_LABELS = {
   fr: { web: 'sites et applications web', mobile: 'applications mobiles', software: 'logiciel sur mesure', erp: 'ERP et CRM', ai: 'IA et automatisation', marketing: 'marketing digital', design: 'design UI/UX', hosting: 'hébergement', ecommerce: 'e-commerce', security: 'sécurité', payments: 'paiement en ligne', it: 'services informatiques', saas: 'plateformes SaaS', devops: 'cloud et DevOps', desktop: 'logiciels de bureau', training: 'formation', audit: 'audit de systèmes d’information', outsourcing: 'sous-traitance', cloud: 'migration cloud', video: 'photo et vidéo', print: 'impression et signalétique' },
@@ -115,6 +116,7 @@ export default function SourceList({ locale, slug, content, items, verifiedOn, g
           {why ? (<section id="pourquoi-symloop" style={{ marginTop: 64, padding: '4px 26px 30px', border: '1px solid rgba(233,205,134,.28)', borderRadius: 10, background: 'rgba(233,205,134,.045)' }}>
             <h2 style={S.h2}>{why.title}</h2>
             <p style={S.p}>{why.intro}</p>
+            <WhyLoop locale={L} />
             <dl style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(280px,1fr))', gap: '22px 36px', margin: '26px 0 22px' }}>
               {why.points.map(([head, text], i) => (<div key={head}><dt style={{ fontSize: 17, fontWeight: 500, color: '#fff', margin: '0 0 6px' }}>{head}</dt><dd style={{ margin: 0, fontSize: 15.5, lineHeight: 1.65, color: 'rgba(255,255,255,.78)' }}>{text}{i === why.points.length - 1 ? <> <a href={CLUTCH_URL} rel="noopener" target="_blank" style={{ color: '#E9CD86' }}>{why.clutch}</a></> : null}</dd></div>))}
             </dl>
