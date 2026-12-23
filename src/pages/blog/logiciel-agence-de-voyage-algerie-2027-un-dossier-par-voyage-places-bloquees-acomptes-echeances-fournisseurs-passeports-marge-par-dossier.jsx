@@ -88,6 +88,7 @@ const CONTENT = {
     cta: { eyebrow: "Dites-nous ce que vous vendez, combien d'agents et combien de départs par saison : nous commençons par relire dix dossiers réels avec vous", title: "Agence où chaque agent a son cahier, soldes que personne ne retrouve, chambre vendue deux fois, échéance fournisseur apprise par téléphone, ou fondateur en France qui lance une offre de voyages avec l'Algérie : nous construisons l'outil autour du dossier", body: "Un dossier par voyage, un stock de places unique, deux échéanciers, les documents et leurs dates, les rappels aux clients, la marge par dossier, la trésorerie à trois semaines, la vente en ligne sur le même stock. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
       { href: L.omra, kind: '2027', name: 'Agence de Omra : dossier pèlerin, paiement par tranches, groupes' },
+      { href: '/logiciels-agence-de-voyage-algerie/', kind: '2027', name: 'Logiciels d’agence de voyage en Algérie : liste vérifiée' },
       { href: L.creneau, kind: '2027', name: 'Réservation en ligne : ne plus vendre deux fois le même créneau' },
       { href: L.credit, kind: '2027', name: 'Crédit client : qui doit quoi, depuis quand, et les relances' },
       { href: L.devises, kind: '2027', name: 'Client en France, service en Algérie : deux devises, taux figé' },
@@ -162,6 +163,7 @@ const CONTENT = {
     cta: { eyebrow: "Tell us what you sell, how many agents and how many departures per season: we start by re-reading ten real files with you", title: "An agency where each agent has a notebook, balances nobody can find, a room sold twice, a supplier due date learned by phone, or a founder in France launching a travel offer with Algeria: we build the tool around the file", body: "One file per trip, a single stock of places, two schedules, documents and their dates, reminders to customers, margin per file, cash three weeks ahead, online sales on the same stock. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
       { href: L.omra, kind: '2027', name: 'Umrah agencies: pilgrim file, instalment payments, groups' },
+      { href: '/logiciels-agence-de-voyage-algerie/', kind: '2027', name: 'Travel agency software in Algeria: verified list' },
       { href: L.creneau, kind: '2027', name: 'Online booking: never sell the same slot twice' },
       { href: L.credit, kind: '2027', name: 'Customer credit: who owes what, since when, and reminders' },
       { href: L.devises, kind: '2027', name: 'Customer in France, service in Algeria: two currencies, a fixed rate' },
@@ -236,6 +238,7 @@ const CONTENT = {
     cta: { eyebrow: "قولوا لنا ماذا تبيعون، كم عوناً، وكم رحلة في الموسم: نبدأ بمراجعة عشرة ملفات حقيقية معكم", title: "وكالة لكل عون فيها دفتره، بواقٍ لا يجدها أحد، غرفة بيعت مرتين، أجل مورّد عُرف بالهاتف، أو مؤسس في فرنسا يطلق عرض رحلات مع الجزائر: نبني الأداة حول الملف", body: "ملف لكل رحلة، مخزون واحد للأماكن، جدولا آجال، الوثائق وتواريخها، التذكيرات للزبائن، الهامش لكل ملف، الخزينة لثلاثة أسابيع، والبيع عبر الإنترنت من المخزون نفسه. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
       { href: L.omra, kind: '2027', name: 'وكالة العمرة: ملف المعتمر، الدفع بالأقساط، والأفواج' },
+      { href: '/logiciels-agence-de-voyage-algerie/', kind: '2027', name: 'برامج وكالات السياحة والسفر في الجزائر: قائمة موثقة' },
       { href: L.creneau, kind: '2027', name: 'الحجز عبر الإنترنت: لا يُباع الموعد نفسه مرتين' },
       { href: L.credit, kind: '2027', name: 'دين الزبائن: من عليه ماذا، منذ متى، والتذكيرات' },
       { href: L.devises, kind: '2027', name: 'زبون في فرنسا وخدمة في الجزائر: عملتان وسعر مثبَّت' },
