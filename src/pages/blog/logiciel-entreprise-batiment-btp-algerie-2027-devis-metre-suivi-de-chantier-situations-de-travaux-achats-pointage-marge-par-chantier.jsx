@@ -16,6 +16,7 @@ const L = {
   horsligne: '/blog/application-hors-ligne-synchronisation-algerie-2027-base-locale-file-d-attente-idempotence-conflits/',
   dashboard: '/blog/tableau-de-bord-temps-reel-gerant-algerie-2027-evenements-agregats-fraicheur-une-definition-par-chiffre-alertes-whatsapp/',
   integrer: '/blog/integrer-logiciel-existant-api-algerie-2027-comptabilite-erp-caisse-webhooks-exports-sans-api/',
+  menuiserie: '/blog/logiciel-menuiserie-aluminium-pvc-algerie-2027-devis-par-chassis-debit-des-barres-vitrage-pose/',
 };
 
 const CONTENT = {
@@ -91,6 +92,7 @@ const CONTENT = {
       { href: L.devis, kind: '2027', name: 'Du devis à la facture sans ressaisie : prix, remises, approbation' },
       { href: L.presence, kind: '2027', name: 'Pointeuse et relevé d’heures : pointage mobile, par site' },
       { href: L.credit, kind: '2027', name: 'Crédit client : lettrage, chèques, relances, plafond' },
+      { href: L.menuiserie, kind: '2027', name: 'Logiciel menuiserie aluminium et PVC : devis par châssis, débit des barres, pose' },
     ] },
   },
   en: {
@@ -165,6 +167,7 @@ const CONTENT = {
       { href: L.devis, kind: '2027', name: 'From quotation to invoice with no retyping: prices, discounts, approval' },
       { href: L.presence, kind: '2027', name: 'Time clock and timesheets: mobile clock-in, per site' },
       { href: L.credit, kind: '2027', name: 'Customer credit: matching payments, cheques, reminders, limit' },
+      { href: L.menuiserie, kind: '2027', name: 'Aluminium and PVC joinery software: quotes per frame, bar cutting, fitting' },
     ] },
   },
   ar: {
@@ -239,6 +242,7 @@ const CONTENT = {
       { href: L.devis, kind: '2027', name: 'من عرض السعر إلى الفاتورة دون إعادة إدخال: الأسعار، التخفيضات، المصادقة' },
       { href: L.presence, kind: '2027', name: 'آلة الحضور وكشف الساعات: التسجيل بالهاتف، حسب الموقع' },
       { href: L.credit, kind: '2027', name: 'ديون الزبائن: المطابقة، الشيكات، المتابعات، السقف' },
+      { href: L.menuiserie, kind: '2027', name: 'برنامج ورشة الألمنيوم والـ PVC: عرض السعر لكل إطار، وتقطيع القضبان، والتركيب' },
     ] },
   },
 };
