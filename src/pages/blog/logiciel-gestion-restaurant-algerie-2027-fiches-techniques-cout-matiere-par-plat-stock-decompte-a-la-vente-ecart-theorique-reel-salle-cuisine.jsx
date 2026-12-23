@@ -17,6 +17,7 @@ const L = {
   reappro: '/blog/en-rupture-tous-les-mois-et-trop-de-stock-le-reste-reapprovisionnement-application-algerie-2027-point-de-commande-delai-mesure-proposition/',
   fidelite: '/blog/programme-de-fidelite-algerie-2027-cafe-fast-food-chaine-application-points-caisse-relance/',
   franchise: '/blog/comment-creer-une-franchise-en-algerie-2027-logiciel-de-reseau-catalogue-central-caisse-commune-commandes-a-la-centrale-redevances-audits/',
+  traiteur: '/blog/logiciel-traiteur-algerie-2027-devis-par-convive-fiches-techniques-bons-de-production-acomptes/',
 };
 
 const CONTENT = {
@@ -93,6 +94,7 @@ const CONTENT = {
       { href: L.franchise, kind: '2027', name: 'Créer une franchise : catalogue central, caisse commune, redevances' },
       { href: L.caisse, kind: '2027', name: 'Les sessions de caisse : fond de caisse, comptage, écart, dépôt' },
       { href: '/blog/logiciel-haccp-algerie-2027-application-mobile-releves-de-temperature-tracabilite-nettoyage/', kind: '2027', name: 'Logiciel HACCP : relevés de température, nettoyage, étiquettes, trace du lot' },
+      { href: L.traiteur, kind: '2027', name: 'Logiciel traiteur : devis par convive, fiches techniques, bons de production, matériel' },
     ] },
   },
   en: {
@@ -168,6 +170,7 @@ const CONTENT = {
       { href: L.franchise, kind: '2027', name: 'Creating a franchise: central catalogue, common till, royalties' },
       { href: L.caisse, kind: '2027', name: 'Till sessions: float, counting, variance, bank deposit' },
       { href: '/blog/logiciel-haccp-algerie-2027-application-mobile-releves-de-temperature-tracabilite-nettoyage/', kind: '2027', name: 'HACCP software: temperature readings, cleaning, labels, batch trace' },
+      { href: L.traiteur, kind: '2027', name: 'Catering software: quotes per guest, recipe sheets, production sheets, equipment' },
     ] },
   },
   ar: {
@@ -243,6 +246,7 @@ const CONTENT = {
       { href: L.franchise, kind: '2027', name: 'إنشاء امتياز تجاري: كتالوغ مركزي، صندوق موحَّد، وإتاوات' },
       { href: L.caisse, kind: '2027', name: 'جلسات الصندوق: رصيد البداية، العدّ، الفارق، والإيداع' },
       { href: '/blog/logiciel-haccp-algerie-2027-application-mobile-releves-de-temperature-tracabilite-nettoyage/', kind: '2027', name: 'برنامج HACCP: قراءات الحرارة، والتنظيف، والملصقات، وأثر الدفعة' },
+      { href: L.traiteur, kind: '2027', name: 'برنامج ممون الحفلات: عرض السعر حسب المدعوّين، والبطاقات التقنية، وأوراق الإنتاج، والعتاد' },
     ] },
   },
 };
