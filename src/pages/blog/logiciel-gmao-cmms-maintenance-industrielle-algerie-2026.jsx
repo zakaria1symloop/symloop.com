@@ -232,6 +232,7 @@ export default function BlogGmaoCmmsPage() {
             </motion.div>
             <ul className="space-y-px bg-white/[0.06]">
               {[
+                { name: 'Logiciels de GMAO en Algérie 2027 : liste vérifiée', href: '/logiciels-gmao-algerie/' },
                 { name: 'Pétrole et gaz IT — du verrouillage fournisseur au contrôle indépendant', href: '/insights/oil-gas/' },
                 { name: 'Services IoT et systèmes industriels — Symloop', href: '/services/iot/' },
                 { name: 'Symloop à Ouargla — hindesie pour le Sahara qui produit l\'énergie du pays', href: '/locations/ouargla/' },
