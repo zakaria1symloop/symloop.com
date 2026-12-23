@@ -94,6 +94,7 @@ const CONTENT = {
       { href: L.promo, kind: '2027', name: 'La promo a marché et on a perdu de l’argent : moteur de promotions, garde de marge' },
       { href: L.distance, kind: '2027', name: 'Gérer son commerce en Algérie depuis la France : caisse, stock, ventes à distance' },
       { href: '/blog/logiciel-opticien-algerie-2027-ordonnances-montures-verres-commandes-atelier-relances/', kind: '2027', name: 'Logiciel opticien : ordonnances, montures pièce par pièce, commandes de verres, atelier, relances' },
+      { href: '/blog/logiciel-boucherie-algerie-2027-carcasse-rendement-de-decoupe-caisse-balance-tracabilite-commandes/', kind: '2027', name: 'Logiciel boucherie : de la carcasse aux morceaux, rendement de découpe, balance et caisse, traçabilité, commandes' },
     ] },
   },
   en: {
@@ -165,6 +166,7 @@ const CONTENT = {
       { href: L.promo, kind: '2027', name: 'The promotion worked and we lost money: promotion engine, margin guard' },
       { href: L.distance, kind: '2027', name: 'Running your store in Algeria from France: till, stock, remote sales' },
       { href: '/blog/logiciel-opticien-algerie-2027-ordonnances-montures-verres-commandes-atelier-relances/', kind: '2027', name: 'Optician’s software: prescriptions, frames piece by piece, lens orders, workshop, reminders' },
+      { href: '/blog/logiciel-boucherie-algerie-2027-carcasse-rendement-de-decoupe-caisse-balance-tracabilite-commandes/', kind: '2027', name: 'Butcher shop software: from carcass to cuts, cutting yield, scale and till, traceability, orders' },
     ] },
   },
   ar: {
@@ -236,6 +238,7 @@ const CONTENT = {
       { href: L.promo, kind: '2027', name: 'نجحت الترقية وخسرنا المال: محرك الترقيات، حارس الهامش' },
       { href: L.distance, kind: '2027', name: 'تسيير محلك في الجزائر من فرنسا: صندوق، مخزون، مبيعات عن بُعد' },
       { href: '/blog/logiciel-opticien-algerie-2027-ordonnances-montures-verres-commandes-atelier-relances/', kind: '2027', name: 'برنامج محل النظارات: الوصفات، الإطارات قطعة قطعة، طلبيات العدسات، الورشة، التذكيرات' },
+      { href: '/blog/logiciel-boucherie-algerie-2027-carcasse-rendement-de-decoupe-caisse-balance-tracabilite-commandes/', kind: '2027', name: 'برنامج محل الجزارة: من الذبيحة إلى القطع، مردود التقطيع، الميزان والصندوق، التتبّع، الطلبات' },
     ] },
   },
 };
