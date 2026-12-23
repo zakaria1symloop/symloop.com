@@ -96,6 +96,7 @@ const CONTENT = {
       { href: L.devis, kind: '2027', name: 'Du devis à la facture sans ressaisie : prix, remises, approbation' },
       { href: L.telephonie, kind: '2027', name: 'Standard téléphonique IP : appels manqués, file d’attente, lien avec le CRM' },
       { href: L.prevente, kind: '2027', name: 'Prévente et commerciaux terrain : tournée, commande, recouvrement' },
+      { href: '/blog/logiciel-courtier-assurance-algerie-2027-portefeuille-contrats-echeances-quittances-sinistres/', kind: '2027', name: 'Logiciel courtier assurance : portefeuille, échéances, quittances, sinistres' },
     ] },
   },
   en: {
@@ -170,6 +171,7 @@ const CONTENT = {
       { href: L.devis, kind: '2027', name: 'From quotation to invoice with no retyping: prices, discounts, approval' },
       { href: L.telephonie, kind: '2027', name: 'IP phone system: missed calls, queue, link with the CRM' },
       { href: L.prevente, kind: '2027', name: 'Pre-sales and field salespeople: rounds, orders, collection' },
+      { href: '/blog/logiciel-courtier-assurance-algerie-2027-portefeuille-contrats-echeances-quittances-sinistres/', kind: '2027', name: 'Insurance broker software: portfolio, renewal dates, premium receipts, claims' },
     ] },
   },
   ar: {
@@ -244,6 +246,7 @@ const CONTENT = {
       { href: L.devis, kind: '2027', name: 'من عرض السعر إلى الفاتورة دون إعادة إدخال: الأسعار، التخفيضات، المصادقة' },
       { href: L.telephonie, kind: '2027', name: 'المقسم الهاتفي عبر الإنترنت: المكالمات الفائتة، طابور الانتظار، والربط مع برنامج الزبائن' },
       { href: L.prevente, kind: '2027', name: 'البيع المسبق وبائعو الميدان: الجولة، الطلبية، التحصيل' },
+      { href: '/blog/logiciel-courtier-assurance-algerie-2027-portefeuille-contrats-echeances-quittances-sinistres/', kind: '2027', name: 'برنامج سمسار التأمين: المحفظة، الاستحقاقات، وصولات الأقساط، الحوادث' },
     ] },
   },
 };
