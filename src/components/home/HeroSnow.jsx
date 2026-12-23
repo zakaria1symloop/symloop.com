@@ -19,6 +19,7 @@ import { useEffect, useRef } from "react";
 // The pointer never pushes snow:
 //   - a little snow falls from the pointer while it moves outside the frame (none when it rests),
 //   - a falling flake the pointer touches melts and disappears,
+//   - typing in the field shakes it: snow comes loose from its lines and from the name, and falls,
 //   - snow on the logo and on the other boxes comes off once where the pointer
 //     brushes it and falls as a few clumps; nothing settles or flows back under
 //     the pointer while it stays, and the cap grows back slowly after it has left,
@@ -39,7 +40,7 @@ const MAX_SPARKS = 120;
 const BALL_MIN = 8, BALL_MAX = 44;   // radius of a snowball, px
 const BALL_PACK = 0.36;       // loose snow packs down when it goes into the ball
 const MAX_RESTING = 4;        // snowballs left on the bank at once
-const MAX_CLUMPS = 70;
+const MAX_CLUMPS = 130;
 const LOGO_DRAWN_MS = 3100;   // the frame and the name have finished drawing
 
 // Tops of the SYMLOOP letters that can carry snow, in the wordmark's own units (1038 x 130).
@@ -128,7 +129,7 @@ export default function HeroSnow({ until }) {
         host.querySelectorAll('[data-snow-ledge]').forEach((el, i) => {
           const b = el.getClientRects()[0] || el.getBoundingClientRect();   // a highlighted line that wraps: its first line
           if (b.width < 12) return;
-          defs.push({ key: `bar-${i}`, kind: 'bar', x: b.left - r.left, w: b.width, cap: Number(el.dataset.snowCap) || 12, grab: Number(el.dataset.snowGrab) || 0.3, flatY: b.top - r.top, openOnly: el.dataset.snowOpenOnly !== undefined });
+          defs.push({ key: `bar-${i}`, kind: 'bar', x: b.left - r.left, w: b.width, cap: Number(el.dataset.snowCap) || 12, grab: Number(el.dataset.snowGrab) || 0.3, flatY: b.top - r.top, openOnly: el.dataset.snowOpenOnly !== undefined, after: Number(el.dataset.snowAfter) || 0, inBox: !!sh && sh.contains(el) });
         });
         const svg = host.querySelector('[data-snow-wordmark]');
         if (svg) {
@@ -136,7 +137,7 @@ export default function HeroSnow({ until }) {
           const k = b.width / 1038;
           if (k > 0.05) {
             WM.forEach((t, i) => {
-              defs.push({ key: `wm-${i}`, kind: 'letter', x: b.left - r.left + t.x0 * k, w: (t.x1 - t.x0) * k, cap: Math.max(4, 130 * k * (t.low ? 0.1 : 0.17)), grab: 0.7, curve: (px) => b.top - r.top + k * t.y(t.x0 + px / k) });
+              defs.push({ key: `wm-${i}`, kind: 'letter', x: b.left - r.left + t.x0 * k, w: (t.x1 - t.x0) * k, cap: Math.max(4, 130 * k * (t.low ? 0.1 : 0.17)), grab: 0.7, inBox: !!sh && sh.contains(svg), curve: (px) => b.top - r.top + k * t.y(t.x0 + px / k) });
             });
           }
         }
@@ -220,9 +221,10 @@ export default function HeroSnow({ until }) {
       sparks.push({ x, y, vx, vy, life, max: life, r: 0.6 + rand() * 1.4 });
     };
 
-    const addClump = (x, y, vx, vy, mass, r) => {
+    // `free`: it falls in front of the field (snow shaken off the field's own lines), so it is drawn there too
+    const addClump = (x, y, vx, vy, mass, r, free) => {
       if (clumps.length >= MAX_CLUMPS) return;
-      clumps.push({ x, y, vx, vy, mass, r: r || 1 + rand() * 1.6 });
+      clumps.push({ x, y, vx, vy, mass, r: r || 1 + rand() * 1.6, free: !!free });
     };
     // lay `amount` (column heights summed) on ledge L as a rounded heap around `centre`
     const heapOn = (L, amount, centre, sigma, top) => {
@@ -249,7 +251,7 @@ export default function HeroSnow({ until }) {
         const i = Math.min(L.n - 1, Math.floor((x - L.x) / COL));
         const top = L.by[i] - L.h[i];
         if (y0 <= top + 2 && y1 >= top) {
-          if (roll >= L.grab || (L.openOnly && !open)) continue;          // this flake passes through the logo
+          if (roll >= L.grab || (L.openOnly && !open) || time < (L.after || 0)) continue;          // this flake passes through the logo (or the line is not drawn yet)
           // where the pointer is brushing a line, nothing settles: the spot it has cleared stays clear
           const brushed = L.kind !== 'ground' && (light || (ptr.active && time - L.touched < 1.5 && Math.abs(x - ptr.x) < 20));
           if (!brushed && L.h[i] < L.cap) deposit(L, i, mass);
@@ -312,7 +314,7 @@ export default function HeroSnow({ until }) {
           q.at = time;
           const w = q.x1 - q.x0, hh = q.y1 - q.y0;
           for (let j = 0; j < 9; j += 1) { const fy = 0.12 + rand() * 0.62; addClump(q.x0 + w * (0.5 + (rand() - 0.5) * (0.25 + fy * 0.7)), q.y0 + hh * fy, (rand() - 0.5) * 26, rand() * 30, 0.6, 1 + rand() * 1.7); }
-          if (q.el.animate) q.el.animate([{ transform: 'rotate(0deg)' }, { transform: 'rotate(1.6deg)' }, { transform: 'rotate(-1.2deg)' }, { transform: 'rotate(0.5deg)' }, { transform: 'rotate(0deg)' }], { duration: 520, easing: 'ease-out', composite: 'add' });
+          if (q.el.animate && q.el.dataset.snowStill === undefined) q.el.animate([{ transform: 'rotate(0deg)' }, { transform: 'rotate(1.6deg)' }, { transform: 'rotate(-1.2deg)' }, { transform: 'rotate(0.5deg)' }, { transform: 'rotate(0deg)' }], { duration: 520, easing: 'ease-out', composite: 'add' });
         }
         q.inside = inside;
       }
@@ -350,6 +352,42 @@ export default function HeroSnow({ until }) {
           if (moved > 0.6 && rand() < Math.min(0.5, moved * 0.05)) addClump(held.x - Math.sign(held.x - px) * held.r * (0.5 + rand() * 0.5), G.flatY - held.r * (0.3 + rand() * 0.9), -Math.sign(held.x - px) * (10 + rand() * 40), -10 - rand() * 50, 0.5, 0.8 + rand() * 1.3);
           held.sink = 0;
           held.y = G.flatY - held.r;
+        }
+      }
+    };
+
+    // The field shakes when someone types in it, and the snow on it behaves like a slab that has been knocked:
+    // it jolts with the field, a piece or two breaks off each line and falls in front of the field as chunks,
+    // and a little powder comes loose around the break. What is left stays where it is until it breaks too.
+    const shake = () => {
+      let budget = 18;
+      for (let k = 1; k < ledges.length; k += 1) {
+        const L = ledges[k];
+        if (!L.inBox) continue;
+        L.shaken = time;
+        L.jolt = 1;
+        const letter = L.kind === 'letter';
+        if (letter && rand() > 0.4) continue;              // a letter's cap holds a few shakes, then drops whole
+        const breaks = letter ? 1 : (L.w > 300 ? 2 : 1);
+        for (let q = 0; q < breaks; q += 1) {
+          // break where there is snow: try a few places
+          let c = -1;
+          for (let tries = 0; tries < 6 && c < 0; tries += 1) { const i = Math.floor(rand() * L.n); if (L.h[i] > 1.5) c = i; }
+          if (c < 0) continue;
+          const half = letter ? L.n : Math.round((9 + rand() * 16) / COL);
+          const i0 = Math.max(0, c - half), i1 = Math.min(L.n - 1, c + half);
+          let mass = 0, acc = 0, top = 0;
+          for (let i = i0; i <= i1; i += 1) {
+            const off = L.h[i] * (0.82 + rand() * 0.18);
+            L.h[i] -= off; mass += off; acc += off; if (off > top) top = off;
+            // a chunk for every few pixels of the piece that broke off, as big as the snow was thick
+            if (acc > 9 && budget > 0) {
+              budget -= 1;
+              addClump(L.x + (i + 0.5) * COL, L.by[i] - off * 0.5, (rand() - 0.5) * 46, -18 - rand() * 36, acc / 3, Math.max(1.6, Math.min(4.6, top * 0.42)), true);
+              acc = 0; top = 0;
+            }
+          }
+          if (mass > 2) for (let j = 0; j < 4; j += 1) addSpark(L.x + (c + (rand() - 0.5) * half * 2) * COL, L.by[c] - 2, (rand() - 0.5) * 90, -20 - rand() * 60);
         }
       }
     };
@@ -414,7 +452,9 @@ export default function HeroSnow({ until }) {
             for (let i = 0; i < L.n; i += 1) h[i] += open ? (L.tgt[i] - h[i]) * 0.9 * dt : -h[i] * 3 * dt;
             continue;
           }
-          const rate = time - L.born < 3.5 ? 1.3 : (time - L.touched > 5 ? 0.1 : 0);
+          const since = time - Math.max(L.born, L.after || 0);      // a line drawn later gets its snow later
+          if (since < 0) continue;
+          const rate = since < 3.5 ? 1.3 : (time - Math.max(L.touched, L.shaken || -99) > 5 ? 0.1 : 0);
           if (rate > 0) for (let i = 0; i < L.n; i += 1) if (h[i] < L.tgt[i]) h[i] += (L.tgt[i] - h[i]) * rate * dt;
         }
       }
@@ -422,6 +462,7 @@ export default function HeroSnow({ until }) {
 
     const step = (dt) => {
       time += dt;
+      for (let k = 1; k < ledges.length; k += 1) if (ledges[k].jolt > 0) ledges[k].jolt = Math.max(0, ledges[k].jolt - dt * 5);
       const wasOpen = open;
       open = !!shelterEl && shelterEl.dataset.snowOpen === '1';
       if (open !== wasOpen) { setTimeout(measure, 80); setTimeout(measure, 700); }      // the box's content has changed: find the lines again
@@ -593,6 +634,9 @@ export default function HeroSnow({ until }) {
           const a = h[Math.max(0, i - 1)], b = h[i], c = h[Math.min(n - 1, i + 1)];
           return by[i] - (a + 2 * b + c) / 4;       // a light blur: a soft surface, no stair steps
         };
+        // knocked by the shaking field: the slab jumps with it for a moment
+        const jolting = L.jolt > 0.02;
+        if (jolting) { ctx.save(); ctx.translate(Math.sin(time * 70 + k) * 2.4 * L.jolt, -Math.abs(Math.sin(time * 55 + k * 2)) * 2.2 * L.jolt); }
         if (isGround) {
           const g = ctx.createLinearGradient(0, L.maxY - L.cap * 1.5, 0, L.floor);
           g.addColorStop(0, '#ffffff'); g.addColorStop(0.55, '#e9eef5'); g.addColorStop(1, '#c2cddb');
@@ -623,6 +667,7 @@ export default function HeroSnow({ until }) {
           }
           ctx.stroke();
         }
+        if (jolting) ctx.restore();
       }
       // points of light on the bank
       const G = ledges[0];
@@ -641,7 +686,13 @@ export default function HeroSnow({ until }) {
       if (held) drawBall(held, true);
       for (let i = 0; i < flying.length; i += 1) drawBall(flying[i], false);
       ctx.fillStyle = '#fff';
-      for (let i = 0; i < clumps.length; i += 1) { const c = clumps[i]; if (inShelter(c.x, c.y)) continue; ctx.beginPath(); ctx.arc(c.x, c.y, c.r, 0, 6.283); ctx.fill(); }
+      for (let i = 0; i < clumps.length; i += 1) {
+        const c = clumps[i];
+        if (!c.free && inShelter(c.x, c.y)) continue;
+        ctx.fillStyle = '#fff';
+        ctx.beginPath(); ctx.arc(c.x, c.y, c.r, 0, 6.283); ctx.fill();
+        if (c.r > 2.4) { ctx.fillStyle = 'rgba(160,178,202,0.45)'; ctx.beginPath(); ctx.arc(c.x + c.r * 0.25, c.y + c.r * 0.3, c.r * 0.55, 0, 6.283); ctx.fill(); }
+      }
     };
 
     const frame = (now) => {
@@ -683,6 +734,7 @@ export default function HeroSnow({ until }) {
     ro.observe(host);
     const io = new IntersectionObserver((entries) => { visible = entries[0].isIntersecting; start(); }, { threshold: 0 });
     io.observe(host);
+    host.addEventListener('slh-shake', shake);
     window.addEventListener('pointermove', onPointer, { passive: true });
     window.addEventListener('pointerdown', onDown, { passive: true });
     window.addEventListener('touchstart', onTouch, { passive: true });
@@ -697,6 +749,7 @@ export default function HeroSnow({ until }) {
       clearTimeout(remeasure);
       clearTimeout(textTimer);
       ro.disconnect(); io.disconnect();
+      host.removeEventListener('slh-shake', shake);
       window.removeEventListener('pointermove', onPointer);
       window.removeEventListener('pointerdown', onDown);
       window.removeEventListener('touchstart', onTouch);

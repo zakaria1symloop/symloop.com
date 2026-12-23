@@ -1,5 +1,5 @@
 "use client";
-import { Fragment, useEffect, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { useRouter } from 'next/router';
 import { ArrowRight, ArrowLeft, Sparkles } from "lucide-react";
@@ -155,6 +155,107 @@ function Wordmark() {
   );
 }
 
+// Four landmarks on the snow bank, in the logo's thin line: Maqam Echahid (Algiers), Big Ben (London), Burj Khalifa
+// (Dubai) and the Eiffel Tower (Paris). Each is drawn stroke by stroke, like the logo, then a little snow settles on it.
+// `d` is the time at which its drawing starts, in seconds.
+const LM = { fill: '#050608', stroke: 'rgba(255,255,255,.82)' };
+function Draw({ d, at, w = 1.6 }) {
+  return <path d={d} pathLength="1" fill="none" stroke={LM.stroke} strokeWidth={w} strokeLinejoin="round" strokeLinecap="round" className="slh-draw slh-lm" style={{ animationDelay: `${at}s` }} />;
+}
+// a flat top of a landmark on which the falling snow settles (HeroSnow reads it); `after` = once it has been drawn
+function Ledge({ x, y, w, cap = 6, after = 5.4 }) {
+  return <rect x={x} y={y} width={w} height="1" fill="none" data-snow-ledge="" data-snow-cap={cap} data-snow-grab="1" data-snow-after={after} />;
+}
+function Snowcap({ d, at }) {
+  return <path d={d} fill="#fff" className="slh-fade" style={{ animationDelay: `${at}s` }} />;
+}
+
+function MaqamEchahid({ className = '', d = 2.4 }) {
+  return (
+    <svg data-snow-tree="" data-snow-still="" viewBox="0 0 240 304" className={className} aria-hidden="true">
+      {/* the three palm-leaf fins: the middle one behind, the two outer ones in front */}
+      <path d="M102 296C111 224 115 142 115 64H125C125 142 129 224 138 296Z" fill={LM.fill} />
+      <path d="M8 296C58 250 98 172 106 64H117C114 182 94 252 66 296Z" fill={LM.fill} />
+      <path d="M232 296C182 250 142 172 134 64H123C126 182 146 252 174 296Z" fill={LM.fill} />
+      <Draw at={d} d="M102 296C111 224 115 142 115 64M125 64C125 142 129 224 138 296" />
+      <Draw at={d + 0.15} d="M8 296C58 250 98 172 106 64H117C114 182 94 252 66 296" />
+      <Draw at={d + 0.3} d="M232 296C182 250 142 172 134 64H123C126 182 146 252 174 296" />
+      {/* ribs on the outer fins */}
+      <Draw at={d + 0.7} w={1} d="M34 280C70 246 99 180 110 96M208 280C172 246 143 180 132 96" />
+      {/* the turret and its dome at the top, where the fins meet */}
+      <path d="M104 64V40H136V64Z" fill={LM.fill} />
+      <Draw at={d + 0.9} d="M104 64V40H136V64M104 52H136M108 40C108 26 132 26 132 40M120 28V10" />
+      {/* the terrace */}
+      <Draw at={d + 1.1} d="M0 296H240M84 296V284H156V296" />
+      <Snowcap at={d + 1.9} d="M105 40C106 27 134 27 135 40C130 43 124 41 120 44C116 41 110 43 105 40Z" />
+      <Ledge x={84} y={284} w={72} cap={7} />
+      <Ledge x={0} y={296} w={84} cap={5} />
+      <Ledge x={156} y={296} w={84} cap={5} />
+    </svg>
+  );
+}
+
+function BigBen({ className = '', d = 2.7 }) {
+  return (
+    <svg data-snow-tree="" data-snow-still="" viewBox="0 0 90 324" className={className} aria-hidden="true">
+      <path d="M22 318V128H16V70H20V52L34 30V22L45 2L56 22V30L70 52V70H74V128H68V318Z" fill={LM.fill} />
+      {/* the shaft and its ribs */}
+      <Draw at={d} d="M22 318V128M68 318V128M14 318H76" />
+      <Draw at={d + 0.3} w={1} d="M31 312V136M40 312V136M50 312V136M59 312V136M22 176H68M22 232H68" />
+      {/* the clock stage */}
+      <Draw at={d + 0.5} d="M16 128V70H74V128Z" />
+      <circle cx="45" cy="99" r="20" pathLength="1" fill="none" stroke={LM.stroke} strokeWidth="1.6" className="slh-draw slh-lm" style={{ animationDelay: `${d + 0.7}s` }} />
+      <path d="M45 99V85M45 99L55 104" fill="none" stroke="#E9CD86" strokeWidth="1.8" strokeLinecap="round" className="slh-fade" style={{ animationDelay: `${d + 1.3}s` }} />
+      {/* the belfry, the roof and the spire */}
+      <Draw at={d + 0.9} d="M20 70V52H70V70M20 52L34 30H56L70 52M34 30V22H56V30M34 22L45 2L56 22" />
+      <Draw at={d + 1.1} w={1} d="M28 66V56M36 66V56M45 66V56M54 66V56M62 66V56" />
+      <Snowcap at={d + 1.9} d="M18 54L33 30H57L72 54C66 52 62 48 58 44C54 36 50 34 45 34C40 34 36 36 32 44C28 48 24 52 18 54Z" />
+      <Snowcap at={d + 2} d="M36 22L45 3L54 22C50 20 48 15 45 12C42 15 40 20 36 22Z" />
+      <Ledge x={14} y={70} w={8} cap={4} />
+      <Ledge x={68} y={70} w={8} cap={4} />
+      <Ledge x={14} y={128} w={10} cap={4} />
+      <Ledge x={66} y={128} w={10} cap={4} />
+    </svg>
+  );
+}
+
+function EiffelTower({ className = '', d = 2.5 }) {
+  return (
+    <svg data-snow-tree="" data-snow-still="" viewBox="0 0 160 324" className={className} aria-hidden="true">
+      <path d="M10 318C44 254 62 172 73 40L80 4L87 40C98 172 116 254 150 318H126Q80 240 34 318Z" fill={LM.fill} />
+      {/* the two legs, up to the top */}
+      <Draw at={d} d="M10 318C44 254 62 172 73 40L80 4" />
+      <Draw at={d + 0.1} d="M150 318C116 254 98 172 87 40L80 4" />
+      {/* the arch, the inner legs, the three platforms */}
+      <Draw at={d + 0.6} d="M34 318Q80 240 126 318M34 318H10M126 318H150" />
+      <Draw at={d + 0.8} d="M38 242H122V232H38ZM56 176H104V168H56ZM70 64H90V58H70Z" />
+      <Draw at={d + 1} w={1} d="M49 232C60 214 64 194 66 176M111 232C100 214 96 194 94 176" />
+      {/* the lattice */}
+      <Draw at={d + 1.2} w={1} d="M42 232L66 176M118 232L94 176M54 232L60 176M106 232L100 176M62 168L76 64M98 168L84 64M70 168L74 64M90 168L86 64M24 296L44 262M136 296L116 262M30 318L24 296M130 318L136 296" />
+      <Draw at={d + 1.3} d="M80 4V-6" />
+      <Ledge x={38} y={232} w={84} cap={8} />
+      <Ledge x={56} y={168} w={48} cap={7} />
+      <Ledge x={70} y={58} w={20} cap={4} />
+    </svg>
+  );
+}
+
+// Burj Khalifa (Dubai): a stepped needle, its setbacks at different heights on each side.
+function BurjKhalifa({ className = '', d = 2.9 }) {
+  return (
+    <svg data-snow-tree="" data-snow-still="" viewBox="0 0 70 334" className={className} aria-hidden="true">
+      <path d="M4 328V320H14V252H19V198H23V152H27V110H30V72H33V36L35 4L37 36V88H40V126H43V168H47V216H51V264H56V320H66V328Z" fill={LM.fill} />
+      <Draw at={d} d="M14 320V252H19V198H23V152H27V110H30V72H33V36L35 4" />
+      <Draw at={d + 0.15} d="M56 320V264H51V216H47V168H43V126H40V88H37V36L35 4" />
+      <Draw at={d + 0.7} w={1} d="M35 36V320M27 152V320M43 168V320M19 252H51M23 198H47M27 152H43" />
+      <Draw at={d + 0.9} d="M4 328V320H66V328M0 328H70M35 4V-8" />
+      <Ledge x={4} y={320} w={10} cap={4} />
+      <Ledge x={56} y={320} w={10} cap={4} />
+      <Snowcap at={d + 2} d="M13 253C15 249 18 251 20 249V253ZM50 265C52 261 55 263 57 261V265ZM18 199C20 195 22 197 24 195V199ZM46 217C48 213 50 215 52 213V217Z" />
+    </svg>
+  );
+}
+
 // words that rise one after the other
 function Rise({ text, start = 0, gap = 0.045 }) {
   const words = text.split(' ');
@@ -178,6 +279,7 @@ const HERO_CSS = `
 @keyframes slh-x{from{transform:scaleX(0)}}
 @keyframes slh-y{from{transform:scaleY(0)}}
 .slh-draw{stroke-dasharray:1;stroke-dashoffset:0;animation:slh-draw .6s cubic-bezier(.4,0,.2,1) both}
+.slh-lm{animation-duration:1.1s}
 @keyframes slh-draw{from{stroke-dashoffset:1}}
 .slh-w{display:inline-block;overflow:hidden;vertical-align:top;padding:.14em 0 .18em;margin:-.14em 0 -.18em}
 .slh-w>span{display:inline-block;animation:slh-rise .5s cubic-bezier(.2,.8,.2,1) both}
@@ -212,6 +314,19 @@ export default function BusinessHeroSection() {
   const [festive, setFestive] = useState(true);
   const [question, setQuestion] = useState('');
   const ask = (e) => { e.preventDefault(); openAssistant(question.trim()); setQuestion(''); };
+  // typing shakes the field, and the snow on it comes loose (HeroSnow listens for 'slh-shake' on the section)
+  const field = useRef(null);
+  const lastShake = useRef(0);
+  const onType = (e) => {
+    setQuestion(e.target.value);
+    const el = field.current;
+    const now = Date.now();
+    if (!el || reduced || now - lastShake.current < 90) return;
+    lastShake.current = now;
+    if (el.animate) el.animate([{ transform: 'translate(0,0) rotate(0deg)' }, { transform: 'translate(-2.5px,1px) rotate(-0.3deg)' }, { transform: 'translate(2.5px,-1px) rotate(0.25deg)' }, { transform: 'translate(-1px,0) rotate(0deg)' }, { transform: 'translate(0,0) rotate(0deg)' }], { duration: 190, easing: 'ease-out' });
+    const host = el.closest('section');
+    if (host) host.dispatchEvent(new CustomEvent('slh-shake'));
+  };
   const [offerOn, setOfferOn] = useState(true);
   useEffect(() => {
     if (Date.now() > new Date(SNOW_UNTIL).getTime()) setFestive(false);
@@ -256,7 +371,7 @@ export default function BusinessHeroSection() {
 
           {/* the Symloop logo, as a field: its open frame is the box you write in, its name sits in the open corner.
               Writing here talks to the site's AI assistant. Snow lies on its lines; none falls inside. */}
-          <form onSubmit={ask} data-snow-shelter="" className="slh-box relative mx-auto mt-9 lg:mt-[clamp(22px,4.8vh,46px)] w-full max-w-[760px] bg-black/50 px-5 pt-5 pb-4 sm:px-7 sm:pt-6 sm:pb-5 text-start">
+          <form ref={field} onSubmit={ask} data-snow-shelter="" className="slh-box relative mx-auto mt-9 lg:mt-[clamp(22px,4.8vh,46px)] w-full max-w-[760px] bg-black/50 px-5 pt-5 pb-4 sm:px-7 sm:pt-6 sm:pb-5 text-start">
             <i className="slh-bar slh-t" data-snow-ledge="" data-snow-cap="12" data-snow-grab="0.4" aria-hidden="true" />
             <i className="slh-bar slh-l" aria-hidden="true" />
             <i className="slh-bar slh-b" data-snow-ledge="" data-snow-cap="9" aria-hidden="true" />
@@ -267,7 +382,7 @@ export default function BusinessHeroSection() {
               <span className="text-white font-medium">{c.askLabel}</span>
               <span className="hidden sm:inline text-white/50">{c.askHint}</span>
             </label>
-            <textarea id="hero-ask" rows={2} value={question} onChange={(e) => setQuestion(e.target.value)} maxLength={500} placeholder={c.askPlaceholder}
+            <textarea id="hero-ask" rows={2} value={question} onChange={onType} maxLength={500} placeholder={c.askPlaceholder}
               onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) ask(e); }}
               className="slh-fade mt-3 block w-full resize-none bg-transparent text-[18px] sm:text-[20px] leading-snug text-white placeholder-white/35 focus:outline-none" style={{ animationDelay: '2s' }} />
 
@@ -292,6 +407,17 @@ export default function BusinessHeroSection() {
             <a href="#trust-title" className="hover:text-white underline decoration-white/25 underline-offset-[5px] hover:decoration-white transition-colors">{c.ctaProof}</a>
           </motion.p>
         </div>
+      </div>
+
+      {/* on the snow bank, each side of the centre: Algiers and London on the left, Dubai and Paris on the right (wide
+          screens only). The snow settles on their flat tops. On the right they keep clear of the corner, where the chat button sits. */}
+      <div className="hidden xl:flex absolute bottom-[6px] left-0 z-[5] items-end justify-center gap-[6%] pointer-events-none" style={{ width: 'calc((100% - 860px) / 2)' }}>
+        <MaqamEchahid className="block w-[62%] max-w-[214px] h-auto" />
+        <BigBen className="block w-[19%] max-w-[64px] h-auto" />
+      </div>
+      <div className="hidden xl:flex absolute bottom-[6px] right-0 z-[5] items-end justify-end gap-[5%] pe-[104px] pointer-events-none" style={{ width: 'calc((100% - 860px) / 2)' }}>
+        <BurjKhalifa className="block w-[24%] max-w-[66px] h-auto" />
+        <EiffelTower className="block w-[60%] max-w-[158px] h-auto" />
       </div>
 
       {festive && <HeroSnow until={SNOW_UNTIL} />}
