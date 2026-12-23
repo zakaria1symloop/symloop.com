@@ -184,9 +184,7 @@ const CONTENT = {
       { heading: 'Le client suit sa voiture : un lien, les étapes, les photos, le message « prête »', body: [
         `Le client qui appelle chaque jour veut une chose : savoir. Un lien de suivi lui donne l’étape et les photos sans qu’il installe quoi que ce soit.`,
         `**Le dessin suit un dossier construit pour l’exemple : le message reçu à la réception, les étapes qui se cochent, le message « prête », puis la livraison avec les photos avant et après.**`,
-      ], visual: 'suivi', after: [
-        `Le dossier, les heures et les photos du dessin sont inventés. Voici comment le suivi du client est construit.`,
-      ], list: [
+      ], visual: 'suivi', list: [
         `**Un lien envoyé à la réception,** par SMS ou WhatsApp : une page qui montre l’étape en cours, sans mot de passe à retenir, avec un code court si vous le voulez.`,
         `**Les étapes que vous choisissez de montrer** au client, pas forcément toutes celles de l’atelier.`,
         `**Les photos que vous choisissez de partager :** la réception, le supplément, la livraison.`,
@@ -194,6 +192,7 @@ const CONTENT = {
         `**Le message « prête »,** envoyé quand le contrôle est validé, avec l’heure à partir de laquelle la voiture peut être reprise.`,
         `**La livraison :** les photos avant et après côte à côte, la signature à l’écran, et le dossier fermé.`,
       ], after: [
+        `Le dossier, les heures et les photos du dessin sont inventés. Voici comment le suivi du client est construit.`,
         `Chaque canal de message demande une intégration avec un fournisseur, un compte au nom de l’atelier, et un coût par envoi à vérifier avec lui. Quel canal pour quel message, et pourquoi certains n’arrivent pas : [les notifications d’une application](${L.notifications}).`,
       ] },
       { heading: 'Dans l’atelier : téléphone, tablette, écran du bureau, et un réseau faible près de la cabine', body: [
@@ -474,9 +473,7 @@ const CONTENT = {
       { heading: 'The customer follows the car: a link, the stages, the photos, the “ready” message', body: [
         `The customer who calls every day wants one thing: to know. A tracking link gives them the stage and the photos without installing anything.`,
         `**The drawing follows a file constructed for the example: the message received at reception, the stages being ticked, the “ready” message, then delivery with before and after photos.**`,
-      ], visual: 'suivi', after: [
-        `The file, times and photos in the drawing are invented. Here is how customer tracking is built.`,
-      ], list: [
+      ], visual: 'suivi', list: [
         `**A link sent at reception,** by SMS or WhatsApp: a page showing the current stage, with no password to remember, and a short code if you want one.`,
         `**The stages you choose to show** the customer, not necessarily all those of the workshop.`,
         `**The photos you choose to share:** reception, supplement, delivery.`,
@@ -484,6 +481,7 @@ const CONTENT = {
         `**The “ready” message,** sent when the check is passed, with the time from which the car can be collected.`,
         `**Delivery:** before and after photos side by side, the on-screen signature, and the file closed.`,
       ], after: [
+        `The file, times and photos in the drawing are invented. Here is how customer tracking is built.`,
         `Each message channel needs an integration with a provider, an account in the shop’s name, and a cost per message to check with them. Which channel for which message, and why some never arrive: [app notifications](${L.notifications}).`,
       ] },
       { heading: 'On the floor: phone, tablet, office screen, and a weak network near the booth', body: [
@@ -764,9 +762,7 @@ const CONTENT = {
       { heading: 'الزبون يتابع سيارته: رابط، والمراحل، والصور، ورسالة «جاهزة»', body: [
         `الزبون الذي يتصل كل يوم يريد شيئاً واحداً: أن يعرف. ورابط التتبّع يعطيه المرحلة والصور دون أن يثبّت أي شيء.`,
         `**يتبع الرسم ملفاً مركّباً للمثال: الرسالة المستلَمة عند الاستقبال، والمراحل التي تُؤشَّر، ورسالة «جاهزة»، ثم التسليم بصور قبل وبعد.**`,
-      ], visual: 'suivi', after: [
-        `الملف والساعات والصور في الرسم مخترَعة. وهكذا يُبنى تتبّع الزبون.`,
-      ], list: [
+      ], visual: 'suivi', list: [
         `**رابط يُرسل عند الاستقبال،** عبر ${I('SMS')} أو ${I('WhatsApp')}: صفحة تُظهر المرحلة الحالية، دون كلمة سرّ تُحفظ، مع رمز قصير إن أردتم.`,
         `**المراحل التي تختارون إظهارها** للزبون، لا بالضرورة كل مراحل الورشة.`,
         `**الصور التي تختارون مشاركتها:** الاستقبال، والملحق، والتسليم.`,
@@ -774,6 +770,7 @@ const CONTENT = {
         `**رسالة «جاهزة»،** تُرسل حين تُصادَق المراقبة، مع الساعة التي يمكن ابتداءً منها استلام السيارة.`,
         `**التسليم:** صور قبل وبعد جنباً إلى جنب، والتوقيع على الشاشة، وإغلاق الملف.`,
       ], after: [
+        `الملف والساعات والصور في الرسم مخترَعة. وهكذا يُبنى تتبّع الزبون.`,
         `كل قناة رسائل تتطلّب ربطاً بمزوّد، وحساباً باسم الورشة، وكلفة لكل إرسال يُتحقَّق منها معه. أي قناة لأي رسالة، ولماذا لا تصل بعضها: [إشعارات التطبيق](${L.notifications}).`,
       ] },
       { heading: 'داخل الورشة: هاتف، ولوحة، وشاشة المكتب، وشبكة ضعيفة قرب غرفة الطلاء', body: [

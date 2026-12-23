@@ -110,9 +110,7 @@ const CONTENT = {
       { heading: 'Le jour des rotations : ménage, linge, clés et statut « prêt »', body: [
         `Le jour où plusieurs voyageurs partent le matin et d’autres arrivent l’après-midi, tout se joue en quelques heures. Le logiciel ne nettoie rien ; il fait en sorte que personne n’apprenne à midi ce qu’on pouvait savoir la veille.`,
         `**Faites varier le nombre de départs du même jour : le dessin pose les ménages sur trois équipes et montre combien de logements sont prêts à l’heure des arrivées.**`,
-      ], visual: 'rotation', after: [
-        `Trois équipes, deux heures par logement, des départs à 11:00 et des arrivées à 15:00 : ces nombres sont choisis pour le dessin ; ce ne sont ni des normes ni des temps de référence. Voici comment cette partie est construite.`,
-      ], ordered: [
+      ], visual: 'rotation', ordered: [
         `**Chaque départ crée une tâche :** ménage et linge, avec le logement, la fenêtre (du départ à l’arrivée suivante) et la liste de contrôle propre au logement.`,
         `**Une personne ou une équipe assignée,** par le bureau ou selon une règle (la zone, la charge du jour) ; elle reçoit la tâche sur son téléphone.`,
         `**La charge du lendemain se voit la veille :** le nombre de départs, les fenêtres serrées, les équipes disponibles, et les logements qui ne seront pas prêts à l’heure.`,
@@ -121,14 +119,13 @@ const CONTENT = {
         `**Les clés et l’accès :** qui détient quelle clé, la boîte à clés et son code, ou l’agent qui accueille ; le code du séjour n’est envoyé au voyageur qu’à l’heure choisie.`,
         `**Une alerte si le logement n’est pas « prêt » à l’heure fixée,** au bureau et à la personne assignée.`,
       ], after: [
+        `Trois équipes, deux heures par logement, des départs à 11:00 et des arrivées à 15:00 : ces nombres sont choisis pour le dessin ; ce ne sont ni des normes ni des temps de référence. Voici comment cette partie est construite.`,
         `Les photos du ménage et de l’état des lieux doivent arriver même avec un réseau faible, sans se perdre ni partir deux fois : [photos qui font foi](${L.photos}).`,
       ] },
       { heading: 'Le côté voyageur : un lien, pas d’application à installer', body: [
         `Un voyageur qui reste trois nuits n’installera pas d’application. Il ouvre un lien reçu par message, qui contient tout ce dont il a besoin, dans sa langue.`,
         `**Le dessin montre ce lien sur un téléphone : quatre écrans qui se suivent, les étapes du voyageur et, à côté, ce que le gérant voit dans son journal.**`,
-      ], visual: 'arrivee', after: [
-        `Le logement, les heures et les textes du dessin sont inventés. Voici ce que contient le lien, et comment il est construit.`,
-      ], ordered: [
+      ], visual: 'arrivee', ordered: [
         `**Les instructions d’arrivée :** l’adresse et la carte, l’heure d’arrivée, le stationnement, et le code de la boîte à clés ou le nom de la personne qui accueille, envoyés à l’heure que vous choisissez.`,
         `**Le livret d’accueil numérique :** les règles de la maison, le Wi-Fi, le mode d’emploi des appareils, les numéros utiles et les adresses du quartier, écrits par le gérant une fois par logement, en arabe, en français ou en anglais.`,
         `**Un bouton de message,** qui écrit dans le fil de la réservation : le bureau voit la question avec le logement et les dates, sans chercher qui écrit.`,
@@ -136,6 +133,7 @@ const CONTENT = {
         `**Le signalement d’un incident :** une photo, une phrase, et la tâche de maintenance se crée.`,
         `**Un lien personnel, limité dans le temps :** il ne montre que ce séjour, et il expire après le départ.`,
       ], after: [
+        `Le logement, les heures et les textes du dessin sont inventés. Voici ce que contient le lien, et comment il est construit.`,
         `Le choix entre un lien, une application ou les deux se discute selon votre activité. Pour un voyageur de passage, le lien suffit le plus souvent ; pour des clients qui reviennent, une application peut avoir du sens. Le détail technique : [applications mobiles](${L.mobile}).`,
       ] },
       { heading: 'Les incidents et la maintenance : une photo, une personne, une date de clôture', body: [
@@ -152,9 +150,7 @@ const CONTENT = {
       { heading: 'Le côté propriétaire : un espace, et un relevé mensuel en PDF', body: [
         `Pour une activité de conciergerie, le propriétaire est un client autant que le voyageur. Il veut savoir ce que son bien a fait ce mois-ci sans appeler, et recevoir un document qu’il peut garder.`,
         `**Cochez les rubriques du relevé : l’aperçu du PDF se remplit. Le dessin ne montre aucun montant, seulement des emplacements.**`,
-      ], visual: 'releve', after: [
-        `Le logement, les nuits et les justificatifs du dessin sont inventés. Voici comment cette partie est construite.`,
-      ], ordered: [
+      ], visual: 'releve', ordered: [
         `**Un espace par propriétaire,** avec ses logements, son calendrier et les nuits réservées ; il voit les séjours, pas les coordonnées des voyageurs, sauf si vous le décidez.`,
         `**Le relevé se génère depuis les réservations du mois :** les revenus enregistrés par réservation, la commission calculée avec le taux convenu (un réglage par contrat), les dépenses avec leurs justificatifs, et le solde.`,
         `**Les rubriques sont des réglages,** par propriétaire : certains veulent le détail par canal, d’autres seulement le solde.`,
@@ -162,6 +158,7 @@ const CONTENT = {
         `**Un propriétaire peut fermer ses propres nuits,** quand il veut occuper son bien, dans les limites que fixe votre contrat.`,
         `**Un propriétaire à l’étranger** lit son relevé dans sa langue, et voit les paiements dans la monnaie où ils ont été reçus.`,
       ], after: [
+        `Le logement, les nuits et les justificatifs du dessin sont inventés. Voici comment cette partie est construite.`,
         `**La forme du contrat avec le propriétaire, la fiscalité des revenus locatifs et les règles de la location touristique sortent du cadre de cette page.** Le logiciel calcule ce que vos réglages lui disent de calculer ; ce que ces réglages doivent être se voit avec le conseil de votre entreprise.`,
       ] },
       { heading: 'Les paiements : le côté technique seulement', body: [
@@ -390,9 +387,7 @@ const CONTENT = {
       { heading: 'Turnover day: cleaning, linen, keys and the “ready” status', body: [
         `On a day when several guests leave in the morning and others arrive in the afternoon, everything happens in a few hours. The software cleans nothing; it makes sure nobody learns at noon what could have been known the day before.`,
         `**Change the number of departures on the same day: the drawing places the cleanings on three teams and shows how many properties are ready when guests arrive.**`,
-      ], visual: 'rotation', after: [
-        `Three teams, two hours per property, departures at 11:00 and arrivals at 15:00: these numbers are chosen for the drawing; they are neither norms nor reference times. Here is how this part is built.`,
-      ], ordered: [
+      ], visual: 'rotation', ordered: [
         `**Each departure creates a task:** cleaning and linen, with the property, the window (from departure to the next arrival) and the property’s own checklist.`,
         `**A person or a team assigned,** by the office or by a rule (the area, the day’s load); they receive the task on their phone.`,
         `**Tomorrow’s load is visible the day before:** the number of departures, the tight windows, the teams available, and the properties that will not be ready on time.`,
@@ -401,14 +396,13 @@ const CONTENT = {
         `**Keys and access:** who holds which key, the key box and its code, or the agent who welcomes the guests; the code for the stay is sent to the guest only at the chosen time.`,
         `**An alert if the property is not “ready” by the set time,** to the office and to the person assigned.`,
       ], after: [
+        `Three teams, two hours per property, departures at 11:00 and arrivals at 15:00: these numbers are chosen for the drawing; they are neither norms nor reference times. Here is how this part is built.`,
         `Cleaning and inventory photos must arrive even on a weak network, without being lost or sent twice: [photos that hold up as proof](${L.photos}).`,
       ] },
       { heading: 'The guest side: a link, no app to install', body: [
         `A guest staying three nights will not install an app. They open a link received by message, which holds everything they need, in their language.`,
         `**The drawing shows this link on a phone: four screens one after the other, the guest’s steps and, beside them, what the manager sees in the log.**`,
-      ], visual: 'arrivee', after: [
-        `The property, times and texts in the drawing are invented. Here is what the link holds, and how it is built.`,
-      ], ordered: [
+      ], visual: 'arrivee', ordered: [
         `**Arrival instructions:** the address and map, the arrival time, parking, and the key box code or the name of the person who welcomes the guests, sent at the time you choose.`,
         `**The digital welcome booklet:** the house rules, the Wi-Fi, how the appliances work, useful numbers and addresses in the neighbourhood, written by the manager once per property, in Arabic, French or English.`,
         `**A message button,** which writes into the booking’s thread: the office sees the question with the property and the dates, without having to work out who is writing.`,
@@ -416,6 +410,7 @@ const CONTENT = {
         `**Reporting an incident:** a photo, a sentence, and the maintenance task is created.`,
         `**A personal link, limited in time:** it shows only this stay, and expires after departure.`,
       ], after: [
+        `The property, times and texts in the drawing are invented. Here is what the link holds, and how it is built.`,
         `Whether to use a link, an app or both is discussed according to your business. For a guest passing through, a link is usually enough; for customers who come back, an app can make sense. The technical detail: [mobile apps](${L.mobile}).`,
       ] },
       { heading: 'Incidents and maintenance: a photo, a person, a closing date', body: [
@@ -432,9 +427,7 @@ const CONTENT = {
       { heading: 'The owner side: a space, and a monthly PDF statement', body: [
         `For a concierge business, the owner is as much a customer as the guest. They want to know what their property did this month without calling, and to receive a document they can keep.`,
         `**Tick the sections of the statement: the PDF preview fills in. The drawing shows no amount, only placeholders.**`,
-      ], visual: 'releve', after: [
-        `The property, nights and receipts in the drawing are invented. Here is how this part is built.`,
-      ], ordered: [
+      ], visual: 'releve', ordered: [
         `**A space per owner,** with their properties, their calendar and the nights booked; they see the stays, not the guests’ contact details, unless you decide otherwise.`,
         `**The statement is generated from the month’s bookings:** the income recorded per booking, the commission calculated with the agreed rate (a setting per contract), expenses with their receipts, and the balance.`,
         `**The sections are settings,** per owner: some want the detail by channel, others only the balance.`,
@@ -442,6 +435,7 @@ const CONTENT = {
         `**An owner can close their own nights,** when they want to use their property, within the limits your contract sets.`,
         `**An owner abroad** reads their statement in their language, and sees payments in the currency in which they were received.`,
       ], after: [
+        `The property, nights and receipts in the drawing are invented. Here is how this part is built.`,
         `**The form of the contract with the owner, taxes on rental income and the rules for tourist rentals are outside the scope of this page.** The software calculates what your settings tell it to calculate; what those settings should be is to be checked with your business’s own adviser.`,
       ] },
       { heading: 'Payments: the technical side only', body: [
@@ -670,9 +664,7 @@ const CONTENT = {
       { heading: 'يوم تبديل الضيوف: التنظيف، والبياضات، والمفاتيح، وحالة «جاهز»', body: [
         `في اليوم الذي يغادر فيه عدة ضيوف صباحاً ويصل آخرون بعد الظهر، يُحسم كل شيء في ساعات قليلة. البرنامج لا ينظّف شيئاً؛ إنه يجعل أحداً لا يعلم عند الظهر ما كان يمكن معرفته في العشية.`,
         `**غيّروا عدد المغادرات في اليوم نفسه: يضع الرسم عمليات التنظيف على ثلاث فرق، ويُظهر كم مسكناً يكون جاهزاً عند ساعة الوصول.**`,
-      ], visual: 'rotation', after: [
-        `ثلاث فرق، وساعتان لكل مسكن، والمغادرة في ${I('11:00')} والوصول في ${I('15:00')}: هذه الأعداد مختارة للرسم؛ وليست معايير ولا أزمنة مرجعية. وهكذا يُبنى هذا الجزء.`,
-      ], ordered: [
+      ], visual: 'rotation', ordered: [
         `**كل مغادرة تُنشئ مهمة:** التنظيف والبياضات، مع المسكن، والنافذة (من المغادرة إلى الوصول التالي)، وقائمة المراقبة الخاصة بالمسكن.`,
         `**شخص أو فريق مكلَّف،** من المكتب أو حسب قاعدة (المنطقة، وحِمل اليوم)؛ ويتلقّى المهمة على هاتفه.`,
         `**حِمل الغد يُرى في العشية:** عدد المغادرات، والنوافذ الضيّقة، والفرق المتاحة، والمساكن التي لن تكون جاهزة في الوقت.`,
@@ -681,14 +673,13 @@ const CONTENT = {
         `**المفاتيح والدخول:** من يحمل أي مفتاح، وعلبة المفاتيح ورمزها، أو العون الذي يستقبل؛ ولا يُرسَل رمز الإقامة إلى الضيف إلا في الساعة المختارة.`,
         `**تنبيه إن لم يكن المسكن «جاهزاً» في الساعة المحدّدة،** إلى المكتب وإلى المكلَّف.`,
       ], after: [
+        `ثلاث فرق، وساعتان لكل مسكن، والمغادرة في ${I('11:00')} والوصول في ${I('15:00')}: هذه الأعداد مختارة للرسم؛ وليست معايير ولا أزمنة مرجعية. وهكذا يُبنى هذا الجزء.`,
         `صور التنظيف ومعاينة الحالة يجب أن تصل حتى مع شبكة ضعيفة، دون أن تضيع أو تُرسَل مرتين: [صور يُعتدّ بها](${L.photos}).`,
       ] },
       { heading: 'جهة الضيف: رابط، لا تطبيق يُثبَّت', body: [
         `الضيف الذي يقيم ثلاث ليالٍ لن يثبّت تطبيقاً. إنه يفتح رابطاً وصله في رسالة، فيه كل ما يحتاجه، بلغته.`,
         `**يُظهر الرسم هذا الرابط على هاتف: أربع شاشات متتابعة، وخطوات الضيف، وبجانبها ما يراه المسيّر في سجلّه.**`,
-      ], visual: 'arrivee', after: [
-        `المسكن والساعات والنصوص في الرسم مخترَعة. وهذا ما يحويه الرابط، وكيف يُبنى.`,
-      ], ordered: [
+      ], visual: 'arrivee', ordered: [
         `**تعليمات الوصول:** العنوان والخريطة، وساعة الوصول، والركن، ورمز علبة المفاتيح أو اسم من يستقبل، تُرسَل في الساعة التي تختارونها.`,
         `**دليل الترحيب الرقمي:** قواعد البيت، و${I('Wi-Fi')}، وطريقة استعمال الأجهزة، والأرقام المفيدة، وعناوين الحيّ، يكتبها المسيّر مرة واحدة لكل مسكن، بالعربية أو الفرنسية أو الإنجليزية.`,
         `**زرّ رسالة،** يكتب في سلسلة الحجز: يرى المكتب السؤال مع المسكن والتواريخ، دون البحث عمّن يكتب.`,
@@ -696,6 +687,7 @@ const CONTENT = {
         `**التبليغ عن عطل:** صورة، وجملة، فتُنشأ مهمة الصيانة.`,
         `**رابط شخصي، محدود المدة:** لا يُظهر إلا هذه الإقامة، وينتهي بعد المغادرة.`,
       ], after: [
+        `المسكن والساعات والنصوص في الرسم مخترَعة. وهذا ما يحويه الرابط، وكيف يُبنى.`,
         `الاختيار بين رابط أو تطبيق أو كليهما يُناقَش حسب نشاطكم. للضيف العابر، يكفي الرابط في الغالب؛ وللزبائن الذين يعودون، قد يكون للتطبيق معنى. والتفصيل التقني: [تطبيقات الجوال](${L.mobile}).`,
       ] },
       { heading: 'الأعطال والصيانة: صورة، وشخص، وتاريخ إغلاق', body: [
@@ -712,9 +704,7 @@ const CONTENT = {
       { heading: `جهة المالك: فضاء، وكشف شهري بصيغة ${I('PDF')}`, body: [
         `في نشاط الكونسيرج، المالك زبون بقدر ما هو الضيف. يريد أن يعرف ما فعله مسكنه هذا الشهر دون أن يتّصل، وأن يتلقّى وثيقة يحتفظ بها.`,
         `**أشّروا أبواب الكشف: فتمتلئ معاينة الـ${I('PDF')}. لا يُظهر الرسم أي مبلغ، بل مواضع فارغة فقط.**`,
-      ], visual: 'releve', after: [
-        `المسكن والليالي والوصولات في الرسم مخترَعة. وهكذا يُبنى هذا الجزء.`,
-      ], ordered: [
+      ], visual: 'releve', ordered: [
         `**فضاء لكل مالك،** فيه مساكنه، وتقويمه، والليالي المحجوزة؛ يرى الإقامات، لا بيانات اتصال الضيوف، إلا إذا قرّرتم ذلك.`,
         `**الكشف يُولَّد من حجوزات الشهر:** المداخيل المسجَّلة لكل حجز، والعمولة المحسوبة بالنسبة المتّفق عليها (إعداد لكل عقد)، والمصاريف مع وصولاتها، والرصيد.`,
         `**الأبواب إعدادات،** لكل مالك: بعضهم يريد التفصيل حسب القناة، وآخرون الرصيد فقط.`,
@@ -722,6 +712,7 @@ const CONTENT = {
         `**يمكن للمالك إغلاق لياليه الخاصة،** حين يريد السكن في ملكه، في الحدود التي يضعها عقدكم.`,
         `**المالك المقيم في الخارج** يقرأ كشفه بلغته، ويرى الدفعات بالعملة التي قُبضت بها.`,
       ], after: [
+        `المسكن والليالي والوصولات في الرسم مخترَعة. وهكذا يُبنى هذا الجزء.`,
         `**شكل العقد مع المالك، وجباية المداخيل الإيجارية، وقواعد الإيجار السياحي، خارج إطار هذه الصفحة.** البرنامج يحسب ما تطلب منه إعداداتكم حسابه؛ وما يجب أن تكون عليه هذه الإعدادات يُتحقَّق منه مع مستشار مؤسستكم.`,
       ] },
       { heading: 'المدفوعات: الجانب التقني فقط', body: [
