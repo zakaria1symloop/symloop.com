@@ -310,15 +310,17 @@ const COPY = {
 };
 const GOLD = '#E9CD86';
 
-// Flow: details first (first name, surname, phone, yes or no to a call), then the chat.
-// The visitor may skip the first step; the assistant then asks for the details itself.
+// Flow (23 Dec 2026, user: "make it quick instead of asking the client too many questions"): the chat opens at
+// once and the visitor's question is sent straight away. The assistant asks for a first name and a number itself,
+// after its first answer. The details form is only shown if the assistant cannot be reached.
 export default function AIOnboarding({ onComplete, onSkip, initialQuestion = '' }) {
   const router = useRouter();
   const locale = ['fr', 'en', 'ar'].includes(router.locale) ? router.locale : 'en';
   const isRTL = locale === 'ar';
   const c = COPY[locale];
 
-  const [stage, setStage] = useState('gate');
+  const [stage, setStage] = useState('chat');
+  const started = useRef(false);
   const [visitor, setVisitor] = useState({ firstName: '', lastName: '', phone: '', okToCall: null });
   const [gateError, setGateError] = useState('');
   const [registering, setRegistering] = useState(false);
@@ -390,6 +392,10 @@ export default function AIOnboarding({ onComplete, onSkip, initialQuestion = '' 
     if (initialQuestion && !turns.current) ask(initialQuestion);
     else setTimeout(() => inputRef.current?.focus(), 80);
   };
+
+  // open straight into the conversation
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  useEffect(() => { if (!started.current) { started.current = true; startChat(''); } }, []);
 
   const gateReady = visitor.firstName.trim() && visitor.lastName.trim() && visitor.phone.replace(/\D/g, '').length >= 8 && visitor.okToCall !== null;
   const submitGate = async (e) => {
