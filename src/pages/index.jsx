@@ -2,16 +2,20 @@ import { useState, useEffect } from "react";
 import { useRouter } from "next/router";
 import { Facebook, Linkedin, Github } from "lucide-react";
 import Head from 'next/head';
+import dynamic from 'next/dynamic';
 import { useTranslation } from 'next-i18next';
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import BusinessHeroSection from "../../src/components/home/BusinessHeroSection";
 import TrustSection from "../../src/components/home/TrustSection";
 import InsightsSection from "../../src/components/home/InsightsSection";
+import DeliveryRoadSection from "../../src/components/home/DeliveryRoadSection";
 import ServicesGrid from "../../src/components/home/ServicesGrid";
 import IndustriesGrid from "../../src/components/home/IndustriesGrid";
 import CompanyContactSection from "../../src/components/home/CompanyContactSection";
 import Seo from "../../src/utils/seo";
 import FAQSchema from "../../src/components/seo/FAQSchema";
+// decoration between the sections: browser only, so the HTML that search engines read does not change
+const SectionSeams = dynamic(() => import("../../src/components/home/SectionSeams"), { ssr: false });
 
 // Homepage FAQs for rich snippets — sharp regulated-industry positioning.
 // These render as visible HTML AND as FAQPage schema (Google rich results +
@@ -321,7 +325,7 @@ export default function Home() {
         />
       </Head>
 
-      <div className="min-h-screen flex flex-col bg-black">
+      <div className="relative min-h-screen flex flex-col bg-black">
         {/* Business Hero Section - Revenue & Growth Focus */}
         <BusinessHeroSection />
 
@@ -331,6 +335,9 @@ export default function Home() {
         {/* Section 2 — Insights / thought leadership (Accenture power slot) */}
         <InsightsSection />
 
+        {/* How a project is delivered: the road from the client's idea to the delivered software */}
+        <DeliveryRoadSection />
+
         {/* Services capabilities — solution-first, AI-led */}
         <ServicesGrid />
 
@@ -339,6 +346,8 @@ export default function Home() {
 
         {/* Contact / discovery call */}
         <CompanyContactSection />
+
+        <SectionSeams />
 
       {/* Social Media Links */}
       <section className="py-8 bg-black border-t border-white/10">

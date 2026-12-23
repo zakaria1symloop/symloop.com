@@ -58,7 +58,11 @@ const WM = [
   { x0: 926, x1: 1034, y: (x) => (x <= 1001.75 ? 0 : arcTop(1001.75, 36.25)(x)) },   // P
 ];
 
-export default function HeroSnow({ until }) {
+// `track`: the ledges move with the page (the road section): their place is read again on every frame.
+// The height of the ground bank can be set by an element marked `data-snow-ground` in the host (its height is the cap).
+// `neutral`: grey-white snow with no blue in it, for a black-and-white scene (the road section).
+// `bank={false}`: no loose snow along the bottom and no snowball (the road section: the snow lies only on the scene).
+export default function HeroSnow({ until, track = false, neutral = false, bank = true }) {
   const ref = useRef(null);
 
   useEffect(() => {
@@ -70,6 +74,9 @@ export default function HeroSnow({ until }) {
     if (until && Date.now() > new Date(until).getTime()) return undefined;
 
     const ctx = canvas.getContext('2d');
+    const C = neutral
+      ? { ballShadow: 'rgba(40,40,40,0.34)', ball: ['#ffffff', '#f0f0f0', '#d6d6d6', '#b0b0b0'], dimple: 'rgba(120,120,120,0.36)', bank: ['#f6f6f6', '#e4e4e4', '#cbcbcb'], cap: '#f4f4f4', line: 'rgba(95,95,95,0.5)', chunk: 'rgba(150,150,150,0.45)' }
+      : { ballShadow: 'rgba(112,134,164,0.30)', ball: ['#ffffff', '#f1f5fa', '#d3dce8', '#b4c1d2'], dimple: 'rgba(140,160,186,0.36)', bank: ['#ffffff', '#e9eef5', '#c2cddb'], cap: '#ffffff', line: 'rgba(120,142,172,0.55)', chunk: 'rgba(160,178,202,0.45)' };
     const t0 = performance.now();
     let W = 0, H = 0, dpr = 1;
     let flakes = [];
@@ -124,12 +131,14 @@ export default function HeroSnow({ until }) {
       if (sh) { const b = sh.getBoundingClientRect(); shelter = { x0: b.left - r.left + 2, x1: b.right - r.left - 2, y0: b.top - r.top + 2, y1: b.bottom - r.top }; } else shelter = null;
       trees = Array.from(host.querySelectorAll('[data-snow-tree]')).map((el) => { const b = el.getBoundingClientRect(); const old = trees.find((o) => o.el === el); return { el, x0: b.left - r.left, x1: b.right - r.left, y0: b.top - r.top, y1: b.bottom - r.top, inside: false, at: old ? old.at : -9 }; }).filter((q) => q.x1 - q.x0 > 10);
       // on phones a fixed contact bar covers the bottom of the screen: the snow lies above it
-      const defs = [{ key: 'ground', kind: 'ground', x: 0, w: W, cap: small ? 30 : 46, grab: 1, floor: H, flatY: H - (small ? 62 : 0) }];
+      const gEl = host.querySelector('[data-snow-ground]');
+      const gCap = gEl ? gEl.getBoundingClientRect().height : 0;
+      const defs = [{ key: 'ground', kind: 'ground', x: 0, w: W, cap: !bank ? 0 : gCap > 20 ? gCap : (small ? 30 : 46), grab: 1, floor: H, flatY: H - (small ? 62 : 0) }];
       if (performance.now() - t0 >= LOGO_DRAWN_MS - 50) {
         host.querySelectorAll('[data-snow-ledge]').forEach((el, i) => {
           const b = el.getClientRects()[0] || el.getBoundingClientRect();   // a highlighted line that wraps: its first line
           if (b.width < 12) return;
-          defs.push({ key: `bar-${i}`, kind: 'bar', x: b.left - r.left, w: b.width, cap: Number(el.dataset.snowCap) || 12, grab: Number(el.dataset.snowGrab) || 0.3, flatY: b.top - r.top, openOnly: el.dataset.snowOpenOnly !== undefined, after: Number(el.dataset.snowAfter) || 0, inBox: !!sh && sh.contains(el) });
+          defs.push({ key: `bar-${i}`, kind: 'bar', el, x: b.left - r.left, w: b.width, cap: Number(el.dataset.snowCap) || 12, grab: Number(el.dataset.snowGrab) || 0.3, flatY: b.top - r.top, openOnly: el.dataset.snowOpenOnly !== undefined, after: Number(el.dataset.snowAfter) || 0, inBox: !!sh && sh.contains(el) });
         });
         const svg = host.querySelector('[data-snow-wordmark]');
         if (svg) {
@@ -254,7 +263,7 @@ export default function HeroSnow({ until }) {
           if (roll >= L.grab || (L.openOnly && !open) || time < (L.after || 0)) continue;          // this flake passes through the logo (or the line is not drawn yet)
           // where the pointer is brushing a line, nothing settles: the spot it has cleared stays clear
           const brushed = L.kind !== 'ground' && (light || (ptr.active && time - L.touched < 1.5 && Math.abs(x - ptr.x) < 20));
-          if (!brushed && L.h[i] < L.cap) deposit(L, i, mass);
+          if (!brushed && L.h[i] < (L.kind === 'ground' ? L.tgt[i] * 1.2 : L.cap)) deposit(L, i, mass);
           return true;
         }
       }
@@ -320,7 +329,9 @@ export default function HeroSnow({ until }) {
       }
 
       // the bank: touching it makes a snowball
-      const zoneTop = G.flatY - G.cap * 1.6 - 26;
+      if (!bank) return;
+      const here = G.h[Math.max(0, Math.min(G.n - 1, Math.floor(ptr.x / COL)))] || 0;
+      const zoneTop = G.flatY - Math.max(here, 12) - 34;      // the pointer is on the bank, or just above it
       const inZone = ptr.active && ptr.y >= zoneTop;
       if (!inZone) { if (held && (!ptr.active || ptr.y < zoneTop - 60)) drop(); }
       else {
@@ -462,6 +473,18 @@ export default function HeroSnow({ until }) {
 
     const step = (dt) => {
       time += dt;
+      if (track) {
+        // the things the snow lies on move with the page: follow them
+        const hr = host.getBoundingClientRect();
+        for (let k = 1; k < ledges.length; k += 1) {
+          const L = ledges[k];
+          if (!L.el) continue;
+          const b = L.el.getBoundingClientRect();
+          L.x = b.left - hr.left;
+          const y = b.top - hr.top;
+          if (y !== L.flatY) { L.by.fill(y); L.flatY = y; L.minY = y; L.maxY = y; }
+        }
+      }
       for (let k = 1; k < ledges.length; k += 1) if (ledges[k].jolt > 0) ledges[k].jolt = Math.max(0, ledges[k].jolt - dt * 5);
       const wasOpen = open;
       open = !!shelterEl && shelterEl.dataset.snowOpen === '1';
@@ -571,7 +594,7 @@ export default function HeroSnow({ until }) {
     const drawBall = (b, onSnow) => {
       if (onSnow) {
         // its shadow on the snow
-        ctx.fillStyle = 'rgba(112,134,164,0.30)';
+        ctx.fillStyle = C.ballShadow;
         ctx.beginPath(); ctx.ellipse(b.x + b.r * 0.12, b.y + b.r * 0.94, b.r * 0.95, Math.max(2, b.r * 0.2), 0, 0, 6.283); ctx.fill();
       }
       // packed snow is never a perfect circle: a slightly lumpy outline that turns with the ball
@@ -585,13 +608,13 @@ export default function HeroSnow({ until }) {
       for (let j = 0; j < n; j += 1) { const [x1, y1] = pt(j); const [x2, y2] = pt(j + 1); ctx.quadraticCurveTo(x1, y1, (x1 + x2) / 2, (y1 + y2) / 2); }
       ctx.closePath();
       const g = ctx.createRadialGradient(b.x - b.r * 0.38, b.y - b.r * 0.45, b.r * 0.08, b.x, b.y, b.r * 1.05);
-      g.addColorStop(0, '#ffffff'); g.addColorStop(0.55, '#f1f5fa'); g.addColorStop(0.85, '#d3dce8'); g.addColorStop(1, '#b4c1d2');
+      g.addColorStop(0, C.ball[0]); g.addColorStop(0.55, C.ball[1]); g.addColorStop(0.85, C.ball[2]); g.addColorStop(1, C.ball[3]);
       ctx.fillStyle = g;
       ctx.fill();
       // dimples and grains that turn with it
       for (let j = 0; j < 7; j += 1) {
         const a = b.rot + j * 0.93 + (L[j % n] || 0) * 9, d = b.r * (0.22 + 0.1 * (j % 4) + (j % 2) * 0.18);
-        ctx.fillStyle = j % 3 === 0 ? 'rgba(255,255,255,0.75)' : 'rgba(140,160,186,0.36)';
+        ctx.fillStyle = j % 3 === 0 ? 'rgba(255,255,255,0.75)' : C.dimple;
         ctx.beginPath(); ctx.arc(b.x + Math.cos(a) * d, b.y + Math.sin(a) * d, Math.max(0.7, b.r * (j % 3 === 0 ? 0.04 : 0.065)), 0, 6.283); ctx.fill();
       }
     };
@@ -639,9 +662,9 @@ export default function HeroSnow({ until }) {
         if (jolting) { ctx.save(); ctx.translate(Math.sin(time * 70 + k) * 2.4 * L.jolt, -Math.abs(Math.sin(time * 55 + k * 2)) * 2.2 * L.jolt); }
         if (isGround) {
           const g = ctx.createLinearGradient(0, L.maxY - L.cap * 1.5, 0, L.floor);
-          g.addColorStop(0, '#ffffff'); g.addColorStop(0.55, '#e9eef5'); g.addColorStop(1, '#c2cddb');
+          g.addColorStop(0, C.bank[0]); g.addColorStop(0.55, C.bank[1]); g.addColorStop(1, C.bank[2]);
           ctx.fillStyle = g;
-        } else ctx.fillStyle = '#ffffff';
+        } else ctx.fillStyle = C.cap;
         ctx.beginPath();
         if (isGround) {
           ctx.moveTo(L.x, L.floor);
@@ -658,7 +681,7 @@ export default function HeroSnow({ until }) {
         ctx.closePath(); ctx.fill();
         if (!isGround) {
           // a cool shadow where the snow meets the logo, so the white cap reads on the white line
-          ctx.strokeStyle = 'rgba(120,142,172,0.55)';
+          ctx.strokeStyle = C.line;
           ctx.lineWidth = 1;
           ctx.beginPath();
           let pen = false;
@@ -691,7 +714,7 @@ export default function HeroSnow({ until }) {
         if (!c.free && inShelter(c.x, c.y)) continue;
         ctx.fillStyle = '#fff';
         ctx.beginPath(); ctx.arc(c.x, c.y, c.r, 0, 6.283); ctx.fill();
-        if (c.r > 2.4) { ctx.fillStyle = 'rgba(160,178,202,0.45)'; ctx.beginPath(); ctx.arc(c.x + c.r * 0.25, c.y + c.r * 0.3, c.r * 0.55, 0, 6.283); ctx.fill(); }
+        if (c.r > 2.4) { ctx.fillStyle = C.chunk; ctx.beginPath(); ctx.arc(c.x + c.r * 0.25, c.y + c.r * 0.3, c.r * 0.55, 0, 6.283); ctx.fill(); }
       }
     };
 
@@ -758,7 +781,7 @@ export default function HeroSnow({ until }) {
       document.documentElement.removeEventListener('pointerleave', onLeave);
       document.removeEventListener('visibilitychange', onVisibility);
     };
-  }, [until]);
+  }, [until, track, neutral, bank]);
 
   return <canvas ref={ref} aria-hidden="true" className="absolute inset-0 w-full h-full pointer-events-none z-20" />;
 }

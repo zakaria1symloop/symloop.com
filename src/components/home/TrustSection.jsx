@@ -11,7 +11,8 @@
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { useRouter } from 'next/router';
-import { ArrowUpRight, Star, Globe, KeyRound, Repeat } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
+import { CARD_CSS, PROOF_ART, useCardArt } from './CardArt';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -69,10 +70,9 @@ const CONTENT = {
   },
 };
 
-const ICONS = { star: Star, globe: Globe, key: KeyRound, repeat: Repeat };
-
 export default function TrustSection() {
   const { locale } = useRouter();
+  const cards = useCardArt();
   const c = CONTENT[locale] || CONTENT.fr;
   const rtl = locale === 'ar';
 
@@ -90,27 +90,28 @@ export default function TrustSection() {
           <motion.p variants={fadeUp} className="mt-8 text-base lg:text-lg text-white/55 leading-relaxed max-w-2xl font-light">{c.dek}</motion.p>
         </motion.div>
 
-        <motion.ul initial="hidden" whileInView="show" viewport={{ once: true, margin: '-50px' }} variants={stagger} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/[0.06] border border-white/[0.06]">
+        {/* light cards, each with a drawing of what it proves (CardArt.jsx) */}
+        <style dangerouslySetInnerHTML={{ __html: CARD_CSS }} />
+        <motion.ul ref={cards} initial="hidden" whileInView="show" viewport={{ once: true, margin: '-50px' }} variants={stagger} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5">
           {c.cards.map((card) => {
-            const Icon = ICONS[card.icon];
             const inner = (
               <>
-                <div className="flex items-center justify-between mb-6">
-                  <Icon className="w-5 h-5 text-white/50" strokeWidth={1.5} aria-hidden />
-                  <ArrowUpRight className="w-4 h-4 text-white/30 group-hover:text-white transition-colors" aria-hidden />
-                </div>
-                <div className="font-mono text-[11px] tracking-[0.15em] uppercase text-white/35 mb-3">{card.kicker}</div>
-                <h3 className="text-base lg:text-lg font-light text-white tracking-tight leading-snug mb-3">{card.title}</h3>
-                <p className="text-[13px] text-white/45 leading-relaxed font-light mb-6">{card.body}</p>
-                <span className="text-[13px] text-white/70 underline underline-offset-4 decoration-white/20 group-hover:decoration-white/60">{card.cta}</span>
+                <div className="ca h-[96px] sm:h-[120px] mb-6 lg:mb-8 text-black" aria-hidden="true">{PROOF_ART[card.icon]}</div>
+                <div className="text-[13px] text-black/60 mb-1.5">{card.kicker}</div>
+                <h3 className="text-xl lg:text-[22px] font-medium text-black tracking-tight leading-snug mb-3">{card.title}</h3>
+                <p className="text-sm text-black/70 leading-relaxed mb-6">{card.body}</p>
+                <span className="mt-auto inline-flex items-start gap-1.5 text-sm font-medium text-black">
+                  <span className="underline underline-offset-4 decoration-black/30 group-hover:decoration-black">{card.cta}</span>
+                  <ArrowUpRight className="w-4 h-4 shrink-0 translate-y-0.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:translate-y-0" strokeWidth={1.75} aria-hidden="true" />
+                </span>
               </>
             );
             return (
-              <motion.li key={card.kicker} variants={fadeUp} className="bg-black">
+              <motion.li key={card.kicker} variants={fadeUp}>
                 {card.external ? (
-                  <a href={card.href} target="_blank" rel="noopener noreferrer" className="group block h-full p-7 lg:p-8 hover:bg-white/[0.03] transition-colors">{inner}</a>
+                  <a href={card.href} target="_blank" rel="noopener noreferrer" className="cp group p-6 lg:p-7">{inner}</a>
                 ) : (
-                  <Link href={card.href} className="group block h-full p-7 lg:p-8 hover:bg-white/[0.03] transition-colors">{inner}</Link>
+                  <Link href={card.href} className="cp group p-6 lg:p-7">{inner}</Link>
                 )}
               </motion.li>
             );

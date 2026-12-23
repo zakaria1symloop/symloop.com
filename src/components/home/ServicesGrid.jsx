@@ -9,31 +9,22 @@ import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'next-i18next';
 import { useRouter } from 'next/router';
-import {
-  Brain,
-  Cpu,
-  Smartphone,
-  Cloud,
-  Radio,
-  ShieldCheck,
-  Compass,
-  Boxes,
-  ArrowUpRight,
-} from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
+import { CARD_CSS, OpenFrame, SERVICE_ART, useCardArt } from './CardArt';
 
 // NOTE: services point to destination pages.
 // `href` overrides slug-based routing (used for bespoke pages like /services/ai/).
 // `slug` falls back to existing dynamic [slug].jsx pages — preserves working SEO.
 // As bespoke pages ship for each service, we replace `slug` with `href`.
 const SERVICES = [
-  { key: 'ai',           href: '/services/ai/',                                       icon: Brain },        // bespoke page
-  { key: 'engineering',  href: '/services/software-engineering/',                     icon: Cpu },          // bespoke page
-  { key: 'mobile',       href: '/services/mobile/',                                    icon: Smartphone },     // bespoke page
-  { key: 'cloud',        href: '/services/cloud/',                                     icon: Cloud },         // bespoke page
-  { key: 'iot',          href: '/services/iot/',                                       icon: Radio },         // bespoke page
-  { key: 'security',     href: '/services/cybersecurity/',                             icon: ShieldCheck },   // bespoke page
-  { key: 'consulting',   href: '/services/consulting/',                                icon: Compass },        // bespoke page
-  { key: 'product',      href: '/services/product/',                                   icon: Boxes },         // bespoke page
+  { key: 'ai',           href: '/services/ai/' },        // bespoke page
+  { key: 'engineering',  href: '/services/software-engineering/' },          // bespoke page
+  { key: 'mobile',       href: '/services/mobile/' },     // bespoke page
+  { key: 'cloud',        href: '/services/cloud/' },         // bespoke page
+  { key: 'iot',          href: '/services/iot/' },         // bespoke page
+  { key: 'security',     href: '/services/cybersecurity/' },   // bespoke page
+  { key: 'consulting',   href: '/services/consulting/' },        // bespoke page
+  { key: 'product',      href: '/services/product/' },         // bespoke page
 ];
 
 const buildHref = (service) => {
@@ -53,6 +44,7 @@ const stagger = {
 
 export default function ServicesGrid() {
   const { t } = useTranslation('common');
+  const cards = useCardArt();
   const { locale } = useRouter();
   const isRtl = locale === 'ar';
 
@@ -97,58 +89,51 @@ export default function ServicesGrid() {
           </motion.p>
         </motion.div>
 
-        {/* Grid */}
+        {/* Grid: each card in the logo's open frame, with a drawing of what is being built (CardArt.jsx) */}
+        <style dangerouslySetInnerHTML={{ __html: CARD_CSS }} />
         <motion.ul
+          ref={cards}
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: '-50px' }}
           variants={stagger}
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/[0.06] border border-white/[0.06]"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5"
         >
-          {SERVICES.map((service, i) => {
-            const Icon = service.icon;
-            const num = String(i + 1).padStart(2, '0');
-            return (
-              <motion.li key={service.key} variants={fadeUp} className="bg-black">
-                <Link
-                  href={buildHref(service)}
-                  className="group block h-full p-8 lg:p-10 transition-colors duration-300 hover:bg-white/[0.02] focus:outline-none focus:bg-white/[0.03]"
-                >
-                  <div className="flex items-start justify-between mb-10">
-                    <Icon
-                      className="w-7 h-7 text-white/70 group-hover:text-white transition-colors duration-300"
-                      strokeWidth={1.25}
-                    />
-                    <span className="font-mono text-[11px] tracking-[0.15em] text-white/30">
-                      {num}
-                    </span>
+          {SERVICES.map((service) => (
+            <motion.li key={service.key} variants={fadeUp}>
+              <Link href={buildHref(service)} className="cf group focus:outline-none">
+                <OpenFrame />
+                {/* phones: the drawing sits beside the text, so eight cards stay short */}
+                <div className="grid h-full grid-cols-[96px_1fr] items-center gap-x-5 p-5 sm:flex sm:flex-col sm:items-stretch sm:p-6 lg:p-7">
+                  <div className="ca h-[72px] text-white sm:mb-7 sm:h-[136px]" aria-hidden="true">{SERVICE_ART[service.key]}</div>
+                  <div className="flex flex-1 flex-col">
+                    <h3 className="text-lg sm:text-xl lg:text-[22px] font-normal text-white leading-snug mb-2 sm:mb-3">
+                      {t(`home.services.items.${service.key}.title`, {
+                        defaultValue: service.key,
+                      })}
+                    </h3>
+
+                    <p className="text-[13.5px] sm:text-sm text-white/65 leading-relaxed mb-3 sm:mb-6">
+                      {t(`home.services.items.${service.key}.description`, {
+                        defaultValue: '',
+                      })}
+                    </p>
+
+                    <div className="mt-auto flex items-center gap-1.5 text-sm text-white/80 group-hover:text-[#E9CD86] transition-colors duration-200">
+                      <span>
+                        {t('home.services.cta', { defaultValue: 'Explore' })}
+                      </span>
+                      <ArrowUpRight
+                        className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                        strokeWidth={1.5}
+                        aria-hidden="true"
+                      />
+                    </div>
                   </div>
-
-                  <h3 className="text-xl lg:text-2xl font-normal text-white leading-snug mb-3">
-                    {t(`home.services.items.${service.key}.title`, {
-                      defaultValue: service.key,
-                    })}
-                  </h3>
-
-                  <p className="text-sm text-white/50 leading-relaxed mb-8 min-h-[3rem]">
-                    {t(`home.services.items.${service.key}.description`, {
-                      defaultValue: '',
-                    })}
-                  </p>
-
-                  <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-[0.15em] text-white/40 group-hover:text-white transition-colors duration-300">
-                    <span>
-                      {t('home.services.cta', { defaultValue: 'Explore' })}
-                    </span>
-                    <ArrowUpRight
-                      className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                      strokeWidth={1.5}
-                    />
-                  </div>
-                </Link>
-              </motion.li>
-            );
-          })}
+                </div>
+              </Link>
+            </motion.li>
+          ))}
         </motion.ul>
       </div>
     </section>

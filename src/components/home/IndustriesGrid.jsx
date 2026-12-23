@@ -8,27 +8,19 @@
 import { motion } from 'framer-motion';
 import { useTranslation } from 'next-i18next';
 import { useRouter } from 'next/router';
-import {
-  HeartPulse,
-  Truck,
-  ShoppingBag,
-  Factory,
-  Building2,
-  Sprout,
-  GraduationCap,
-} from 'lucide-react';
+import { CARD_CSS, INDUSTRY_ART, useCardArt } from './CardArt';
 
 // Industries are display-only — NOT clickable.
 // Reason: each industry is a vertical of work, not a single deliverable.
 // Linking each card would falsely imply a single project page per industry.
 const INDUSTRIES = [
-  { key: 'healthcare',  icon: HeartPulse },
-  { key: 'logistics',   icon: Truck },
-  { key: 'retail',      icon: ShoppingBag },
-  { key: 'industrial',  icon: Factory },
-  { key: 'realestate',  icon: Building2 },
-  { key: 'agriculture', icon: Sprout },
-  { key: 'education',   icon: GraduationCap },
+  { key: 'healthcare' },
+  { key: 'logistics' },
+  { key: 'retail' },
+  { key: 'industrial' },
+  { key: 'realestate' },
+  { key: 'agriculture' },
+  { key: 'education' },
 ];
 
 const fadeUp = {
@@ -43,6 +35,7 @@ const stagger = {
 
 export default function IndustriesGrid() {
   const { t } = useTranslation('common');
+  const cards = useCardArt();
   const { locale } = useRouter();
   const isRtl = locale === 'ar';
 
@@ -87,47 +80,34 @@ export default function IndustriesGrid() {
           </motion.p>
         </motion.div>
 
-        {/* Grid */}
+        {/* No boxes: seven sectors on one ground line. Farming is twice as wide, so the two rows are full (CardArt.jsx) */}
+        <style dangerouslySetInnerHTML={{ __html: CARD_CSS }} />
         <motion.ul
+          ref={cards}
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: '-50px' }}
           variants={stagger}
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-px bg-white/[0.06] border border-white/[0.06]"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-y-12 lg:gap-y-16 grid-flow-row-dense"
         >
-          {INDUSTRIES.map((industry, i) => {
-            const Icon = industry.icon;
-            const num = String(i + 1).padStart(2, '0');
-            return (
-              <motion.li
-                key={industry.key}
-                variants={fadeUp}
-                className="group bg-black p-8 lg:p-10 transition-colors duration-300 hover:bg-white/[0.02]"
-              >
-                <div className="flex items-start justify-between mb-10">
-                  <Icon
-                    className="w-7 h-7 text-white/70 group-hover:text-white transition-colors duration-300"
-                    strokeWidth={1.25}
-                  />
-                  <span className="font-mono text-[11px] tracking-[0.15em] text-white/30">
-                    {num}
-                  </span>
-                </div>
-
-                <h3 className="text-xl lg:text-2xl font-normal text-white leading-snug mb-3">
+          {INDUSTRIES.map((industry) => (
+            <motion.li key={industry.key} variants={fadeUp} className={`ci ${industry.key === 'agriculture' ? 'sm:col-span-2' : ''}`}>
+              <div className="ci-scene ca text-white" aria-hidden="true">{INDUSTRY_ART[industry.key]}</div>
+              <div className="pt-6 pe-8 lg:pe-10">
+                <h3 className="text-xl lg:text-[22px] font-normal text-white leading-snug mb-2.5">
                   {t(`home.industries.items.${industry.key}.title`, {
                     defaultValue: industry.key,
                   })}
                 </h3>
 
-                <p className="text-sm text-white/50 leading-relaxed min-h-[3rem]">
+                <p className="max-w-md text-sm text-white/65 leading-relaxed">
                   {t(`home.industries.items.${industry.key}.description`, {
                     defaultValue: '',
                   })}
                 </p>
-              </motion.li>
-            );
-          })}
+              </div>
+            </motion.li>
+          ))}
         </motion.ul>
 
       </div>
