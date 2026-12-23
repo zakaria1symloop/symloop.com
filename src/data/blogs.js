@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "395",
+    slug: "offre-symloop-25-pour-cent-developpement-application-logiciel-ia-algerie-jusqu-au-23-janvier-2027",
+    title: "Offre Symloop : −25 % sur tous nos services jusqu’au 23 janvier 2027 (logiciels, applications, plateformes web, SaaS, IA)",
+    subtitle: "L'offre de fin d'année en deux phrases et le calendrier jour par jour jusqu'au 23 janvier 2027, ce que couvre la réduction de 25 % (logiciels sur mesure, applications iOS et Android, plateformes web, SaaS, systèmes d'IA), ce qui ne change pas (périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes au nom de votre entreprise), comment utiliser l'offre en trois étapes, et comment comparer avant de choisir",
+    excerpt: "Offre Symloop : du 23 décembre 2026 au 23 janvier 2027, tous les services de Symloop sont à −25 % : logiciels sur mesure, applications iOS et Android, plateformes web, SaaS et systèmes d'IA. Pour en bénéficier, votre entreprise écrit à Symloop pendant cette période ; ce que la réduction couvre pour votre projet est écrit dans le périmètre que vous recevez avant de commencer.",
+    category: "Software", author: "Symloop Team", date: "2026-12-23", readTime: "5 min", featured: true,
+    tags: ["offre symloop", "symloop", "offre fin d'année", "développement logiciel sur mesure algérie", "développement application mobile algérie", "plateforme web algérie", "développement saas algérie", "intelligence artificielle algérie"],
+    metaTitle: "Offre Symloop : −25 % sur tous nos services jusqu’au 23 janvier 2027 | Symloop",
+    metaDescription: "Offre Symloop : −25 % sur tous les services de Symloop du 23 décembre 2026 au 23 janvier 2027 : logiciels sur mesure, applications iOS et Android, plateformes web, SaaS, IA. Périmètre écrit, démonstration toutes les deux semaines, code à votre nom.",
+    translations: {
+      en: { title: "Symloop offer: 25% off all our services until 23 January 2027 (software, apps, web platforms, SaaS, AI)", subtitle: "The end-of-year offer in two sentences and the calendar day by day up to 23 January 2027, what the 25% reduction covers (custom software, iOS and Android apps, web platforms, SaaS, AI systems), what does not change (a written scope before starting, a demo every two weeks, code and accounts in your company's name), how to use the offer in three steps, and how to compare before choosing", excerpt: "Symloop offer: from 23 December 2026 to 23 January 2027, all Symloop services are 25% off: custom software, iOS and Android apps, web platforms, SaaS and AI systems. To benefit, your company writes to Symloop during that period; what the reduction covers for your project is written in the scope you receive before anything starts." },
+      ar: { title: "عرض Symloop: تخفيض 25% على كل خدماتنا إلى غاية 23 جانفي 2027 (برمجيات، وتطبيقات، ومنصات ويب، وSaaS، وذكاء اصطناعي)", subtitle: "عرض نهاية السنة في جملتين والتقويم يوماً بيوم إلى غاية 23 جانفي 2027، وما يشمله تخفيض 25% (البرمجيات على المقاس، وتطبيقات iOS وAndroid، ومنصات الويب، وSaaS، وأنظمة الذكاء الاصطناعي)، وما لا يتغيّر (نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسم مؤسستكم)، وكيف تستفيدون من العرض في ثلاث خطوات، وكيف تقارنون قبل أن تختاروا", excerpt: "عرض Symloop: من 23 ديسمبر 2026 إلى 23 جانفي 2027، كل خدمات Symloop بتخفيض 25%: البرمجيات على المقاس، وتطبيقات iOS وAndroid، ومنصات الويب، وSaaS، وأنظمة الذكاء الاصطناعي. وللاستفادة منه، تكتب مؤسستكم إلى Symloop خلال هذه المدة؛ وما يشمله التخفيض في مشروعكم مكتوب في نطاق العمل الذي تستلمونه قبل البدء." },
+    }
+  },
+  {
     id: "394",
     slug: "logiciel-gestion-parc-automobile-algerie-2027-fiche-vehicule-echeances-affectations-entretien",
     title: "Logiciel de gestion de parc automobile en Algérie (2027) : fiche véhicule, échéances, affectations, réservations et entretien, et comment il est construit",
