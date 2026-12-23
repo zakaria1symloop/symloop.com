@@ -92,6 +92,7 @@ const CONTENT = {
       { href: L.sav, kind: '2027', name: 'Réclamations et service après-vente : ticket unique, délais, escalade' },
       { href: L.production, kind: '2027', name: 'Logiciel de gestion de production : suivi au poste, arrêts par cause' },
       { href: L.agro, kind: '2027', name: 'Logiciel agroalimentaire : traçabilité des lots, rappel, contrôles' },
+      { href: '/blog/logiciel-hse-algerie-2027-application-qhse-risques-rondes-presqu-accidents-epi-plan-d-actions/', kind: 'HSE', name: 'Logiciel HSE : signalements, risques, rondes, équipements de protection, plan d\'actions' },
     ] },
   },
   en: {
@@ -166,6 +167,7 @@ const CONTENT = {
       { href: L.sav, kind: '2027', name: 'Complaints and after-sales service: single ticket, deadlines, escalation' },
       { href: L.production, kind: '2027', name: 'Production management software: tracking at the station, stops by cause' },
       { href: L.agro, kind: '2027', name: 'Food manufacturing software: batch traceability, recall, checks' },
+      { href: '/blog/logiciel-hse-algerie-2027-application-qhse-risques-rondes-presqu-accidents-epi-plan-d-actions/', kind: 'HSE', name: 'HSE software: reports, risks, rounds, protective equipment, action plan' },
     ] },
   },
   ar: {
@@ -240,6 +242,7 @@ const CONTENT = {
       { href: L.sav, kind: '2027', name: 'الشكاوى وخدمة ما بعد البيع: تذكرة واحدة، آجال، وتصعيد' },
       { href: L.production, kind: '2027', name: 'برنامج تسيير الإنتاج: المتابعة في المنصب، والتوقفات حسب السبب' },
       { href: L.agro, kind: '2027', name: 'برنامج الصناعة الغذائية: تتبّع الدفعات، السحب، والمراقبات' },
+      { href: '/blog/logiciel-hse-algerie-2027-application-qhse-risques-rondes-presqu-accidents-epi-plan-d-actions/', kind: 'HSE', name: 'برنامج HSE للصحة والسلامة والبيئة: البلاغات، المخاطر، الجولات، معدّات الوقاية، وخطة الإجراءات' },
     ] },
   },
 };
