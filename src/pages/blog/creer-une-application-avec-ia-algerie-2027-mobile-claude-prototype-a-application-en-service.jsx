@@ -172,6 +172,7 @@ const CONTENT = {
       { href: L.site, kind: 'Site web', name: 'Créer un site internet avec IA' },
       { href: L.topapp, kind: 'Liste', name: "Entreprises de développement d'application" },
       { href: L.contact, kind: 'Contact', name: 'Décrire votre prototype' },
+      { href: '/blog/creer-un-jeu-mobile-algerie-2027-prototype-moteur-niveaux-scores-triche-tests-lancement-stores/', kind: 'Jeu mobile', name: 'Créer un jeu mobile : prototype, moteur, niveaux, scores et triche, stores' },
     ] },
   },
   en: {
@@ -314,6 +315,7 @@ const CONTENT = {
       { href: L.site, kind: 'Website', name: 'Building a website with AI' },
       { href: L.topapp, kind: 'List', name: 'App development companies' },
       { href: L.contact, kind: 'Contact', name: 'Describe your prototype' },
+      { href: '/blog/creer-un-jeu-mobile-algerie-2027-prototype-moteur-niveaux-scores-triche-tests-lancement-stores/', kind: 'Mobile game', name: 'Create a mobile game: prototype, engine, levels, scores and cheating, stores' },
     ] },
   },
   ar: {
@@ -456,6 +458,7 @@ const CONTENT = {
       { href: L.site, kind: 'موقع ويب', name: 'إنشاء موقع بالذكاء الاصطناعي' },
       { href: L.topapp, kind: 'قائمة', name: 'شركات تطوير التطبيقات' },
       { href: L.contact, kind: 'تواصل', name: 'صِف نموذجك الأولي' },
+      { href: '/blog/creer-un-jeu-mobile-algerie-2027-prototype-moteur-niveaux-scores-triche-tests-lancement-stores/', kind: 'لعبة للهاتف', name: 'إنشاء لعبة للهاتف: النموذج الأولي، والمحرّك، والمستويات، والنتائج والغش، والمتاجر' },
     ] },
   },
 };
