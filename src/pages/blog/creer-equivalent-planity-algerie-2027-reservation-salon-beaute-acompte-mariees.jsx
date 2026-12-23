@@ -88,6 +88,7 @@ const CONTENT = {
       { href: '/blog/creer-equivalent-booking-algerie-2027-reservation-hotels-depuis-la-france/', kind: 'Série #06', name: "Créer l'équivalent de Booking en Algérie en 2027" },
       { href: '/blog/lancer-un-saas-en-algerie-2027-abonnement-paiement-calendrier/', kind: '2027', name: 'Lancer un SaaS en Algérie en 2027' },
       { href: '/blog/agent-ia-entreprise-algerie-2027-par-ou-commencer-ce-qui-marche/', kind: '2027', name: "Un agent IA pour l'entreprise en 2027" },
+      { href: '/blog/logiciel-salon-de-beaute-institut-coiffure-algerie-2027-agenda-caisse-fiches-clientes-forfaits/', kind: '2027', name: 'Logiciel salon de beauté : agenda, caisse, fiches clientes et forfaits' },
     ] },
   },
   en: {
@@ -170,6 +171,7 @@ const CONTENT = {
       { href: '/blog/creer-equivalent-booking-algerie-2027-reservation-hotels-depuis-la-france/', kind: 'Series #06', name: 'Building the Booking of Algeria in 2027' },
       { href: '/blog/lancer-un-saas-en-algerie-2027-abonnement-paiement-calendrier/', kind: '2027', name: 'Launching a SaaS in Algeria in 2027' },
       { href: '/blog/agent-ia-entreprise-algerie-2027-par-ou-commencer-ce-qui-marche/', kind: '2027', name: 'An AI agent for your company in 2027' },
+      { href: '/blog/logiciel-salon-de-beaute-institut-coiffure-algerie-2027-agenda-caisse-fiches-clientes-forfaits/', kind: '2027', name: 'Beauty salon software: agenda, till, client files and packages' },
     ] },
   },
   ar: {
@@ -252,6 +254,7 @@ const CONTENT = {
       { href: '/blog/creer-equivalent-booking-algerie-2027-reservation-hotels-depuis-la-france/', kind: 'سلسلة #06', name: 'إنشاء مقابل Booking في الجزائر سنة 2027' },
       { href: '/blog/lancer-un-saas-en-algerie-2027-abonnement-paiement-calendrier/', kind: '2027', name: 'إطلاق SaaS في الجزائر سنة 2027' },
       { href: '/blog/agent-ia-entreprise-algerie-2027-par-ou-commencer-ce-qui-marche/', kind: '2027', name: 'وكيل ذكاء اصطناعي للمؤسسة سنة 2027' },
+      { href: '/blog/logiciel-salon-de-beaute-institut-coiffure-algerie-2027-agenda-caisse-fiches-clientes-forfaits/', kind: '2027', name: 'برنامج صالون التجميل: المواعيد، والصندوق، وبطاقات الزبونات، والباقات' },
     ] },
   },
 };
