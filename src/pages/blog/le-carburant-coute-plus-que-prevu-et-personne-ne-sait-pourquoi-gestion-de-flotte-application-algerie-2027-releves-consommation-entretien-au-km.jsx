@@ -23,6 +23,7 @@ const L = {
   froid: '/blog/chaine-du-froid-algerie-2027-grossiste-pharma-agroalimentaire-sondes-alertes-preuve-de-livraison/',
   commerce: '/blog/gerer-son-commerce-en-algerie-depuis-la-france-2027-caisse-stock-ventes-a-distance/',
   service: '/services/software-engineering/',
+  parc: '/blog/logiciel-gestion-parc-automobile-algerie-2027-fiche-vehicule-echeances-affectations-entretien/',
 };
 
 const CONTENT = {
@@ -94,6 +95,7 @@ const CONTENT = {
       { href: L.fieldservice, kind: '2027', name: 'Le technicien est reparti sans la pièce : équipements, ordres de travail' },
       { href: L.photos, kind: '2027', name: 'Photos qui font foi : capture, horodatage, stockage' },
       { href: L.ia, kind: '2027', name: 'Lire factures et bons par IA : photo en champs vérifiés' },
+      { href: L.parc, kind: '2027', name: 'Logiciel de gestion de parc automobile : fiche véhicule, échéances, affectations, entretien' },
     ] },
   },
   en: {
@@ -164,6 +166,7 @@ const CONTENT = {
       { href: L.fieldservice, kind: '2027', name: 'The technician left without the part: equipment, work orders' },
       { href: L.photos, kind: '2027', name: 'Trustworthy photos: capture, timestamp, storage' },
       { href: L.ia, kind: '2027', name: 'Reading invoices and notes by AI: photo into verified fields' },
+      { href: L.parc, kind: '2027', name: 'Vehicle fleet management software: vehicle file, due dates, assignments, maintenance' },
     ] },
   },
   ar: {
@@ -234,6 +237,7 @@ const CONTENT = {
       { href: L.fieldservice, kind: '2027', name: 'التقني غادر بلا القطعة: معدّات، أوامر عمل' },
       { href: L.photos, kind: '2027', name: 'الصور التي تثبت: التقاط، توقيت، تخزين' },
       { href: L.ia, kind: '2027', name: 'قراءة الفواتير والوصول بالذكاء الاصطناعي: صورة إلى حقول محقَّقة' },
+      { href: L.parc, kind: '2027', name: 'برنامج تسيير حظيرة السيارات: بطاقة المركبة، والمواعيد، والتخصيصات، والصيانة' },
     ] },
   },
 };
