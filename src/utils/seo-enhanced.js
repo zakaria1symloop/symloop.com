@@ -84,24 +84,23 @@ const SeoEnhanced = ({
         "height": 512
       },
       "sameAs": [
-        "https://www.linkedin.com/company/symloop",
-        "https://twitter.com/symloop",
         "https://www.facebook.com/symloop",
-        "https://www.instagram.com/symloop",
-        "https://github.com/symloop"
+        "https://www.linkedin.com/company/symloop-technology/",
+        "https://clutch.co/profile/symloop-technology",
+        "https://www.sortlist.com/agency/symloop",
+        "https://techbehemoths.com/company/symloop-ai"
       ],
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Cité 1000 Logements",
-        "addressLocality": "Sétif",
-        "addressRegion": "Sétif Province",
-        "postalCode": "19000",
+        "addressLocality": "Alger",
+        "addressRegion": "Alger",
+        "postalCode": "16000",
         "addressCountry": "DZ"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "36.1919",
-        "longitude": "5.4138"
+        "latitude": "36.7538",
+        "longitude": "3.0588"
       },
       "areaServed": [
         {
@@ -166,7 +165,7 @@ const SeoEnhanced = ({
       "foundingDate": "2020",
       "foundingLocation": {
         "@type": "Place",
-        "name": "Sétif, Algeria"
+        "name": "Alger, Algeria"
       },
       "numberOfEmployees": {
         "@type": "QuantitativeValue",
@@ -210,16 +209,15 @@ const SeoEnhanced = ({
       "telephone": "+213-549-57-55-12",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Cité 1000 Logements",
-        "addressLocality": city || "Sétif",
-        "addressRegion": "Sétif Province",
-        "postalCode": "19000",
+        "addressLocality": city || "Alger",
+        "addressRegion": "Alger",
+        "postalCode": "16000",
         "addressCountry": "DZ"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "36.1919",
-        "longitude": "5.4138"
+        "latitude": "36.7538",
+        "longitude": "3.0588"
       },
       "url": currentUrl,
       "openingHoursSpecification": [
@@ -234,41 +232,6 @@ const SeoEnhanced = ({
           "dayOfWeek": "Sunday",
           "opens": "09:00",
           "closes": "17:00"
-        }
-      ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "15",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ahmed Benali"
-          },
-          "datePublished": "2024-01-15",
-          "reviewBody": "Excellent service de développement web. Très professionnel et livraison dans les délais.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Fatima Zahra"
-          },
-          "datePublished": "2024-02-20",
-          "reviewBody": "Meilleure entreprise tech en Algérie. Solutions innovantes et équipe compétente.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
         }
       ],
       "hasOfferCatalog": {
@@ -407,22 +370,17 @@ const SeoEnhanced = ({
       )}
 
       {/* Canonical URL */}
-      <link rel="canonical" href={currentUrl} />
 
       {/* Language and Region */}
       <meta httpEquiv="content-language" content={`${locale}-DZ`} />
       <meta name="language" content={locale} />
       <meta name="geo.region" content="DZ" />
       <meta name="geo.placename" content={city || "Algeria"} />
-      <meta name="geo.position" content="36.1919;5.4138" />
-      <meta name="ICBM" content="36.1919, 5.4138" />
+      <meta name="geo.position" content="36.7538;3.0588" />
+      <meta name="ICBM" content="36.7538, 3.0588" />
       <meta name="country" content="Algeria" />
 
       {/* Alternate Language Links */}
-      <link rel="alternate" hrefLang="fr-DZ" href={`https://symloop.com/fr${router.asPath}`} />
-      <link rel="alternate" hrefLang="ar-DZ" href={`https://symloop.com/ar${router.asPath}`} />
-      <link rel="alternate" hrefLang="en" href={`https://symloop.com/en${router.asPath}`} />
-      <link rel="alternate" hrefLang="x-default" href={`https://symloop.com${router.asPath}`} />
 
       {/* Open Graph Meta Tags */}
       <meta property="og:type" content={article ? "article" : "website"} />
@@ -453,10 +411,10 @@ const SeoEnhanced = ({
       <meta name="publisher" content="Symloop Technology" />
       <meta name="copyright" content="Symloop Technology" />
       <meta name="company" content="Symloop Technology" />
-      <meta name="business:contact_data:street_address" content="Cité 1000 Logements" />
-      <meta name="business:contact_data:locality" content="Sétif" />
+      <meta name="business:contact_data:street_address" content="Alger Centre" />
+      <meta name="business:contact_data:locality" content="Alger" />
       <meta name="business:contact_data:country_name" content="Algeria" />
-      <meta name="business:contact_data:postal_code" content="19000" />
+      <meta name="business:contact_data:postal_code" content="16000" />
       <meta name="business:contact_data:phone_number" content="+213-549-57-55-12" />
       <meta name="business:contact_data:website" content="https://symloop.com" />
       <meta name="business:contact_data:email" content="contact@symloop.com" />
@@ -505,9 +463,8 @@ const SeoEnhanced = ({
         }}
       />
 
-      {/* Preconnect to Important Domains */}
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+      {/* Preconnect to important domains — fonts.googleapis removed,
+          Google Fonts now self-hosted via next/font/google in _app.js. */}
       <link rel="dns-prefetch" href="https://www.google-analytics.com" />
       <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
     </Head>

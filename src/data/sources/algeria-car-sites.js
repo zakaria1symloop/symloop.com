@@ -1,0 +1,42 @@
+// Verified dataset: sites and apps where vehicles or vehicle parts are listed for sale in Algeria.
+//
+// Selection rule (published on the page): (a) the site opened without login on VERIFIED_ON; (b) it states that it
+// serves Algeria; (c) vehicles or parts are listed on a page readable without an account; (d) a 2026 date, other
+// than a copyright year, was read (ad, article, store update, sitemap or page code: said in the note).
+// Left out: brand and dealer sites, sellers of vehicles ordered from abroad, sites whose ads load only after
+// JavaScript. No prices, ad counts, ratings or personal names; no ranking. Corrections: contact@symloop.com.
+
+export const VERIFIED_ON = '2026-12-03';
+
+export const CAR_SITES = [
+  { name: 'Symloop', url: 'https://symloop.com/services/software-engineering/', focus: 'builder', self: true, services: ['builds'],
+    note: { fr: 'Société de logiciel à Alger et à Sétif qui construit des logiciels sur mesure, des plateformes web, des SaaS, des applications iOS et Android et des systèmes d’IA. Périmètre écrit avant de commencer, code et comptes au nom du client, une démonstration toutes les deux semaines, plus de 100 projets livrés.', en: 'Software company in Algiers and Sétif that builds custom software, web platforms, SaaS, iOS and Android apps and AI systems. Written scope before starting, code and accounts in the client’s name, a demo every two weeks, more than 100 projects delivered.', ar: 'شركة برمجيات في الجزائر العاصمة وسطيف تبني برمجيات على المقاس ومنصات ويب و SaaS وتطبيقات iOS و Android وأنظمة ذكاء اصطناعي. نطاق مكتوب قبل البدء، الشيفرة والحسابات باسم الزبون، عرض كل أسبوعين، وأكثر من 100 مشروع مسلَّم.' } },
+  { name: 'AmineAuto', url: 'https://amineauto.com/fr', focus: 'parts', services: ['post', 'pro', 'filters', 'delivery', 'contact', 'ar', 'fr', 'android', 'ios'],
+    note: { fr: 'Place de marché de pièces, avec vendeurs et casses ; date lue : mise à jour Google Play de novembre 2026.', en: 'Parts marketplace, with sellers and breakers; date read: Google Play update of November 2026.', ar: 'سوق قطع غيار مع بائعين ومفككي سيارات؛ التاريخ المقروء: تحديث Google Play في نوفمبر 2026.' } },
+  { name: 'Aminos Auto Parts', url: 'https://aminosautoparts.com/fr/', focus: 'parts', services: ['pro', 'filters', 'delivery', 'cod', 'contact', 'ar', 'fr'],
+    note: { fr: 'Pièces et accessoires choisis par voiture ; date de 2026 lue dans le plan du site seulement.', en: 'Parts and accessories chosen by car; 2026 date read in the sitemap only.', ar: 'قطع وإكسسوارات حسب السيارة؛ تاريخ 2026 مقروء في خريطة الموقع فقط.' } },
+  { name: 'Auto Beeb (Algérie)', url: 'https://autobeeb.com/fr-dz', focus: 'vehicles', services: ['post', 'pro', 'wilaya', 'contact', 'ar', 'fr', 'android', 'ios'],
+    note: { fr: 'Voitures, camions, utilitaires et pièces ; service régional, section Algérie lue. Date lue : mise à jour Google Play de novembre 2026.', en: 'Cars, trucks, utility vehicles and parts; regional service, Algeria section read. Date read: Google Play update of November 2026.', ar: 'سيارات وشاحنات ومركبات نفعية وقطع غيار؛ خدمة إقليمية قُرئ قسمها الجزائري. التاريخ المقروء: تحديث Google Play في نوفمبر 2026.' } },
+  { name: 'AutoPièce-DZ', url: 'https://autopiece-dz.com/', focus: 'parts', services: ['delivery', 'cod', 'fr'],
+    note: { fr: 'Boutique de pièces par catégorie ; date d’octobre 2026 affichée près du catalogue, sans légende.', en: 'Parts shop by category; October 2026 date shown next to the catalogue, without a label.', ar: 'متجر قطع غيار حسب الفئة؛ تاريخ أكتوبر 2026 معروض قرب الفهرس دون شرح.' } },
+  { name: 'Dzairzone', url: 'https://dzairzone.com/annonces/vehicules/', focus: 'classifieds', services: ['post', 'pro', 'estimate', 'contact', 'fr', 'android', 'ios'],
+    note: { fr: 'Rubrique véhicules d’un site d’annonces, avec une page « Argus » d’estimation ; peu d’annonces visibles à la lecture.', en: 'Vehicle section of a classifieds site, with an “Argus” estimate page; few ads visible when read.', ar: 'قسم المركبات في موقع إعلانات، مع صفحة «Argus» للتقدير؛ إعلانات قليلة ظاهرة عند القراءة.' } },
+  { name: 'El Markez', url: 'https://elmarkez.com/', focus: 'vehicles', services: ['post', 'pro', 'wilaya', 'filters', 'contact', 'ar', 'fr'],
+    note: { fr: 'Voitures, motos, camions, utilitaires et pièces ; annonce datée de novembre 2026.', en: 'Cars, motorcycles, trucks, utility vehicles and parts; ad dated November 2026.', ar: 'سيارات ودراجات وشاحنات ومركبات نفعية وقطع غيار؛ إعلان مؤرخ في نوفمبر 2026.' } },
+  { name: 'Mehwari', url: 'https://mehwari.com/', focus: 'vehicles', services: ['post', 'pro', 'wilaya', 'filters', 'estimate', 'contact', 'ar', 'fr', 'android', 'ios'],
+    note: { fr: 'Voitures, motos, utilitaires et pièces d’occasion ; article daté de novembre 2026.', en: 'Used cars, motorcycles, utility vehicles and parts; article dated November 2026.', ar: 'سيارات ودراجات ومركبات نفعية وقطع مستعملة؛ مقال مؤرخ في نوفمبر 2026.' } },
+  { name: 'Mr Moto', url: 'https://mrmoto.dz/', focus: 'parts', services: ['delivery', 'card', 'ar', 'fr'],
+    note: { fr: 'Pièces et équipements moto ; date de 2026 lue dans le code de la page seulement.', en: 'Motorcycle parts and gear; 2026 date read in the page code only.', ar: 'قطع ومعدات الدراجات النارية؛ تاريخ 2026 مقروء في شيفرة الصفحة فقط.' } },
+  { name: 'Mzady Algérie', url: 'https://dz.mzady.com/', focus: 'classifieds', services: ['post', 'wilaya', 'filters', 'contact', 'ar', 'fr', 'android', 'ios'],
+    note: { fr: 'Annonces de voitures, motos, camions et pièces ; service régional, section Algérie lue. Date lue : mise à jour Google Play d’octobre 2026.', en: 'Car, motorcycle, truck and parts ads; regional service, Algeria section read. Date read: Google Play update of October 2026.', ar: 'إعلانات سيارات ودراجات وشاحنات وقطع غيار؛ خدمة إقليمية قُرئ قسمها الجزائري. التاريخ المقروء: تحديث Google Play في أكتوبر 2026.' } },
+  { name: 'OpenSooq Algérie', url: 'https://dz.opensooq.com/ar', focus: 'classifieds', services: ['post', 'wilaya', 'filters', 'contact', 'ar', 'android'],
+    note: { fr: 'Voitures, motos, camions et pièces ; service régional, peu d’annonces dans la section Algérie à la lecture. Date lue : mise à jour Google Play de novembre 2026.', en: 'Cars, motorcycles, trucks and parts; regional service, few ads in the Algeria section when read. Date read: Google Play update of November 2026.', ar: 'سيارات ودراجات وشاحنات وقطع غيار؛ خدمة إقليمية وإعلانات قليلة في القسم الجزائري عند القراءة. التاريخ المقروء: تحديث Google Play في نوفمبر 2026.' } },
+  { name: 'Soumni', url: 'https://soumni.com/fr', focus: 'vehicles', services: ['post', 'wilaya', 'filters', 'ar', 'fr'],
+    note: { fr: 'Marché de voitures où le contact passe par une offre ; lancement public indiqué en octobre 2026.', en: 'Car marketplace where contact goes through an offer; public launch stated as October 2026.', ar: 'سوق سيارات يمر فيه التواصل عبر عرض؛ والإطلاق العمومي مذكور في أكتوبر 2026.' } },
+  { name: 'Souq Autos (EURL INGENICA CIVIL)', url: 'https://souqautos.com/fr', focus: 'vehicles', services: ['post', 'pro', 'wilaya', 'filters', 'estimate', 'vin', 'ar', 'fr'],
+    note: { fr: 'Voitures, motos, camions, utilitaires et pièces ; le site propose un décodage de numéro de châssis, que nous n’avons pas utilisé.', en: 'Cars, motorcycles, trucks, utility vehicles and parts; the site offers chassis-number decoding, which we did not use.', ar: 'سيارات ودراجات وشاحنات ومركبات نفعية وقطع غيار؛ يقدم الموقع قراءة رقم الهيكل ولم نستعملها.' } },
+  { name: 'Swiga', url: 'https://swigaapp.com/fr', focus: 'classifieds', services: ['post', 'wilaya', 'filters', 'contact', 'ar', 'fr', 'android', 'ios'],
+    note: { fr: 'Annonces de voitures, motos et pièces, parmi d’autres rubriques ; date lue : mise à jour Google Play d’août 2026.', en: 'Car, motorcycle and parts ads among other sections; date read: Google Play update of August 2026.', ar: 'إعلانات سيارات ودراجات وقطع غيار ضمن أقسام أخرى؛ التاريخ المقروء: تحديث Google Play في أوت 2026.' } },
+  { name: 'Tonobiles', url: 'https://tonobiles.com/fr', focus: 'vehicles', services: ['post', 'pro', 'wilaya', 'filters', 'estimate', 'contact', 'ar', 'fr', 'android'],
+    note: { fr: 'Annonces de voitures neuves et d’occasion ; annonce datée du 2 décembre 2026.', en: 'New and used car ads; ad dated 2 December 2026.', ar: 'إعلانات سيارات جديدة ومستعملة؛ إعلان مؤرخ في 2 ديسمبر 2026.' } },
+];

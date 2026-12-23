@@ -1,0 +1,59 @@
+{
+  "week": "hooks-v2",
+  "posts": [
+    {
+      "day": 1,
+      "key": "trois-saisies",
+      "approved": true,
+      "images": {
+        "fr": "01-trois-saisies.jpg"
+      },
+      "facebook_fr": "Votre commande est écrite trois fois. Une seule est juste.\n\nLe client appelle : 21 cartons. Quelqu’un note dans Excel : 12. La facture reprend Excel. Le camion part avec 12, le client en attendait 21, et personne ne sait à quel moment le chiffre a changé.\n\nCe n’est pas une question de sérieux. C’est ce qui arrive chaque fois qu’une même information est tapée à la main à trois endroits.\n\nUn logiciel écrit pour votre entreprise fait l’inverse : la commande entre une seule fois, et le stock, la facture et le bon de livraison la reprennent tels quels.\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/"
+    },
+    {
+      "day": 2,
+      "key": "pas-de-reseau",
+      "approved": true,
+      "images": {
+        "fr": "02-pas-de-reseau.jpg"
+      },
+      "facebook_fr": "Pas de réseau. Pas de problème.\n\nVotre commercial est chez le client, au fond d’une zone où le téléphone affiche une seule barre. Il ouvre l’application : « connexion impossible ». Il note la commande sur un papier, et la ressaisie recommence.\n\nUne application de terrain se construit autrement :\n1. Tout s’enregistre d’abord sur le téléphone.\n2. Dès que le réseau revient, l’application envoie ce qui attend, sans que personne n’y pense.\n3. Si deux personnes ont modifié la même fiche, une règle écrite à l’avance décide laquelle l’emporte.\n\nLe commercial ne voit rien de tout cela. Il voit une application qui marche partout.\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/"
+    },
+    {
+      "day": 3,
+      "key": "nvidia-93",
+      "approved": true,
+      "images": {
+        "fr": "03-nvidia-93.jpg"
+      },
+      "facebook_fr": "Sur 100 dollars encaissés par Nvidia, 93 viennent d’un seul endroit : les centres de données.\n\nAu trimestre clos le 25 octobre 2026, l’entreprise a réalisé 115,8 milliards de dollars de chiffre d’affaires, dont 107,6 milliards pour les centres de données. Le double d’il y a un an.\n\nCe chiffre dit où les entreprises du monde entier mettent leur argent : dans l’IA qui travaille sur leurs propres données. La question n’est plus « faut-il de l’IA ? », mais « sur quelles données de mon entreprise va-t-elle travailler ? ».\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/\n\nSource : Nvidia, résultats du 3e trimestre de l’exercice 2027 (17 novembre 2026)."
+    },
+    {
+      "day": 4,
+      "key": "vingt-trois-heures",
+      "approved": true,
+      "images": {
+        "fr": "04-vingt-trois-heures.jpg"
+      },
+      "facebook_fr": "Vos clients écrivent à 23 h. Qui leur répond ?\n\nUn client pose une question simple le soir : vous livrez à Sétif demain ? Personne ne répond avant 9 h. À 9 h, il a déjà commandé ailleurs.\n\nUn assistant bien construit ne remplace pas votre équipe. Il tient la porte ouverte quand elle dort :\n• il répond à partir de votre catalogue, de vos zones de livraison et de vos règles, pas d’une réponse inventée ;\n• il dit « je ne sais pas » quand la question sort de ce qu’on lui a donné ;\n• il note la demande et la remet à votre équipe au matin.\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/"
+    },
+    {
+      "day": 5,
+      "key": "amazon-1m",
+      "approved": true,
+      "images": {
+        "fr": "05-amazon-1m.jpg"
+      },
+      "facebook_fr": "Amazon a mis en service son millionième robot. Mais le vrai patron est un logiciel.\n\nDans la même annonce, l’entreprise présente DeepFleet, un modèle d’IA qui coordonne toute la flotte, dans plus de 300 sites, et réduit de 10 % ses temps de trajet.\n\n10 % gagnés sans acheter une machine de plus : le gain vient du logiciel. C’est vrai pour un entrepôt géant, et c’est vrai pour une équipe de livraison de dix personnes.\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/\n\nSource : Amazon, annonce du 30 juin 2025."
+    },
+    {
+      "day": 6,
+      "key": "stock-final-v7",
+      "approved": true,
+      "images": {
+        "fr": "06-stock-final-v7.jpg"
+      },
+      "facebook_fr": "Si votre stock a un numéro de version, il vous faut un logiciel.\n\nStock_final.xlsx. Stock_final_OK.xlsx. Stock_final_v7_VRAI.xlsx. Chacun a sa copie, envoyée par message, modifiée un jour différent. La quantité affichée dépend de la personne à qui vous posez la question.\n\nExcel n’est pas le problème : c’est un excellent outil pour une personne. Le problème commence quand cinq personnes doivent voir le même stock au même moment, depuis deux dépôts.\n\nUn logiciel de gestion écrit pour votre entreprise garde un seul chiffre, mis à jour à chaque entrée et à chaque sortie, visible par tous.\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/"
+    }
+  ]
+}
