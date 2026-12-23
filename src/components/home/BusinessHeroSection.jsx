@@ -1,27 +1,39 @@
 "use client";
-import { useEffect, useState } from "react";
-import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
+import { Fragment, useEffect, useState } from "react";
+import { motion, useReducedMotion } from "framer-motion";
 import { useRouter } from 'next/router';
-import { ArrowRight, ArrowLeft, MessageCircle } from "lucide-react";
-import HeroAssistant from './HeroAssistant';
+import { ArrowRight, ArrowLeft, Sparkles } from "lucide-react";
+import HeroSnow from './HeroSnow';
+import FogGlass from './FogGlass';
+import { openAssistant } from '../onboarding/assistant';
 
 // ============================================================================
-// SYMLOOP — BusinessHeroSection (v7 — the blueprint that builds itself)
+// SYMLOOP — BusinessHeroSection (v8 — the logo that draws itself)
 //
-// Right: an engineering drawing of a GENERIC product's architecture (a typical
-// B2B ordering platform: specification, mobile app, API + database, web
-// portal, dinar payment, WhatsApp agent, owner dashboard, code repository)
-// strokes itself on week by week. The headline beat follows each week. At
-// week 12 the drawing is complete and slow data pulses travel along the
-// lines, then the cycle restarts. No named project, no device mock, no
-// popping cards, no counters. Reduced motion: the finished drawing, static.
-// Background: orbs / aurora / noise kept at the user's request.
-// Under the buttons: three commitments, no numbers (Clutch and product
-// counts removed at the user's request).
+// The Symloop logo draws itself: its open frame in one pen stroke (bottom third,
+// left side, top, right side down to three fifths), then the SYMLOOP name,
+// letter by letter, in the open bottom-right corner, where it sits in the logo.
+// That logo is the field of the AI assistant. The headline is the same words
+// as v7; the intro sentence stays in the page for screen readers and search
+// but is not shown.
+// Opening: the page starts behind a misted window pane; the site shows through
+// it, blurred, until a hand wipes it clear (<FogGlass />, a new wipe each visit).
+// End of year: <HeroSnow /> lays a light snow over the hero: it falls, settles
+// on the frame and on the name, and touching the bank makes a snowball; the
+// pointer is frosted over the hero and never pushes snow. The snow and the
+// greeting stop on their own after SNOW_UNTIL; the offer line stops after
+// OFFER_UNTIL. From top to bottom: the greeting, big, written in snow, with
+// the offer under it; the headline, its
+// second line in a gold box; then the Symloop logo as a field: its open frame
+// is the box the visitor writes in, its name sits in the open corner, and what
+// is written goes to the site's AI assistant. Snow lies on the logo's lines and
+// letters and passes behind the field, never over what is typed.
 // ============================================================================
 
 const WHATSAPP_URL = 'https://wa.me/213549575512';
 const GOLD = '#E9CD86';
+const SNOW_UNTIL = '2027-01-04T00:00:00+01:00';   // snow and greeting are shown through 3 January 2027
+const OFFER_UNTIL = '2027-01-24T00:00:00+01:00';  // the 25% offer runs one month, from 23 December 2026 through 23 January 2027 (user, 23 Dec 2026)
 
 // ── Background effects (kept at the user's request) ─────────────────────
 function AuroraWaves() {
@@ -72,221 +84,148 @@ const NOISE_BG = "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='h
 const CONTENT = {
   fr: {
     intro: 'Symloop construit des applications mobiles, des plateformes web, des SaaS et des agents IA pour les entreprises en Algérie et les fondateurs installés en France.',
+    holiday: 'Bonnes fêtes de fin d’année',
+    offer: '−25 % sur tous nos services, jusqu’au 23 janvier 2027',
+    askLabel: 'Assistant IA Symloop',
+    askHint: 'Décrivez votre projet, il vous répond tout de suite.',
+    askPlaceholder: 'Écrivez ici : votre idée, votre question…',
+    askSend: 'Demander',
+    hint: 'Touchez la neige : celle des lettres, et celle du sol.',
     line1: 'Vous investissez dans un produit.',
     line2: 'Regardez-le se construire.',
-    beats: [
-      'Semaine 1 : le cahier des charges s’écrit avec vous, écran par écran.',
-      'Semaine 3 : les premiers écrans tournent sur votre téléphone, reliés à votre base.',
-      'Semaine 6 : votre premier client passe commande sur le portail.',
-      'Semaine 8 : le paiement en dinars est branché et vérifié.',
-      'Semaine 10 : l’agent WhatsApp répond à vos clients, en arabe.',
-      'Semaine 12 : le tableau de bord est à vous, et le code est dans votre dépôt.',
-    ],
     ctaWhatsapp: 'Parler de votre produit',
     ctaProof: 'Voir ce qu’on peut vérifier',
-    commitments: ['Le code dans votre dépôt', 'Des écrans sur votre téléphone chaque semaine', 'Le paiement vérifié avant la mise en ligne'],
-    weeks: ['S1', 'S3', 'S6', 'S8', 'S10', 'S12'],
-    nodes: {
-      spec: ['Cahier des charges', 'écrit avec vous'],
-      app: ['Application mobile', 'vos écrans'],
-      api: ['API · base de données', 'hébergée, sauvegardée'],
-      portal: ['Portail de commande', 'vos clients'],
-      pay: ['Paiement en dinars', 'CIB · Edahabia'],
-      agent: ['Agent WhatsApp', 'répond en arabe'],
-      dash: ['Tableau de bord', 'vos chiffres'],
-      repo: 'Dépôt de code : livré à vous',
-    },
-    caption: 'Exemple type : une plateforme de commande B2B. Architecture et calendrier illustratifs.',
   },
   en: {
     intro: 'Symloop builds mobile apps, web platforms, SaaS and AI agents for companies in Algeria and founders settled in France.',
+    holiday: 'Happy holidays',
+    offer: '25% off all our services, until 23 January 2027',
+    askLabel: 'Symloop AI assistant',
+    askHint: 'Describe your project, it answers right away.',
+    askPlaceholder: 'Write here: your idea, your question…',
+    askSend: 'Ask',
+    hint: 'Touch the snow: in the letters, and on the ground.',
     line1: 'You are investing in a product.',
     line2: 'Watch it get built.',
-    beats: [
-      'Week 1: the specification is written with you, screen by screen.',
-      'Week 3: the first screens run on your phone, connected to your database.',
-      'Week 6: your first customer places an order on the portal.',
-      'Week 8: payment in dinars is connected and verified.',
-      'Week 10: the WhatsApp agent answers your customers, in Arabic.',
-      'Week 12: the dashboard is yours, and the code is in your repository.',
-    ],
     ctaWhatsapp: 'Talk about your product',
     ctaProof: 'See what can be verified',
-    commitments: ['The code in your repository', 'Screens on your phone every week', 'Payment verified before go-live'],
-    weeks: ['W1', 'W3', 'W6', 'W8', 'W10', 'W12'],
-    nodes: {
-      spec: ['Specification', 'written with you'],
-      app: ['Mobile app', 'your screens'],
-      api: ['API · database', 'hosted, backed up'],
-      portal: ['Ordering portal', 'your customers'],
-      pay: ['Dinar payment', 'CIB · Edahabia'],
-      agent: ['WhatsApp agent', 'answers in Arabic'],
-      dash: ['Dashboard', 'your figures'],
-      repo: 'Code repository: delivered to you',
-    },
-    caption: 'Typical example: a B2B ordering platform. Illustrative architecture and calendar.',
   },
   ar: {
     intro: 'تبني Symloop تطبيقات الهاتف والمنصات الإلكترونية وSaaS ووكلاء الذكاء الاصطناعي للشركات في الجزائر والمؤسسين المقيمين في فرنسا.',
+    holiday: 'عطلة سعيدة وسنة طيبة',
+    offer: 'تخفيض 25% على كل خدماتنا إلى غاية 23 جانفي 2027',
+    askLabel: 'المساعد الذكي لسيملوب',
+    askHint: 'صفوا مشروعكم، يجيب فوراً.',
+    askPlaceholder: 'اكتبوا هنا: فكرتكم، سؤالكم…',
+    askSend: 'اسأل',
+    hint: 'المسوا الثلج: في الحروف وعلى الأرض.',
     line1: 'أنتم تستثمرون في منتج.',
     line2: 'شاهدوه وهو يُبنى.',
-    beats: [
-      'الأسبوع 1: يُكتب دفتر الشروط معكم، شاشةً شاشة.',
-      'الأسبوع 3: أولى الشاشات تعمل على هاتفكم، موصولة بقاعدة بياناتكم.',
-      'الأسبوع 6: أول زبون لكم يمرّر طلبية على البوابة.',
-      'الأسبوع 8: الدفع بالدينار موصول ومتحقَّق منه.',
-      'الأسبوع 10: وكيل WhatsApp يجيب زبائنكم بالعربية.',
-      'الأسبوع 12: لوحة القيادة لكم، والكود في مستودعكم.',
-    ],
     ctaWhatsapp: 'تحدثوا عن منتجكم',
     ctaProof: 'ما يمكن التحقق منه',
-    commitments: ['الكود في مستودعكم', 'شاشات على هاتفكم كل أسبوع', 'الدفع متحقَّق منه قبل الإطلاق'],
-    weeks: ['أ1', 'أ3', 'أ6', 'أ8', 'أ10', 'أ12'],
-    nodes: {
-      spec: ['دفتر الشروط', 'يُكتب معكم'],
-      app: ['تطبيق الهاتف', 'شاشاتكم'],
-      api: ['API · قاعدة البيانات', 'مستضافة ومحفوظة'],
-      portal: ['بوابة الطلبيات', 'زبائنكم'],
-      pay: ['الدفع بالدينار', 'CIB · الذهبية'],
-      agent: ['وكيل WhatsApp', 'يجيب بالعربية'],
-      dash: ['لوحة القيادة', 'أرقامكم'],
-      repo: 'مستودع الكود: مسلَّم إليكم',
-    },
-    caption: 'مثال نموذجي: منصة طلبيات B2B. البنية والتقويم توضيحيان.',
   },
 };
 
-// ── Timing ──────────────────────────────────────────────────────────────
-const STEPS = 6;
-const BEAT_MS = 2800;   // each week beat
-const HOLD_MS = 6500;   // finished drawing with pulses
-
-function useBuildStep(reduced) {
-  const [step, setStep] = useState(reduced ? STEPS - 1 : 0);
-  useEffect(() => {
-    if (reduced) return undefined;
-    const t = setTimeout(() => setStep((s) => (s + 1) % STEPS), step === STEPS - 1 ? HOLD_MS : BEAT_MS);
-    return () => clearTimeout(t);
-  }, [step, reduced]);
-  return step;
-}
-
-// ── Blueprint geometry (viewBox 560 × 470) ──────────────────────────────
-// node: id, step at which it appears, box x/y/w/h
-const W = 164, H = 54;
-const NODES = [
-  { id: 'spec',   step: 0, x: 198, y: 14 },
-  { id: 'app',    step: 1, x: 14,  y: 120 },
-  { id: 'api',    step: 1, x: 198, y: 160 },
-  { id: 'portal', step: 2, x: 382, y: 120 },
-  { id: 'pay',    step: 3, x: 382, y: 262 },
-  { id: 'agent',  step: 4, x: 14,  y: 262 },
-  { id: 'dash',   step: 5, x: 198, y: 330 },
+// ── The SYMLOOP name, as strokes (cap height 130, stroke 15, letter gap 31:
+//    the geometry measured on the logo), so each letter can be drawn ───────
+const LETTERS = [
+  { x: 0,   d: 'M105.5 36.25A28.75 28.75 0 0 0 76.75 7.5H36.25A28.75 28.75 0 0 0 36.25 65H76.75A28.75 28.75 0 0 1 76.75 122.5H36.25A28.75 28.75 0 0 1 7.5 93.75' },
+  { x: 144, d: 'M-4.5 -20L62 82L128.5 -20M62 80V130' },
+  { x: 299, d: 'M7.5 130V0M1.5 -15L65 123.7L128.5 -15M122.5 0V130' },
+  { x: 460, d: 'M7.5 0V122.5H113' },
+  { x: 604, o: true },
+  { x: 765, o: true },
+  { x: 926, d: 'M7.5 130V7.5H75.75A28.75 28.75 0 0 1 75.75 65H7.5' },
 ];
-const C = (n) => ({ cx: n.x + W / 2, cy: n.y + H / 2 });
-const N = Object.fromEntries(NODES.map((n) => [n.id, n]));
-// edges as straight or elbow paths between node edges; step = when drawn
-const EDGES = [
-  { id: 'spec-api',   step: 1, d: `M ${C(N.spec).cx} ${N.spec.y + H} L ${C(N.api).cx} ${N.api.y}` },
-  { id: 'app-api',    step: 1, d: `M ${N.app.x + W} ${C(N.app).cy} L ${N.api.x - 20} ${C(N.app).cy} L ${N.api.x - 20} ${C(N.api).cy} L ${N.api.x} ${C(N.api).cy}` },
-  { id: 'portal-api', step: 2, d: `M ${N.portal.x} ${C(N.portal).cy} L ${N.api.x + W + 20} ${C(N.portal).cy} L ${N.api.x + W + 20} ${C(N.api).cy} L ${N.api.x + W} ${C(N.api).cy}` },
-  { id: 'pay-api',    step: 3, d: `M ${N.pay.x} ${C(N.pay).cy} L ${N.api.x + W + 20} ${C(N.pay).cy} L ${N.api.x + W + 20} ${C(N.api).cy} L ${N.api.x + W} ${C(N.api).cy}` },
-  { id: 'agent-api',  step: 4, d: `M ${N.agent.x + W} ${C(N.agent).cy} L ${N.api.x - 20} ${C(N.agent).cy} L ${N.api.x - 20} ${C(N.api).cy} L ${N.api.x} ${C(N.api).cy}` },
-  { id: 'api-dash',   step: 5, d: `M ${C(N.api).cx} ${N.api.y + H} L ${C(N.dash).cx} ${N.dash.y}` },
-];
-const REPO_Y = 418;
+const NAME_START = 2.0;   // seconds: the frame is almost closed when the name starts
 
-const drawPath = (visible, reduced, delay = 0) => reduced
-  ? { initial: false, animate: { pathLength: 1, opacity: 1 } }
-  : { initial: { pathLength: 0, opacity: 0 }, animate: visible ? { pathLength: 1, opacity: 1 } : { pathLength: 0, opacity: 0 }, transition: { pathLength: { duration: 0.9, ease: 'easeInOut', delay }, opacity: { duration: 0.2, delay } } };
-
-function Node({ n, label, step, reduced, weekTag, isRTL, accent }) {
-  const visible = step >= n.step;
-  const fresh = step === n.step && !reduced;
-  const stroke = accent && visible ? GOLD : 'rgba(255,255,255,0.42)';
+function Wordmark() {
   return (
-    <g>
-      <motion.rect x={n.x} y={n.y} width={W} height={H} rx={2} fill="rgba(0,0,0,0.55)" stroke={stroke} strokeWidth={1}
-        {...drawPath(visible, reduced)} style={{ pathLength: 1 }} />
-      <motion.g initial={false} animate={{ opacity: visible ? 1 : 0 }} transition={{ duration: 0.45, delay: fresh ? 0.6 : 0 }}>
-        <text x={isRTL ? n.x + W - 12 : n.x + 12} y={n.y + 23} fill="#fff" fontSize="12.5" fontWeight="500" textAnchor={isRTL ? 'end' : 'start'} direction={isRTL ? 'rtl' : 'ltr'}>{label[0]}</text>
-        <text x={isRTL ? n.x + W - 12 : n.x + 12} y={n.y + 40} fill="rgba(255,255,255,0.5)" fontSize="10.5" textAnchor={isRTL ? 'end' : 'start'} direction={isRTL ? 'rtl' : 'ltr'}>{label[1]}</text>
-        <text x={isRTL ? n.x + 10 : n.x + W - 10} y={n.y + 15} fill={fresh || accent ? GOLD : 'rgba(255,255,255,0.35)'} fontSize="9.5" fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace" textAnchor={isRTL ? 'start' : 'end'}>{weekTag}</text>
-      </motion.g>
-    </g>
+    <svg data-snow-wordmark="" viewBox="0 0 1038 130" className="block w-full h-auto text-white" role="img" aria-label="Symloop" style={{ overflow: 'hidden' }}>
+      <g fill="none" stroke="currentColor" strokeWidth="15" strokeMiterlimit="10">
+        {LETTERS.map((l, i) => (
+          <g key={l.x} transform={`translate(${l.x} 0)`}>
+            {l.o
+              ? <circle cx="65" cy="65" r="57.5" pathLength="1" className="slh-draw" transform="rotate(-90 65 65)" style={{ animationDelay: `${NAME_START + i * 0.09}s` }} />
+              : <path d={l.d} pathLength="1" className="slh-draw" style={{ animationDelay: `${NAME_START + i * 0.09}s` }} />}
+          </g>
+        ))}
+      </g>
+    </svg>
   );
 }
 
-function Blueprint({ c, step, reduced, isRTL }) {
-  const done = step === STEPS - 1;
-  const pulses = done && !reduced;
-  return (
-    <div className="mx-auto w-full max-w-[560px]" aria-hidden="true">
-      <svg viewBox="0 0 560 470" className="w-full h-auto block" style={{ overflow: 'visible' }}>
-        <defs>
-          <pattern id="bp-grid" width="20" height="20" patternUnits="userSpaceOnUse">
-            <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.045)" strokeWidth="1" />
-          </pattern>
-        </defs>
-        <rect x="0" y="0" width="560" height="470" fill="url(#bp-grid)" />
-
-        {/* edges */}
-        {EDGES.map((e) => (
-          <motion.path key={e.id} id={`bp-${e.id}`} d={e.d} fill="none" stroke="rgba(255,255,255,0.38)" strokeWidth="1" strokeLinejoin="round"
-            {...drawPath(step >= e.step, reduced, step === e.step ? 0.35 : 0)} />
-        ))}
-
-        {/* pulses along the edges once the drawing is complete */}
-        {pulses && EDGES.map((e, i) => (
-          <circle key={`p-${e.id}`} r="2.6" fill={GOLD} opacity="0.9">
-            <animateMotion dur="2.6s" begin={`${i * 0.45}s`} repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
-              <mpath href={`#bp-${e.id}`} />
-            </animateMotion>
-          </circle>
-        ))}
-
-        {/* nodes */}
-        {NODES.map((n, i) => (
-          <Node key={n.id} n={n} label={c.nodes[n.id]} step={step} reduced={reduced} isRTL={isRTL} weekTag={c.weeks[n.step]} accent={n.id === 'dash' || n.id === 'api'} />
-        ))}
-
-        {/* repository bar at week 12 */}
-        <motion.g initial={false} animate={{ opacity: done || reduced ? 1 : 0 }} transition={{ duration: 0.6, delay: reduced ? 0 : 1.1 }}>
-          <line x1="14" y1={REPO_Y} x2="546" y2={REPO_Y} stroke={GOLD} strokeWidth="1" />
-          <circle cx={isRTL ? 540 : 20} cy={REPO_Y + 24} r="3" fill={GOLD} />
-          <text x={isRTL ? 530 : 30} y={REPO_Y + 28} fill="#fff" fontSize="12.5" textAnchor={isRTL ? 'end' : 'start'} direction={isRTL ? 'rtl' : 'ltr'}>{c.nodes.repo}</text>
-        </motion.g>
-      </svg>
-
-      {/* week rail */}
-      <div className="mt-3 px-1">
-        <div className="relative h-px bg-white/15">
-          <motion.div key={step} initial={{ width: `${(step / (STEPS - 1)) * 100}%` }} animate={{ width: `${(Math.min(step + 1, STEPS - 1) / (STEPS - 1)) * 100}%` }} transition={{ duration: reduced ? 0 : (done ? 0 : BEAT_MS / 1000), ease: 'linear' }} className="absolute inset-y-0 start-0 bg-white/60" />
-        </div>
-        <div className="mt-2 flex justify-between text-[11px] font-mono">
-          {c.weeks.map((w, i) => (
-            <span key={w} className={`transition-colors duration-500 ${i === step ? 'text-white' : i < step ? 'text-white/50' : 'text-white/25'}`}>{w}</span>
-          ))}
-        </div>
-        <p className="mt-3 text-[11px] text-white/30">{c.caption}</p>
-      </div>
-    </div>
-  );
+// words that rise one after the other
+function Rise({ text, start = 0, gap = 0.045 }) {
+  const words = text.split(' ');
+  return words.map((w, i) => (
+    <Fragment key={`${w}-${i}`}>
+      <span className="slh-w"><span style={{ animationDelay: `${start + i * gap}s` }}>{w}</span></span>{i < words.length - 1 ? ' ' : ''}
+    </Fragment>
+  ));
 }
+
+// the frosted pointer shown over the hero (links and buttons keep their own cursor)
+const FROST_CURSOR = "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='.5' stop-color='%23e4f3ff'/%3E%3Cstop offset='1' stop-color='%239fd0f5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M5 3L5 24.5L10.6 19.4L14.6 28.3L18.3 26.6L14.3 17.9L22 17.9Z' fill='url%28%23g%29' stroke='%234f9fdc' stroke-width='1.3' stroke-linejoin='round'/%3E%3Cpath d='M8.2 9.2v7.6M6.3 11.1l3.8 3.8M10.1 11.1l-3.8 3.8' stroke='%237fbdea' stroke-width='.9' stroke-linecap='round'/%3E%3Cpath d='M12.2 16.2l2.4 5.2M11 19.3l3.2-.6' stroke='%23a9d6f5' stroke-width='.8' stroke-linecap='round'/%3E%3Cpath d='M5 6.5l-2.4-1.1M5 11.5H2.2M5 16.5l-2.4 1.1M5 21l-1.9 1.8M9 6.9l2-2.2M13.5 11.2l2.4-1.6M18 15.4l2.6-1' stroke='%23d6ecff' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M24 5v5M21.5 7.5h5M22.2 5.7l3.6 3.6M25.8 5.7l-3.6 3.6' stroke='%23ffffff' stroke-width='.8' stroke-linecap='round'/%3E%3Ccircle cx='27.5' cy='14' r='.9' fill='%23e4f3ff'/%3E%3Ccircle cx='21.5' cy='23.5' r='.8' fill='%23ffffff'/%3E%3C/svg%3E\") 5 3, auto";
+
+const HERO_CSS = `
+.slh-hero{cursor:FROST_CURSOR}
+.slh-bar{position:absolute;background:#fff;pointer-events:none}
+.slh-b{left:0;bottom:0;width:33%;height:2px;transform-origin:right;animation:slh-x .2s linear .85s both}
+.slh-l{left:0;top:0;width:2px;height:100%;transform-origin:bottom;animation:slh-y .32s linear 1.05s both}
+.slh-t{left:0;top:0;width:100%;height:2px;transform-origin:left;animation:slh-x .55s linear 1.37s both}
+.slh-r{right:0;top:0;width:2px;height:61.5%;transform-origin:top;animation:slh-y .22s linear 1.92s both}
+@keyframes slh-x{from{transform:scaleX(0)}}
+@keyframes slh-y{from{transform:scaleY(0)}}
+.slh-draw{stroke-dasharray:1;stroke-dashoffset:0;animation:slh-draw .6s cubic-bezier(.4,0,.2,1) both}
+@keyframes slh-draw{from{stroke-dashoffset:1}}
+.slh-w{display:inline-block;overflow:hidden;vertical-align:top;padding:.14em 0 .18em;margin:-.14em 0 -.18em}
+.slh-w>span{display:inline-block;animation:slh-rise .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slh-rise{from{transform:translateY(112%)}}
+.slh-hl{display:inline-block;padding:.02em .22em .1em;margin:.34em -.06em 0;line-height:1.12;color:#0a0a0a;font-weight:400;background:linear-gradient(#E9CD86,#E9CD86) no-repeat 0 0/100% 100%;-webkit-box-decoration-break:clone;box-decoration-break:clone;animation:slh-hl .55s cubic-bezier(.2,.8,.2,1) 1.2s both}
+[dir=rtl] .slh-hl{background-position:100% 0}
+@keyframes slh-hl{from{background-size:0% 100%}}
+.slh-fade{animation:slh-fade .5s ease both}
+/* the greeting: shown as plain text only if the snow script does not take it over (it then draws it in snow) */
+.slh-snowtext{animation:slh-fade .6s ease 3.2s both}
+.slh-snowtext-live{color:transparent!important;animation:none!important}
+/* the logo as a field: its lines turn gold while someone is writing in it */
+.slh-bar{transition:background-color .25s ease}
+.slh-box:focus-within .slh-bar{background:#E9CD86}
+/* the opening: the page is behind a misted window pane that a hand wipes clear (FogGlass.jsx). The pane is glass:
+   .slh-fog-blur blurs the page behind it, and a veil lies over that. The veil here is the one shown before the
+   script runs; the script then paints it on a canvas (.slh-fog-live) and wipes both layers. */
+.slh-fog{position:fixed;inset:0;z-index:90;pointer-events:none;background:linear-gradient(180deg,rgba(214,225,236,.2),rgba(184,199,215,.26));animation:slh-fog-out .7s ease 4.5s forwards}
+.slh-fog-blur{position:absolute;inset:0;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.slh-fog-live{background:none!important;animation:none!important}
+@keyframes slh-fog-out{to{opacity:0;visibility:hidden}}
+@media (prefers-reduced-motion: reduce){.slh-bar,.slh-draw,.slh-w>span,.slh-fade,.slh-flake{animation:none!important}.slh-hl{animation:none!important}.slh-snowtext{animation:none!important}.slh-fog{display:none}}
+`.replace('FROST_CURSOR', FROST_CURSOR);
 
 export default function BusinessHeroSection() {
   const router = useRouter();
   const locale = router.locale || 'fr';
   const isRTL = locale === 'ar';
+  const dir = isRTL ? 'rtl' : 'ltr';
   const c = CONTENT[locale] || CONTENT.fr;
   const reduced = useReducedMotion();
-  const step = useBuildStep(reduced);
+  const [festive, setFestive] = useState(true);
+  const [question, setQuestion] = useState('');
+  const ask = (e) => { e.preventDefault(); openAssistant(question.trim()); setQuestion(''); };
+  const [offerOn, setOfferOn] = useState(true);
+  useEffect(() => {
+    if (Date.now() > new Date(SNOW_UNTIL).getTime()) setFestive(false);
+    if (Date.now() > new Date(OFFER_UNTIL).getTime()) setOfferOn(false);
+  }, []);
   const Arrow = isRTL ? ArrowLeft : ArrowRight;
   const arrowCls = `w-4 h-4 transition-transform ${isRTL ? 'group-hover:-translate-x-1' : 'group-hover:translate-x-1'}`;
-  const fade = (delay, y = 0) => reduced ? {} : { initial: { opacity: 0, y }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.6, delay } };
+  const fade = (delay, y = 0) => reduced ? {} : { initial: { opacity: 0, y }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.45, delay } };
+  const line1Words = c.line1.split(' ').length;
 
   return (
-    <section dir={isRTL ? 'rtl' : 'ltr'} className="relative min-h-screen bg-black overflow-hidden flex items-center pt-20 md:pt-28 pb-10">
+    <section dir={dir} className="slh-hero relative min-h-screen bg-black overflow-hidden flex items-start lg:items-center pt-24 md:pt-28 pb-28 lg:pb-[clamp(84px,11vh,128px)]">
+      <style dangerouslySetInnerHTML={{ __html: HERO_CSS }} />
+      <FogGlass />
       <div className="absolute inset-0">
         <div className="absolute inset-0 opacity-[0.025]" style={{ backgroundImage: NOISE_BG }} />
         <LightOrbs />
@@ -295,60 +234,67 @@ export default function BusinessHeroSection() {
       <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black z-[1]" />
 
       <div className="relative z-10 w-full">
-        <div className="max-w-7xl mx-auto px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
-          {/* copy */}
-          <div className="lg:col-span-6">
-            <motion.p {...fade(0)} className="hidden sm:block text-[13px] text-white/45 leading-relaxed max-w-md mb-8">{c.intro}</motion.p>
-
-            <motion.h1 {...fade(0.1, 16)} className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-light tracking-tight leading-[1.04]">
-              <span className="text-white">{c.line1}</span>
-              <br />
-              <span className="text-white/45">{c.line2}</span>
-            </motion.h1>
-
-            {/* the sentence that follows the drawing */}
-            <div className="mt-8 min-h-[64px] border-s border-white/25 ps-5 max-w-xl">
-              <AnimatePresence mode="wait">
-                <motion.p key={step} initial={reduced ? false : { opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.4 }} className="text-lg lg:text-xl text-white/80 font-light leading-relaxed">
-                  {c.beats[step]}
-                </motion.p>
-              </AnimatePresence>
+        <div className="mx-auto w-full max-w-[860px] px-5 text-center">
+          {/* the greeting, big: written in snow that falls into the letters (HeroSnow); plain text without motion. Under it, the holiday offer. */}
+          {(festive || offerOn) && (
+            <div>
+              {festive && <p data-snow-text="" className="slh-snowtext text-white font-semibold tracking-tight leading-[1.12] text-[32px] sm:text-[46px] lg:text-[clamp(36px,6.4vh,60px)]">{c.holiday}</p>}
+              {offerOn && <p className="slh-fade mt-2 text-[19px] sm:text-[22px] lg:text-[clamp(18px,2.9vh,26px)] font-medium" style={{ animationDelay: '3s', color: GOLD }}>{c.offer}</p>}
+              {festive && <p className="slh-fade mt-1.5 text-[12.5px] text-white/45" style={{ animationDelay: '3.2s' }}>{c.hint}</p>}
             </div>
+          )}
 
-            {/* the site assistant: ask a question from the hero */}
-            <motion.div {...fade(0.3, 12)}>
-              <HeroAssistant locale={locale} />
-            </motion.div>
+          <h1 className="slh-h1 mt-8 lg:mt-[clamp(16px,3.6vh,36px)] text-4xl sm:text-5xl lg:text-[clamp(30px,5.6vh,50px)] font-light tracking-tight leading-[1.16]">
+            <span className="text-white"><Rise text={c.line1} start={0.95} /></span>
+            <br />
+            {/* the line that matters, in a gold box */}
+            <span className="slh-hl"><Rise text={c.line2} start={0.95 + line1Words * 0.045 + 0.12} /></span>
+          </h1>
 
-            {/* buttons and commitments: larger screens only (phones have the fixed contact bar) */}
-            <motion.div {...fade(0.4, 12)} className="mt-8 hidden sm:flex flex-wrap items-center gap-4">
-              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-3 bg-white text-black px-7 py-4 text-sm font-medium hover:bg-white/90 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
-                <MessageCircle className="w-4 h-4" strokeWidth={1.75} />
-                <span>{c.ctaWhatsapp}</span>
-                <Arrow className={arrowCls} strokeWidth={1.75} />
-              </a>
-              <a href="#trust-title" className="group inline-flex items-center gap-3 border border-white/25 hover:border-white/70 text-white px-7 py-4 text-sm font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
-                <span>{c.ctaProof}</span>
-                <Arrow className={arrowCls} strokeWidth={1.5} />
-              </a>
-            </motion.div>
+          {/* what Symloop is, in one sentence: kept in the page for screen readers and search, not shown in the hero */}
+          <p className="sr-only">{c.intro}</p>
 
-            <motion.ul {...fade(0.6)} className="mt-10 hidden sm:flex flex-wrap items-center gap-x-7 gap-y-2 text-[13px] text-white/60">
-              {c.commitments.map((t) => (
-                <li key={t} className="flex items-center gap-2.5">
-                  <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{ background: GOLD }} />
-                  <span>{t}</span>
-                </li>
-              ))}
-            </motion.ul>
-          </div>
+          {/* the Symloop logo, as a field: its open frame is the box you write in, its name sits in the open corner.
+              Writing here talks to the site's AI assistant. Snow lies on its lines; none falls inside. */}
+          <form onSubmit={ask} data-snow-shelter="" className="slh-box relative mx-auto mt-9 lg:mt-[clamp(22px,4.8vh,46px)] w-full max-w-[760px] bg-black/50 px-5 pt-5 pb-4 sm:px-7 sm:pt-6 sm:pb-5 text-start">
+            <i className="slh-bar slh-t" data-snow-ledge="" data-snow-cap="12" data-snow-grab="0.4" aria-hidden="true" />
+            <i className="slh-bar slh-l" aria-hidden="true" />
+            <i className="slh-bar slh-b" data-snow-ledge="" data-snow-cap="9" aria-hidden="true" />
+            <i className="slh-bar slh-r" aria-hidden="true" />
 
-          {/* blueprint */}
-          <motion.div {...fade(0.2, 16)} className="lg:col-span-6">
-            <Blueprint c={c} step={step} reduced={reduced} isRTL={isRTL} />
-          </motion.div>
+            <label htmlFor="hero-ask" className="slh-fade flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px]" style={{ animationDelay: '1.9s' }}>
+              <Sparkles className="w-3.5 h-3.5 shrink-0" strokeWidth={1.75} style={{ color: GOLD }} aria-hidden="true" />
+              <span className="text-white font-medium">{c.askLabel}</span>
+              <span className="hidden sm:inline text-white/50">{c.askHint}</span>
+            </label>
+            <textarea id="hero-ask" rows={2} value={question} onChange={(e) => setQuestion(e.target.value)} maxLength={500} placeholder={c.askPlaceholder}
+              onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) ask(e); }}
+              className="slh-fade mt-3 block w-full resize-none bg-transparent text-[18px] sm:text-[20px] leading-snug text-white placeholder-white/35 focus:outline-none" style={{ animationDelay: '2s' }} />
+
+            {/* the button on the left, the name in the open corner on the right (the same in Arabic: the logo is not mirrored) */}
+            <div dir="ltr" className="mt-2 flex items-end justify-between gap-4">
+              <motion.div {...fade(2.1, 6)}>
+                <button type="submit" dir={dir} className="group inline-flex items-center gap-2.5 bg-white text-black px-5 py-3 text-sm font-medium hover:bg-white/90 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                  <span>{c.askSend}</span>
+                  <Arrow className={arrowCls} strokeWidth={1.75} />
+                </button>
+              </motion.div>
+              <div className="w-[46%] max-w-[300px] -mr-2 sm:-mr-3 -mb-4 sm:-mb-5 text-left">
+                <Wordmark />
+                <p className="slh-fade mt-1.5 pb-1 text-[10px] sm:text-[12px] tracking-[0.08em] text-white/70" style={{ animationDelay: `${NAME_START + 0.9}s` }}>Loop In Technology</p>
+              </div>
+            </div>
+          </form>
+
+          {/* two quiet links: larger screens only (phones have the fixed contact bar) */}
+          <motion.p {...fade(2.3)} className="mt-6 hidden sm:flex items-center justify-center gap-x-7 text-[13px] text-white/55">
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="hover:text-white underline decoration-white/25 underline-offset-[5px] hover:decoration-white transition-colors">{c.ctaWhatsapp}</a>
+            <a href="#trust-title" className="hover:text-white underline decoration-white/25 underline-offset-[5px] hover:decoration-white transition-colors">{c.ctaProof}</a>
+          </motion.p>
         </div>
       </div>
+
+      {festive && <HeroSnow until={SNOW_UNTIL} />}
     </section>
   );
 }
