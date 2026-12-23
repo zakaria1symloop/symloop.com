@@ -92,6 +92,7 @@ const CONTENT = {
       { href: L.reservation, kind: '2027', name: 'La réservation en ligne : créneaux, verrou, acompte, rappels' },
       { href: L.agencevoyage, kind: '2027', name: 'Logiciel d’agence de voyage : un dossier par voyage, acomptes, marge' },
       { href: L.caisse, kind: '2027', name: 'Les sessions de caisse : fond de caisse, comptage, écart' },
+      { href: '/blog/logiciel-location-saisonniere-algerie-2027-conciergerie-calendrier-menage-arrivees-proprietaires/', kind: '2027', name: 'Logiciel location saisonnière : conciergerie, calendrier par logement, ménage, relevé du propriétaire' },
     ] },
   },
   en: {
@@ -166,6 +167,7 @@ const CONTENT = {
       { href: L.reservation, kind: '2027', name: 'Online booking: slots, lock, deposit, reminders' },
       { href: L.agencevoyage, kind: '2027', name: 'Travel agency software: one file per trip, deposits, margin' },
       { href: L.caisse, kind: '2027', name: 'Till sessions: float, counting, discrepancy' },
+      { href: '/blog/logiciel-location-saisonniere-algerie-2027-conciergerie-calendrier-menage-arrivees-proprietaires/', kind: '2027', name: 'Holiday rental software: concierge business, one calendar per property, cleaning, owner statements' },
     ] },
   },
   ar: {
@@ -240,6 +242,7 @@ const CONTENT = {
       { href: L.reservation, kind: '2027', name: 'الحجز عبر الإنترنت: المواقيت، القفل، العربون، والتذكيرات' },
       { href: L.agencevoyage, kind: '2027', name: 'برنامج وكالة الأسفار: ملف لكل رحلة، عرابين، وهامش' },
       { href: L.caisse, kind: '2027', name: 'حصص الصندوق: الرصيد الابتدائي، العدّ، والفرق' },
+      { href: '/blog/logiciel-location-saisonniere-algerie-2027-conciergerie-calendrier-menage-arrivees-proprietaires/', kind: '2027', name: 'برنامج تسيير الإيجار الموسمي: الكونسيرج، وتقويم لكل مسكن، والتنظيف، وكشف المالك' },
     ] },
   },
 };
