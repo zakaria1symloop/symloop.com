@@ -92,6 +92,7 @@ const CONTENT = {
       { href: L.otp, kind: '2027', name: 'La connexion par code : SMS, WhatsApp, coût par envoi, fraude' },
       { href: L.soutien, kind: '2027', name: 'Créer une plateforme de cours de soutien : professeur vérifié, séance suivie' },
       { href: L.saas, kind: '2027', name: 'Lancer un service par abonnement : paiement, calendrier' },
+      { href: '/blog/logiciel-centre-de-formation-algerie-2027-inscriptions-sessions-presences-paiements-attestations/', kind: '2027', name: 'Logiciel centre de formation : inscriptions, sessions, présences, attestations' },
     ] },
   },
   en: {
@@ -166,6 +167,7 @@ const CONTENT = {
       { href: L.otp, kind: '2027', name: 'Sign-in by code: SMS, WhatsApp, cost per message, fraud' },
       { href: L.soutien, kind: '2027', name: 'Creating a tutoring platform: verified teacher, tracked session' },
       { href: L.saas, kind: '2027', name: 'Launching a subscription service: payment, calendar' },
+      { href: '/blog/logiciel-centre-de-formation-algerie-2027-inscriptions-sessions-presences-paiements-attestations/', kind: '2027', name: 'Training centre software: registrations, sessions, attendance, attestations' },
     ] },
   },
   ar: {
@@ -240,6 +242,7 @@ const CONTENT = {
       { href: L.otp, kind: '2027', name: 'الدخول بالرمز: الرسائل القصيرة، الكلفة لكل إرسال، والاحتيال' },
       { href: L.soutien, kind: '2027', name: 'إنشاء منصة لدروس الدعم: أستاذ متحقَّق منه، وحصة متابَعة' },
       { href: L.saas, kind: '2027', name: 'إطلاق خدمة بالاشتراك: الدفع والرزنامة' },
+      { href: '/blog/logiciel-centre-de-formation-algerie-2027-inscriptions-sessions-presences-paiements-attestations/', kind: '2027', name: 'برنامج مركز التكوين: التسجيلات، والدورات، والحضور، والشهادات' },
     ] },
   },
 };
