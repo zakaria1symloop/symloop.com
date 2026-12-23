@@ -88,6 +88,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous combien de chambres, par quels canaux arrivent vos réservations, et ce que vous utilisez aujourd'hui : nous commençons par une semaine de cadrage", title: "Chambre vendue deux fois, cahier de réservations, extras oubliés, chambres dont on ne connaît pas l'état, ou hôtel que vous ouvrez en Algérie depuis la France", body: "Symloop construit le logiciel qui correspond à votre établissement : planning, réception, compte client, étages, clôture. Décrivez-nous vos chambres, vos tarifs et vos canaux." },
     related: { label: 'À lire aussi', items: [
+      { href: '/logiciels-gestion-hoteliere-algerie/', kind: '2027', name: 'Logiciels de gestion hôtelière en Algérie : liste vérifiée' },
       { href: L.booking, kind: '2027', name: 'Créer un équivalent de Booking en Algérie : réserver depuis la France' },
       { href: L.reservation, kind: '2027', name: 'La réservation en ligne : créneaux, verrou, acompte, rappels' },
       { href: L.agencevoyage, kind: '2027', name: 'Logiciel d’agence de voyage : un dossier par voyage, acomptes, marge' },
@@ -163,6 +164,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us how many rooms, which channels your reservations come through, and what you use today: we start with a week of scoping", title: "A room sold twice, a reservations ledger, forgotten extras, rooms whose status nobody knows, or a hotel you are opening in Algeria from France", body: "Symloop builds the software that fits your establishment: planning, reception, guest account, housekeeping, closing. Describe your rooms to us, your rates and your channels." },
     related: { label: 'Also read', items: [
+      { href: '/logiciels-gestion-hoteliere-algerie/', kind: '2027', name: 'Hotel management software in Algeria: verified list' },
       { href: L.booking, kind: '2027', name: 'Building a Booking equivalent in Algeria: booking from France' },
       { href: L.reservation, kind: '2027', name: 'Online booking: slots, lock, deposit, reminders' },
       { href: L.agencevoyage, kind: '2027', name: 'Travel agency software: one file per trip, deposits, margin' },
@@ -238,6 +240,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا كم غرفة، من أي القنوات تصل حجوزاتكم، وما تستعملونه اليوم: نبدأ بأسبوع تأطير", title: "غرفة بيعت مرتين، دفتر حجوزات، إضافات منسية، غرف لا تُعرف حالتها، أو فندق تفتحونه في الجزائر من فرنسا", body: "Symloop تبني البرنامج الذي يناسب مؤسستكم: المخطط، الاستقبال، حساب النزيل، الطوابق، والإغلاق. صِفوا لنا غرفكم، أسعاركم، وقنواتكم." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/logiciels-gestion-hoteliere-algerie/', kind: '2027', name: 'برامج تسيير الفنادق في الجزائر: قائمة موثقة' },
       { href: L.booking, kind: '2027', name: 'إنشاء مقابل Booking في الجزائر: الحجز من فرنسا' },
       { href: L.reservation, kind: '2027', name: 'الحجز عبر الإنترنت: المواقيت، القفل، العربون، والتذكيرات' },
       { href: L.agencevoyage, kind: '2027', name: 'برنامج وكالة الأسفار: ملف لكل رحلة، عرابين، وهامش' },
