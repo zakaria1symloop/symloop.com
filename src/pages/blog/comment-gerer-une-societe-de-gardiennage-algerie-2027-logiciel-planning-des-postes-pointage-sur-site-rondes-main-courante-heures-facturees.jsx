@@ -17,6 +17,7 @@ const L = {
   espace: '/blog/comment-creer-un-espace-client-en-algerie-2027-suivi-de-dossier-documents-factures-demandes-connexion-par-code-chacun-ne-voit-que-le-sien/',
   roles: '/blog/roles-droits-journal-d-audit-application-algerie-2027-qui-voit-quoi-qui-modifie-quoi-qui-a-change-ce-prix-acces-par-agence-approbations/',
   dashboard: '/blog/tableau-de-bord-temps-reel-gerant-algerie-2027-evenements-agregats-fraicheur-une-definition-par-chiffre-alertes-whatsapp/',
+  nettoyage: '/blog/logiciel-societe-de-nettoyage-algerie-2027-planning-des-agents-pointage-sur-site-controle-qualite/',
 };
 
 const CONTENT = {
@@ -92,6 +93,7 @@ const CONTENT = {
       { href: L.pointeuse, kind: '2027', name: 'Pointeuse et pointage mobile : relevé d’heures sans ressaisie' },
       { href: L.photos, kind: '2027', name: 'Les photos qui font foi : horodatage, empreinte, accès signé' },
       { href: L.espace, kind: '2027', name: 'Créer un espace client : chacun ne voit que le sien' },
+      { href: L.nettoyage, kind: '2027', name: 'Logiciel société de nettoyage : cahier des charges, planning, contrôle qualité' },
     ] },
   },
   en: {
@@ -166,6 +168,7 @@ const CONTENT = {
       { href: L.pointeuse, kind: '2027', name: 'Time clock and mobile check-in: hours with no retyping' },
       { href: L.photos, kind: '2027', name: 'Photos that stand as proof: timestamp, fingerprint, signed access' },
       { href: L.espace, kind: '2027', name: 'Creating a customer area: each customer sees only their own' },
+      { href: L.nettoyage, kind: '2027', name: 'Cleaning company software: specification, scheduling, quality inspection' },
     ] },
   },
   ar: {
@@ -240,6 +243,7 @@ const CONTENT = {
       { href: L.pointeuse, kind: '2027', name: 'آلة الحضور والتسجيل المتنقل: كشف الساعات دون إعادة إدخال' },
       { href: L.photos, kind: '2027', name: 'الصور التي تُعتمد دليلاً: التوقيت، البصمة، والدخول الموقَّع' },
       { href: L.espace, kind: '2027', name: 'إنشاء فضاء للزبون: كل واحد لا يرى إلا ما يخصه' },
+      { href: L.nettoyage, kind: '2027', name: 'برنامج شركة التنظيف: دفتر المهام، توزيع الأعوان، وتفتيش الجودة' },
     ] },
   },
 };
