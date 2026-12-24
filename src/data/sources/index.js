@@ -1,7 +1,7 @@
 // Registry of live source pages (sourced, dated lists). The sitemap and the hub page
 // (/tech-algerie/) read it: add one line here each time a source page is published.
 // `slug` is the top-level path, without slashes; `group` places the page on the hub.
-import { WILAYA_KEYS } from './algeria-by-wilaya';
+import { WILAYA_KEYS, verifiedOn } from './algeria-by-wilaya';
 
 export const HUB_SLUG = 'tech-algerie';
 
@@ -80,5 +80,5 @@ export const SOURCE_PAGES = [
   { slug: 'top-entreprises-informatiques-algerie', verifiedOn: '2026-11-29', group: 'companies', title: { fr: 'Top entreprises informatiques (critères publiés)', en: 'Top IT companies (published criteria)', ar: 'أفضل شركات المعلوماتية (معايير منشورة)' } },
   { slug: 'automatisme-industriel-algerie', verifiedOn: '2026-11-29', group: 'companies', title: { fr: 'Top entreprises d’automatisme et d’informatique industrielle', en: 'Top industrial automation and industrial IT companies', ar: 'أفضل شركات الأتمتة والمعلوماتية الصناعية' } },
   // one page per wilaya with verified companies
-  ...WILAYA_KEYS.map((k) => ({ slug: `entreprises-informatiques/${k}`, verifiedOn: '2026-11-25', wilaya: k })),
+  ...WILAYA_KEYS.map((k) => ({ slug: `entreprises-informatiques/${k}`, verifiedOn: verifiedOn(k), wilaya: k })),
 ];
