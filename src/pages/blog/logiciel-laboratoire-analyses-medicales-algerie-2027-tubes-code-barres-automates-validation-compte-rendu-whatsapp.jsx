@@ -22,6 +22,7 @@ const L = {
   clinique: '/blog/logiciel-clinique-cabinet-medical-algerie-2026/',
   dentaire: '/blog/cabinet-dentaire-algerie-2027-patients-diaspora-ete-plan-de-traitement-a-distance-devis-radios-suivi/',
   service: '/services/software-engineering/',
+  liste: '/logiciels-laboratoire-analyses-medicales-algerie/',
 };
 
 const CONTENT = {
@@ -89,6 +90,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Envoyez-nous une semaine de dossiers, de feuilles d'automates et de comptes rendus, nous montrons ce que les valeurs lues et le délai mesuré auraient dit", title: "Laboratoire d'analyses, groupe de laboratoires, clinique avec laboratoire ou fondateur en France : nous construisons le dossier et les tubes étiquetés, la liaison des automates, la validation du biologiste, le compte rendu par lien et le tableau par section", body: "Une reprise à blanc sur votre propre catalogue, les plages et les objectifs de délai écrits avec le biologiste, une semaine de comparaison lue contre retapée, et un calendrier en semaines. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: L.liste, kind: 'Liste', name: 'Logiciels de laboratoire d’analyses médicales en Algérie : la liste vérifiée' },
       { href: L.clinique, kind: '2026', name: 'Logiciel clinique et cabinet médical en Algérie : dossier patient, rendez-vous, facturation' },
       { href: L.dentaire, kind: '2027', name: 'Logiciel cabinet dentaire en Algérie : patients de la diaspora, radios partagées' },
       { href: L.photos, kind: '2027', name: 'Photos et fichiers qui font foi : stockage objet, empreinte, accès signé' },
@@ -159,6 +161,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Send us one week of files, analyser printouts and reports, and we show what read values and measured turnaround would have said", title: "Medical laboratory, lab group, clinic with a lab or founder in France: we build the file and labelled tubes, the analyser connection, the biologist’s validation, the report by link and the board per section", body: "A dry-run take-over on your own catalogue, ranges and turnaround targets written with the biologist, one week of read-versus-retyped comparison, and a calendar in weeks. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
+      { href: L.liste, kind: 'List', name: 'Medical laboratory software in Algeria: the verified list' },
       { href: L.clinique, kind: '2026', name: 'Clinic and medical practice software in Algeria: patient file, appointments, billing' },
       { href: L.dentaire, kind: '2027', name: 'Dental practice software in Algeria: diaspora patients, shared X-rays' },
       { href: L.photos, kind: '2027', name: 'Trustworthy photos and files: object storage, fingerprint, signed access' },
@@ -229,6 +232,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "أرسلوا لنا أسبوعاً من الملفات وأوراق الأجهزة والتقارير، نُريكم ما كانت القيم المقروءة والأجل المقيس سيقولانه", title: "مخبر تحاليل أو مجموعة مخابر أو مصحة بمخبر أو مؤسس في فرنسا: نبني الملف والأنابيب الموسومة، ووصل الأجهزة، ومصادقة البيولوجي، والتقرير برابط، واللوحة لكل قسم", body: "استعادة تجريبية على كتالوجكم، ومجالات وأهداف أجل تُكتب مع البيولوجي، وأسبوع من مقارنة المقروء بالمعاد، وتقويم بالأسابيع. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: L.liste, kind: 'قائمة', name: 'برامج مخابر التحاليل الطبية في الجزائر: القائمة الموثقة' },
       { href: L.clinique, kind: '2026', name: 'برنامج المصحة والعيادة الطبية في الجزائر: ملف المريض، المواعيد، الفوترة' },
       { href: L.dentaire, kind: '2027', name: 'برنامج عيادة أسنان في الجزائر: مرضى الجالية، الأشعة المشتركة' },
       { href: L.photos, kind: '2027', name: 'الصور والملفات التي تُعتمد: تخزين الكائنات، البصمة، الوصول الموقَّع' },
