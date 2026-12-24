@@ -93,6 +93,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Envoyez-nous votre fichier clients et une journée de carnets', title: "Distributeur, grossiste, marque locale, importateur ou propriétaire installé en France : nous construisons l'application de prévente, le dépôt et le tableau de bord, hors ligne d'abord, comptes à votre nom", body: "Symloop construit des applications mobiles, des plateformes et des agents IA pour les distributeurs et les grossistes en Algérie : référentiel nettoyé avec vos prévendeurs, application de tournée et de commande qui fonctionne sans réseau, liste de préparation, encaissement avec reçu numéroté, plafond de crédit, tableau de bord et agent de relance. Un pilote sur trois prévendeurs après l'Aïd, une démonstration toutes les deux semaines, le code et les comptes au nom de votre entreprise." },
     related: { label: 'À lire aussi', items: [
+      { href: '/logiciels-distribution-algerie/', kind: 'Liste', name: 'Logiciels de distribution en Algérie : 21 logiciels vérifiés' },
       { href: '/blog/gerer-50-employes-terrain-tout-passe-par-telephone-algerie-2026/', kind: 'Guide', name: 'Cinquante employés terrain et tout passe par téléphone' },
       { href: '/blog/logiciel-gestion-livraison-distribution-algerie-2026/', kind: 'Guide', name: 'Logiciel de livraison et de distribution' },
       { href: '/blog/cahier-des-charges-application-plateforme-algerie-2027-quoi-ecrire-comparer-trois-devis/', kind: '2027', name: 'Le cahier des charges et trois devis comparables' },
@@ -184,6 +185,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Send us your customer file and one day of notebooks', title: 'Distributor, wholesaler, local brand, importer or owner settled in France: we build the pre-sale app, the depot and the dashboard, offline first, accounts in your name', body: 'Symloop builds mobile apps, platforms and AI agents for distributors and wholesalers in Algeria: master data cleaned with your pre-sellers, a route and order app that works without a network, picking list, collection with numbered receipt, credit ceiling, dashboard and follow-up agent. A pilot on three pre-sellers after Eid, a demo every two weeks, code and accounts in your company’s name.' },
     related: { label: 'Read next', items: [
+      { href: '/logiciels-distribution-algerie/', kind: 'List', name: 'Distribution software in Algeria: 21 verified products' },
       { href: '/blog/gerer-50-employes-terrain-tout-passe-par-telephone-algerie-2026/', kind: 'Guide', name: 'Fifty field staff and everything goes through the phone' },
       { href: '/blog/logiciel-gestion-livraison-distribution-algerie-2026/', kind: 'Guide', name: 'Delivery and distribution software' },
       { href: '/blog/cahier-des-charges-application-plateforme-algerie-2027-quoi-ecrire-comparer-trois-devis/', kind: '2027', name: 'The specification and three comparable quotes' },
@@ -275,6 +277,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أرسلوا لنا ملف زبائنكم ويوماً من الدفاتر', title: 'موزّع، تاجر جملة، علامة محلية، مستورد أو مالك مقيم في فرنسا: نبني تطبيق البيع المسبق والمستودع ولوحة القيادة، دون اتصال أولاً، والحسابات باسمكم', body: 'تبني Symloop تطبيقات محمولة ومنصات ووكلاء ذكاء اصطناعي للموزّعين وتجار الجملة في الجزائر: مرجع منظَّف مع مندوبيكم، تطبيق جولة وطلبية يعمل دون شبكة، قائمة تحضير، تحصيل بوصل مرقّم، سقف دين، لوحة قيادة ووكيل متابعة. تجربة على ثلاثة مندوبين بعد العيد، عرض كل أسبوعين، والكود والحسابات باسم شركتكم.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/logiciels-distribution-algerie/', kind: 'قائمة', name: 'برامج التوزيع في الجزائر: 21 برنامجاً موثقاً' },
       { href: '/blog/gerer-50-employes-terrain-tout-passe-par-telephone-algerie-2026/', kind: 'دليل', name: 'خمسون موظف ميدان وكل شيء يمر عبر الهاتف' },
       { href: '/blog/logiciel-gestion-livraison-distribution-algerie-2026/', kind: 'دليل', name: 'برنامج التوصيل والتوزيع' },
       { href: '/blog/cahier-des-charges-application-plateforme-algerie-2027-quoi-ecrire-comparer-trois-devis/', kind: '2027', name: 'دفتر الشروط وثلاثة عروض قابلة للمقارنة' },
