@@ -89,6 +89,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Envoyez-nous une semaine de tournées, nous montrons les kilomètres qu’elle aurait pris', title: "Distributeur, grossiste, société de livraison ou fondateur en France : nous construisons le plan de la veille, le moteur de trajets sur votre serveur, l'application chauffeur et la replanification du jour", body: "Une tournée réelle recalculée sur vos propres adresses, les règles d'exploitation écrites avec vous, et un calendrier en semaines. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/logiciel-gestion-des-dechets-algerie-2027-collecte-tournees-pesee-tri-lots-application-recyclage/', kind: '2027', name: 'Logiciel de gestion des déchets : collecte, pesée, tri, balles' },
       { href: L.adresse, kind: '2027', name: 'Livrer sans adresse : point GPS, zones, confirmation WhatsApp' },
       { href: L.livraison, kind: '2027', name: 'Plateforme de livraison : livreurs, contre-remboursement, retours' },
       { href: L.horsligne, kind: '2027', name: 'Application hors ligne : base locale, file d’attente, conflits' },
@@ -159,6 +160,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Send us a week of rounds, we show the kilometres it would have taken', title: "Distributor, wholesaler, delivery company or founder in France: we build the evening plan, the routing engine on your server, the driver application and the day’s re-planning", body: "A real round recomputed on your own addresses, the operations rules written with you, and a calendar in weeks. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Read next', items: [
+      { href: '/blog/logiciel-gestion-des-dechets-algerie-2027-collecte-tournees-pesee-tri-lots-application-recyclage/', kind: '2027', name: 'Waste management software: collection, weighing, sorting, bales' },
       { href: L.adresse, kind: '2027', name: 'Delivering without an address: GPS point, zones, WhatsApp confirmation' },
       { href: L.livraison, kind: '2027', name: 'Delivery platform: couriers, cash on delivery, returns' },
       { href: L.horsligne, kind: '2027', name: 'Offline application: local database, queue, conflicts' },
@@ -229,6 +231,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أرسلوا لنا أسبوعاً من الجولات، نُريكم الكيلومترات التي كان سيستغرقها', title: "موزّع أو تاجر جملة أو شركة توصيل أو مؤسس في فرنسا: نبني خطة المساء، ومحرك المسارات على خادمكم، وتطبيق السائق، وإعادة تخطيط اليوم", body: "جولة حقيقية معاد حسابها على عناوينكم أنتم، وقواعد تشغيل تُكتب معكم، وتقويم بالأسابيع. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/logiciel-gestion-des-dechets-algerie-2027-collecte-tournees-pesee-tri-lots-application-recyclage/', kind: '2027', name: 'برنامج إدارة النفايات: الجمع والوزن والفرز والبالات' },
       { href: L.adresse, kind: '2027', name: 'التوصيل بلا عنوان: نقطة GPS، مناطق، تأكيد WhatsApp' },
       { href: L.livraison, kind: '2027', name: 'منصة التوصيل: موصّلون، دفع عند الاستلام، إرجاعات' },
       { href: L.horsligne, kind: '2027', name: 'تطبيق دون اتصال: قاعدة محلية، طابور، تعارضات' },
