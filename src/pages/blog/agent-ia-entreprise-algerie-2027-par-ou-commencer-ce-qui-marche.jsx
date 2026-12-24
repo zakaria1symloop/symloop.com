@@ -66,6 +66,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Décrivez ce que vous voulez automatiser', title: "Les questions que vos clients posent, ce que vous relancez à la main, ce que vous voudriez lire chaque soir. Nous vous dirons quels usages paient chez vous, ce qui doit exister avant, et le prix total écrit de l'agent et de ses outils.", body: "Symloop conçoit des agents IA pour les entreprises algériennes : WhatsApp Business, application et e-mail, compréhension de l'arabe, du français et de la darija, règles et seuils écrits, lecture et écriture dans votre back-office, journal de chaque action, escalade à un humain, hébergement conforme à la loi 18-07 ou infrastructure locale pour les données sensibles. Ingénieurs seniors à Alger et Sétif, cadrage écrit, code à votre nom." },
     related: { label: 'À lire ensuite', items: [
+      { href: '/blog/creer-un-agent-ia-algerie-2027-fiche-de-poste-outils-droits-tests-claude-chatgpt-copilot-n8n/', kind: '2027', name: 'Créer un agent IA : fiche de poste, outils, droits et tests' },
       { href: '/blog/digitaliser-pme-algerie-2027-feuille-de-route-12-mois-par-ou-commencer/', kind: '2027', name: 'Digitaliser une PME en Algérie en 2027 : par où commencer' },
       { href: '/blog/payer-cloud-ia-depuis-algerie-carte-internationale-solutions-2026/', kind: 'Problème', name: "Payer le cloud et l'IA depuis l'Algérie" },
       { href: '/blog/lancer-un-saas-en-algerie-2027-abonnement-paiement-calendrier/', kind: '2027', name: 'Lancer un SaaS en Algérie en 2027' },
@@ -131,6 +132,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Describe what you want to automate', title: 'The questions your customers ask, what you chase by hand, what you would like to read every evening. We will tell you which uses pay in your case, what must exist first, and the written total price of the agent and its tools.', body: 'Symloop designs AI agents for Algerian companies: WhatsApp Business, app and e-mail, understanding of Arabic, French and darija, written rules and thresholds, read and write access to your back-office, log of every action, escalation to a human, Law 18-07 compliant hosting or local infrastructure for sensitive data. Senior engineers in Algiers and Setif, written scoping, code in your name.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/creer-un-agent-ia-algerie-2027-fiche-de-poste-outils-droits-tests-claude-chatgpt-copilot-n8n/', kind: '2027', name: 'Build an AI agent: job description, tools, rights and tests' },
       { href: '/blog/digitaliser-pme-algerie-2027-feuille-de-route-12-mois-par-ou-commencer/', kind: '2027', name: 'Digitising an SME in Algeria in 2027: where to start' },
       { href: '/blog/payer-cloud-ia-depuis-algerie-carte-internationale-solutions-2026/', kind: 'Problem', name: 'Paying for cloud and AI from Algeria' },
       { href: '/blog/lancer-un-saas-en-algerie-2027-abonnement-paiement-calendrier/', kind: '2027', name: 'Launching a SaaS in Algeria in 2027' },
@@ -196,6 +198,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'صف ما تريد أتمتته', title: 'الأسئلة التي يطرحها زبائنك، ما تذكّر به يدوياً، ما تودّ قراءته كل مساء. سنخبرك بالاستخدامات المجدية عندك، وما يجب أن يوجد قبلها، والسعر الإجمالي المكتوب للوكيل وأدواته.', body: 'تصمم سيملوب وكلاء الذكاء الاصطناعي للشركات الجزائرية: واتساب للأعمال والتطبيق والبريد، فهم العربية والفرنسية والدارجة، قواعد وسقوف مكتوبة، قراءة وكتابة في مكتبك الخلفي، سجل لكل إجراء، تصعيد إلى إنسان، استضافة مطابقة للقانون 18-07 أو بنية تحتية محلية للبيانات الحساسة. مهندسون خبراء في الجزائر وسطيف، تأطير مكتوب، كود باسمك.' },
     related: { label: 'اقرأ بعد ذلك', items: [
+      { href: '/blog/creer-un-agent-ia-algerie-2027-fiche-de-poste-outils-droits-tests-claude-chatgpt-copilot-n8n/', kind: '2027', name: 'إنشاء وكيل ذكاء اصطناعي: بطاقة المنصب والأدوات والصلاحيات والاختبار' },
       { href: '/blog/digitaliser-pme-algerie-2027-feuille-de-route-12-mois-par-ou-commencer/', kind: '2027', name: 'رقمنة مؤسسة في الجزائر سنة 2027: من أين تبدأ' },
       { href: '/blog/payer-cloud-ia-depuis-algerie-carte-internationale-solutions-2026/', kind: 'مشكلة', name: 'الدفع للسحابة والذكاء الاصطناعي من الجزائر' },
       { href: '/blog/lancer-un-saas-en-algerie-2027-abonnement-paiement-calendrier/', kind: '2027', name: 'إطلاق SaaS في الجزائر سنة 2027' },
