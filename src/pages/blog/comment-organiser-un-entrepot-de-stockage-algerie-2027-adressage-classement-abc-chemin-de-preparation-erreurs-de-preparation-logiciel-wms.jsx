@@ -88,6 +88,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous ce que vous stockez, sur quelle surface, et comment se prépare une commande aujourd'hui : nous commençons par une semaine dans le dépôt", title: "« C'est au fond, à gauche », le même article à quatre endroits, des kilomètres pour préparer, la mauvaise référence livrée, un inventaire qui ferme le dépôt, ou un dépôt en Algérie que vous suivez depuis la France", body: "Symloop construit ce qui tient un dépôt : plan et adresses, stock par emplacement, rangement et préparation au scan, inventaire tournant, lien avec votre logiciel de vente. Décrivez-nous votre dépôt, vos articles, et l'erreur qui revient le plus souvent." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/logiciel-rfid-algerie-2027-inventaire-tracabilite-etiquettes-lecteurs-rfid-ou-code-barre/', kind: '2027', name: 'Logiciel RFID : inventaire, traçabilité, et quand un code-barres suffit' },
       { href: L.stock, kind: '2027', name: 'Stock juste : journal de mouvements, inventaire tournant' },
       { href: L.lots, kind: '2027', name: 'Traçabilité par lot : réception, quarantaine, rappel' },
       { href: L.reappro, kind: '2027', name: 'Réapprovisionnement : point de commande, délai mesuré' },
@@ -162,6 +163,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us what you store, on what surface, and how an order is picked today: we start with a week in the depot", title: "“It's at the back, on the left”, the same item in four places, kilometres walked to pick, the wrong reference delivered, a stock count that closes the depot, or a depot in Algeria that you follow from France", body: "Symloop builds what holds a depot together: plan and addresses, stock by location, scanned put-away and picking, cycle counts, a link with your sales software. Describe your depot to us, your items, and the error that comes back most often." },
     related: { label: 'Also read', items: [
+      { href: '/blog/logiciel-rfid-algerie-2027-inventaire-tracabilite-etiquettes-lecteurs-rfid-ou-code-barre/', kind: '2027', name: 'RFID software: inventory, traceability, and when a barcode is enough' },
       { href: L.stock, kind: '2027', name: 'Accurate stock: movement journal, cycle counts' },
       { href: L.lots, kind: '2027', name: 'Traceability by lot: reception, quarantine, recall' },
       { href: L.reappro, kind: '2027', name: 'Replenishment: reorder point, measured lead time' },
@@ -236,6 +238,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا ماذا تخزّنون، على أي مساحة، وكيف تُحضَّر الطلبية اليوم: نبدأ بأسبوع في المستودع", title: "«هو في الآخر، على اليسار»، السلعة نفسها في أربعة أماكن، كيلومترات للتحضير، المرجع الخاطئ يُسلَّم، جرد يغلق المستودع، أو مستودع في الجزائر تتابعونه من فرنسا", body: "Symloop تبني ما يمسك المستودع: المخطط والعناوين، المخزون حسب الموضع، الترتيب والتحضير بالمسح، الجرد الدوري، والربط ببرنامج البيع عندكم. صِفوا لنا مستودعكم، سلعكم، والخطأ الذي يعود أكثر." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/logiciel-rfid-algerie-2027-inventaire-tracabilite-etiquettes-lecteurs-rfid-ou-code-barre/', kind: '2027', name: 'برنامج RFID: الجرد والتتبّع، ومتى يكفي الرمز الشريطي' },
       { href: L.stock, kind: '2027', name: 'المخزون الصحيح: سجل الحركات والجرد الدوري' },
       { href: L.lots, kind: '2027', name: 'التتبّع بالحصة: الاستلام، الحجر، والسحب' },
       { href: L.reappro, kind: '2027', name: 'إعادة التموين: نقطة الطلب والأجل المقيس' },
