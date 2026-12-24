@@ -89,6 +89,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Envoyez-nous vos six réponses', title: "Fondateur, grossiste, clinique, hôtel ou chaîne de boutiques : nous construisons l'API, l'application web installable et, quand le terrain l'exige, l'application native, sur une seule base et avec les comptes à votre nom", body: "Symloop construit des applications web installables, des applications natives Android et iOS et des agents IA pour les entreprises en Algérie et les fondateurs installés en France : une API unique, une face web en pilote à la semaine 11, une coque Play quand la fiche compte, une application native pour le scan, le GPS et le hors ligne, le paiement CIB et Edahabia, et un tableau de bord qui dit quelle face vos clients utilisent. Une démonstration toutes les deux semaines, le code et les comptes des stores au nom de votre entreprise." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/transformer-un-site-web-en-application-mobile-algerie-2027-webview-pwa-android-iphone/', kind: '2027', name: 'Transformer un site web en application : quatre façons' },
       { href: '/blog/creer-une-application-mobile-en-algerie-2027-sept-decisions-avant-janvier/', kind: '2027', name: 'Sept décisions avant de créer une application' },
       { href: '/blog/faire-vivre-une-application-algerie-2027-cout-annee-stores-serveurs-mises-a-jour/', kind: '2027', name: "Ce que coûte une année d'application" },
       { href: '/blog/cahier-des-charges-application-plateforme-algerie-2027-quoi-ecrire-comparer-trois-devis/', kind: '2027', name: 'Le cahier des charges en neuf pages' },
@@ -176,6 +177,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Send us your six answers', title: 'Founder, wholesaler, clinic, hotel or chain of shops: we build the API, the installable web app and, when the field requires it, the native app, on one base and with the accounts in your name', body: 'Symloop builds installable web apps, native Android and iOS apps and AI agents for companies in Algeria and founders settled in France: a single API, a web face in pilot by week 11, a Play shell when the listing matters, a native app for scanning, GPS and offline, CIB and Edahabia payment, and a dashboard that says which face your customers use. A demo every two weeks, code and store accounts in your company’s name.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/transformer-un-site-web-en-application-mobile-algerie-2027-webview-pwa-android-iphone/', kind: '2027', name: 'Convert a website into an app: four ways' },
       { href: '/blog/creer-une-application-mobile-en-algerie-2027-sept-decisions-avant-janvier/', kind: '2027', name: 'Seven decisions before building an app' },
       { href: '/blog/faire-vivre-une-application-algerie-2027-cout-annee-stores-serveurs-mises-a-jour/', kind: '2027', name: 'What a year of app costs' },
       { href: '/blog/cahier-des-charges-application-plateforme-algerie-2027-quoi-ecrire-comparer-trois-devis/', kind: '2027', name: 'The nine-page specification' },
@@ -263,6 +265,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أرسلوا لنا أجوبتكم الستة', title: 'مؤسس، تاجر جملة، مصحة، فندق أو سلسلة متاجر: نبني API وتطبيق الويب القابل للتثبيت، وحين يقتضي الميدان، التطبيق الأصلي، على قاعدة واحدة وبحسابات باسمكم', body: 'تبني Symloop تطبيقات ويب قابلة للتثبيت وتطبيقات أصلية لـAndroid وiOS ووكلاء ذكاء اصطناعي للشركات في الجزائر والمؤسسين المقيمين في فرنسا: API واحدة، وجه ويب في التجربة في الأسبوع 11، غلاف Play حين تهم البطاقة، تطبيق أصلي للمسح وGPS والعمل دون اتصال، دفع CIB والذهبية، ولوحة قيادة تقول أي وجه يستعمله زبائنكم. عرض كل أسبوعين، والكود وحسابات المتاجر باسم شركتكم.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/transformer-un-site-web-en-application-mobile-algerie-2027-webview-pwa-android-iphone/', kind: '2027', name: 'تحويل موقع إلى تطبيق: أربع طرق' },
       { href: '/blog/creer-une-application-mobile-en-algerie-2027-sept-decisions-avant-janvier/', kind: '2027', name: 'سبعة قرارات قبل إنشاء تطبيق' },
       { href: '/blog/faire-vivre-une-application-algerie-2027-cout-annee-stores-serveurs-mises-a-jour/', kind: '2027', name: 'ما تكلّفه سنة من التطبيق' },
       { href: '/blog/cahier-des-charges-application-plateforme-algerie-2027-quoi-ecrire-comparer-trois-devis/', kind: '2027', name: 'دفتر الشروط في تسع صفحات' },
