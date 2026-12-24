@@ -93,6 +93,7 @@ const CONTENT = {
       { href: L.reappro, kind: '2027', name: 'Le réapprovisionnement : point de commande, délai mesuré, proposition' },
       { href: L.panier, kind: '2027', name: 'Augmenter le panier moyen en magasin' },
       { href: L.boutique, kind: '2027', name: 'Logiciel de boutique de prêt-à-porter : tailles, couleurs, fin de saison' },
+      { href: '/blog/logiciel-gestion-bibliotheque-algerie-2027-catalogue-prets-retours-inventaire-ecole-universite/', kind: '2027', name: 'Logiciel de gestion de bibliothèque : catalogue, prêts, retours, inventaire' },
     ] },
   },
   en: {
@@ -167,6 +168,7 @@ const CONTENT = {
       { href: L.reappro, kind: '2027', name: 'Replenishment: reorder point, measured lead time, proposal' },
       { href: L.panier, kind: '2027', name: 'Raising the average basket in a shop' },
       { href: L.boutique, kind: '2027', name: 'Clothing shop software: sizes, colours, end of season' },
+      { href: '/blog/logiciel-gestion-bibliotheque-algerie-2027-catalogue-prets-retours-inventaire-ecole-universite/', kind: '2027', name: 'Library management software: catalogue, loans, returns, stocktaking' },
     ] },
   },
   ar: {
@@ -241,6 +243,7 @@ const CONTENT = {
       { href: L.reappro, kind: '2027', name: 'إعادة التموين: نقطة الطلب، الأجل المقاس، والاقتراح' },
       { href: L.panier, kind: '2027', name: 'رفع متوسط السلة في المحل' },
       { href: L.boutique, kind: '2027', name: 'برنامج محل الملابس: المقاسات، الألوان، ونهاية الموسم' },
+      { href: '/blog/logiciel-gestion-bibliotheque-algerie-2027-catalogue-prets-retours-inventaire-ecole-universite/', kind: '2027', name: 'برنامج تسيير مكتبة للإعارة: الفهرس، الإعارة، الإرجاع، والجرد' },
     ] },
   },
 };
