@@ -93,6 +93,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Envoyez-nous l'agenda de l'été dernier", title: "Chirurgien-dentiste, clinique dentaire, laboratoire, centre d'imagerie ou fondateur en France : nous construisons le dossier, l'agenda à séances groupées, le devis en deux monnaies et l'espace patient, comptes à votre nom", body: "Symloop construit des plateformes, des applications mobiles et des agents IA pour les cabinets et les cliniques en Algérie : dossier patient avec imagerie hébergé en Algérie, agenda à séances groupées avec le laboratoire, devis en dinars et contre-valeur avec acompte, paiement par séance et reçu numéroté, espace patient en français et en arabe avec téléconsultation, suivi après le retour, agent IA de triage des messages. Un pilote de vingt patients au printemps, une démonstration toutes les deux semaines, le code et les comptes au nom de votre cabinet." },
     related: { label: 'À lire aussi', items: [
+      { href: '/logiciels-cabinet-dentaire-algerie/', kind: 'Liste', name: 'Logiciels de cabinet dentaire en Algérie : 15 logiciels vérifiés' },
       { href: '/blog/creer-equivalent-doctolib-algerie-2026/', kind: 'Guide', name: "L'équivalent algérien de Doctolib" },
       { href: '/blog/digitaliser-clinique-medecins-refusent-adoption-logiciel-medical-algerie-2026/', kind: 'Guide', name: 'Digitaliser une clinique quand les médecins résistent' },
       { href: '/blog/creer-equivalent-booking-algerie-2027-reservation-hotels-depuis-la-france/', kind: '2027', name: 'Réserver et payer depuis la France' },
@@ -184,6 +185,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Send us last summer’s diary', title: 'Dentist, dental clinic, lab, imaging centre or founder in France: we build the file, the grouped-session calendar, the two-currency quote and the patient space, accounts in your name', body: 'Symloop builds platforms, mobile apps and AI agents for practices and clinics in Algeria: patient file with imaging hosted in Algeria, grouped-session calendar with the lab, quote in dinars and counter-value with deposit, payment per session and numbered receipt, patient space in French and Arabic with teleconsultation, follow-up after the return, AI message-triage agent. A twenty-patient pilot in spring, a demo every two weeks, code and accounts in your practice’s name.' },
     related: { label: 'Read next', items: [
+      { href: '/logiciels-cabinet-dentaire-algerie/', kind: 'List', name: 'Dental practice software in Algeria: 15 verified products' },
       { href: '/blog/creer-equivalent-doctolib-algerie-2026/', kind: 'Guide', name: 'The Algerian equivalent of Doctolib' },
       { href: '/blog/digitaliser-clinique-medecins-refusent-adoption-logiciel-medical-algerie-2026/', kind: 'Guide', name: 'Digitising a clinic when doctors resist' },
       { href: '/blog/creer-equivalent-booking-algerie-2027-reservation-hotels-depuis-la-france/', kind: '2027', name: 'Booking and paying from France' },
@@ -275,6 +277,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أرسلوا لنا مفكرة الصيف الماضي', title: 'جرّاح أسنان، مصحة أسنان، مخبر، مركز تصوير أو مؤسس في فرنسا: نبني الملف ومواعيد الجلسات المجمَّعة وعرض السعر بعملتين وفضاء المريض، والحسابات باسمكم', body: 'تبني Symloop منصات وتطبيقات محمولة ووكلاء ذكاء اصطناعي للعيادات والمصحات في الجزائر: ملف مريض بالتصوير مستضاف في الجزائر، مواعيد بجلسات مجمَّعة مع المخبر، عرض سعر بالدينار والمقابل مع عربون، دفع لكل جلسة ووصل مرقّم، فضاء مريض بالفرنسية والعربية مع استشارة عن بُعد، متابعة بعد العودة، وكيل ذكاء اصطناعي لفرز الرسائل. تجربة بعشرين مريضاً في الربيع، عرض كل أسبوعين، والكود والحسابات باسم عيادتكم.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/logiciels-cabinet-dentaire-algerie/', kind: 'قائمة', name: 'برامج عيادات الأسنان في الجزائر: 15 برنامجاً موثقاً' },
       { href: '/blog/creer-equivalent-doctolib-algerie-2026/', kind: 'دليل', name: 'المعادل الجزائري لـDoctolib' },
       { href: '/blog/digitaliser-clinique-medecins-refusent-adoption-logiciel-medical-algerie-2026/', kind: 'دليل', name: 'رقمنة مصحة حين يقاوم الأطباء' },
       { href: '/blog/creer-equivalent-booking-algerie-2027-reservation-hotels-depuis-la-france/', kind: '2027', name: 'الحجز والدفع من فرنسا' },
