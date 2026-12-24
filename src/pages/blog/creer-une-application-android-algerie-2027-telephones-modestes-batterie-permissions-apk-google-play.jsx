@@ -29,6 +29,7 @@ const L = {
   imprimer: '/blog/imprimer-factures-tickets-etiquettes-depuis-votre-application-algerie-2027-pdf-bilingue-imprimante-thermique-numerotation/',
   nocode: '/blog/application-no-code-algerie-2027-creer-sans-coder-ce-qui-tient-ou-est-le-mur-sortir-vers-le-code/',
   ia: '/blog/creer-une-application-avec-ia-algerie-2027-mobile-claude-prototype-a-application-en-service/',
+  iphone: '/blog/creer-une-application-iphone-algerie-2027-ecran-verrouille-widget-face-id-testflight-app-store/',
   securite: '/blog/comment-securiser-une-application-mobile-ou-web-en-algerie-2027-donnees-clients-acces-verifies-sur-le-serveur-mots-de-passe-haches-mises-a-jour/',
   societe: '/blog/societe-developpement-application-mobile-algerie-2027-comment-choisir-comptes-stores-tests-90-jours/',
   // official pages, read on 24 December 2026
@@ -320,6 +321,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre application Android', title: 'Quel est le téléphone le plus ancien de votre équipe ?', body: 'Commençons par lui. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: L.iphone, kind: 'iPhone', name: 'Créer une application iPhone : écran verrouillé, widget, Face ID, TestFlight' },
       { href: L.flutter, kind: 'Outils', name: 'Flutter ou React Native : choisir sans être développeur' },
       { href: L.publier, kind: 'Stores', name: 'Publier une application sur Google Play et l’App Store' },
       { href: L.horsligne, kind: 'Terrain', name: 'Application hors ligne et synchronisation' },
@@ -606,6 +608,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your Android app', title: 'Which is the oldest phone in your team?', body: 'Let us start with that one. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read next', items: [
+      { href: L.iphone, kind: 'iPhone', name: 'Create an iPhone app: lock screen, widget, Face ID, TestFlight' },
       { href: L.flutter, kind: 'Tools', name: 'Flutter or React Native: choosing without being a developer' },
       { href: L.publier, kind: 'Stores', name: 'Publishing an app on Google Play and the App Store' },
       { href: L.horsligne, kind: 'Field', name: 'Offline apps and synchronisation' },
@@ -892,6 +895,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'تطبيقكم على أندرويد', title: 'ما أقدم هاتف في فريقكم؟', body: 'لنبدأ به. Symloop، شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق مكتوب قبل البدء، وعرض كل أسبوعين، والشيفرة والحسابات باسمكم.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: L.iphone, kind: 'آيفون', name: 'إنشاء تطبيق آيفون: شاشة القفل والأدوات وFace ID وTestFlight' },
       { href: L.flutter, kind: 'الأدوات', name: 'Flutter أو React Native: الاختيار دون أن تكونوا مطوّرين' },
       { href: L.publier, kind: 'المتاجر', name: 'نشر تطبيق على Google Play وApp Store' },
       { href: L.horsligne, kind: 'الميدان', name: 'التطبيق دون اتصال والمزامنة' },
