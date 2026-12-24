@@ -119,6 +119,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Envoyez-nous un de vos fichiers, tel qu’il est', title: "Gérant en Algérie ou fondateur en France : nous reprenons vos données Excel et votre ancien logiciel dans la nouvelle application, nettoyées, rapprochées, avec une bascule en un week-end et un retour arrière écrit", body: "Symloop construit des applications, des plateformes et des agents IA pour les entreprises en Algérie et les fondateurs installés en France, et reprend ce qui existe déjà : inventaire des sources, table de correspondance signée, règles de nettoyage et de fusion des doublons, liste des valeurs à redemander, trois chargements à blanc avec rapport des rejets, rapprochement sur les totaux choisis avec votre comptable, bascule répétée, archive consultable de l'historique. Scripts de reprise dans votre dépôt ; une démonstration toutes les deux semaines." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/transformer-un-fichier-excel-en-application-algerie-2027-couleurs-formules-macros-web-android/', kind: 'Excel', name: 'Transformer un fichier Excel en application : couleurs, formules, macros' },
       { href: L.integrer, kind: '2027', name: 'Intégrer le logiciel existant par API' },
       { href: L.lire, kind: '2027', name: 'Lire les factures et les pièces par IA' },
       { href: L.livrer, kind: '2027', name: 'Livrer une application sans la casser' },
@@ -221,6 +222,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Send us one of your files, as it is', title: 'Manager in Algeria or founder in France: we bring your Excel data and your old software into the new application, cleaned, reconciled, with a switch-over in one weekend and a written rollback', body: 'Symloop builds apps, platforms and AI agents for companies in Algeria and founders settled in France, and takes over what already exists: inventory of sources, signed mapping table, cleaning and duplicate-merging rules, list of values to ask again, three dry-run loads with rejection report, reconciliation on totals chosen with your accountant, rehearsed switch-over, searchable archive of the history. Migration scripts in your repository; a demo every two weeks.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/transformer-un-fichier-excel-en-application-algerie-2027-couleurs-formules-macros-web-android/', kind: 'Excel', name: 'Turn an Excel file into an app: colours, formulas, macros' },
       { href: L.integrer, kind: '2027', name: 'Integrating existing software by API' },
       { href: L.lire, kind: '2027', name: 'Reading invoices and documents with AI' },
       { href: L.livrer, kind: '2027', name: 'Delivering an app without breaking it' },
@@ -323,6 +325,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أرسلوا لنا أحد ملفاتكم كما هو', title: 'مسيّر في الجزائر أو مؤسس في فرنسا: ننقل بيانات Excel وبرنامجكم القديم إلى التطبيق الجديد، منظَّفة ومطابَقة، بتحويل في عطلة نهاية أسبوع وتراجع مكتوب', body: 'تبني Symloop تطبيقات ومنصات ووكلاء ذكاء اصطناعي للشركات في الجزائر والمؤسسين المقيمين في فرنسا، وتستلم ما هو موجود: جرد المصادر، جدول مطابقة موقَّع، قواعد التنظيف ودمج المكررات، قائمة القيم التي تُطلب من جديد، ثلاثة تحميلات تجريبية بتقرير المرفوضات، مطابقة على المجاميع المختارة مع محاسبكم، تحويل مجرَّب، وأرشيف قابل للبحث للتاريخ. سكربتات الاسترجاع في مستودعكم؛ وعرض كل أسبوعين.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/transformer-un-fichier-excel-en-application-algerie-2027-couleurs-formules-macros-web-android/', kind: 'Excel', name: 'تحويل ملف اكسل إلى تطبيق: الألوان والصيغ والماكرو' },
       { href: L.integrer, kind: '2027', name: 'دمج البرنامج القائم عبر API' },
       { href: L.lire, kind: '2027', name: 'قراءة الفواتير والوثائق بالذكاء الاصطناعي' },
       { href: L.livrer, kind: '2027', name: 'تسليم تطبيق دون كسره' },
