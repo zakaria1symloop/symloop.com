@@ -8,6 +8,7 @@ const FIGURES = ['mouvements', 'couches', 'etapes', 'inventaire', 'situations', 
 const DATE = '2026-11-10';
 
 const L = {
+  inventaire: '/blog/logiciel-inventaire-algerie-2027-application-de-comptage-zones-equipes-ecarts-stock-et-materiel/',
   horsligne: '/blog/application-hors-ligne-synchronisation-algerie-2027-base-locale-file-d-attente-idempotence-conflits/',
   reprendre: '/blog/reprendre-ses-donnees-excel-ancien-logiciel-nouvelle-application-algerie-2027-migration-nettoyage-doublons-repetition-bascule-sans-perte/',
   migrer: '/blog/migrer-vieux-logiciel-de-gestion-algerie-2027-windev-access-excel-vers-plateforme-web-mobile-sans-arreter/',
@@ -112,6 +113,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Envoyez-nous un export de votre stock et un comptage, nous mesurons l’écart', title: "Gérant en Algérie ou fondateur en France : nous construisons un stock que l'application peut expliquer, journal de mouvements, réservations, transferts, hors ligne et inventaire tournant", body: "Symloop construit et reprend des applications en production pour les entreprises en Algérie et les fondateurs installés en France : journal de mouvements en ajout seul, quantités calculées par emplacement, disponible distinct du physique, réservations avec expiration, verrou sur le dernier article, transferts en deux temps avec état en transit, saisie au lecteur ou à la caméra avec identifiants d'appareil et file hors ligne, fiche produit avec unités et codes-barres, inventaire tournant par classe, exactitude du mois par dépôt, alertes sur le disponible. Code et règles dans votre dépôt ; une démonstration toutes les deux semaines." },
     related: { label: 'À lire aussi', items: [
+      { href: L.inventaire, kind: '2027', name: 'Logiciel d’inventaire : zones, équipes, écarts, le jour du comptage' },
       { href: L.horsligne, kind: '2027', name: 'Application hors ligne : base locale, file, idempotence' },
       { href: L.commerce, kind: '2027', name: 'Gérer son commerce en Algérie depuis la France' },
       { href: L.portail, kind: '2027', name: 'Portail de commande B2B pour grossiste' },
@@ -202,6 +204,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Send us a stock export and a count, we measure the gap', title: 'Manager in Algeria or founder in France: we build stock the application can explain, movement ledger, reservations, transfers, offline and cycle counting', body: 'Symloop builds and takes over applications in production for companies in Algeria and founders settled in France: append-only movement ledger, computed quantities per location, available distinct from on hand, reservations with expiry, lock on the last item, two-step transfers with in-transit state, capture by scanner or camera with device identifiers and offline queue, product record with units and barcodes, cycle counting by class, monthly accuracy per warehouse, alerts on available. Code and rules in your repository; a demo every two weeks.' },
     related: { label: 'Read next', items: [
+      { href: L.inventaire, kind: '2027', name: 'Inventory software: zones, teams, differences, the day of the count' },
       { href: L.horsligne, kind: '2027', name: 'Offline application: local database, queue, idempotency' },
       { href: L.commerce, kind: '2027', name: 'Running a shop in Algeria from France' },
       { href: L.portail, kind: '2027', name: 'B2B ordering portal for wholesalers' },
@@ -292,6 +295,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أرسلوا لنا تصدير مخزونكم وجرداً، نقيس الفارق', title: 'مسيّر في الجزائر أو مؤسس في فرنسا: نبني مخزوناً يستطيع التطبيق تفسيره، سجل حركات وحجوزات وتحويلات ودون اتصال وجرد دوري', body: 'تبني Symloop وتستلم تطبيقات في الإنتاج للشركات في الجزائر والمؤسسين المقيمين في فرنسا: سجل حركات بالإضافة فقط، كميات محسوبة لكل موقع، متاح مستقل عن الفعلي، حجوزات بانتهاء، قفل على آخر قطعة، تحويلات على مرحلتين بحالة في الطريق، إدخال بالماسح أو الكاميرا بمعرّفات جهاز وطابور دون اتصال، بطاقة منتج بوحدات وباركودات، جرد دوري حسب الفئة، دقة الشهر لكل مستودع، تنبيهات على المتاح. الكود والقواعد في مستودعكم؛ وعرض كل أسبوعين.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: L.inventaire, kind: '2027', name: 'برنامج الجرد: المناطق وفرق العدّ والفوارق في يوم الجرد' },
       { href: L.horsligne, kind: '2027', name: 'تطبيق دون اتصال: قاعدة محلية، طابور، عدم التكرار' },
       { href: L.commerce, kind: '2027', name: 'تسيير تجارتك في الجزائر من فرنسا' },
       { href: L.portail, kind: '2027', name: 'بوابة طلب B2B لتاجر الجملة' },
