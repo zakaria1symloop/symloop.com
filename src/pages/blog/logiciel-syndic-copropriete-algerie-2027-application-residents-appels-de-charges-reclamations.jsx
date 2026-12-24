@@ -302,6 +302,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Le logiciel de votre résidence', title: 'Parlons de vos lots, de vos charges et de vos résidents', body: 'Envoyez trois lignes : le nombre de résidences et de lots, comment vous suivez les charges aujourd’hui, et ce que les résidents vous demandent le plus. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/logiciels-promotion-immobiliere-algerie/', kind: 'Liste', name: 'Logiciels de promotion immobilière en Algérie : la liste vérifiée' },
       { href: L.tickets, kind: 'Tickets', name: 'Logiciel de gestion de tickets : application mobile et tableau de bord' },
       { href: L.promoteur, kind: 'Promoteurs', name: 'Espace acquéreur et suivi de chantier pour un promoteur immobilier' },
       { href: L.agence, kind: 'Immobilier', name: 'Agence immobilière : organiser l’équipe au-delà de WhatsApp et de Google Sheets' },
@@ -590,6 +591,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'The software of your residence', title: 'Let’s talk about your units, your charges and your residents', body: 'Send three lines: the number of residences and units, how you follow the charges today, and what residents ask you most. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. A written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: '/logiciels-promotion-immobiliere-algerie/', kind: 'List', name: 'Property development software in Algeria: the verified list' },
       { href: L.tickets, kind: 'Tickets', name: 'Ticket management software: mobile app and dashboard' },
       { href: L.promoteur, kind: 'Developers', name: 'Buyer portal and site progress for a property developer' },
       { href: L.agence, kind: 'Property', name: 'Property agency: organising the team beyond WhatsApp and Google Sheets' },
@@ -878,6 +880,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'برنامج إقامتكم', title: 'لنتحدث عن حصصكم وأعبائكم وسكانكم', body: `أرسلوا ثلاثة أسطر: عدد الإقامات والحصص، وكيف تتابعون الأعباء اليوم، وأكثر ما يسألكم عنه السكان. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I(100)} مشروع. نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسمكم.` },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/logiciels-promotion-immobiliere-algerie/', kind: 'قائمة', name: 'برامج الترقية العقارية في الجزائر: القائمة الموثقة' },
       { href: L.tickets, kind: 'التذاكر', name: 'برنامج إدارة التذاكر: تطبيق جوال ولوحة متابعة' },
       { href: L.promoteur, kind: 'المرقّون', name: 'فضاء المشتري ومتابعة الورشة للمرقّي العقاري' },
       { href: L.agence, kind: 'عقار', name: `الوكالة العقارية: تنظيم الفريق أبعد من ${I('WhatsApp')} و${I('Google Sheets')}` },

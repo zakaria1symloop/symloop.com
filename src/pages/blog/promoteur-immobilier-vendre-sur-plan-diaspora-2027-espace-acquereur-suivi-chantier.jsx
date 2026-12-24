@@ -85,6 +85,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Décrivez votre projet', title: "Promoteur, architecte, entreprise du bâtiment ou plateforme à lancer : vos projets en cours, le nombre d'acquéreurs, combien vivent à l'étranger, comment vous suivez aujourd'hui vos contacts et vos chantiers. Nous vous rendons le périmètre, le calendrier et le prix total, écrits, avant de commencer.", body: "Symloop construit des espaces acquéreurs, des applications de suivi de chantier, des outils de suivi commercial et des agents IA pour les promoteurs et les entreprises du bâtiment algériens, en arabe, en français et en anglais. Ingénieurs seniors à Alger et Sétif, prix total et calendrier écrits, serveur et données à votre nom." },
     related: { label: 'À lire ensuite', items: [
+      { href: '/logiciels-promotion-immobiliere-algerie/', kind: 'Liste', name: 'Logiciels de promotion immobilière en Algérie : la liste vérifiée' },
       { href: '/blog/logiciel-immobilier-agence-algerie-2026/', kind: 'Immobilier', name: 'Logiciel immobilier pour agences en Algérie' },
       { href: '/blog/creer-equivalent-booking-algerie-2027-reservation-hotels-depuis-la-france/', kind: 'Série #06', name: "Créer l'équivalent de Booking en Algérie en 2027" },
       { href: '/blog/gerer-son-commerce-en-algerie-depuis-la-france-2027-caisse-stock-ventes-a-distance/', kind: '2027', name: 'Gérer son commerce en Algérie depuis la France en 2027' },
@@ -169,6 +170,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Tell us about your project', title: 'Developer, architect, building firm or platform to launch: your live projects, the number of buyers, how many live abroad, and how you follow your contacts and sites today. We send back the scope, the calendar and the total price, in writing, before we start.', body: 'Symloop builds buyer portals, site follow-up apps, sales follow-up tools and AI agents for Algerian property developers and building firms, in Arabic, French and English. Senior engineers in Algiers and Sétif, total price and calendar in writing, server and data in your name.' },
     related: { label: 'Read next', items: [
+      { href: '/logiciels-promotion-immobiliere-algerie/', kind: 'List', name: 'Property development software in Algeria: the verified list' },
       { href: '/blog/logiciel-immobilier-agence-algerie-2026/', kind: 'Property', name: 'Property agency software in Algeria' },
       { href: '/blog/creer-equivalent-booking-algerie-2027-reservation-hotels-depuis-la-france/', kind: 'Series #06', name: 'Building the Booking of Algeria in 2027' },
       { href: '/blog/gerer-son-commerce-en-algerie-depuis-la-france-2027-caisse-stock-ventes-a-distance/', kind: '2027', name: 'Running a business in Algeria from France in 2027' },
@@ -253,6 +255,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'صف لنا مشروعك', title: "مرقٍّ، أو مهندس معماري، أو مقاولة بناء، أو منصة للإطلاق: مشاريعك الجارية، عدد المشترين، وكم منهم يقيم في الخارج، وكيف تتابع اليوم اتصالاتك وورشاتك. نعيد إليك النطاق والجدول والسعر الإجمالي مكتوبة قبل البدء.", body: "تبني Symloop فضاءات المشترين وتطبيقات متابعة الورشات وأدوات المتابعة التجارية ووكلاء الذكاء الاصطناعي للمرقّين العقاريين ومقاولات البناء الجزائرية، بالعربية والفرنسية والإنجليزية. مهندسون ذوو خبرة في الجزائر العاصمة وسطيف، سعر إجمالي وجدول مكتوبان، والخادم والبيانات باسمك." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/logiciels-promotion-immobiliere-algerie/', kind: 'قائمة', name: 'برامج الترقية العقارية في الجزائر: القائمة الموثقة' },
       { href: '/blog/logiciel-immobilier-agence-algerie-2026/', kind: 'عقار', name: 'برنامج الوكالات العقارية في الجزائر' },
       { href: '/blog/creer-equivalent-booking-algerie-2027-reservation-hotels-depuis-la-france/', kind: 'سلسلة #06', name: 'إنشاء مقابل Booking في الجزائر سنة 2027' },
       { href: '/blog/gerer-son-commerce-en-algerie-depuis-la-france-2027-caisse-stock-ventes-a-distance/', kind: '2027', name: 'تسيير تجارتك في الجزائر من فرنسا سنة 2027' },
