@@ -47,6 +47,7 @@ export const SOURCE_PAGES = [
   { slug: 'logiciels-crm-algerie', verifiedOn: '2026-11-26', group: 'software', title: { fr: 'Logiciels CRM', en: 'CRM software', ar: 'برامج CRM' } },
   { slug: 'api-sms-algerie', verifiedOn: '2026-11-27', group: 'providers', title: { fr: 'API SMS et SMS professionnel (OTP, envoi en masse)', en: 'SMS API and business SMS (OTP, bulk)', ar: 'واجهة الرسائل القصيرة والرسائل المهنية' } },
   { slug: 'entreprises-cybersecurite-algerie', verifiedOn: '2026-11-27', group: 'companies', title: { fr: 'Entreprises de cybersécurité (audit, pentest, SOC)', en: 'Cybersecurity companies (audit, pentest, SOC)', ar: 'شركات الأمن السيبراني' } },
+  { slug: 'logiciels-ged-algerie', verifiedOn: '2026-12-24', group: 'software', title: { fr: 'Logiciels GED et archivage électronique', en: 'Document management software (GED)', ar: 'برامج الأرشفة الإلكترونية وتسيير الوثائق' } },
   { slug: 'logiciels-salle-de-sport-algerie', verifiedOn: '2026-12-24', group: 'software', title: { fr: 'Logiciels de salle de sport', en: 'Gym management software', ar: 'برامج تسيير قاعات الرياضة' } },
   { slug: 'logiciels-gestion-hoteliere-algerie', verifiedOn: '2026-12-24', group: 'software', title: { fr: 'Logiciels de gestion hôtelière', en: 'Hotel management software', ar: 'برامج تسيير الفنادق' } },
   { slug: 'logiciels-gmao-algerie', verifiedOn: '2026-12-23', group: 'software', title: { fr: 'Logiciels de GMAO (maintenance)', en: 'CMMS software (maintenance)', ar: 'برامج تسيير الصيانة' } },

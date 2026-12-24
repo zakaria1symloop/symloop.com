@@ -87,6 +87,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous combien d'armoires, combien de fichiers et qui cherche d'habitude : nous commençons par l'essai des dix documents", title: "Armoires qui débordent, dossier partagé illisible, contrat introuvable le jour où la banque le demande, ou fondateur en France qui veut ouvrir une pièce rangée en Algérie : nous mesurons, nous écrivons le plan et la règle, puis nous rangeons et numérisons avec vos équipes", body: "Essai chronométré, plan de classement, règle de nommage, reprise du dossier partagé, numérisation et reconnaissance du texte en français et en arabe, recherche, droits par type de document, copie hors site, second essai. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: '/logiciels-ged-algerie/', kind: 'Liste', name: 'Logiciels GED et archivage en Algérie : 14 solutions vérifiées' },
       { href: L.partage, kind: '2027', name: 'Partage de fichiers : serveur, NAS ou cloud, droits par dossier' },
       { href: L.intranet, kind: '2027', name: 'Créer un intranet : notes, documents, annuaire, demandes' },
       { href: L.espace, kind: '2027', name: 'Créer un espace client : dossiers, documents, factures' },
@@ -161,6 +162,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us how many cabinets, how many files and who usually does the searching: we start with the ten-document test", title: "Overflowing cabinets, an unreadable shared folder, a contract that cannot be found the day the bank asks for it, or a founder in France who wants to open a document stored in Algeria: we measure, we write the plan and the rule, then we tidy and scan with your teams", body: "Timed test, filing plan, naming rule, taking up the shared folder, scanning and text recognition in French and Arabic, search, rights by type of document, off-site copy, second test. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
+      { href: '/logiciels-ged-algerie/', kind: 'List', name: 'Document management software in Algeria: 14 verified solutions' },
       { href: L.partage, kind: '2027', name: 'File sharing: server, NAS or cloud, rights by folder' },
       { href: L.intranet, kind: '2027', name: 'Creating an intranet: notes, documents, directory, requests' },
       { href: L.espace, kind: '2027', name: 'Creating a customer area: files, documents, invoices' },
@@ -235,6 +237,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا كم خزانة، كم ملفاً، ومن يبحث عادةً: نبدأ بتجربة الوثائق العشر", title: "خزائن ممتلئة، مجلد مشترك لا يُقرأ، عقد لا يُوجد يوم يطلبه البنك، أو مؤسس في فرنسا يريد فتح وثيقة محفوظة في الجزائر: نقيس، نكتب الخطة والقاعدة، ثم نرتّب ونرقمن مع فرقكم", body: "تجربة بالتوقيت، خطة تصنيف، قاعدة تسمية، معالجة المجلد المشترك، رقمنة وتعرّف على النص بالفرنسية والعربية، بحث، صلاحيات حسب نوع الوثيقة، نسخة خارج الموقع، وتجربة ثانية. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/logiciels-ged-algerie/', kind: 'قائمة', name: 'برامج الأرشفة الإلكترونية في الجزائر: 14 حلاً موثقاً' },
       { href: L.partage, kind: '2027', name: 'تقاسم الملفات: خادم، تخزين شبكي، أو سحابة' },
       { href: L.intranet, kind: '2027', name: 'إنشاء شبكة داخلية: مذكرات، وثائق، دليل، وطلبات' },
       { href: L.espace, kind: '2027', name: 'إنشاء فضاء الزبون: ملفات، وثائق، وفواتير' },
