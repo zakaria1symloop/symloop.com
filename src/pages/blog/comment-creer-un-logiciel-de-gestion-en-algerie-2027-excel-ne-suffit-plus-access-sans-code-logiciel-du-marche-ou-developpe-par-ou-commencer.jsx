@@ -92,6 +92,7 @@ const CONTENT = {
       { href: L.cahier, kind: '2027', name: 'Cahier des charges : quoi écrire, comparer trois devis' },
       { href: L.gescom, kind: '2027', name: 'Logiciel de gestion commerciale : une seule chaîne' },
       { href: L.erp, kind: '2027', name: 'Logiciel ERP : quand il en faut un, par où commencer' },
+      { href: '/blog/creer-une-application-web-algerie-2027-site-ou-application-comptes-roles-donnees-mise-en-ligne/', kind: 'Web', name: 'Créer une application web : site ou application, comptes, rôles, mise en ligne' },
     ] },
   },
   en: {
@@ -166,6 +167,7 @@ const CONTENT = {
       { href: L.cahier, kind: '2027', name: 'Specification: what to write, comparing three quotes' },
       { href: L.gescom, kind: '2027', name: 'Sales management software: one single chain' },
       { href: L.erp, kind: '2027', name: 'ERP software: when you need one, where to start' },
+      { href: '/blog/creer-une-application-web-algerie-2027-site-ou-application-comptes-roles-donnees-mise-en-ligne/', kind: 'Web', name: 'Create a web app: website or application, accounts, roles, going live' },
     ] },
   },
   ar: {
@@ -240,6 +242,7 @@ const CONTENT = {
       { href: L.cahier, kind: '2027', name: 'دفتر الشروط: ماذا يُكتب، ومقارنة ثلاثة عروض' },
       { href: L.gescom, kind: '2027', name: 'برنامج التسيير التجاري: سلسلة واحدة' },
       { href: L.erp, kind: '2027', name: 'النظام المتكامل: متى يلزم، ومن أين نبدأ' },
+      { href: '/blog/creer-une-application-web-algerie-2027-site-ou-application-comptes-roles-donnees-mise-en-ligne/', kind: 'الويب', name: 'إنشاء تطبيق ويب: موقع أم تطبيق، والحسابات والصلاحيات والإطلاق' },
     ] },
   },
 };
