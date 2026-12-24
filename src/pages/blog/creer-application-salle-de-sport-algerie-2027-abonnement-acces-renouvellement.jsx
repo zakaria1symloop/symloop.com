@@ -89,6 +89,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Décrivez votre projet', title: "Salle de quartier, réseau de clubs, espace pour femmes ou plateforme à lancer : le nombre d'adhérents, comment ils paient et entrent aujourd'hui, votre matériel d'accès, et la date d'ouverture visée. Nous vous rendons le périmètre, le calendrier et le prix total, écrits, avant de commencer.", body: "Symloop construit des applications de salle de sport, des systèmes de contrôle d'accès, des caisses et des tableaux de bord pour les clubs et réseaux algériens, en arabe, en français et en anglais, avec le paiement en dinars et en euros. Ingénieurs seniors à Alger et Sétif, prix total et calendrier écrits, serveur et données à votre nom." },
     related: { label: 'À lire ensuite', items: [
+      { href: '/logiciels-salle-de-sport-algerie/', kind: '2027', name: 'Logiciels de salle de sport en Algérie : liste vérifiée' },
       { href: '/blog/creer-plateforme-billetterie-en-ligne-algerie-2027-billet-qr-porte-paiement/', kind: 'Série #11', name: 'Créer une billetterie en ligne en Algérie en 2027' },
       { href: '/blog/creer-equivalent-planity-algerie-2027-reservation-salon-beaute-acompte-mariees/', kind: 'Série #09', name: "Créer l'équivalent de Planity en Algérie en 2027" },
       { href: '/blog/gerer-son-commerce-en-algerie-depuis-la-france-2027-caisse-stock-ventes-a-distance/', kind: '2027', name: 'Gérer son commerce en Algérie depuis la France en 2027' },
@@ -176,6 +177,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Tell us about your project', title: 'Neighbourhood gym, chain of clubs, women’s space or platform to launch: the number of members, how they pay and get in today, your access hardware, and the target opening date. We send back the scope, the calendar and the total price, in writing, before we start.', body: 'Symloop builds gym apps, access-control systems, tills and dashboards for Algerian clubs and chains, in Arabic, French and English, with payment in dinars and euros. Senior engineers in Algiers and Sétif, total price and calendar in writing, server and data in your name.' },
     related: { label: 'Read next', items: [
+      { href: '/logiciels-salle-de-sport-algerie/', kind: '2027', name: 'Gym management software in Algeria: verified list' },
       { href: '/blog/creer-plateforme-billetterie-en-ligne-algerie-2027-billet-qr-porte-paiement/', kind: 'Series #11', name: 'Building an online ticketing platform in Algeria in 2027' },
       { href: '/blog/creer-equivalent-planity-algerie-2027-reservation-salon-beaute-acompte-mariees/', kind: 'Series #09', name: 'Building the Planity of Algeria in 2027' },
       { href: '/blog/gerer-son-commerce-en-algerie-depuis-la-france-2027-caisse-stock-ventes-a-distance/', kind: '2027', name: 'Running a business in Algeria from France in 2027' },
@@ -263,6 +265,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'صف لنا مشروعك', title: "قاعة حي، أو شبكة نوادٍ، أو فضاء نسائي، أو منصة للإطلاق: عدد المشتركين، كيف يدفعون ويدخلون اليوم، عتاد الدخول لديك، وتاريخ الافتتاح المستهدف. نعيد إليك النطاق والجدول والسعر الإجمالي مكتوبة قبل البدء.", body: "تبني Symloop تطبيقات قاعات الرياضة وأنظمة مراقبة الدخول والصناديق ولوحات القيادة للنوادي والشبكات الجزائرية، بالعربية والفرنسية والإنجليزية، مع الدفع بالدينار واليورو. مهندسون ذوو خبرة في الجزائر العاصمة وسطيف، سعر إجمالي وجدول مكتوبان، والخادم والبيانات باسمك." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/logiciels-salle-de-sport-algerie/', kind: '2027', name: 'برامج تسيير قاعات الرياضة في الجزائر: قائمة موثقة' },
       { href: '/blog/creer-plateforme-billetterie-en-ligne-algerie-2027-billet-qr-porte-paiement/', kind: 'سلسلة #11', name: 'إنشاء منصة لبيع التذاكر عبر الإنترنت في الجزائر سنة 2027' },
       { href: '/blog/creer-equivalent-planity-algerie-2027-reservation-salon-beaute-acompte-mariees/', kind: 'سلسلة #09', name: 'إنشاء مقابل Planity في الجزائر سنة 2027' },
       { href: '/blog/gerer-son-commerce-en-algerie-depuis-la-france-2027-caisse-stock-ventes-a-distance/', kind: '2027', name: 'تسيير تجارتك في الجزائر من فرنسا سنة 2027' },
