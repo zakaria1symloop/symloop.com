@@ -9,6 +9,7 @@ const DATE = '2026-12-03';
 const I = (x) => '⁦' + x + '⁩';
 
 const L = {
+  android: '/blog/creer-une-application-android-algerie-2027-telephones-modestes-batterie-permissions-apk-google-play/',
   mobile: '/services/mobile/',
   contact: '/contact/',
   top: '/top-entreprises-developpement-application-algerie/',
@@ -284,6 +285,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Trois devis, un téléphone, une imprimante', title: "Parlons de l'écran le plus dur de votre application", body: "Le modèle de l'imprimante, le téléphone le plus ancien de l'équipe, ou simplement les trois devis : c'est assez pour commencer à parler, y compris pour conclure qu'une page installable suffit. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, code et comptes à votre nom, une démo toutes les deux semaines." },
     related: { label: 'À lire aussi', items: [
+      { href: L.android, kind: 'Android', name: 'Créer une application Android pour les téléphones que les gens ont vraiment' },
       { href: L.mobile, kind: 'Services', name: 'Applications iOS et Android' },
       { href: L.pwa, kind: 'Choix', name: 'PWA ou application native' },
       { href: L.horsligne, kind: 'Terrain', name: 'Application hors ligne' },
@@ -521,6 +523,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Three quotes, one phone, one printer', title: 'Let us talk about the hardest screen of your app', body: 'The printer model, the oldest phone in the team, or simply the three quotes: it is enough to start talking, including to conclude that an installable page will do. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, code and accounts in your name, a demo every two weeks.' },
     related: { label: 'Read next', items: [
+      { href: L.android, kind: 'Android', name: 'Create an Android app for the phones people really hold' },
       { href: L.mobile, kind: 'Services', name: 'iOS and Android apps' },
       { href: L.pwa, kind: 'Choice', name: 'PWA or native app' },
       { href: L.horsligne, kind: 'Field', name: 'Offline app' },
@@ -758,6 +761,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'ثلاثة عروض وهاتف وطابعة', title: 'لنتحدث عن أصعب شاشة في تطبيقك', body: 'طراز الطابعة، أو أقدم هاتف في الفريق، أو العروض الثلاثة وحدها: هذا يكفي لبداية الحديث، ولو انتهى إلى أن صفحة قابلة للتثبيت تكفيك. سلّمت ' + I('Symloop') + '، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ' + I('100') + ' مشروع. نطاق مكتوب قبل البداية، والكود والحسابات باسمك، وعرض كل أسبوعين.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: L.android, kind: 'أندرويد', name: 'إنشاء تطبيق أندرويد للهواتف التي يحملها الناس فعلاً' },
       { href: L.mobile, kind: 'خدمات', name: 'تطبيقات ' + I('iOS') + ' و' + I('Android') },
       { href: L.pwa, kind: 'اختيار', name: 'تطبيق ويب أم تطبيق أصلي' },
       { href: L.horsligne, kind: 'ميدان', name: 'تطبيق يعمل دون شبكة' },
