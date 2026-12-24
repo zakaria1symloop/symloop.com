@@ -357,6 +357,7 @@ const CONTENT = {
       { href: L.pwa, kind: 'Choix', name: 'Application web installable ou application native' },
       { href: L.publier, kind: 'Stores', name: 'Publier une application sur Google Play et l’App Store' },
       { href: L.intranet, kind: 'Entreprise', name: 'Créer un intranet : documents, annuaire, demandes' },
+      { href: '/blog/creer-une-application-de-chat-algerie-2027-messagerie-groupes-appels-hors-ligne-chiffrement/', kind: 'Messagerie', name: 'Créer une application de chat : trajet du message, hors ligne, chiffrement' },
     ] },
   },
   en: {
@@ -687,6 +688,7 @@ const CONTENT = {
       { href: L.pwa, kind: 'Choice', name: 'Installable web app or native app' },
       { href: L.publier, kind: 'Stores', name: 'Publishing an app on Google Play and the App Store' },
       { href: L.intranet, kind: 'Company', name: 'Creating an intranet: documents, directory, requests' },
+      { href: '/blog/creer-une-application-de-chat-algerie-2027-messagerie-groupes-appels-hors-ligne-chiffrement/', kind: 'Messaging', name: 'Create a chat app: a message’s journey, offline, encryption' },
     ] },
   },
   ar: {
@@ -1017,6 +1019,7 @@ const CONTENT = {
       { href: L.pwa, kind: `الاختيار`, name: `تطبيق ويب قابل للتثبيت أو تطبيق أصلي` },
       { href: L.publier, kind: `المتاجر`, name: `نشر تطبيق على Google Play وApp Store` },
       { href: L.intranet, kind: `المؤسسة`, name: `إنشاء إنترانت: الوثائق، والدليل، والطلبات` },
+      { href: '/blog/creer-une-application-de-chat-algerie-2027-messagerie-groupes-appels-hors-ligne-chiffrement/', kind: `المراسلة`, name: `إنشاء تطبيق دردشة: رحلة الرسالة والعمل دون شبكة والتشفير` },
     ] },
   },
 };
