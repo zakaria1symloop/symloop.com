@@ -73,7 +73,7 @@ const CONTENT = {
       ['D’autres agences ?', `Nous avons aussi vérifié ${join(HIDDEN, 'et')}, qui indiquent Alger sans commune ou dont les informations viennent de deux sites.`],
       ['Comment ajouter mon agence à cette liste ?', 'Écrivez à contact@symloop.com avec le lien de votre page de services. L’inscription est gratuite.'],
     ],
-    related: [['La tech en Algérie : toutes nos listes', '/tech-algerie/'], ['Agences web en Algérie', '/agences-web-algerie/'], ['Entreprises informatiques à Alger', '/entreprises-informatiques/alger/'], ['Nous contacter', '/contact/']],
+    related: [['La tech en Algérie : toutes nos listes', '/tech-algerie/'], ['Agences de communication à Oran', '/agences-communication-oran/'], ['Agences web en Algérie', '/agences-web-algerie/'], ['Entreprises informatiques à Alger', '/entreprises-informatiques/alger/'], ['Nous contacter', '/contact/']],
   },
   en: {
     title: `Communication agencies in Algiers 2027: a verified list of ${N} agencies (advertising, events, digital)`,
@@ -107,7 +107,7 @@ const CONTENT = {
       ['Other agencies?', `We also verified ${join(HIDDEN, 'and')}, which state Algiers without a commune or whose details come from two sites.`],
       ['How do I add my agency to this list?', 'Write to contact@symloop.com with the link to your services page. Listing is free.'],
     ],
-    related: [['Tech in Algeria: all our lists', '/tech-algerie/'], ['Web agencies in Algeria', '/agences-web-algerie/'], ['IT companies in Algiers', '/entreprises-informatiques/alger/'], ['Contact us', '/contact/']],
+    related: [['Tech in Algeria: all our lists', '/tech-algerie/'], ['Communication agencies in Oran', '/agences-communication-oran/'], ['Web agencies in Algeria', '/agences-web-algerie/'], ['IT companies in Algiers', '/entreprises-informatiques/alger/'], ['Contact us', '/contact/']],
   },
   ar: {
     title: `وكالات الاتصال في الجزائر العاصمة 2027: قائمة موثقة من ${N} وكالات (إشهار، فعاليات، رقمي)`,
@@ -141,7 +141,7 @@ const CONTENT = {
       ['وكالات أخرى؟', `تحققنا أيضاً من ${join(HIDDEN, 'و')}، التي تذكر الجزائر العاصمة دون بلدية أو تأتي معلوماتها من موقعين.`],
       ['كيف أضيف وكالتي إلى هذه القائمة؟', 'راسلوا contact@symloop.com مع رابط صفحة خدماتكم. الإدراج مجاني.'],
     ],
-    related: [['التكنولوجيا في الجزائر: كل قوائمنا', '/tech-algerie/'], ['وكالات الويب في الجزائر', '/agences-web-algerie/'], ['شركات المعلوماتية في الجزائر العاصمة', '/entreprises-informatiques/alger/'], ['اتصل بنا', '/contact/']],
+    related: [['التكنولوجيا في الجزائر: كل قوائمنا', '/tech-algerie/'], ['وكالات الاتصال في وهران', '/agences-communication-oran/'], ['وكالات الويب في الجزائر', '/agences-web-algerie/'], ['شركات المعلوماتية في الجزائر العاصمة', '/entreprises-informatiques/alger/'], ['اتصل بنا', '/contact/']],
   },
 };
 

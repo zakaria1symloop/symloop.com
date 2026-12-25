@@ -35,6 +35,7 @@ export const SOURCE_PAGES = [
   { slug: 'logiciels-gestion-commerciale-algerie', verifiedOn: '2026-12-22', group: 'software', title: { fr: 'Logiciels de gestion commerciale', en: 'Commercial management software', ar: 'برامج التسيير التجاري' } },
   { slug: 'recrutement-informatique-algerie', verifiedOn: '2026-11-26', group: 'ecosystem', title: { fr: 'Recrutement informatique : sites d’emploi et cabinets', en: 'IT recruitment: job sites and firms', ar: 'التوظيف في المعلوماتية: المواقع والمكاتب' } },
   { slug: 'agences-communication-alger', verifiedOn: '2026-11-26', group: 'companies', title: { fr: 'Agences de communication à Alger', en: 'Communication agencies in Algiers', ar: 'وكالات الاتصال في الجزائر العاصمة' } },
+  { slug: 'agences-communication-oran', verifiedOn: '2026-12-25', group: 'companies', title: { fr: 'Agences de communication à Oran', en: 'Communication agencies in Oran', ar: 'وكالات الاتصال في وهران' } },
   { slug: 'logiciels-comptabilite-algerie', verifiedOn: '2026-11-26', group: 'software', title: { fr: 'Logiciels de comptabilité', en: 'Accounting software', ar: 'برامج المحاسبة' } },
   { slug: 'data-centers-algerie', verifiedOn: '2026-11-26', group: 'providers', title: { fr: 'Data centers en Algérie', en: 'Data centers in Algeria', ar: 'مراكز البيانات في الجزائر' } },
   { slug: 'nom-de-domaine-dz', verifiedOn: '2026-11-26', group: 'providers', title: { fr: 'Nom de domaine .dz : registrars agréés et chiffres', en: '.dz domain names: accredited registrars and figures', ar: 'اسم النطاق ‎.dz: المسجِّلون المعتمدون والأرقام' } },

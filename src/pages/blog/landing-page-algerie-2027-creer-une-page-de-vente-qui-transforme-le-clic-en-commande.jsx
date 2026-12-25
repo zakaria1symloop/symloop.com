@@ -316,6 +316,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre annonce, votre page, votre colis', title: 'Trouvons le raccord qui fuit', body: 'Envoyez-nous une annonce, l’adresse où elle mène et ce que vous comptez aujourd’hui. C’est assez pour dire s’il faut réparer la page, le bon, le rappel ou ce qui est derrière. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, code et comptes à votre nom, une démo toutes les deux semaines.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/agences-communication-oran/', kind: 'Liste', name: 'Agences de communication à Oran : la liste vérifiée' },
       { href: L.ecommerce, kind: 'Boutique', name: 'Créer un site e-commerce en Algérie' },
       { href: L.annulees, kind: 'Confirmation', name: 'Commandes annulées à la livraison' },
       { href: L.livrer, kind: 'Livraison', name: 'Livrer sans adresse' },
@@ -596,6 +597,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your ad, your page, your parcel', title: 'Let us find the joint that leaks', body: 'Send us an ad, the address it leads to and what you count today. It is enough to say whether the page, the form, the call back or what is behind needs repair. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, code and accounts in your name, a demo every two weeks.' },
     related: { label: 'Read next', items: [
+      { href: '/agences-communication-oran/', kind: 'List', name: 'Communication agencies in Oran: the verified list' },
       { href: L.ecommerce, kind: 'Shop', name: 'Building an e-commerce site in Algeria' },
       { href: L.annulees, kind: 'Confirmation', name: 'Orders cancelled at delivery' },
       { href: L.livrer, kind: 'Delivery', name: 'Delivering without an address' },
@@ -876,6 +878,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'إعلانك وصفحتك وطردك', title: 'لنجد الوصلة التي تتسرب', body: `أرسل إلينا إعلاناً والعنوان الذي يقود إليه وما تعدّه اليوم. هذا يكفي لنقول هل تُصلَح الصفحة أم الاستمارة أم الاتصال أم ما خلفها. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I(100)} مشروع. نطاق مكتوب قبل البداية، والكود والحسابات باسمك، وعرض كل أسبوعين.` },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/agences-communication-oran/', kind: 'قائمة', name: 'وكالات الاتصال في وهران: القائمة الموثقة' },
       { href: L.ecommerce, kind: 'متجر', name: 'إنشاء موقع تجارة إلكترونية في الجزائر' },
       { href: L.annulees, kind: 'تأكيد', name: 'الطلبيات الملغاة عند التسليم' },
       { href: L.livrer, kind: 'توصيل', name: 'التسليم دون عنوان' },
