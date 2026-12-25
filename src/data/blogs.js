@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "419",
+    slug: "application-de-vote-en-ligne-algerie-2027-creer-plateforme-vote-sondage-entreprise-association",
+    title: "Application de vote en ligne en Algérie (2027) : créer une plateforme de vote ou de sondage dont personne ne conteste la liste",
+    subtitle: "Une association construite pour l'exemple (un fichier de 214 lignes, 203 personnes, 138 bulletins, 71 contre 67, neuf contestés), ce qu'une avance de 4 voix peut supporter, les quatre produits que l'on confond, quand ne rien construire, la liste figée et les doublons, les procurations, les voix pondérées, le quorum, la preuve d'identité, les membres sans smartphone, les deux boîtes du secret, les clés partagées, les limites du vote à distance, le reçu, quatre règles qui donnent trois gagnants, le bulletin sur téléphone, la coupure de réseau, le procès-verbal, le sondage interne et le groupe minimum, l'IA, et la construction par preuves",
+    excerpt: "Une application de vote en ligne vaut la peine quand quelqu'un pourrait contester le résultat. Personne ne conteste le décompte : on conteste la liste, la règle et le secret. Liste figée, quorum, procurations, deux boîtes séparées, groupe minimum : quand et comment créer la vôtre en Algérie pour une association, une entreprise ou une copropriété, et quand un formulaire suffit.",
+    category: "Software", author: "Symloop Team", date: "2026-12-25", readTime: "27 min", featured: true,
+    tags: ["application de vote en ligne", "application de vote", "logiciel vote en ligne", "vote en ligne association", "vote en ligne assemblée générale", "vote en ligne entreprise", "application sondage", "sondage interne entreprise"],
+    metaTitle: "Application de vote en ligne en Algérie (2027) : vote et sondage | Symloop",
+    metaDescription: "Application de vote en ligne en Algérie : liste figée, quorum, secret, procurations, sondage interne. Quand et comment créer la vôtre sans contestation.",
+    translations: {
+      en: { title: "Online voting app in Algeria (2027): building a voting or survey platform whose list nobody disputes", subtitle: "An association constructed for the example (a file of 214 lines, 203 people, 138 ballots, 71 to 67, nine contested), what a lead of 4 votes can bear, the four products people confuse, when to build nothing, the frozen list and its duplicates, proxies, weighted votes, the quorum, proof of identity, members without a smartphone, the two boxes of secrecy, shared keys, the limits of remote voting, the receipt, four rules that give three winners, the ballot on a phone, the network cut, the minutes, the staff survey and the minimum group, AI, and building by proofs", excerpt: "An online voting app is worth building when somebody might dispute the result. Nobody disputes the count: people dispute the list, the rule and the secrecy. Frozen list, quorum, proxies, two separate boxes, minimum group: when and how to build yours in Algeria for an association, a company or a co-ownership, and when a form is enough." },
+      ar: { title: "تطبيق التصويت الإلكتروني في الجزائر (2027): إنشاء منصة تصويت أو استطلاع لا يعترض أحد على قائمتها", subtitle: "جمعية مركّبة للمثال (ملف من 214 سطراً، و203 أشخاص، و138 ورقة، و71 مقابل 67، وتسع أوراق متنازع عليها)، وما يتحمّله فارق 4 أصوات، والمنتجات الأربعة التي يخلط الناس بينها، ومتى لا نبني شيئاً، والقائمة المجمَّدة والأسطر المكرّرة، والتوكيلات، والأصوات الموزونة، والنصاب، وإثبات الهوية، والأعضاء بلا هاتف ذكي، وصندوقا السرية، والمفاتيح الموزّعة، وحدود التصويت عن بُعد، والإيصال، وأربع قواعد تعطي ثلاثة فائزين، وورقة التصويت على الهاتف، وانقطاع الشبكة، والمحضر، واستطلاع الموظفين والحد الأدنى للمجموعة، والذكاء الاصطناعي، والبناء بالإثباتات", excerpt: "تطبيق التصويت الإلكتروني يستحق أن يُبنى حين يمكن لأحد أن يعترض على النتيجة. لا أحد يعترض على العدّ، بل على القائمة والقاعدة والسرية. قائمة مجمَّدة، ونصاب، وتوكيلات، وصندوقان منفصلان، وحد أدنى للمجموعة: متى وكيف تبنون تطبيقكم في الجزائر لجمعية أو شركة أو ملكية مشتركة، ومتى تكفي استمارة." },
+    }
+  },
+  {
     id: "418",
     slug: "application-covoiturage-algerie-2027-creer-application-covoiturage-entreprise-entre-villes",
     title: "Application covoiturage en Algérie (2027) : créer une application où chacun sait, dès le matin, comment rentrer le soir",

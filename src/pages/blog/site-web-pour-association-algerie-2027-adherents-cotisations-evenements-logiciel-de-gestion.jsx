@@ -331,6 +331,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Le site et le logiciel de votre association', title: 'Parlons de ce que votre association doit pouvoir faire', body: 'Envoyez trois lignes : ce que fait l’association, l’outil déjà en place, et ce qui vous bloque aujourd’hui. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/application-de-vote-en-ligne-algerie-2027-creer-plateforme-vote-sondage-entreprise-association/', kind: 'Assemblée générale', name: 'Application de vote en ligne : la liste avant le décompte' },
       { href: L.wp, kind: 'Choisir l’outil', name: 'Site : outil standard, boutique louée ou sur mesure, comment choisir' },
       { href: L.vitrine, kind: 'Site vitrine', name: 'Le site vitrine qui ne ramène aucune demande' },
       { href: L.multilingue, kind: 'Langues', name: 'Site multilingue : arabe, français, anglais, une adresse par langue' },
@@ -640,6 +641,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your association’s site and software', title: 'Let’s talk about what your association must be able to do', body: 'Send three lines: what the association does, the tool already in place, and what is blocking you today. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. A written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: '/blog/application-de-vote-en-ligne-algerie-2027-creer-plateforme-vote-sondage-entreprise-association/', kind: 'General meeting', name: 'Online voting app: the list before the count' },
       { href: L.wp, kind: 'Choosing the tool', name: 'Website: standard tool, rented shop or custom, how to choose' },
       { href: L.vitrine, kind: 'Brochure site', name: 'The brochure site that brings in no request' },
       { href: L.multilingue, kind: 'Languages', name: 'Multilingual site: Arabic, French, English, one address per language' },
@@ -949,6 +951,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'موقع جمعيتكم وبرنامجها', title: 'لنتحدث عما يجب أن تستطيعه جمعيتكم', body: `أرسلوا ثلاثة أسطر: ما تفعله الجمعية، والأداة الموجودة عندكم، وما يعطّلكم اليوم. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I(100)} مشروع. نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسمكم.` },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-de-vote-en-ligne-algerie-2027-creer-plateforme-vote-sondage-entreprise-association/', kind: 'الجمعية العامة', name: 'تطبيق التصويت الإلكتروني: القائمة قبل العدّ' },
       { href: L.wp, kind: 'اختيار الأداة', name: 'الموقع: أداة جاهزة، أم متجر مستأجَر، أم على المقاس، كيف تختارون' },
       { href: L.vitrine, kind: 'موقع تعريفي', name: 'الموقع التعريفي الذي لا يجلب أي طلب' },
       { href: L.multilingue, kind: 'اللغات', name: 'موقع متعدد اللغات: العربية، الفرنسية، الإنجليزية، عنوان لكل لغة' },
