@@ -19,6 +19,7 @@ export const SOURCE_PAGES = [
   { slug: 'logiciels-pharmacie-algerie', verifiedOn: '2026-11-25', group: 'software', title: { fr: 'Logiciels de pharmacie', en: 'Pharmacy software', ar: 'برامج الصيدليات' } },
   { slug: 'logiciels-restaurant-algerie', verifiedOn: '2026-11-25', group: 'software', title: { fr: 'Logiciels de restaurant', en: 'Restaurant software', ar: 'برامج المطاعم' } },
   { slug: 'logiciels-cabinet-medical-algerie', verifiedOn: '2026-11-26', group: 'software', title: { fr: 'Logiciels de cabinet médical, dentaire et de clinique', en: 'Medical, dental and clinic software', ar: 'برامج العيادات الطبية وعيادات الأسنان' } },
+  { slug: 'applications-code-de-la-route-algerie', verifiedOn: '2026-12-25', group: 'apps', title: { fr: 'Applications de code de la route et logiciels d’auto-école', en: 'Driving code apps and driving-school software', ar: 'تطبيقات تعليم السياقة وبرامج مدارس السياقة' } },
   { slug: 'applications-taxi-vtc-algerie', verifiedOn: '2026-11-26', group: 'apps', title: { fr: 'Applications de taxi et VTC', en: 'Taxi and ride-hailing apps', ar: 'تطبيقات الطاكسي و VTC' } },
   { slug: 'applications-livraison-algerie', verifiedOn: '2026-11-26', group: 'apps', title: { fr: 'Applications de livraison', en: 'Delivery apps', ar: 'تطبيقات التوصيل' } },
   { slug: 'societes-livraison-colis-algerie', verifiedOn: '2026-11-26', group: 'providers', title: { fr: 'Sociétés de livraison de colis', en: 'Parcel delivery companies', ar: 'شركات توصيل الطرود' } },

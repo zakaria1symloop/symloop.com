@@ -87,6 +87,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Envoyez-nous vos cahiers d'un mois, planning, heures, tranches, nous montrons ce que le compteur et l'occupation auraient dit", title: "Auto-école, groupe d'auto-écoles ou fondateur en France : nous construisons le dossier candidat, le planning par moniteur et véhicule, la leçon pointée hors ligne, le code en ligne, les tranches rappelées et le tableau de la direction", body: "Une reprise à blanc sur vos propres candidats, les forfaits, la règle d'annulation et la grille écrits avec le gérant, et un calendrier en semaines. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: '/applications-code-de-la-route-algerie/', kind: 'Liste', name: 'Applications de code de la route et logiciels d’auto-école' },
       { href: L.creche, kind: '2027', name: 'Logiciel crèche en Algérie : pointage hors ligne, journal des parents, mensualités' },
       { href: L.ecolePrivee, kind: '2026', name: 'École privée et centre de formation : inscriptions, paiements, présences' },
       { href: L.offline, kind: '2027', name: "Application hors ligne : base locale, file d'attente, idempotence, conflits" },
@@ -157,6 +158,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Send us one month of your notebooks, schedule, hours, instalments, and we show what the counter and occupancy would have said", title: "Driving school, school group or founder in France: we build the candidate file, the schedule per instructor and vehicle, the offline checked-in lesson, online theory, reminded instalments and the management board", body: "A dry-run take-over on your own candidates, packages, cancellation rule and grid written with the manager, and a calendar in weeks. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
+      { href: '/applications-code-de-la-route-algerie/', kind: 'List', name: 'Driving code apps and driving-school software' },
       { href: L.creche, kind: '2027', name: 'Nursery software in Algeria: offline check-in, parents’ journal, fees' },
       { href: L.ecolePrivee, kind: '2026', name: 'Private school and training centre: enrolment, payments, attendance' },
       { href: L.offline, kind: '2027', name: 'Offline application: local database, queue, idempotence, conflicts' },
@@ -227,6 +229,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "أرسلوا لنا دفاتر شهر، الجدول والساعات والأقساط، نُريكم ما كان العدّاد والإشغال سيقولانه", title: "مدرسة سياقة أو مجموعة مدارس أو مؤسس في فرنسا: نبني ملف المترشّح، والجدول لكل مدرّب وسيارة، والحصة المسجَّلة دون شبكة، والقانون عبر الإنترنت، والأقساط المذكَّر بها، ولوحة الإدارة", body: "استعادة تجريبية على مترشّحيكم، وباقات وقاعدة إلغاء وشبكة تُكتب مع المسيّر، وتقويم بالأسابيع. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/applications-code-de-la-route-algerie/', kind: 'قائمة', name: 'تطبيقات تعليم السياقة وبرامج مدارس السياقة' },
       { href: L.creche, kind: '2027', name: 'برنامج روضة أطفال في الجزائر: تسجيل دون شبكة، يوميات الوالدين، اشتراكات' },
       { href: L.ecolePrivee, kind: '2026', name: 'المدرسة الخاصة ومركز التكوين: التسجيل، الدفع، الحضور' },
       { href: L.offline, kind: '2027', name: 'التطبيق دون شبكة: قاعدة محلية، طابور، تعاقب، تعارضات' },

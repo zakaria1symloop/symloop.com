@@ -442,6 +442,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre examen, vos questions, vos règles', title: 'Quelle est votre question 7 ?', body: 'Écrivez-nous ce que votre examen doit prouver, combien de personnes le passent à la même minute, et la réclamation restée sans réponse. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/applications-code-de-la-route-algerie/', kind: 'Liste', name: 'Applications de code de la route et logiciels d’auto-école' },
       { href: L.formation, kind: 'Formation', name: 'Vendre et suivre des cours : inscription, paiement, vidéos' },
       { href: L.recrutement, kind: 'Recrutement', name: 'Suivre chaque candidature, du CV à la réponse' },
       { href: L.horsligne, kind: 'Hors ligne', name: 'Continuer à travailler quand le réseau tombe' },
@@ -847,6 +848,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your exam, your questions, your rules', title: 'What is your question 7?', body: 'Write to us with what your exam must prove, how many people take it in the same minute, and the complaint that was never answered. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Also read', items: [
+      { href: '/applications-code-de-la-route-algerie/', kind: 'List', name: 'Driving code apps and driving-school software' },
       { href: L.formation, kind: 'Training', name: 'Selling and following courses: enrolment, payment, videos' },
       { href: L.recrutement, kind: 'Recruitment', name: 'Following every application, from CV to reply' },
       { href: L.horsligne, kind: 'Offline', name: 'Carrying on when the network drops' },
@@ -1252,6 +1254,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'امتحانكم، وأسئلتكم، وقواعدكم', title: 'ما هو سؤالكم رقم 7؟', body: 'اكتبوا إلينا ما يجب أن يثبته امتحانكم، وكم شخصاً يجتازه في الدقيقة نفسها، والشكوى التي بقيت بلا جواب. Symloop، شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق مكتوب قبل البدء، وعرض كل أسبوعين، والشيفرة والحسابات باسمكم.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/applications-code-de-la-route-algerie/', kind: 'قائمة', name: 'تطبيقات تعليم السياقة وبرامج مدارس السياقة' },
       { href: L.formation, kind: 'التكوين', name: 'بيع الدروس ومتابعتها: التسجيل والدفع والفيديو' },
       { href: L.recrutement, kind: 'التوظيف', name: 'متابعة كل ملف من السيرة الذاتية إلى الرد' },
       { href: L.horsligne, kind: 'بلا إنترنت', name: 'مواصلة العمل حين تسقط الشبكة' },
