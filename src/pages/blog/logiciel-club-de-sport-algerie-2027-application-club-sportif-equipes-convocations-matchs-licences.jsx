@@ -9,6 +9,7 @@ const DATE = '2026-12-23';
 const I = (x) => '\u2066' + x + '\u2069';
 
 const L = {
+  apcoach: '/blog/application-coach-sportif-algerie-2027-creer-application-coaching-programme-suivi-a-distance/',
   soft: '/services/software-engineering/',
   mobile: '/services/mobile/',
   ai: '/services/ai/',
@@ -330,6 +331,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'L’outil de votre club', title: 'Parlons de samedi dernier, et de celui que vous voulez', body: 'Envoyez trois lignes : vos sports et vos groupes d’âge, la façon dont un match se prépare aujourd’hui, et ce qui se perd en route. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: L.apcoach, kind: '2027', name: 'Application coach sportif : chaque séance prépare la suivante' },
       { href: L.asso, kind: 'Association', name: 'Site web pour association : adhérents, cotisations, événements' },
       { href: L.salle, kind: 'Salle de sport', name: 'Application de salle de sport : abonnement, accès, renouvellement' },
       { href: L.notif, kind: 'Messages', name: 'Notifications, SMS, WhatsApp : quel canal pour quel message' },
@@ -638,6 +640,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your club’s tool', title: 'Let’s talk about last Saturday, and the one you want', body: 'Send three lines: your sports and age groups, how a match is prepared today, and what gets lost on the way. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: L.apcoach, kind: '2027', name: 'Personal trainer app: each session prepares the next one' },
       { href: L.asso, kind: 'Association', name: 'Website for an association: members, fees, events' },
       { href: L.salle, kind: 'Gym', name: 'Gym app: subscription, access, renewal' },
       { href: L.notif, kind: 'Messages', name: 'Notifications, SMS, WhatsApp: which channel for which message' },
@@ -946,6 +949,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: `أداة ناديكم`, title: `لنتحدث عن السبت الماضي، وعن السبت الذي تريدونه`, body: `أرسلوا ثلاثة أسطر: رياضاتكم وفئاتكم العمرية، وكيف تُحضَّر المباراة اليوم، وما الذي يضيع في الطريق. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I('100')} مشروع. نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسمكم.` },
     related: { label: `اقرأ أيضاً`, items: [
+      { href: L.apcoach, kind: `2027`, name: `تطبيق مدرب شخصي: كل جلسة تُحضّر الجلسة التالية` },
       { href: L.asso, kind: `الجمعيات`, name: `الموقع الإلكتروني للجمعية: المنخرطون، والاشتراكات، والنشاطات` },
       { href: L.salle, kind: `قاعة الرياضة`, name: `تطبيق قاعة رياضة: الاشتراك، والدخول، والتجديد` },
       { href: L.notif, kind: `الرسائل`, name: `الإشعارات والرسائل القصيرة وواتساب: أي قناة لأي رسالة` },
