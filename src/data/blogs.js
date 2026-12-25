@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "421",
+    slug: "logiciel-transcription-audio-en-texte-algerie-2027-compte-rendu-de-reunion-ia-arabe-darija",
+    title: "Logiciel de transcription audio en texte en Algérie (2027) : des comptes rendus de réunion par IA où chaque chiffre renvoie à la seconde où il a été dit",
+    subtitle: "Une phrase de douze mots construite pour l'exemple et quatre transcriptions qui ont la même note, 1 mot faux sur 12, avec des conséquences très différentes, les chiffres, les noms, les dates et les négations comptés à part, le français et la darija dans la même phrase, le micro avant le modèle, qui a parlé, la liste de vos mots, les phrases inventées, chaque ligne reliée à sa seconde, 42 passages à réécouter en 7 minutes, les tâches, la version approuvée, où vont les voix, ce que l'on efface, quand ne rien construire et la construction par preuves",
+    excerpt: "Un logiciel de transcription audio en texte vaut la peine quand un mot faux vous coûte quelque chose. « Alors » perdu ou « quinze » devenu « cinquante » : la note est la même, pas les conséquences. Comment choisir, tester et construire un outil de compte rendu de réunion par IA en arabe, en français et en darija, où chaque ligne renvoie à la seconde où elle a été dite, et quand un outil gratuit suffit.",
+    category: "IA", author: "Symloop Team", date: "2026-12-25", readTime: "27 min", featured: true,
+    tags: ["logiciel de transcription audio en texte", "transcription audio en texte", "compte rendu de réunion IA", "transcription réunion IA", "application compte rendu réunion", "transcription audio arabe", "transcription audio darija", "procès-verbal de réunion"],
+    metaTitle: "Logiciel de transcription audio en texte en Algérie (2027) | Symloop",
+    metaDescription: "Logiciel de transcription audio en texte en Algérie : comptes rendus de réunion par IA, arabe, français, darija, chiffres vérifiés. Choisir, tester, créer.",
+    translations: {
+      en: { title: "Audio transcription software in Algeria (2027): AI meeting minutes where every figure points to the second it was said", subtitle: "A sentence of twelve words constructed for the example and four transcripts with the same score, 1 wrong word in 12, and very different consequences, figures, names, dates and negations counted apart, French and Darija in one sentence, the microphone before the model, who spoke, the list of your words, invented sentences, every line tied to its second, 42 passages to hear again in 7 minutes, the tasks, the approved version, where the voices go, what gets deleted, when to build nothing and building by proofs", excerpt: "Audio transcription software is worth having when one wrong word costs you something. A lost “so” or a “fifteen” that becomes “fifty”: the score is the same, the consequences are not. How to choose, test and build an AI meeting-minutes tool in Arabic, French and Darija, where every line points to the second it was said, and when a free tool is enough." },
+      ar: { title: "برنامج تحويل الصوت إلى نص في الجزائر (2027): محاضر اجتماعات بالذكاء الاصطناعي، وكل رقم فيها يعود إلى الثانية التي قيل فيها", subtitle: "جملة من اثنتي عشرة كلمة مركّبة للمثال، وأربعة نصوص لها الدرجة نفسها، كلمة خاطئة من 12، وعواقب مختلفة جداً، والأرقام والأسماء والتواريخ والنفي معدودة على حدة، والفرنسية والدارجة في جملة واحدة، والميكروفون قبل النموذج، ومن تكلم، وقائمة كلماتكم، والجمل المخترعة، وكل سطر مربوط بثانيته، و42 مقطعاً يُعاد سماعها في 7 دقائق، والمهام، والنسخة المعتمدة، وإلى أين تذهب الأصوات، وما الذي يُمحى، ومتى لا نبني شيئاً، والبناء بالأدلة", excerpt: "يستحق برنامج تحويل الصوت إلى نص العناء حين تكلّفك كلمة خاطئة شيئاً. «إذن» ضائعة أو «خمسة عشر» تصبح «خمسين»: الدرجة واحدة، والعواقب لا. كيف تختار أداة محاضر اجتماعات بالذكاء الاصطناعي بالعربية والفرنسية والدارجة، وتختبرها وتبنيها، بحيث يعود كل سطر إلى الثانية التي قيل فيها، ومتى تكفي أداة مجانية." },
+    }
+  },
+  {
     id: "420",
     slug: "logiciel-signature-electronique-algerie-2027-creer-parapheur-electronique-circuit-de-validation",
     title: "Logiciel de signature électronique en Algérie (2027) : créer un parapheur où rien n'attend dix-huit jours et où chacun sait quel fichier a été signé",

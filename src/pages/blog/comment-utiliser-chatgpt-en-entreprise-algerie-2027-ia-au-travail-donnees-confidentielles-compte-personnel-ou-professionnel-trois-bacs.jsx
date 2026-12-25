@@ -86,6 +86,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous combien de personnes, quels métiers, et ce que vous avez déjà trouvé : nous faisons le recensement et la règle, puis nous vous disons lesquels de vos usages méritent un assistant branché sur vos données", title: "Contrats collés dans un compte personnel, fichier clients envoyé à un assistant, réponses jamais relues, ou fondateur en France qui veut que ses équipes gagnent du temps sans rien exposer : nous posons le cadre, puis nous construisons l'assistant qui travaille sur vos documents", body: "Recensement, règle des trois bacs, comptes de l'entreprise, formation, consignes types, puis assistant sur vos documents avec droits, mesure et validation humaine. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/logiciel-transcription-audio-en-texte-algerie-2027-compte-rendu-de-reunion-ia-arabe-darija/', kind: '2027', name: 'Logiciel de transcription audio en texte : quel mot est faux ?' },
       { href: L.agent, kind: '2027', name: 'Agent IA en entreprise : par où commencer, ce qui marche' },
       { href: L.mettre, kind: '2027', name: 'Mettre de l’IA dans une application : cinq fonctions, coût par requête' },
       { href: L.deployer, kind: '2027', name: 'Déployer un modèle d’IA sur ses serveurs : quand, et à quel coût' },
@@ -160,6 +161,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us how many people, which jobs, and what you have already found: we do the stock-take and the rule, then we tell you which of your uses deserve an assistant connected to your data", title: "Contracts pasted into a personal account, a customer file sent to an assistant, answers never reread, or a founder in France who wants their teams to save time without exposing anything: we set the frame, then we build the assistant that works on your documents", body: "Stock-take, three-bin rule, company accounts, training, standard prompts, then an assistant on your documents with rights, measurement and human approval. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
+      { href: '/blog/logiciel-transcription-audio-en-texte-algerie-2027-compte-rendu-de-reunion-ia-arabe-darija/', kind: '2027', name: 'Audio transcription software: which word is wrong?' },
       { href: L.agent, kind: '2027', name: 'AI agent in a company: where to start, what works' },
       { href: L.mettre, kind: '2027', name: 'Putting AI into an application: five functions, cost per request' },
       { href: L.deployer, kind: '2027', name: 'Running an AI model on your own servers: when, and at what cost' },
@@ -234,6 +236,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا كم شخصاً، أي مهن، وما وجدتموه إلى الآن: ننجز الإحصاء والقاعدة، ثم نقول لكم أي استعمالاتكم يستحق مساعداً موصولاً ببياناتكم", title: "عقود أُلصقت في حساب شخصي، ملف زبائن أُرسل إلى مساعد، أجوبة لا تُراجَع أبداً، أو مؤسس في فرنسا يريد أن تربح فرقه الوقت دون كشف شيء: نضع الإطار، ثم نبني المساعد الذي يعمل على وثائقكم", body: "إحصاء، قاعدة السلال الثلاث، حسابات المؤسسة، تكوين، تعليمات نموذجية، ثم مساعد على وثائقكم بصلاحيات وقياس ومصادقة بشرية. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/logiciel-transcription-audio-en-texte-algerie-2027-compte-rendu-de-reunion-ia-arabe-darija/', kind: '2027', name: 'برنامج تحويل الصوت إلى نص: أي كلمة خاطئة؟' },
       { href: L.agent, kind: '2027', name: 'الوكيل الذكي في المؤسسة: من أين نبدأ، وما ينجح' },
       { href: L.mettre, kind: '2027', name: 'إدخال الذكاء الاصطناعي في تطبيق: خمس وظائف، وكلفة لكل طلب' },
       { href: L.deployer, kind: '2027', name: 'نشر نموذج ذكاء اصطناعي على خوادمكم: متى، وبأي كلفة' },
