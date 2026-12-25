@@ -9,6 +9,7 @@ const DATE = '2026-11-18';
 const I = (x) => '⁦' + x + '⁩';
 
 const L = {
+  ra: '/blog/application-realite-augmentee-algerie-2027-creer-application-ar-meuble-chez-soi-visite-virtuelle-3d/',
   ecommerce: '/blog/comment-creer-un-site-e-commerce-en-algerie-2027-paiement-a-la-livraison-livraison-par-wilaya-confirmation-retours-plateforme-ou-sur-mesure/',
   b2b: '/blog/portail-de-commande-b2b-grossiste-algerie-2027-detaillants-commandent-eux-memes-prix-credit-heure-limite/',
   recherche: '/blog/recherche-dans-une-application-algerie-2027-catalogue-arabe-francais-darija-fautes-synonymes-classement-zero-resultat/',
@@ -87,6 +88,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous combien de références, dans quel fichier elles vivent, et à qui vous vendez : nous trions avec vous celles qui font les ventes, puis nous mettons ces fiches en ligne d'abord", title: "PDF de 80 pages faux dès qu'un prix change, clients qui appellent pour une référence, commerciaux qui envoient chacun leur version, ou fondateur en France dont les clients en Algérie veulent le prix du jour : nous construisons le catalogue en ligne, relié à votre base", body: "Tri des références, fiches et attributs, import, recherche et filtres en français et en arabe, prix par groupe de clients, disponibilité, liste et demande de devis, PDF généré, mesure. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: L.ra, kind: '2027', name: 'Application de réalité augmentée : voir un meuble chez soi, à l’échelle' },
       { href: L.b2b, kind: '2027', name: 'Portail de commande B2B : les détaillants commandent eux-mêmes' },
       { href: L.recherche, kind: '2027', name: 'Recherche dans un catalogue : arabe, français, fautes, zéro résultat' },
       { href: L.devis, kind: '2027', name: 'Du devis à la facture sans ressaisie' },
@@ -161,6 +163,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us how many references, in which file they live, and whom you sell to: we sort with you those that make the sales, then we put those sheets online first", title: "An 80-page PDF wrong as soon as a price changes, customers calling about a reference, sales reps each sending their own version, or a founder in France whose customers in Algeria want today's price: we build the online catalogue, connected to your base", body: "Sorting references, sheets and attributes, import, search and filters in French and in Arabic, prices per customer group, availability, list and quote request, generated PDF, measurement. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
+      { href: L.ra, kind: '2027', name: 'Augmented reality app: see a piece of furniture at home, to scale' },
       { href: L.b2b, kind: '2027', name: 'B2B ordering portal: retailers place their own orders' },
       { href: L.recherche, kind: '2027', name: 'Search in a catalogue: Arabic, French, typos, zero results' },
       { href: L.devis, kind: '2027', name: 'From quote to invoice without retyping' },
@@ -235,6 +238,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا كم مرجعاً، في أي ملف تعيش، ولمن تبيعون: نفرز معكم التي تصنع المبيعات، ثم نضع هذه البطاقات على الخط أولاً", title: "ملف من 80 صفحة يصير خاطئاً حالما يتغيّر سعر، زبائن يتصلون من أجل مرجع، مندوبون يرسل كل واحد نسخته، أو مؤسس في فرنسا يريد زبائنه في الجزائر سعر اليوم: نبني الفهرس على الخط، مربوطاً بقاعدتكم", body: "فرز المراجع، البطاقات والخصائص، الاستيراد، البحث والفرز بالفرنسية والعربية، أسعار لكل مجموعة زبائن، التوفر، القائمة وطلب عرض السعر، الملف المولَّد، والقياس. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: L.ra, kind: '2027', name: 'تطبيق الواقع المعزز: رؤية قطعة الأثاث في البيت بحجمها الحقيقي' },
       { href: L.b2b, kind: '2027', name: 'بوابة الطلبيات بين المؤسسات: تجار التجزئة يطلبون بأنفسهم' },
       { href: L.recherche, kind: '2027', name: 'البحث في فهرس: عربية، فرنسية، أخطاء، وصفر نتيجة' },
       { href: L.devis, kind: '2027', name: 'من عرض السعر إلى الفاتورة دون إعادة إدخال' },
