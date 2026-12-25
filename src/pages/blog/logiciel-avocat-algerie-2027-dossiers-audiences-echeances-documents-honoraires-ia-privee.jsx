@@ -309,6 +309,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Le logiciel de votre cabinet', title: 'Parlons de vos dossiers, de votre agenda et de vos honoraires', body: 'Envoyez trois lignes : le nombre d’avocats et de dossiers ouverts, les outils déjà en place, et ce qui vous prend le plus de temps aujourd’hui. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/logiciels-avocats-notaires-algerie/', kind: 'Liste', name: 'Logiciels pour avocats et notaires en Algérie : la liste vérifiée' },
       { href: L.contrats, kind: 'Contrats', name: 'Logiciel de gestion des contrats : contrathèque, échéances, versions, alertes' },
       { href: '/blog/logiciel-notaire-algerie-2027-dossiers-actes-pieces-formalites-fonds-par-dossier-ia-privee/', kind: 'Étude notariale', name: 'Logiciel notaire : dossiers, actes, pièces, étapes après signature, sommes par dossier' },
       { href: L.archiver, kind: 'Documents', name: 'Archiver ses documents : plan de classement, noms des fichiers, recherche' },
@@ -598,6 +599,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your firm’s software', title: 'Let’s talk about your cases, your calendar and your fees', body: 'Send three lines: the number of lawyers and of open cases, the tools already in place, and what takes most of your time today. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. A written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: '/logiciels-avocats-notaires-algerie/', kind: 'List', name: 'Software for lawyers and notaries in Algeria: the verified list' },
       { href: L.contrats, kind: 'Contracts', name: 'Contract management software: register, deadlines, versions, alerts' },
       { href: '/blog/logiciel-notaire-algerie-2027-dossiers-actes-pieces-formalites-fonds-par-dossier-ia-privee/', kind: 'Notarial office', name: 'Notary software: files, deeds, documents, steps after signing, sums per file' },
       { href: L.archiver, kind: 'Documents', name: 'Archiving documents: filing plan, file names, search' },
@@ -887,6 +889,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'برنامج مكتبكم', title: 'لنتحدث عن ملفاتكم ورزنامتكم وأتعابكم', body: `أرسلوا ثلاثة أسطر: عدد المحامين والملفات المفتوحة، والأدوات الموجودة عندكم، وما يأخذ أكثر وقتكم اليوم. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I(100)} مشروع. نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسمكم.` },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/logiciels-avocats-notaires-algerie/', kind: 'قائمة', name: 'برامج المحامين والموثقين في الجزائر: القائمة الموثقة' },
       { href: L.contrats, kind: 'العقود', name: 'برنامج تسيير العقود: سجلّ العقود، والآجال، والإصدارات، والتنبيهات' },
       { href: '/blog/logiciel-notaire-algerie-2027-dossiers-actes-pieces-formalites-fonds-par-dossier-ia-privee/', kind: 'مكتب التوثيق', name: 'برنامج الموثّق: الملفات، والعقود، والوثائق، والمراحل بعد التوقيع، والمبالغ حسب الملف' },
       { href: L.archiver, kind: 'الوثائق', name: 'أرشفة الوثائق: مخطط الترتيب، وأسماء الملفات، والبحث' },
