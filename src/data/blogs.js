@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "422",
+    slug: "plateforme-d-examen-en-ligne-algerie-2027-creer-un-examen-en-ligne-banque-de-questions-correction",
+    title: "Plateforme d'examen en ligne en Algérie (2027) : créer un examen en ligne où chaque question passe l'examen, elle aussi",
+    subtitle: "Quatre questions regardées à la lentille, avec 240 candidats construits pour l'exemple : celle qui trie, celle dont le corrigé est faux, celle que tout le monde réussit et celle que personne n'a comprise, la part de chance de 4 à 40 questions, la taille de la banque pour que deux voisins n'aient pas le même sujet, une coupure de 8 minutes qui laisse 20 ou 40 réponses, l'horloge du serveur, la triche dite franchement, la caméra qui signale et ne juge pas, la salle sans internet, deux correcteurs, l'IA qui propose, six réclamations et les preuves gardées, le certificat vérifiable, quand rester au papier et la construction par preuves",
+    excerpt: "Une plateforme d'examen en ligne décide qui réussit, et doit pouvoir le prouver. Un examen peut être injuste sans que personne ne triche : corrigé faux, trop peu de questions, réseau coupé. Comment écrire les questions, régler la banque, survivre à une coupure, corriger à deux, répondre à une réclamation, et quand un formulaire gratuit ou le papier suffit.",
+    category: "Software", author: "Symloop Team", date: "2026-12-25", readTime: "30 min", featured: true,
+    tags: ["plateforme d'examen en ligne", "créer un examen en ligne", "logiciel examen en ligne", "plateforme de test en ligne", "plateforme d'évaluation en ligne", "logiciel de quiz", "banque de questions", "surveillance d'examen en ligne"],
+    metaTitle: "Plateforme d'examen en ligne en Algérie (2027) : choisir ou créer | Symloop",
+    metaDescription: "Plateforme d'examen en ligne en Algérie : questions fiables, banque de questions, coupure réseau, triche, correction, réclamations. Choisir ou créer la vôtre.",
+    translations: {
+      en: { title: "Online exam platform in Algeria (2027): create an online exam where every question sits the exam too", subtitle: "Four questions under the lens, with 240 candidates constructed for the example: the one that sorts, the one whose key is wrong, the one everybody passes and the one nobody understood, the share of luck from 4 to 40 questions, the size of the bank so that two neighbours do not get the same paper, an 8-minute cut that leaves 20 answers or 40, the server's clock, cheating discussed plainly, the camera that signals and does not judge, the room without internet, two markers, AI that suggests, six complaints and the proofs kept, the certificate anyone can check, when to stay with paper and building by proofs", excerpt: "An online exam platform decides who passes, and has to be able to prove it. An exam can be unfair with nobody cheating: a wrong key, too few questions, a network cut. How to write the questions, size the bank, survive a cut, mark with two people, answer a complaint, and when a free form or paper is enough." },
+      ar: { title: "منصة امتحانات إلكترونية في الجزائر (2027): إنشاء امتحان إلكتروني يُمتحَن فيه كل سؤال أيضاً", subtitle: "أربعة أسئلة تحت العدسة، مع 240 مترشحاً في مثال مركّب: سؤال يميّز، وسؤال مفتاحه خاطئ، وسؤال ينجح فيه الجميع، وسؤال لم يفهمه أحد، ونصيب الحظ من 4 إلى 40 سؤالاً، وحجم البنك كي لا يحصل جاران على الموضوع نفسه، وانقطاع من 8 دقائق يترك 20 إجابة أو 40، وساعة الخادم، والحديث عن الغش بصراحة، والكاميرا التي تنبّه ولا تحكم، والقاعة بلا إنترنت، ومصححان، وذكاء اصطناعي يقترح، وست شكاوى والأدلة المحفوظة، والشهادة القابلة للتحقق، ومتى نبقى مع الورق، والبناء بالأدلة", excerpt: "منصة امتحانات إلكترونية تقرر من ينجح، وعليها أن تستطيع إثبات ذلك. وقد يكون الامتحان ظالماً من دون أن يغش أحد: مفتاح خاطئ، أو أسئلة قليلة جداً، أو شبكة مقطوعة. كيف تُكتب الأسئلة، ويُضبط حجم البنك، ونتجاوز الانقطاع، ونصحح بشخصين، ونجيب عن شكوى، ومتى يكفي نموذج مجاني أو الورق." },
+    }
+  },
+  {
     id: "421",
     slug: "logiciel-transcription-audio-en-texte-algerie-2027-compte-rendu-de-reunion-ia-arabe-darija",
     title: "Logiciel de transcription audio en texte en Algérie (2027) : des comptes rendus de réunion par IA où chaque chiffre renvoie à la seconde où il a été dit",

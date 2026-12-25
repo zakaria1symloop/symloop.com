@@ -88,6 +88,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous ce que vous enseignez, combien d'élèves vous avez, et comment ils vous paient aujourd'hui : nous commençons par une semaine de cadrage", title: "Vidéos qui circulent sans paiement, reçus vérifiés à la main, leçons qui s'arrêtent, élèves qui abandonnent, ou plateforme de cours que vous lancez en Algérie depuis la France", body: "Symloop construit la plateforme qui correspond à vos cours : inscription, paiement, accès automatique, vidéo protégée, quiz, certificat, suivi. Décrivez-nous vos cours, vos élèves et vos modes de paiement actuels." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/plateforme-d-examen-en-ligne-algerie-2027-creer-un-examen-en-ligne-banque-de-questions-correction/', kind: '2027', name: 'Plateforme d’examen en ligne : chaque question passe l’examen' },
       { href: L.paiement, kind: '2027', name: 'Intégrer le paiement en ligne : CIB, Edahabia, confirmation, rapprochement' },
       { href: L.otp, kind: '2027', name: 'La connexion par code : SMS, WhatsApp, coût par envoi, fraude' },
       { href: L.soutien, kind: '2027', name: 'Créer une plateforme de cours de soutien : professeur vérifié, séance suivie' },
@@ -163,6 +164,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us what you teach, how many learners you have, and how they pay you today: we start with a week of scoping", title: "Videos circulating unpaid, receipts checked by hand, lessons that stop, learners who drop out, or a course platform you are launching in Algeria from France", body: "Symloop builds the platform that fits your courses: enrolment, payment, automatic access, protected video, quizzes, certificate, tracking. Describe your courses to us, your learners and your current payment methods." },
     related: { label: 'Also read', items: [
+      { href: '/blog/plateforme-d-examen-en-ligne-algerie-2027-creer-un-examen-en-ligne-banque-de-questions-correction/', kind: '2027', name: 'Online exam platform: every question sits the exam' },
       { href: L.paiement, kind: '2027', name: 'Integrating online payment: CIB, Edahabia, confirmation, reconciliation' },
       { href: L.otp, kind: '2027', name: 'Sign-in by code: SMS, WhatsApp, cost per message, fraud' },
       { href: L.soutien, kind: '2027', name: 'Creating a tutoring platform: verified teacher, tracked session' },
@@ -238,6 +240,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا ماذا تدرّسون، كم متعلّماً عندكم، وكيف يدفعون لكم اليوم: نبدأ بأسبوع تأطير", title: "فيديوهات تنتشر دون دفع، وصولات تُتحقَّق باليد، دروس تتوقف، متعلّمون ينسحبون، أو منصة دورات تطلقونها في الجزائر من فرنسا", body: "Symloop تبني المنصة التي تناسب دوراتكم: التسجيل، الدفع، الدخول التلقائي، الفيديو المحمي، الاختبارات، الشهادة، والمتابعة. صِفوا لنا دوراتكم، متعلّميكم، وطرق الدفع الحالية عندكم." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/plateforme-d-examen-en-ligne-algerie-2027-creer-un-examen-en-ligne-banque-de-questions-correction/', kind: '2027', name: 'منصة امتحانات إلكترونية: كل سؤال يُمتحَن أيضاً' },
       { href: L.paiement, kind: '2027', name: 'إدماج الدفع عبر الإنترنت: التأكيد، المطابقة، والاسترجاع' },
       { href: L.otp, kind: '2027', name: 'الدخول بالرمز: الرسائل القصيرة، الكلفة لكل إرسال، والاحتيال' },
       { href: L.soutien, kind: '2027', name: 'إنشاء منصة لدروس الدعم: أستاذ متحقَّق منه، وحصة متابَعة' },
