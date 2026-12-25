@@ -112,6 +112,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Envoyez-nous un export de vos commandes livrées, nous mesurons les adresses introuvables', title: "Gérant en Algérie ou fondateur en France : nous construisons la livraison sans adresse, point, repère, zones dessinées, confirmation WhatsApp et remise géolocalisée", body: "Symloop construit et reprend des applications en production pour les entreprises en Algérie et les fondateurs installés en France : fiche adresse avec point, précision, repère et source, commune depuis une liste, géocodage avec cache, code court dérivé, zones de livraison dessinées par le gérant avec tarif et créneaux, dispatch par polygone et tournée ordonnée, confirmation WhatsApp avant départ, position partagée, point et photo à la remise, application livreur hors ligne, mesure par zone. Code et polygones dans votre dépôt ; une démonstration toutes les deux semaines." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/creer-une-carte-interactive-algerie-2027-logiciel-sig-cartographie-site-web-application/', kind: '2027', name: 'Créer une carte interactive : la question avant les piquets' },
       { href: L.livraison, kind: '2027', name: 'Plateforme de livraison : livreurs, COD, retours' },
       { href: L.whatsapp, kind: '2027', name: 'Agent WhatsApp : fenêtre 24 h, templates, passage humain' },
       { href: L.client, kind: '2027', name: 'Un seul client, pas trois : fichier client unique' },
@@ -202,6 +203,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Send us an export of your delivered orders, we measure the unfindable addresses', title: 'Manager in Algeria or founder in France: we build delivery without an address, point, landmark, drawn zones, WhatsApp confirmation and geolocated hand-over', body: 'Symloop builds and takes over applications in production for companies in Algeria and founders settled in France: address record with point, accuracy, landmark and source, commune from a list, geocoding with cache, derived short code, delivery zones drawn by the manager with fee and windows, dispatch by polygon and ordered round, WhatsApp confirmation before departure, shared position, point and photo at hand-over, offline courier app, measurement per zone. Code and polygons in your repository; a demo every two weeks.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/creer-une-carte-interactive-algerie-2027-logiciel-sig-cartographie-site-web-application/', kind: '2027', name: 'Create an interactive map: the question before the pins' },
       { href: L.livraison, kind: '2027', name: 'Delivery platform: couriers, COD, returns' },
       { href: L.whatsapp, kind: '2027', name: 'WhatsApp agent: 24-hour window, templates, human hand-off' },
       { href: L.client, kind: '2027', name: 'One customer, not three: single customer file' },
@@ -292,6 +294,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أرسلوا لنا تصدير طلبياتكم المسلَّمة، نقيس العناوين التي لا تُوجد', title: 'مسيّر في الجزائر أو مؤسس في فرنسا: نبني التوصيل بلا عنوان، نقطة ومعلم ومناطق مرسومة وتأكيد WhatsApp وتسليم بموقع', body: 'تبني Symloop وتستلم تطبيقات في الإنتاج للشركات في الجزائر والمؤسسين المقيمين في فرنسا: بطاقة عنوان بنقطة ودقة ومعلم ومصدر، بلدية من قائمة، ترميز جغرافي بذاكرة تخزين، رمز قصير مشتق، مناطق توصيل يرسمها المسيّر بتعريفة وفترات، توزيع بالمضلّع وجولة مرتَّبة، تأكيد WhatsApp قبل الانطلاق، موقع مشترك، نقطة وصورة عند التسليم، تطبيق موصّل دون اتصال، قياس لكل منطقة. الكود والمضلّعات في مستودعكم؛ وعرض كل أسبوعين.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/creer-une-carte-interactive-algerie-2027-logiciel-sig-cartographie-site-web-application/', kind: '2027', name: 'إنشاء خريطة تفاعلية: السؤال قبل الأوتاد' },
       { href: L.livraison, kind: '2027', name: 'منصة التوصيل: موصّلون، دفع عند الاستلام، مرتجعات' },
       { href: L.whatsapp, kind: '2027', name: 'وكيل WhatsApp: نافذة 24 ساعة، قوالب، تحويل لإنسان' },
       { href: L.client, kind: '2027', name: 'زبون واحد لا ثلاثة: ملف زبائن واحد' },

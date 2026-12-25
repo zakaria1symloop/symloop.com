@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "425",
+    slug: "creer-une-carte-interactive-algerie-2027-logiciel-sig-cartographie-site-web-application",
+    title: "Créer une carte interactive en Algérie (2027) : logiciel SIG, carte sur un site web, et la question à écrire avant",
+    subtitle: "Une carte est une réponse, pas un décor : la question d'abord. Un point du centre d'Alger écrit avec 0 à 5 décimales, et la surface d'un terrain de 10 hectares lue sur la carte plate dans cinq villes, calculées. Exemples construits : 300 piquets regroupés à cinq niveaux de zoom, 8 quartiers dont le plus foncé change avec la couleur, 12 locaux et quatre conditions. Puis données, points douteux, mise à jour, hors ligne, fond de carte, noms de lieux, IA, et quand un outil gratuit suffit",
+    excerpt: "Créer une carte interactive commence par une question. Six familles de cartes, ce qu'il faut pour chacune, les pièges des coordonnées, des couleurs et des surfaces, qui garde la carte vivante, comment elle marche sans réseau, et quand un outil gratuit ou une simple liste répond mieux.",
+    category: "Software", author: "Symloop Team", date: "2026-12-25", readTime: "30 min", featured: true,
+    tags: ["créer une carte interactive", "logiciel SIG", "SIG Algérie", "système d'information géographique", "logiciel cartographie", "application cartographie", "carte interactive site web", "créer une application GPS"],
+    metaTitle: "Créer une carte interactive en Algérie (2027) : logiciel SIG, carte web | Symloop",
+    metaDescription: "Créer une carte interactive en Algérie : logiciel SIG, carte sur un site web, points, zones, hors ligne. Écrire la question, puis utiliser, relier ou créer.",
+    translations: {
+      en: { title: "Create an interactive map in Algeria (2027): GIS software, a web map on your site, and the question to write first", subtitle: "A map is an answer, not a decoration: the question first. A point in the centre of Algiers written with 0 to 5 decimals, and the area of a 10-hectare field read on the flat map in five towns, both computed. Constructed examples: 300 pins grouped at five zoom levels, 8 districts where the darkest one changes with the meaning of the colour, 12 premises and four conditions. Then data, doubtful points, updates, offline work, the background map, place names, AI, and when a free tool is enough", excerpt: "To create an interactive map, start with a question. Six families of maps, what each one needs, the traps of coordinates, colours and areas, who keeps the map alive, how it works without a network, and when a free tool or a simple list answers better." },
+      ar: { title: "إنشاء خريطة تفاعلية في الجزائر (2027): برنامج نظم المعلومات الجغرافية، وخريطة على موقعكم، والسؤال الذي نكتبه أولاً", subtitle: "الخريطة جواب لا زينة: السؤال أولاً. نقطة في وسط الجزائر العاصمة مكتوبة بمنازل عشرية من 0 إلى 5، ومساحة أرض من 10 هكتارات تُقرأ على الخريطة المسطحة في خمس مدن، وكلاهما محسوب. أمثلة مركّبة: 300 وتد مجمّعة في خمسة مستويات تكبير، و8 أحياء يتغير أغمقها بتغير معنى اللون، و12 محلاً وأربعة شروط. ثم البيانات، والنقاط المشكوك فيها، والتحديث، والعمل بلا اتصال، وخلفية الخريطة، وأسماء الأماكن، والذكاء الاصطناعي، ومتى تكفي أداة مجانية", excerpt: "إنشاء خريطة تفاعلية يبدأ بسؤال. ست عائلات من الخرائط وما تحتاج إليه كل واحدة، وفخاخ الإحداثيات والألوان والمساحات، ومن يُبقي الخريطة حية، وكيف تعمل بلا شبكة، ومتى تكون أداة مجانية أو قائمة بسيطة أفضل جواباً." },
+    }
+  },
+  {
     id: "424",
     slug: "application-gestion-des-taches-algerie-2027-equipe-qui-fait-quoi-pour-quand-rappels-taches-repetees",
     title: "Application gestion des tâches en Algérie (2027) : qui fait quoi, pour quand, et ce que « c'est fait » veut dire",
