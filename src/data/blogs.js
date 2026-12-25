@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "423",
+    slug: "logiciel-gestion-evenement-algerie-2027-inscriptions-badges-check-in-salon-congres-conference",
+    title: "Logiciel gestion événement en Algérie (2027) : inscriptions, badges et check-in, parce qu'inscrit ne veut pas dire présent",
+    subtitle: "Quatre nombres à ne pas confondre, inscrits, attendus, entrés et présents maintenant, dans des exemples construits : 300 sièges et de 300 à 420 inscriptions acceptées, un nom écrit de cinq façons et quatre recherches vraiment exécutées sur 24 lignes, 612 inscrits et un atelier qui change à 10 h 40, un salon compté heure par heure jusqu'à la salle vide, un badge où chaque ligne ajoutée rapetisse le nom, la liste d'attente et le bouton « Je ne viens pas », l'accueil sans réseau, l'agenda qui se corrige, les exposants et leurs contacts, l'agence et ses clients, quand un formulaire suffit et la construction par preuves",
+    excerpt: "Un logiciel de gestion d'événement doit dire qui est inscrit, qui est attendu, qui est entré et qui est encore là. Combien d'inscriptions accepter pour 300 sièges, comment retrouver un nom mal écrit, prévenir 84 personnes sans en déranger 612, imprimer un badge lisible, accueillir sans réseau, et quand un formulaire gratuit et une liste imprimée suffisent.",
+    category: "Software", author: "Symloop Team", date: "2026-12-25", readTime: "30 min", featured: true,
+    tags: ["logiciel gestion événement", "logiciel événementiel", "plateforme inscription événement", "logiciel inscription événement", "badge événement", "check-in événement", "application événement", "gestion de congrès et salons"],
+    metaTitle: "Logiciel gestion événement en Algérie (2027) : inscriptions, badges | Symloop",
+    metaDescription: "Logiciel gestion événement en Algérie : inscriptions, liste d'attente, badge QR, check-in sans réseau, ateliers, exposants. Quand utiliser, relier ou créer.",
+    translations: {
+      en: { title: "Event management software in Algeria (2027): registration, badges and check-in, because registered does not mean present", subtitle: "Four numbers not to confuse, registered, expected, entered and present right now, in constructed examples: 300 seats and from 300 to 420 registrations accepted, one name written five ways and four searches really run on 24 lines, 612 registered people and a workshop that changes at 10:40, an exhibition counted hour by hour until the hall is empty, a badge where every added line shrinks the name, the waiting list and the button to say you are not coming, check-in without a network, the calendar that corrects itself, exhibitors and their contacts, the agency and its clients, when a form is enough and building by proofs", excerpt: "Event management software has to say who is registered, who is expected, who has entered and who is still here. How many registrations to accept for 300 seats, how to find a misspelled name, tell 84 people without disturbing 612, print a readable badge, check people in without a network, and when a free form and a printed list are enough." },
+      ar: { title: "برنامج إدارة الفعاليات في الجزائر (2027): تسجيل المشاركين والبطاقات والدخول، لأن من سجّل لم يحضر بعد", subtitle: "أربعة أعداد لا نخلط بينها: المسجّلون والمنتظَرون والداخلون والحاضرون الآن، في أمثلة مركّبة: 300 مقعد ومن 300 إلى 420 تسجيلاً مقبولاً، واسم يُكتب بخمس طرق وأربع عمليات بحث نُفّذت فعلاً على 24 سطراً، و612 مسجّلاً وورشة تتغير عند الساعة 10:40، ومعرض يُعدّ ساعة بساعة حتى تفرغ القاعة، وبطاقة يصغر فيها الاسم مع كل سطر نضيفه، وقائمة الانتظار وزر «لن أحضر»، والاستقبال بلا شبكة، والموعد الذي يصحّح نفسه، والعارضون وبياناتهم، والوكالة وزبائنها، ومتى تكفي استمارة، والبناء بالأدلة", excerpt: "على برنامج إدارة الفعاليات أن يقول من سجّل، ومن ننتظره، ومن دخل، ومن لا يزال هنا. كم تسجيلاً نقبل لقاعة من 300 مقعد، وكيف نجد اسماً كُتب خطأً، ونخبر 84 شخصاً من دون إزعاج 612، ونطبع بطاقة مقروءة، ونستقبل بلا شبكة، ومتى يكفي نموذج مجاني وقائمة مطبوعة." },
+    }
+  },
+  {
     id: "422",
     slug: "plateforme-d-examen-en-ligne-algerie-2027-creer-un-examen-en-ligne-banque-de-questions-correction",
     title: "Plateforme d'examen en ligne en Algérie (2027) : créer un examen en ligne où chaque question passe l'examen, elle aussi",

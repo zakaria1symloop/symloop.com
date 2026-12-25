@@ -89,6 +89,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Décrivez votre projet', title: "Salle, festival, club, organisateur de galas ou plateforme à lancer : la jauge, le nombre d'événements par an, comment vous vendez et contrôlez les entrées aujourd'hui, et la date de votre premier événement. Nous vous rendons le périmètre, le calendrier et le prix total, écrits, avant de commencer.", body: "Symloop construit des billetteries en ligne, des applications de contrôle d'accès et des outils d'organisateur pour les salles, clubs, festivals et salons algériens, en arabe, en français et en anglais, avec le paiement en dinars et en euros. Ingénieurs seniors à Alger et Sétif, prix total et calendrier écrits, serveur et données à votre nom." },
     related: { label: 'À lire ensuite', items: [
+      { href: '/blog/logiciel-gestion-evenement-algerie-2027-inscriptions-badges-check-in-salon-congres-conference/', kind: '2027', name: 'Logiciel de gestion d’événement : inscrit ne veut pas dire présent' },
       { href: '/blog/creer-equivalent-idgarages-algerie-2027-garage-devis-pieces-carnet-entretien/', kind: 'Série #10', name: "Créer l'équivalent d'iDGarages en Algérie en 2027" },
       { href: '/blog/creer-equivalent-planity-algerie-2027-reservation-salon-beaute-acompte-mariees/', kind: 'Série #09', name: "Créer l'équivalent de Planity en Algérie en 2027" },
       { href: '/blog/creer-une-marketplace-en-algerie-2027-commission-tva-paiement-modele/', kind: '2027', name: 'Créer une marketplace en Algérie en 2027' },
@@ -176,6 +177,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Describe your project', title: "Venue, festival, club, gala organiser or platform to launch: the capacity, the number of events a year, how you sell and check entries today, and the date of your first event. We send back the scope, the calendar and the total price, in writing, before we start.", body: "Symloop builds online ticketing, access-control apps and organiser tools for Algerian venues, clubs, festivals and trade fairs, in Arabic, French and English, with payment in dinars and euros. Senior engineers in Algiers and Sétif, total price and calendar in writing, server and data in your name." },
     related: { label: 'Read next', items: [
+      { href: '/blog/logiciel-gestion-evenement-algerie-2027-inscriptions-badges-check-in-salon-congres-conference/', kind: '2027', name: 'Event management software: registered does not mean present' },
       { href: '/blog/creer-equivalent-idgarages-algerie-2027-garage-devis-pieces-carnet-entretien/', kind: 'Series #10', name: 'Building the iDGarages of Algeria in 2027' },
       { href: '/blog/creer-equivalent-planity-algerie-2027-reservation-salon-beaute-acompte-mariees/', kind: 'Series #09', name: 'Building the Planity of Algeria in 2027' },
       { href: '/blog/creer-une-marketplace-en-algerie-2027-commission-tva-paiement-modele/', kind: '2027', name: 'Building a marketplace in Algeria in 2027' },
@@ -263,6 +265,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'صف لنا مشروعك', title: "قاعة أو مهرجان أو نادٍ أو منظِّم حفلات أو منصة للإطلاق: السعة، عدد الأحداث في السنة، كيف تبيع اليوم وتراقب الدخول، وتاريخ أول حدث. نعيد إليك النطاق والجدول والسعر الإجمالي مكتوبة قبل البدء.", body: "تبني Symloop منصات بيع التذاكر عبر الإنترنت، وتطبيقات مراقبة الدخول، وأدوات المنظِّمين للقاعات والنوادي والمهرجانات والمعارض في الجزائر، بالعربية والفرنسية والإنجليزية، مع الدفع بالدينار واليورو. مهندسون كبار في الجزائر العاصمة وسطيف، سعر إجمالي وجدول مكتوبان، الخادم والبيانات باسمك." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/logiciel-gestion-evenement-algerie-2027-inscriptions-badges-check-in-salon-congres-conference/', kind: '2027', name: 'برنامج إدارة الفعاليات: من سجّل لم يحضر بعد' },
       { href: '/blog/creer-equivalent-idgarages-algerie-2027-garage-devis-pieces-carnet-entretien/', kind: 'سلسلة #10', name: 'إنشاء مقابل iDGarages في الجزائر سنة 2027' },
       { href: '/blog/creer-equivalent-planity-algerie-2027-reservation-salon-beaute-acompte-mariees/', kind: 'سلسلة #09', name: 'إنشاء مقابل Planity في الجزائر سنة 2027' },
       { href: '/blog/creer-une-marketplace-en-algerie-2027-commission-tva-paiement-modele/', kind: '2027', name: 'إنشاء سوق إلكترونية في الجزائر سنة 2027' },
