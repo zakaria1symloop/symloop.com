@@ -90,6 +90,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Envoyez-nous un mois de voyages, de bons signés et de factures, nous montrons la marge par voyage et la part à vide par camion", title: "Transporteur routier, industriel avec sa flotte, affréteur ou fondateur en France : nous construisons l'ordre et la grille, le voyage et sa lettre de voiture, l'application chauffeur hors ligne, la facture du soir et le tableau des marges", body: "Une reprise à blanc sur vos propres voyages, la grille, la franchise d'attente et le seuil de kilomètres à vide écrits avec le gérant, et un calendrier en semaines. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: '/logiciels-gestion-parc-automobile-transport-algerie/', kind: 'Liste', name: '28 logiciels de gestion de parc et de transport en Algérie, vérifiés' },
       { href: L.flotte, kind: '2027', name: 'Le carburant coûte plus que prévu : gestion de flotte, consommation, coût au km' },
       { href: L.tournees, kind: '2027', name: 'Le camion repasse deux fois dans le même quartier : tournées de livraison' },
       { href: L.photos, kind: '2027', name: 'Photos qui font foi : empreinte, horodatage, accès signé' },
@@ -160,6 +161,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Send us one month of trips, signed notes and invoices, and we show the margin per trip and the empty share per truck", title: "Road carrier, manufacturer with its own fleet, charterer or founder in France: we build the order and the grid, the trip and its consignment note, the offline driver app, the evening invoice and the margin board", body: "A dry-run take-over on your own trips, the grid, waiting free time and empty-kilometre threshold written with the manager, and a calendar in weeks. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
+      { href: '/logiciels-gestion-parc-automobile-transport-algerie/', kind: 'List', name: '28 fleet and transport software products in Algeria, verified' },
       { href: L.flotte, kind: '2027', name: 'Fuel costs more than planned: fleet management, consumption, cost per km' },
       { href: L.tournees, kind: '2027', name: 'The truck passes twice through the same district: delivery rounds' },
       { href: L.photos, kind: '2027', name: 'Trustworthy photos: fingerprint, timestamp, signed access' },
@@ -230,6 +232,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "أرسلوا لنا شهراً من الرحلات والوصولات الموقَّعة والفواتير، نُريكم الهامش لكل رحلة وحصة الفراغ لكل شاحنة", title: "ناقل بري أو صناعي بأسطوله أو مستأجر ناقلين أو مؤسس في فرنسا: نبني الأمر والجدول، والرحلة ورسالة نقلها، وتطبيق السائق دون شبكة، وفاتورة المساء، ولوحة الهوامش", body: "استعادة تجريبية على رحلاتكم، وجدول ومهلة انتظار وعتبة كيلومترات فارغة تُكتب مع المسيّر، وتقويم بالأسابيع. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/logiciels-gestion-parc-automobile-transport-algerie/', kind: 'قائمة', name: '28 برنامجاً لتسيير الحظيرة والنقل في الجزائر، موثقة' },
       { href: L.flotte, kind: '2027', name: 'الوقود يكلّف أكثر من المتوقع: تسيير الأسطول، الاستهلاك، التكلفة للكيلومتر' },
       { href: L.tournees, kind: '2027', name: 'الشاحنة تمر مرتين في الحي نفسه: جولات التوصيل' },
       { href: L.photos, kind: '2027', name: 'الصور التي تُعتمد: البصمة، الختم الزمني، الوصول الموقَّع' },

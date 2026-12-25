@@ -326,6 +326,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre logiciel de gestion de parc automobile', title: 'Parlons de vos véhicules, de vos sites et de vos règles', body: 'Envoyez trois lignes : le nombre de véhicules et de sites, la façon dont ils sont suivis aujourd’hui, et ce qui vous fait perdre le plus de temps. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes au nom de votre entreprise.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/logiciels-gestion-parc-automobile-transport-algerie/', kind: 'Liste', name: '28 logiciels de gestion de parc et de transport en Algérie, vérifiés' },
       { href: L.carburant, kind: 'Carburant', name: 'Le carburant coûte plus que prévu : relevés, consommation, entretien au kilomètre' },
       { href: L.materiel, kind: 'Matériel', name: 'Location de matériel : disponibilité, état des lieux photo, compteur d’heures' },
       { href: L.carrosserie, kind: 'Carrosserie', name: 'Logiciel de carrosserie : devis, photos, suivi des véhicules' },
@@ -628,6 +629,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your vehicle fleet management software', title: 'Let’s talk about your vehicles, your sites and your rules', body: 'Send three lines: the number of vehicles and sites, how they are tracked today, and what costs you the most time. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. A written scope before starting, a demo every two weeks, code and accounts in your company’s name.' },
     related: { label: 'Also read', items: [
+      { href: '/logiciels-gestion-parc-automobile-transport-algerie/', kind: 'List', name: '28 fleet and transport software products in Algeria, verified' },
       { href: L.carburant, kind: 'Fuel', name: 'Fuel costs more than planned: readings, consumption, maintenance by kilometre' },
       { href: L.materiel, kind: 'Equipment', name: 'Equipment rental: availability, photo check-in, hour meter' },
       { href: L.carrosserie, kind: 'Body shop', name: 'Body shop software: quotes, photos, vehicle tracking' },
@@ -930,6 +932,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'برنامج تسيير حظيرة سياراتكم', title: 'لنتحدث عن مركباتكم، ومواقعكم، وقواعدكم', body: `أرسلوا ثلاثة أسطر: عدد المركبات والمواقع، والطريقة التي تُتابَع بها اليوم، وما يأخذ أكثر وقتكم. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I(100)} مشروع. نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسم مؤسستكم.` },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/logiciels-gestion-parc-automobile-transport-algerie/', kind: 'قائمة', name: '28 برنامجاً لتسيير الحظيرة والنقل في الجزائر، موثقة' },
       { href: L.carburant, kind: 'الوقود', name: 'الوقود يكلّف أكثر من المتوقع: القراءات، والاستهلاك، والصيانة بالكيلومتر' },
       { href: L.materiel, kind: 'العتاد', name: 'كراء العتاد: التوفّر، ومعاينة مصوَّرة، وعدّاد الساعات' },
       { href: L.carrosserie, kind: 'هيكل السيارات', name: 'برنامج ورشة هيكل السيارات: عروض الأسعار، والصور، ومتابعة المركبات' },
