@@ -87,6 +87,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Notez pendant une semaine chaque demande à laquelle vous répondez non, et prenez vingt pièces qui tournent : nous vous montrons le catalogue, les équivalences et la liste d'achat que cela donne", title: "Magasin de pièces détachées, comptoir de rechange, ou fondateur en France qui suit le magasin familial : nous construisons le catalogue par véhicule, le stock par emplacement, le comptoir et l'application de vos garages", body: "Un catalogue de départ fait avec vos vendeurs, des références reliées entre elles, une case par pièce, et les demandes non servies comptées chaque semaine. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: '/logiciels-gestion-magasin-algerie/', kind: 'Liste', name: 'Logiciels de gestion de magasin en Algérie : la liste vérifiée' },
       { href: L.garage, kind: '2027', name: 'Garages : devis, pièces et carnet d’entretien, l’outil de l’atelier d’abord' },
       { href: L.quincaillerie, kind: '2027', name: 'Logiciel quincaillerie : unités multiples, compte par chantier, marchandise à enlever' },
       { href: L.stock, kind: '2027', name: 'Stock faux dans l’application : mouvements, réservations, inventaire tournant' },
@@ -161,6 +162,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "For one week, note every request you answer with a no, and take twenty fast-moving parts: we show you the catalogue, the equivalences and the purchase list that come out of it", title: "A spare-parts store, a parts counter, or a founder in France following the family store: we build the catalogue by vehicle, the stock by location, the counter and your garages' app", body: "A starting catalogue built with your sales staff, references linked to each other, one bin per part, and unserved requests counted every week. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
+      { href: '/logiciels-gestion-magasin-algerie/', kind: 'List', name: 'Shop management software in Algeria: the verified list' },
       { href: L.garage, kind: '2027', name: 'Garages: quotations, parts and service record, the workshop’s tool first' },
       { href: L.quincaillerie, kind: '2027', name: 'Hardware store software: several units, account per site, goods left to collect' },
       { href: L.stock, kind: '2027', name: 'Wrong stock in the application: movements, reservations, cycle counting' },
@@ -235,6 +237,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "سجّلوا مدة أسبوع كل طلب تجيبون عنه بلا، وخذوا عشرين قطعة تدور: نبيّن لكم الفهرس والمكافئات وقائمة الشراء التي تنتج عن ذلك", title: "محل قطع غيار، نقطة بيع قطع بديلة، أو مؤسس في فرنسا يتابع محل العائلة: نبني الفهرس حسب السيارة، المخزون حسب الموضع، برنامج المحل وتطبيق ورشاتكم", body: "فهرس بداية يُعَدّ مع باعتكم، مراجع مربوطة ببعضها، خانة لكل قطعة، وطلبات غير مسلَّمة تُحسب كل أسبوع. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/logiciels-gestion-magasin-algerie/', kind: 'قائمة', name: 'برامج تسيير المحلات التجارية في الجزائر: القائمة الموثقة' },
       { href: L.garage, kind: '2027', name: 'الورشات: عروض السعر، القطع ودفتر الصيانة، أداة الورشة أولاً' },
       { href: L.quincaillerie, kind: '2027', name: 'برنامج محل الخردوات: عدة وحدات، حساب لكل ورشة، بضاعة باقية للاستلام' },
       { href: L.stock, kind: '2027', name: 'المخزون الخاطئ في التطبيق: الحركات، الحجز، الجرد الدوري' },

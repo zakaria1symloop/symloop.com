@@ -89,6 +89,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Prenez vingt articles difficiles, la vis, le câble, le ciment, le fer, et une page de votre carnet de crédit : nous vous montrons comment ils se gèrent, unité par unité et chantier par chantier", title: "Quincaillerie, dépôt de matériaux de construction, magasin d'électricité ou de plomberie, ou fondateur en France qui suit le magasin familial : nous construisons le fichier articles, la caisse, les comptes par chantier et l'écran du dépôt", body: "Un fichier articles fait avec vos vendeurs, un stock compté dans une seule unité, un carnet repris client par client, un dépôt qui sait ce qui est déjà vendu. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: '/logiciels-gestion-magasin-algerie/', kind: 'Liste', name: 'Logiciels de gestion de magasin en Algérie : la liste vérifiée' },
       { href: L.batiment, kind: '2027', name: 'Logiciel pour entreprise de bâtiment : devis, suivi de chantier, situations de travaux' },
       { href: L.gescom, kind: '2027', name: 'Logiciel de gestion commerciale : une seule chaîne du devis au règlement' },
       { href: L.credit, kind: '2027', name: 'Crédit client : le client doit 400 000 dinars, depuis quand ?' },
@@ -163,6 +164,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Take twenty difficult items, the screw, the cable, the cement, the steel, and one page of your credit notebook: we show you how they are managed, unit by unit and site by site", title: "Hardware store, building-materials yard, electrical or plumbing shop, or founder in France following the family store: we build the item file, the till, the site accounts and the yard screen", body: "An item file built with your sales staff, a stock counted in a single unit, a notebook taken over customer by customer, a yard that knows what is already sold. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
+      { href: '/logiciels-gestion-magasin-algerie/', kind: 'List', name: 'Shop management software in Algeria: the verified list' },
       { href: L.batiment, kind: '2027', name: 'Software for a construction company: quotations, site tracking, progress claims' },
       { href: L.gescom, kind: '2027', name: 'Sales management software: one chain from quotation to payment' },
       { href: L.credit, kind: '2027', name: 'Customer credit: the customer owes 400,000 dinars, since when?' },
@@ -237,6 +239,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "خذوا عشرين صنفاً صعباً، البرغي والكابل والإسمنت والحديد، وصفحة من دفتر الدَّين: نبيّن لكم كيف تُسيَّر، وحدة بوحدة وورشة بورشة", title: "محل خردوات، مستودع مواد بناء، محل كهرباء أو ترصيص، أو مؤسس في فرنسا يتابع محل العائلة: نبني ملف الأصناف، نقطة البيع، حسابات الورشات وشاشة المستودع", body: "ملف أصناف يُعَدّ مع باعتكم، مخزون يُحسب بوحدة واحدة، دفتر يُستعاد زبوناً بزبون، ومستودع يعرف ما بيع فعلاً. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/logiciels-gestion-magasin-algerie/', kind: 'قائمة', name: 'برامج تسيير المحلات التجارية في الجزائر: القائمة الموثقة' },
       { href: L.batiment, kind: '2027', name: 'برنامج مؤسسة البناء: عروض السعر، متابعة الورشة، وضعيات الأشغال' },
       { href: L.gescom, kind: '2027', name: 'برنامج التسيير التجاري: سلسلة واحدة من عرض السعر إلى التسديد' },
       { href: L.credit, kind: '2027', name: 'دَين الزبون: الزبون مدين بـ 400 ألف دينار، منذ متى؟' },

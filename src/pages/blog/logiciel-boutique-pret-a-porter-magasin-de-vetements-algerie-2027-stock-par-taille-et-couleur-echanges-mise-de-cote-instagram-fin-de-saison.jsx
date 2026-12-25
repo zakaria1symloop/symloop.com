@@ -88,6 +88,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous combien de boutiques vous avez et comment vous notez tailles et couleurs aujourd'hui : nous commençons par une semaine en boutique", title: "Taille demandée qui manque, pièce vendue deux fois, échanges sur papier, saison qui finit en braderie, ou propriétaire en France qui veut suivre le stock de sa boutique en Algérie", body: "Symloop construit le stock par taille et par couleur, la caisse avec échanges et mises de côté, le stock partagé avec votre page Instagram, et la lecture de saison. Décrivez-nous votre boutique : ce que vous vendez, où vous vendez, et la question à laquelle votre stock ne répond pas." },
     related: { label: 'À lire aussi', items: [
+      { href: '/logiciels-gestion-magasin-algerie/', kind: 'Liste', name: 'Logiciels de gestion de magasin en Algérie : la liste vérifiée' },
       { href: L.fiche, kind: '2027', name: 'Fiche produit : variantes, codes-barres, prix' },
       { href: L.caisse, kind: '2027', name: 'Sessions de caisse : la caisse qui tombe juste' },
       { href: L.ecommerce, kind: '2027', name: 'Créer un site e-commerce : paiement à la livraison, retours' },
@@ -162,6 +163,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us how many shops you have and how you note sizes and colours today: we start with a week in the shop", title: "The size asked for is missing, a piece sold twice, exchanges on paper, a season ending in a sell-off, or an owner in France who wants to follow the stock of their shop in Algeria", body: "Symloop builds stock per size and per colour, the till with exchanges and items put aside, the stock shared with your Instagram page, and the season reading. Describe your shop to us: what you sell, where you sell, and the question your stock cannot answer." },
     related: { label: 'Also read', items: [
+      { href: '/logiciels-gestion-magasin-algerie/', kind: 'List', name: 'Shop management software in Algeria: the verified list' },
       { href: L.fiche, kind: '2027', name: 'Product record: variants, barcodes, prices' },
       { href: L.caisse, kind: '2027', name: 'Till sessions: the till that balances' },
       { href: L.ecommerce, kind: '2027', name: 'Creating an e-commerce site: cash on delivery, returns' },
@@ -236,6 +238,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا كم محلاً عندكم وكيف تسجّلون المقاسات والألوان اليوم: نبدأ بأسبوع في المحل", title: "مقاس مطلوب ناقص، قطعة تُباع مرتين، تبديل على ورق، موسم ينتهي بتصفية، أو مالك في فرنسا يريد متابعة مخزون محله في الجزائر", body: "Symloop تبني المخزون حسب المقاس واللون، الصندوق مع التبديل وحجز القطع، المخزون المشترك مع صفحتكم على إنستغرام، وقراءة الموسم. صِفوا لنا محلكم: ما تبيعونه، أين تبيعونه، والسؤال الذي لا يجيب عنه مخزونكم." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/logiciels-gestion-magasin-algerie/', kind: 'قائمة', name: 'برامج تسيير المحلات التجارية في الجزائر: القائمة الموثقة' },
       { href: L.fiche, kind: '2027', name: 'بطاقة المنتج: الصيغ، الرموز الشريطية، والأسعار' },
       { href: L.caisse, kind: '2027', name: 'جلسات الصندوق: الصندوق الذي يطابق' },
       { href: L.ecommerce, kind: '2027', name: 'إنشاء موقع تجارة إلكترونية: الدفع عند الاستلام والمرتجعات' },
