@@ -285,6 +285,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre « comme X », en douze briques', title: 'Dites-nous le modèle, et le quartier', body: 'Une application que vous aimez, une ville, et ce que vous avez déjà : c’est assez pour commencer à parler, y compris pour conclure qu’un numéro et un tableau suffisent ce mois-ci. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, code et comptes à votre nom, une démo toutes les deux semaines.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/application-covoiturage-algerie-2027-creer-application-covoiturage-entreprise-entre-villes/', kind: 'Transport', name: 'Application covoiturage : le retour du soir d’abord' },
       { href: L.mobile, kind: 'Services', name: 'Applications iOS et Android' },
       { href: L.uber, kind: 'Modèle', name: 'Équivalent d’Uber ou de BlaBlaCar' },
       { href: L.eats, kind: 'Modèle', name: 'Équivalent d’Uber Eats' },
@@ -540,6 +541,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your “like X”, in twelve bricks', title: 'Tell us the model, and the district', body: 'An app you like, a city, and what you already have: that is enough to start talking, even to conclude that a number and a spreadsheet will do this month. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, code and accounts in your name, a demo every two weeks.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/application-covoiturage-algerie-2027-creer-application-covoiturage-entreprise-entre-villes/', kind: 'Transport', name: 'Carpooling app: the way home comes first' },
       { href: L.mobile, kind: 'Services', name: 'iOS and Android apps' },
       { href: L.uber, kind: 'Model', name: 'Equivalent of Uber or BlaBlaCar' },
       { href: L.eats, kind: 'Model', name: 'Equivalent of Uber Eats' },
@@ -795,6 +797,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: '«مثل كذا» في اثنتي عشرة لبنة', title: 'قل لنا النموذج والحي', body: `تطبيق يعجبك، ومدينة، وما عندك من قبل: هذا يكفي لبداية الحديث، ولو انتهى إلى أن رقماً وجدولاً يكفيان هذا الشهر. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I(100)} مشروع. نطاق مكتوب قبل البداية، والكود والحسابات باسمك، وعرض كل أسبوعين.` },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-covoiturage-algerie-2027-creer-application-covoiturage-entreprise-entre-villes/', kind: 'النقل', name: 'تطبيق مشاركة السيارات: العودة مساءً أولاً' },
       { href: L.mobile, kind: 'خدمات', name: `تطبيقات ${I('iOS')} و${I('Android')}` },
       { href: L.uber, kind: 'نموذج', name: `ما يعادل أوبر أو ${I('BlaBlaCar')}` },
       { href: L.eats, kind: 'نموذج', name: 'ما يعادل أوبر إيتس' },

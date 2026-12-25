@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "418",
+    slug: "application-covoiturage-algerie-2027-creer-application-covoiturage-entreprise-entre-villes",
+    title: "Application covoiturage en Algérie (2027) : créer une application où chacun sait, dès le matin, comment rentrer le soir",
+    subtitle: "Un site construit pour l'exemple (96 personnes, 62 voitures, 50 places, 12 voitures dehors), les six voitures partagées qui vident la route, les quatre produits que l'on confond, quand ne pas construire, le comptage par quartier et par heure, le rapprochement sur la route et non sur la carte, les 3×8, le retour réservé dès le matin et l'ordre de secours du soir, les sièges vendus par tronçon entre Alger et Sétif, la confiance, les choix des femmes, la vie privée face à l'employeur, la position du téléphone, le mauvais réseau, les tours de conduite, l'IA et ses limites, les nombres à suivre, une entreprise ou un SaaS, et la construction par preuves",
+    excerpt: "Une application covoiturage vaut la peine quand elle garantit le retour du soir, pas quand elle affiche des voitures sur une carte. Densité, retour réservé le matin, sièges par tronçon, vie privée, choix des femmes : quand et comment créer la vôtre en Algérie pour une entreprise, un campus ou des trajets entre villes, et quand un groupe de discussion suffit.",
+    category: "Mobile", author: "Symloop Team", date: "2026-12-25", readTime: "26 min", featured: true,
+    tags: ["application covoiturage", "application covoiturage algérie", "covoiturage entreprise", "logiciel covoiturage entreprise", "covoiturage travail", "covoiturage entre villes", "créer une application de covoiturage", "parking d'entreprise"],
+    metaTitle: "Application covoiturage en Algérie (2027) : entreprise et villes | Symloop",
+    metaDescription: "Application covoiturage en Algérie : entreprise, campus ou entre villes. Le retour garanti, les sièges par tronçon, la vie privée : quand et comment la créer.",
+    translations: {
+      en: { title: "Carpooling app in Algeria (2027): building an app where everyone knows, in the morning, how they will get home", subtitle: "A site constructed for the example (96 people, 62 cars, 50 places, 12 cars outside), the six shared cars that empty the road, the four products people confuse, when not to build, the count by area and by hour, matching on the road and not on the map, three-shift work, the way home booked in the morning and the evening's fallback order, seats sold by segment between Algiers and Sétif, trust, women's choices, privacy towards the employer, the phone's position, poor signal, driving turns, AI and its limits, the numbers to follow, one company or a SaaS, and building by proofs", excerpt: "A carpooling app is worth building when it guarantees the way home in the evening, not when it shows cars on a map. Density, a return booked in the morning, seats by segment, privacy, women's choices: when and how to build yours in Algeria for a company, a campus or trips between cities, and when a group chat is enough." },
+      ar: { title: "تطبيق مشاركة السيارات في الجزائر (2027): إنشاء تطبيق يعرف فيه كل شخص منذ الصباح كيف سيعود مساءً", subtitle: "موقع مركّب للمثال (96 شخصاً، و62 سيارة، و50 مكاناً، و12 سيارة خارجاً)، والسيارات الست المشترَكة التي تُفرغ الطريق، والمنتجات الأربعة التي يخلط الناس بينها، ومتى لا يجب البناء، والعدّ حسب الحي والساعة، والتقريب بين الرحلات على الطريق لا على الخريطة، والمناوبات الثلاث، والعودة المحجوزة منذ الصباح وترتيب البدائل مساءً، والمقاعد لكل مقطع بين الجزائر وسطيف، والثقة، وخيارات النساء، والخصوصية أمام صاحب العمل، وموقع الهاتف، والشبكة الضعيفة، وأدوار القيادة، والذكاء الاصطناعي وحدوده، والأرقام التي تُتابَع، وشركة واحدة أم منصة SaaS، والبناء بالإثبات", excerpt: "تطبيق مشاركة السيارات يستحق أن يُبنى حين يضمن العودة في المساء، لا حين يعرض سيارات على خريطة. الكثافة، والعودة المحجوزة صباحاً، والمقاعد لكل مقطع، والخصوصية، وخيارات النساء: متى وكيف تبنون تطبيقكم في الجزائر لشركة أو جامعة أو رحلات بين المدن، ومتى تكفي مجموعة محادثة." },
+    }
+  },
+  {
     id: "417",
     slug: "application-coach-sportif-algerie-2027-creer-application-coaching-programme-suivi-a-distance",
     title: "Application coach sportif en Algérie (2027) : créer une application de coaching où chaque séance prépare la suivante",
