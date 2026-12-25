@@ -89,6 +89,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous combien de projets vous menez, avec combien de personnes, et comment vous les suivez aujourd'hui : nous commençons par une semaine de relevé", title: "Projets tous « à 90 % », mêmes personnes demandées partout, dates promises sans regarder la charge, dépassements découverts à la facture, ou société en Algérie que vous dirigez depuis la France", body: "Symloop construit le suivi qui relie vos projets : plan de charge, temps passé, atterrissage, jalons et marge. Décrivez-nous votre activité, votre équipe, et le projet dont vous ne savez pas dire aujourd'hui quand il finira." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/application-gestion-des-taches-algerie-2027-equipe-qui-fait-quoi-pour-quand-rappels-taches-repetees/', kind: '2027', name: 'Application de gestion des tâches : qui fait quoi, pour quand' },
       { href: L.btp, kind: '2027', name: 'Logiciel BTP : devis, suivi de chantier, marge par chantier' },
       { href: L.devis, kind: '2027', name: 'Du devis à la facture sans ressaisie' },
       { href: L.equipes, kind: '2027', name: 'Planning des équipes : besoins par créneau, contraintes' },
@@ -163,6 +164,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us how many projects you run, with how many people, and how you follow them today: we start with a week of survey", title: "Projects all “at 90%”, the same people wanted everywhere, dates promised without looking at the load, overruns discovered at invoicing, or a company in Algeria that you run from France", body: "Symloop builds the tracking that ties your projects together: load plan, time spent, landing, milestones and margin. Describe your business to us, your team, and the project whose end date you cannot give today." },
     related: { label: 'Also read', items: [
+      { href: '/blog/application-gestion-des-taches-algerie-2027-equipe-qui-fait-quoi-pour-quand-rappels-taches-repetees/', kind: '2027', name: 'Task management app: who does what, by when' },
       { href: L.btp, kind: '2027', name: 'Construction software: quotes, site tracking, margin per site' },
       { href: L.devis, kind: '2027', name: 'From quote to invoice without re-entry' },
       { href: L.equipes, kind: '2027', name: 'Team scheduling: needs per slot, constraints' },
@@ -237,6 +239,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا كم مشروعاً تسيّرون، بكم شخص، وكيف تتابعونها اليوم: نبدأ بأسبوع معاينة", title: "مشاريع كلها «عند 90 بالمئة»، الأشخاص أنفسهم مطلوبون في كل مكان، تواريخ يُوعَد بها دون النظر إلى الحِمل، تجاوزات تُكتشف عند الفاتورة، أو مؤسسة في الجزائر تسيّرونها من فرنسا", body: "Symloop تبني المتابعة التي تربط مشاريعكم: مخطط الحِمل، الوقت المستغرَق، النهاية المتوقعة، المحطات، والهامش. صِفوا لنا نشاطكم، فريقكم، والمشروع الذي لا تستطيعون اليوم أن تقولوا متى ينتهي." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-gestion-des-taches-algerie-2027-equipe-qui-fait-quoi-pour-quand-rappels-taches-repetees/', kind: '2027', name: 'برنامج إدارة المهام: من يفعل ماذا، ومتى' },
       { href: L.btp, kind: '2027', name: 'برنامج مؤسسة البناء: عروض الأسعار، متابعة الورشة، والهامش' },
       { href: L.devis, kind: '2027', name: 'من عرض السعر إلى الفاتورة دون إعادة إدخال' },
       { href: L.equipes, kind: '2027', name: 'تخطيط الفرق: الحاجات لكل فترة والقيود' },

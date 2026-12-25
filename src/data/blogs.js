@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "424",
+    slug: "application-gestion-des-taches-algerie-2027-equipe-qui-fait-quoi-pour-quand-rappels-taches-repetees",
+    title: "Application gestion des tâches en Algérie (2027) : qui fait quoi, pour quand, et ce que « c'est fait » veut dire",
+    subtitle: "Une tâche est une promesse entre deux personnes, et « c'est fait » a quatre sens. Exemples construits : 18 messages d'un groupe dont une seule demande porte un nom, une date et un résultat, quatre tâches de 2 jours ouvertes une par une ou toutes ensemble, un contrôle prévu le 1er février et fait le 9 avec quatre règles pour la suite, 24 tâches en retard rangées par personne attendue, 480 alertes ramenées à 20, accepter ou refuser, listes d'ouverture de six magasins, preuves, congés, travail sans réseau, lien avec l'ERP, et quand une feuille au mur suffit",
+    excerpt: "Une application de gestion des tâches doit dire qui a promis quoi, à qui, et pour quand. Comment un message vocal devient une tâche, combien en ouvrir à la fois, que faire d'un contrôle fait en retard, qui l'on attend vraiment, comment passer de 480 alertes à 20, et quand une feuille au mur ou une application gratuite suffit.",
+    category: "Software", author: "Symloop Team", date: "2026-12-25", readTime: "30 min", featured: true,
+    tags: ["application gestion des tâches", "logiciel gestion des tâches", "outil gestion des tâches", "application suivi des tâches", "outil gestion tâches équipe", "tâches répétées", "checklist magasin", "rappels de tâches"],
+    metaTitle: "Application gestion des tâches en Algérie (2027) : équipe, rappels | Symloop",
+    metaDescription: "Application gestion des tâches en Algérie : un nom, une date, un résultat, tâches répétées, rappels utiles, hors ligne. Quand utiliser, relier ou créer.",
+    translations: {
+      en: { title: "Task management app in Algeria (2027): who does what, by when, and what “it’s done” really means", subtitle: "A task is a promise between two people, and done has four meanings. Constructed examples: 18 messages in a group where a single request carries a name, a date and a result, four tasks of 2 days opened one by one or all together, a check planned for 1 February and done on the 9th with four rules for what follows, 24 late tasks arranged by person awaited, 480 alerts brought down to 20, accepting or refusing, the opening lists of six shops, proofs, leave, work without a network, the link with the ERP, and when a sheet on the wall is enough", excerpt: "A task management app has to say who promised what, to whom, and by when. How a voice message becomes a task, how many to open at a time, what to do after a check done late, who we are really waiting for, how to go from 480 alerts to 20, and when a sheet on the wall or a free application is enough." },
+      ar: { title: "برنامج إدارة المهام في الجزائر (2027): من يفعل ماذا، ومتى، وماذا تعني كلمة «تم»", subtitle: "المهمة وعد بين شخصين، وكلمة «تم» لها أربعة معانٍ. أمثلة مركّبة: 18 رسالة في مجموعة فيها طلب واحد فقط يحمل اسماً وموعداً ونتيجة، وأربع مهام من يومين تُفتح واحدة واحدة أو معاً، وفحص كان موعده 1 فيفري وأُنجز يوم 9 وأربع قواعد لما بعده، و24 مهمة متأخرة مرتّبة حسب من ننتظره، و480 تنبيهاً تصبح 20، والقبول والرفض، وقوائم فتح ستة محلات، والأدلة، والعطل، والعمل بلا شبكة، والربط مع ERP، ومتى تكفي ورقة على الجدار", excerpt: "على برنامج إدارة المهام أن يقول من وعد من، وبماذا، ومتى الموعد. كيف تصبح الرسالة الصوتية مهمة، وكم مهمة نفتح معاً، وماذا نفعل بعد فحص أُنجز متأخراً، ومن ننتظره حقاً، وكيف ننزل من 480 تنبيهاً إلى 20، ومتى تكفي ورقة على الجدار أو تطبيق مجاني." },
+    }
+  },
+  {
     id: "423",
     slug: "logiciel-gestion-evenement-algerie-2027-inscriptions-badges-check-in-salon-congres-conference",
     title: "Logiciel gestion événement en Algérie (2027) : inscriptions, badges et check-in, parce qu'inscrit ne veut pas dire présent",
