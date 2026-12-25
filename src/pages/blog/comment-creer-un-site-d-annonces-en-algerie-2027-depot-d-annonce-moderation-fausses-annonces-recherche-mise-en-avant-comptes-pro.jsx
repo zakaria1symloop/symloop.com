@@ -9,6 +9,7 @@ const DATE = '2026-11-20';
 const I = (x) => '⁦' + x + '⁩';
 
 const L = {
+  encheres: '/blog/site-d-encheres-en-ligne-algerie-2027-creer-plateforme-application-lots-mises-minuteur-preuves/',
   marketplace: '/blog/creer-une-marketplace-en-algerie-2027-commission-tva-paiement-modele/',
   jumia: '/blog/apres-jumia-creer-marketplace-ecommerce-algerie-2027-verticale-logistique-paiement/',
   otp: '/blog/connexion-otp-sms-whatsapp-application-algerie-2027-numero-de-telephone-code-cout-par-envoi-fraude-passkeys/',
@@ -88,6 +89,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous quelle catégorie, quelle région, et qui seront vos premiers annonceurs : nous commençons par une semaine de cadrage", title: "Annonces mortes, doublons, faux bons plans, filtres qui ne trouvent rien, ou idée de site d'annonces spécialisé que vous voulez lancer en Algérie depuis la France", body: "Symloop construit ce qui fait tenir un site d'annonces : dépôt par catégorie, vérification, recherche, cycle de vie, mise en avant. Décrivez-nous votre catégorie, les champs par lesquels on y cherche, et ce que les sites existants font mal." },
     related: { label: 'À lire aussi', items: [
+      { href: L.encheres, kind: '2027', name: 'Créer un site d’enchères en ligne : lots, mises, minuteur, preuves' },
       { href: L.marketplace, kind: '2027', name: 'Créer une marketplace en Algérie : commission, paiement, modèle' },
       { href: L.jumia, kind: '2027', name: 'Après Jumia : marketplace verticale, logistique, paiement' },
       { href: L.otp, kind: '2027', name: 'Connexion par code : SMS, WhatsApp, coût, fraude' },
@@ -162,6 +164,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us which category, which region, and who your first advertisers will be: we start with a week of scoping", title: "Dead listings, duplicates, bargains too good to be true, filters that find nothing, or an idea for a specialised classifieds site you want to launch in Algeria from France", body: "Symloop builds what makes a classifieds site hold up: posting per category, checking, search, life cycle, promotion. Describe your category to us, the fields people search by, and what existing sites do badly." },
     related: { label: 'Also read', items: [
+      { href: L.encheres, kind: '2027', name: 'Building an auction website: lots, bids, timer, proof' },
       { href: L.marketplace, kind: '2027', name: 'Building a marketplace in Algeria: commission, payment, model' },
       { href: L.jumia, kind: '2027', name: 'After Jumia: vertical marketplace, logistics, payment' },
       { href: L.otp, kind: '2027', name: 'Sign-in by code: SMS, WhatsApp, cost, fraud' },
@@ -236,6 +239,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا أي صنف، أي منطقة، ومن سيكون مُعلِنوكم الأوائل: نبدأ بأسبوع تأطير", title: "إعلانات ميتة، مكرَّرات، فرص مغرية أكثر من اللازم، فلاتر لا تجد شيئاً، أو فكرة موقع إعلانات متخصص تريدون إطلاقه في الجزائر من فرنسا", body: "Symloop تبني ما يجعل موقع الإعلانات يصمد: الإيداع لكل صنف، المراجعة، البحث، دورة الحياة، والإبراز. صِفوا لنا صنفكم، الخانات التي يُبحث بها فيه، وما تفعله المواقع الموجودة بشكل سيئ." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: L.encheres, kind: '2027', name: 'إنشاء موقع مزادات: القطع والعروض والمؤقّت والأدلة' },
       { href: L.marketplace, kind: '2027', name: 'إنشاء سوق إلكترونية في الجزائر: العمولة، الدفع، والنموذج' },
       { href: L.jumia, kind: '2027', name: 'ما بعد جوميا: سوق متخصصة، لوجستيك، ودفع' },
       { href: L.otp, kind: '2027', name: 'الدخول بالرمز: الرسائل القصيرة، واتساب، الكلفة، والاحتيال' },
