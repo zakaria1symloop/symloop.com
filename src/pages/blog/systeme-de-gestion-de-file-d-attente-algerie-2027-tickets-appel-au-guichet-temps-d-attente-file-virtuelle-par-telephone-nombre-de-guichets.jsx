@@ -88,6 +88,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous combien de personnes vous recevez par jour, pour combien de motifs, et à combien de guichets : nous commençons par une semaine de cadrage", title: "Salle pleine dès 9 h, disputes sur l'ordre, attente inconnue, départs sans avoir été reçu, guichets ouverts au jugé, ou plusieurs sites à comparer", body: "Symloop construit le système de file d'attente qui correspond à votre accueil : tickets, appel, file virtuelle, tableau de bord. Décrivez-nous vos services, vos heures de pointe et ce que vous mesurez aujourd'hui." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/logiciel-affichage-dynamique-algerie-2027-ecrans-magasin-restaurant-entreprise-panneau-led/', kind: '2027', name: 'L’affichage dynamique : écrire pour la personne qui passe' },
       { href: L.reservation, kind: '2027', name: 'La réservation en ligne : créneaux, verrou, liste d’attente, rappels' },
       { href: L.standard, kind: '2027', name: 'Le standard téléphonique IP : menu vocal, file d’attente, appels manqués' },
       { href: L.dashboard, kind: '2027', name: 'Le tableau de bord en temps réel : une définition par chiffre' },
@@ -162,6 +163,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us how many people you receive a day, for how many reasons, and at how many counters: we start with a week of scoping", title: "A room full by 9 am, arguments about the order, an unknown wait, people leaving without being seen, counters opened by guesswork, or several sites to compare", body: "Symloop builds the queue system that fits your reception: tickets, calling, virtual queue, dashboard. Describe your services to us, your peak hours and what you measure today." },
     related: { label: 'Also read', items: [
+      { href: '/blog/logiciel-affichage-dynamique-algerie-2027-ecrans-magasin-restaurant-entreprise-panneau-led/', kind: '2027', name: 'Digital signage: writing for the person who passes' },
       { href: L.reservation, kind: '2027', name: 'Online booking: slots, lock, waiting list, reminders' },
       { href: L.standard, kind: '2027', name: 'The IP telephone switchboard: voice menu, queue, missed calls' },
       { href: L.dashboard, kind: '2027', name: 'The real-time dashboard: one definition per figure' },
@@ -236,6 +238,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا كم شخصاً تستقبلون في اليوم، لكم سبباً، وبكم شبّاكاً: نبدأ بأسبوع تأطير", title: "قاعة ممتلئة منذ التاسعة، خلافات على الترتيب، انتظار مجهول، مغادرة دون استقبال، شبابيك تُفتح بالتقدير، أو عدة مواقع تُقارَن", body: "Symloop تبني نظام الطابور الذي يناسب استقبالكم: التذاكر، النداء، الطابور الافتراضي، ولوحة القيادة. صِفوا لنا خدماتكم، ساعات الذروة عندكم، وما تقيسونه اليوم." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/logiciel-affichage-dynamique-algerie-2027-ecrans-magasin-restaurant-entreprise-panneau-led/', kind: '2027', name: 'الشاشات الإعلانية: الكتابة لمن يمرّ' },
       { href: L.reservation, kind: '2027', name: 'الحجز عبر الإنترنت: المواقيت، القفل، قائمة الانتظار، والتذكيرات' },
       { href: L.standard, kind: '2027', name: 'المقسم الهاتفي: القائمة الصوتية، طابور الانتظار، والمكالمات الفائتة' },
       { href: L.dashboard, kind: '2027', name: 'لوحة القيادة في الزمن الحقيقي: تعريف لكل رقم' },

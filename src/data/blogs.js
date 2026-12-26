@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "426",
+    slug: "logiciel-affichage-dynamique-algerie-2027-ecrans-magasin-restaurant-entreprise-panneau-led",
+    title: "Logiciel affichage dynamique en Algérie (2027) : écrans de magasin, menu de restaurant, entreprise, panneau LED",
+    subtitle: "Un écran est écrit pour la personne qui passe. Calculs : combien de passants voient un message en entier quand la boucle en contient 1 à 12, et à quelle distance les points d'un panneau LED se fondent pour un pas de 2,5 à 10 mm. Exemples construits : un café et ses cinq règles, 24 écrans et 16 incidents en un mois, une annonce en 26, 11 et 4 mots. Puis écran, lecteur, réseau, droits, prix liés à la caisse, preuve de diffusion, sécurité, IA, et quand une clé USB suffit",
+    excerpt: "Un logiciel affichage dynamique décide ce que montre chaque écran, à quelle heure et jusqu'à quand. La boucle, les mots, la distance, les priorités, les pannes, la preuve de diffusion, les langues, la sécurité, et les cas où une clé USB ou un produit existant répond mieux.",
+    category: "Software", author: "Symloop Team", date: "2026-12-26", readTime: "30 min", featured: true,
+    tags: ["logiciel affichage dynamique", "affichage dynamique entreprise", "affichage dynamique restaurant", "affichage dynamique vitrine", "application affichage dynamique", "logiciel écran LED", "panneau LED", "écran publicitaire Algérie"],
+    metaTitle: "Logiciel affichage dynamique en Algérie (2027) : écrans, menu, panneau LED | Symloop",
+    metaDescription: "Logiciel affichage dynamique en Algérie : vitrine, restaurant, entreprise, panneau LED. Boucle, distance, horaires, pannes, et quand une clé USB suffit.",
+    translations: {
+      en: { title: "Digital signage software in Algeria (2027): shop screens, a restaurant menu board, company screens, LED panels", subtitle: "A screen is written for the person who passes. Computations: how many passers-by see a message whole when the loop holds 1 to 12 of them, and from what distance the points of an LED panel melt together for a pitch of 2.5 to 10 mm. Constructed examples: a café and its five rules, 24 screens and 16 incidents in a month, one announcement in 26, 11 and 4 words. Then display, player, network, rights, prices linked to the till, proof of broadcast, security, AI, and when a USB key is enough", excerpt: "Digital signage software decides what each screen shows, at what time and until when. The loop, the words, the distance, priorities, breakdowns, proof of broadcast, languages, security, and the cases where a USB key or an existing product is the better answer." },
+      ar: { title: "برنامج الشاشات الإعلانية في الجزائر (2027): شاشات المحلات، وقائمة المطعم على شاشة، وشاشات المؤسسة، ولوحات LED", subtitle: "تُكتب الشاشة لمن يمرّ أمامها. حسابان: كم مارّاً يرى رسالة كاملة حين تضم الحلقة من رسالة واحدة إلى 12 رسالة، ومن أي مسافة تذوب نقاط لوحة LED لتباعد من 2.5 إلى 10 مم. أمثلة مركّبة: مقهى وقواعده الخمس، و24 شاشة و16 حادثاً في شهر، وإعلان في 26 و11 و4 كلمات. ثم الشاشة والمشغّل والشبكة والصلاحيات والأسعار المرتبطة بالصندوق وإثبات البث والأمن والذكاء الاصطناعي، ومتى يكفي مفتاح USB", excerpt: "برنامج الشاشات الإعلانية يقرر ماذا تعرض كل شاشة، وفي أي ساعة، وإلى متى. الحلقة والكلمات والمسافة والأولويات والأعطال وإثبات البث واللغات والأمن، والحالات التي يكون فيها مفتاح USB أو منتج موجود جواباً أفضل." },
+    }
+  },
+  {
     id: "425",
     slug: "creer-une-carte-interactive-algerie-2027-logiciel-sig-cartographie-site-web-application",
     title: "Créer une carte interactive en Algérie (2027) : logiciel SIG, carte sur un site web, et la question à écrire avant",
