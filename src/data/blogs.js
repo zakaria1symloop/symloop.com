@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "428",
+    slug: "creer-un-quiz-en-ligne-algerie-2027-application-quiz-entreprise-salle-en-direct-jeu-concours",
+    title: "Créer un quiz en ligne en Algérie (2027) : quiz en direct, quiz d'entreprise, quiz de conseil, jeu concours et application",
+    subtitle: "Écrire la question est facile, les dix secondes qui suivent sont le travail. Exemples construits : 400 téléphones qui produisent 160 000, 8 000 ou 400 messages selon la façon de compter, trois bonnes réponses et la question de l'horloge, 500 personnes et les questions qui les font partir, quarante réponses lues sur quatre fils, et 31 sans-fautes sur 2 000 sans rien savoir. Puis réseau, langues, concours, tirage que l'on peut refaire, IA, et quand un service existant suffit",
+    excerpt: "Créer un quiz en ligne pour une salle, un stand, un site, une équipe ou un concours : cinq quiz différents, l'entrée par QR code, le Wi-Fi de la salle, la vitesse et l'équité, l'arabe et le français, le conseil avant le contact, la lecture des réponses, les ex æquo, et les cas où un formulaire ou un service existant suffit.",
+    category: "Software", author: "Symloop Team", date: "2026-12-26", readTime: "30 min", featured: true,
+    tags: ["créer un quiz en ligne", "application quiz", "logiciel quiz", "quiz interactif", "quiz en ligne entreprise", "quiz marketing", "jeu concours en ligne", "quiz avec QR code"],
+    metaTitle: "Créer un quiz en ligne en Algérie (2027) : salle, entreprise, concours | Symloop",
+    metaDescription: "Créer un quiz en ligne en Algérie : salle en direct, équipe, site, jeu concours. QR code, réseau, équité, ex æquo, et quand un service existant suffit.",
+    translations: {
+      en: { title: "Create an online quiz in Algeria (2027): live quiz, company quiz, product-advice quiz, online contest and app", subtitle: "Writing the question is easy, the ten seconds after it are the work. Constructed examples: 400 phones that produce 160,000, 8,000 or 400 messages depending on the way of counting, three right answers and the question of the clock, 500 people and the questions that make them leave, forty answers read on four wires, and 31 perfect scores out of 2,000 from people who know nothing. Then network, languages, contests, a draw that can be redone, AI, and when an existing service is enough", excerpt: "Create an online quiz for a room, a stand, a website, a team or a contest: five different quizzes, joining by QR code, the room's Wi-Fi, speed and fairness, Arabic and French, the advice before the contact, reading the answers, ties, and the cases where a form or an existing service is enough." },
+      ar: { title: "إنشاء كويز إلكتروني في الجزائر (2027): كويز مباشر في القاعة، وكويز للموظفين، وكويز للنصيحة، ومسابقة إلكترونية، وتطبيق", subtitle: "كتابة السؤال سهلة، والعمل في الثواني العشر التي تليه. أمثلة مركّبة: 400 هاتف تنتج 160,000 أو 8,000 أو 400 رسالة بحسب طريقة العدّ، وثلاثة أجوبة صحيحة ومسألة الساعة، و500 شخص والأسئلة التي تجعلهم يغادرون، وأربعون جواباً تُقرأ على أربعة أسلاك، و31 علامة كاملة من 2,000 من غير معرفة. ثم الشبكة واللغات والمسابقة وقرعة يمكن إعادتها والذكاء الاصطناعي، ومتى تكفي خدمة موجودة", excerpt: "إنشاء كويز لقاعة أو جناح أو موقع أو فريق أو مسابقة: خمسة أنواع مختلفة، والدخول برمز QR، وشبكة القاعة، والسرعة والإنصاف، والعربية والفرنسية، والنصيحة قبل معلومات الاتصال، وقراءة الأجوبة، والتعادل، والحالات التي تكفي فيها استمارة أو خدمة موجودة." },
+    }
+  },
+  {
     id: "427",
     slug: "suivi-consommation-electrique-algerie-2027-logiciel-entreprise-compteurs-capteurs-usine-froid",
     title: "Suivi consommation électrique en Algérie (2027) : logiciel pour usine, chambres froides, hôtel, bureaux et magasins",
