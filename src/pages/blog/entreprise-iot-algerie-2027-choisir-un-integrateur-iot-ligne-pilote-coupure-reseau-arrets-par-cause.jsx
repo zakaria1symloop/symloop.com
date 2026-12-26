@@ -97,6 +97,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous combien de lignes vous avez, quels automates et quel réseau : nous commençons par une ligne pilote", title: "Des arrêts que personne n'explique, des automates qu'on vous propose de remplacer, des données perdues à chaque coupure, des chambres froides sans alerte, ou un site que vous pilotez en Algérie depuis la France", body: "Symloop construit le logiciel qui relie vos machines : lecture des automates en place, capteurs, passerelle qui tient les coupures, écrans de l'opérateur et du responsable, en arabe et en français. Décrivez-nous vos lignes et vos outils." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/suivi-consommation-electrique-algerie-2027-logiciel-entreprise-compteurs-capteurs-usine-froid/', kind: '2027', name: 'Suivre la consommation électrique : partager avant d’économiser' },
       { href: L.iot, kind: 'Service', name: 'IoT industriel : ce que Symloop construit' },
       { href: L.top, kind: 'Liste vérifiée', name: 'Top entreprises d’automatisme et d’informatique industrielle en Algérie' },
       { href: L.topit, kind: 'Liste vérifiée', name: 'Top entreprises informatiques en Algérie' },
@@ -181,6 +182,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us how many lines you have, which PLCs and which network: we start with one pilot line", title: "Stops nobody can explain, PLCs you are told to replace, data lost at every cut, cold rooms with no alert, or a site you run in Algeria from France", body: "Symloop builds the software that connects your machines: reading the PLCs in place, sensors, a gateway that rides out cuts, operator and manager screens, in Arabic and French. Describe your lines and your tools." },
     related: { label: 'Read also', items: [
+      { href: '/blog/suivi-consommation-electrique-algerie-2027-logiciel-entreprise-compteurs-capteurs-usine-froid/', kind: '2027', name: 'Electricity consumption tracking: divide before you save' },
       { href: L.iot, kind: 'Service', name: 'Industrial IoT: what Symloop builds' },
       { href: L.top, kind: 'Verified list', name: 'Top industrial automation and industrial IT companies in Algeria' },
       { href: L.topit, kind: 'Verified list', name: 'Top IT companies in Algeria' },
@@ -265,6 +267,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا كم خطاً عندكم، وأي آلات مبرمجة، وأي شبكة: نبدأ بخط تجريبي واحد", title: "توقفات لا يفسرها أحد، آلات مبرمجة يُقترح عليكم استبدالها، بيانات تضيع عند كل انقطاع، غرف تبريد دون تنبيه، أو موقع تديرونه في الجزائر من فرنسا", body: "Symloop تبني البرنامج الذي يربط آلاتكم: قراءة الآلات المبرمجة الموجودة، المستشعرات، بوابة تتحمّل الانقطاعات، شاشات المشغّل والمسؤول، بالعربية والفرنسية. صِفوا لنا خطوطكم وأدواتكم." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/suivi-consommation-electrique-algerie-2027-logiciel-entreprise-compteurs-capteurs-usine-froid/', kind: '2027', name: 'حساب استهلاك الكهرباء: التقسيم قبل التوفير' },
       { href: L.iot, kind: 'خدمة', name: 'إنترنت الأشياء الصناعي: ما تبنيه Symloop' },
       { href: L.top, kind: 'قائمة موثقة', name: 'أفضل شركات الأتمتة والمعلوماتية الصناعية في الجزائر' },
       { href: L.topit, kind: 'قائمة موثقة', name: 'أفضل شركات المعلوماتية في الجزائر' },

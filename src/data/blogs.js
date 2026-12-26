@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "427",
+    slug: "suivi-consommation-electrique-algerie-2027-logiciel-entreprise-compteurs-capteurs-usine-froid",
+    title: "Suivi consommation électrique en Algérie (2027) : logiciel pour usine, chambres froides, hôtel, bureaux et magasins",
+    subtitle: "La facture donne un seul nombre pour trente jours, et il appartient à tout le monde. Exemples construits : ce que 0,5 à 8 kW laissés allumés remplissent en 5 640 heures fermées, trois sous-compteurs qui nomment 74 % du total, une même journée vue par jour, par heure, par 10 minutes et par minute, quatre nuits à lire, et un même compteur de 27 000 kWh, bon ou mauvais selon la production. Puis capteurs, coupures, facture, sécurité, IA, et quand un tableur suffit",
+    excerpt: "Le suivi consommation électrique partage un total en parts : qui a utilisé quoi, à quelle heure, et était-ce nécessaire. Le relevé du soir et du matin, les sous-compteurs, les nuits, les alertes utiles, la preuve d'une économie, les coupures, la sécurité, et les cas où un relevé et un tableur suffisent.",
+    category: "Software", author: "Symloop Team", date: "2026-12-26", readTime: "30 min", featured: true,
+    tags: ["suivi consommation électrique", "suivi consommation énergétique", "logiciel gestion énergie", "surveillance consommation électrique", "application consommation électrique", "compteur électrique connecté", "sous-compteur électrique", "facture électricité entreprise"],
+    metaTitle: "Suivi consommation électrique en Algérie (2027) : logiciel, usine, froid | Symloop",
+    metaDescription: "Suivi consommation électrique en Algérie : usine, froid, hôtel, magasins. Sous-compteurs, nuits, alertes, preuve d'économie, et quand un relevé suffit.",
+    translations: {
+      en: { title: "Electricity consumption tracking in Algeria (2027): energy monitoring software for factories, cold rooms, hotels, offices and shops", subtitle: "The bill gives one single number for thirty days, and it belongs to everybody. Constructed examples: what 0.5 to 8 kW left on fill up in 5,640 closed hours, three sub-meters that name 74% of the total, the same day seen by day, by hour, by 10 minutes and by minute, four nights to read, and one meter reading of 27,000 kWh, good or bad depending on production. Then sensors, power cuts, the bill, security, AI, and when a spreadsheet is enough", excerpt: "Electricity consumption tracking shares a total out into parts: who used what, at what time, and was it necessary. The evening and morning reading, sub-metering, night curves, useful alerts, proof of a saving, power cuts, security, and the cases where a reading and a spreadsheet are enough." },
+      ar: { title: "حساب استهلاك الكهرباء في الجزائر (2027): برنامج متابعة استهلاك الكهرباء للمصنع وغرف التبريد والفندق والمكاتب والمحلات", subtitle: "تعطي الفاتورة رقماً واحداً عن ثلاثين يوماً، وهو ملك للجميع. أمثلة مركّبة: ما يملؤه 0.5 إلى 8 kW بقيت مشتغلة في 5,640 ساعة إغلاق، وثلاثة عدّادات فرعية تسمّي 74% من المجموع، واليوم نفسه يُرى باليوم وبالساعة وبعشر دقائق وبالدقيقة، وأربع ليالٍ للقراءة، وعدّاد واحد يقول 27,000 kWh فيكون جيداً أو سيئاً حسب الإنتاج. ثم المستشعرات والانقطاعات والفاتورة والأمن والذكاء الاصطناعي، ومتى يكفي جدول حسابات", excerpt: "حساب استهلاك الكهرباء يقسّم المجموع إلى حصص: من استهلك ماذا، وفي أي ساعة، وهل كان ذلك ضرورياً. قراءة المساء والصباح، والعدّادات الفرعية، ومنحنيات الليل، والتنبيهات المفيدة، وإثبات التوفير، والانقطاعات، والأمن، والحالات التي تكفي فيها قراءة وجدول حسابات." },
+    }
+  },
+  {
     id: "426",
     slug: "logiciel-affichage-dynamique-algerie-2027-ecrans-magasin-restaurant-entreprise-panneau-led",
     title: "Logiciel affichage dynamique en Algérie (2027) : écrans de magasin, menu de restaurant, entreprise, panneau LED",
