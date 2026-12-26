@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "430",
+    slug: "creer-une-bibliotheque-numerique-algerie-2027-numeriser-livres-pdf-recherche-lecture-en-ligne",
+    title: "Créer une bibliothèque numérique en Algérie (2027) : numériser des livres, PDF, recherche et lecture en ligne",
+    subtitle: "Scanner est la partie que l'on voit, décrire est la partie qui fait la bibliothèque. Exemples construits : une lettre de 1,6 mm vue à six finesses, une question qui trouve 1, 3 ou 12 documents sur 12 selon le travail fait, un texte lu juste à 95 % qui perd 26 passages sur 100, un livre de 180 Mo ou 0,12 Mo la page, et quatre documents qui n'ouvrent pas les mêmes portes. Puis fiches, liste de mots, page de lecture, hors ligne, droits, EPUB ou PDF, conservation, IA, et quand une plateforme libre suffit",
+    excerpt: "Créer une bibliothèque numérique, université, fonds ancien, éditeur, entreprise ou école : trier avant de scanner, choisir la finesse, remplir huit champs, décider une liste de mots en arabe et en français, mesurer la reconnaissance de texte sur ses pages, lire sur une connexion faible, régler les droits document par document, garder les fichiers, et les cas où un dossier partagé ou une plateforme libre suffit.",
+    category: "Software", author: "Symloop Team", date: "2026-12-26", readTime: "31 min", featured: true,
+    tags: ["créer une bibliothèque numérique", "créer une bibliothèque virtuelle", "bibliothèque en ligne", "bibliothèque numérique PDF", "logiciel bibliothèque numérique", "application bibliothèque numérique", "numériser des livres", "bibliothèque numérique en Algérie"],
+    metaTitle: "Créer une bibliothèque numérique en Algérie (2027) : livres, PDF, lecture | Symloop",
+    metaDescription: "Créer une bibliothèque numérique en Algérie : numériser des livres, fiches, recherche, arabe, droits, lecture, et quand un outil libre suffit.",
+    translations: {
+      en: { title: "Create a digital library in Algeria (2027): digitise books, PDF files, full-text search and online reading", subtitle: "Scanning is the part people see, describing is the part that makes the library. Constructed examples: a letter of 1.6 mm seen at six resolutions, one question that finds 1, 3 or 12 documents out of 12 depending on the work done, a text read 95% correctly that loses 26 passages out of 100, a book of 180 MB or 0.12 MB a page, and four documents that do not open the same doors. Then records, word list, reading page, offline, rights, EPUB or PDF, preservation, AI, and when an open-source platform is enough", excerpt: "Create a digital library for a university, an old collection, a publisher, a company or a school: sort before scanning, choose the resolution, fill eight fields, decide a word list in Arabic and French, measure text recognition on your own pages, read on a weak connection, set the rights document by document, keep the files, and the cases where a shared folder or an open-source platform is enough." },
+      ar: { title: "إنشاء مكتبة رقمية في الجزائر (2027): رقمنة الكتب، وملفات PDF، والبحث، والقراءة على الإنترنت", subtitle: "المسح هو الجزء الذي نراه، والوصف هو الجزء الذي يصنع المكتبة. أمثلة مركّبة: حرف ارتفاعه 1.6 مم بست درجات من الدقة، وسؤال يجد 1 أو 3 أو 12 وثيقة من 12 بحسب العمل المنجز، ونص مقروء بنسبة 95% يضيّع 26 موضعاً من 100، وكتاب من 180 ميغابايت أو 0.12 ميغابايت للصفحة، وأربع وثائق لا تفتح الأبواب نفسها. ثم البطاقات وقائمة الكلمات وصفحة القراءة والعمل من غير شبكة والحقوق وEPUB أو PDF والحفظ والذكاء الاصطناعي، ومتى تكفي منصة حرة", excerpt: "إنشاء مكتبة رقمية لجامعة أو مجموعة قديمة أو ناشر أو شركة أو مدرسة: الفرز قبل المسح، واختيار الدقة، وملء ثمانية حقول، وتقرير قائمة كلمات بالعربية والفرنسية، وقياس التعرّف على النص على صفحاتك، والقراءة على اتصال ضعيف، وضبط الحقوق وثيقةً وثيقة، وحفظ الملفات، والحالات التي يكفي فيها مجلد مشترك أو منصة حرة." },
+    }
+  },
+  {
     id: "429",
     slug: "creer-un-journal-en-ligne-algerie-2027-site-d-actualite-magazine-application-redaction",
     title: "Créer un journal en ligne en Algérie (2027) : site d'actualité, magazine en ligne, application et rédaction",

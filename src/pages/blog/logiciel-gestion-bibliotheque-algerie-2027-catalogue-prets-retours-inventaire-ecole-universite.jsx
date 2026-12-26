@@ -336,6 +336,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre bibliothèque', title: 'Parlons du livre que personne ne retrouve', body: 'Envoyez une page : vos titres, vos lecteurs, vos sites, et ce qui fait perdre le plus de temps aujourd’hui. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/creer-une-bibliotheque-numerique-algerie-2027-numeriser-livres-pdf-recherche-lecture-en-ligne/', kind: 'Numérique', name: 'Créer une bibliothèque numérique' },
       { href: L.ecole, kind: 'École', name: 'Logiciel de gestion scolaire : ce qu’il contient' },
       { href: L.centre, kind: 'Formation', name: 'Logiciel de centre de formation : sessions, présences, attestations' },
       { href: L.recherche, kind: 'Recherche', name: 'La recherche en arabe et en français dans une application' },
@@ -650,6 +651,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your library', title: 'Let’s talk about the book nobody can find', body: 'Send one page: your titles, your readers, your sites, and what wastes the most time today. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: '/blog/creer-une-bibliotheque-numerique-algerie-2027-numeriser-livres-pdf-recherche-lecture-en-ligne/', kind: 'Digital', name: 'Create a digital library' },
       { href: L.ecole, kind: 'School', name: 'School management software: what it contains' },
       { href: L.centre, kind: 'Training', name: 'Training centre software: sessions, attendance, certificates' },
       { href: L.recherche, kind: 'Search', name: 'Searching in Arabic and French in an application' },
@@ -964,6 +966,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: `مكتبتكم`, title: `لنتحدث عن الكتاب الذي لا يجده أحد`, body: `أرسلوا صفحة واحدة: عناوينكم، وقرّاؤكم، ومواقعكم، وما الذي يضيّع أكثر الوقت اليوم. سلّمت Symloop، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من 100 مشروع. نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسمكم.` },
     related: { label: `اقرأ أيضاً`, items: [
+      { href: '/blog/creer-une-bibliotheque-numerique-algerie-2027-numeriser-livres-pdf-recherche-lecture-en-ligne/', kind: `المكتبة الرقمية`, name: `إنشاء مكتبة رقمية` },
       { href: L.ecole, kind: `المدرسة`, name: `برنامج تسيير المدرسة: ما يحتويه` },
       { href: L.centre, kind: `التكوين`, name: `برنامج مركز التكوين: الدورات، والحضور، والشهادات` },
       { href: L.recherche, kind: `البحث`, name: `البحث بالعربية والفرنسية داخل تطبيق` },
