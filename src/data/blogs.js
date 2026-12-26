@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "429",
+    slug: "creer-un-journal-en-ligne-algerie-2027-site-d-actualite-magazine-application-redaction",
+    title: "Créer un journal en ligne en Algérie (2027) : site d'actualité, magazine en ligne, application et rédaction",
+    subtitle: "Publier est un bouton, un journal est ce qui se passe avant et après. Exemples construits : quatre genres de textes et leur route en 5, 8, 4 ou 6 arrêts, un titre de 90 caractères coupé à quatre largeurs, 10 000 lecteurs dans la même minute et 600 000 questions à la base de données ou 360, une erreur à corriger à huit endroits, et 10 000 personnes rangées selon les articles lus. Puis rédaction, téléphone, une, images, langues, archives, revenus, sécurité, IA, et quand un outil existant suffit",
+    excerpt: "Créer un journal en ligne, un magazine ou un site d'actualité : cinq publications différentes, la rédaction avant le dessin, la route d'un texte, les titres coupés, le jour où tout le monde arrive, la correction aux huit endroits, l'arabe et le français, les archives, l'abonnement, et les cas où un blog, une lettre ou un outil existant suffit.",
+    category: "Software", author: "Symloop Team", date: "2026-12-26", readTime: "32 min", featured: true,
+    tags: ["créer un journal en ligne", "créer un magazine en ligne", "créer un site d'actualité", "créer un site d'information", "application journal en ligne", "application presse", "site de presse", "journal électronique"],
+    metaTitle: "Créer un journal en ligne en Algérie (2027) : site d'actualité, magazine, appli | Symloop",
+    metaDescription: "Créer un journal en ligne en Algérie : site d'actualité, magazine ou application. Rédaction, corrections, jour de foule, et quand un outil existant suffit.",
+    translations: {
+      en: { title: "Create an online newspaper in Algeria (2027): news website, online magazine, news app and newsroom", subtitle: "Publishing is one button, a newspaper is what happens before and after it. Constructed examples: four kinds of text and their route in 5, 8, 4 or 6 stops, a headline of 88 characters cut at four widths, 10,000 readers in the same minute and 600,000 questions to the database or 360, one mistake to correct in eight places, and 10,000 people sorted by articles read. Then newsroom, phone, home page, pictures, languages, archives, income, security, AI, and when an existing tool is enough", excerpt: "Create an online newspaper, an online magazine or a news website: five different publications, the newsroom before the design, the route of a text, headlines that get cut, the day everybody arrives, the correction in eight places, Arabic and French, archives, subscription, and the cases where a blog, a newsletter or an existing tool is enough." },
+      ar: { title: "إنشاء جريدة إلكترونية في الجزائر (2027): موقع إخباري، ومجلة إلكترونية، وتطبيق أخبار، وهيئة تحرير", subtitle: "النشر زرّ واحد، والجريدة ما يحدث قبله وبعده. أمثلة مركّبة: أربعة أنواع من النصوص ومساراتها في 5 أو 8 أو 4 أو 6 محطات، وعنوان من 84 حرفاً يُقطع بأربعة مقاسات، و10,000 قارئ في الدقيقة نفسها و600,000 سؤال لقاعدة البيانات أو 360، وخطأ واحد يُصحَّح في ثمانية أماكن، و10,000 قارئ مرتّبون حسب المقالات المقروءة. ثم هيئة التحرير والهاتف والصفحة الرئيسية والصور واللغات والأرشيف والموارد والأمن والذكاء الاصطناعي، ومتى تكفي أداة موجودة", excerpt: "إنشاء جريدة إلكترونية أو مجلة إلكترونية أو موقع إخباري: خمسة منشورات مختلفة، وهيئة التحرير قبل التصميم، ومسار النص، والعناوين المقطوعة، واليوم الذي يأتي فيه الجميع، والتصحيح في ثمانية أماكن، والعربية والفرنسية، والأرشيف، والاشتراك، والحالات التي تكفي فيها مدوّنة أو نشرة أو أداة موجودة." },
+    }
+  },
+  {
     id: "428",
     slug: "creer-un-quiz-en-ligne-algerie-2027-application-quiz-entreprise-salle-en-direct-jeu-concours",
     title: "Créer un quiz en ligne en Algérie (2027) : quiz en direct, quiz d'entreprise, quiz de conseil, jeu concours et application",

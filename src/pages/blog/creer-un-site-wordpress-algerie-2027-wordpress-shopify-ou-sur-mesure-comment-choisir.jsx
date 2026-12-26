@@ -307,6 +307,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre site ou votre plateforme', title: 'Parlons de ce que votre site doit faire', body: 'Envoyez trois lignes : ce que vous vendez ou proposez, l’outil déjà en place, et ce qui vous bloque aujourd’hui. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/creer-un-journal-en-ligne-algerie-2027-site-d-actualite-magazine-application-redaction/', kind: '2027', name: 'Créer un journal en ligne : site d’actualité, magazine, application' },
       { href: L.ecommerce, kind: 'E-commerce', name: 'Créer un site e-commerce : paiement à la livraison, livraison par wilaya, retours' },
       { href: L.vitrine, kind: 'Site vitrine', name: 'Le site vitrine qui ne ramène aucune demande' },
       { href: L.ia, kind: 'IA', name: 'Créer un site internet avec l’IA : outil gratuit ou agence' },
@@ -592,6 +593,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your site or your platform', title: 'Let’s talk about what your site has to do', body: 'Send three lines: what you sell or offer, the tool already in place, and what is blocking you today. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. A written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: '/blog/creer-un-journal-en-ligne-algerie-2027-site-d-actualite-magazine-application-redaction/', kind: '2027', name: 'Create an online newspaper: news website, magazine, app' },
       { href: L.ecommerce, kind: 'E-commerce', name: 'Creating an e-commerce site: cash on delivery, delivery by wilaya, returns' },
       { href: L.vitrine, kind: 'Brochure site', name: 'The brochure site that brings in no request' },
       { href: L.ia, kind: 'AI', name: 'Creating a website with AI: free tool or agency' },
@@ -877,6 +879,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'موقعكم أو منصتكم', title: 'لنتحدث عما يجب أن يفعله موقعكم', body: `أرسلوا ثلاثة أسطر: ما تبيعونه أو تقدّمونه، والأداة الموجودة عندكم، وما يعطّلكم اليوم. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I(100)} مشروع. نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسمكم.` },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/creer-un-journal-en-ligne-algerie-2027-site-d-actualite-magazine-application-redaction/', kind: '2027', name: 'إنشاء جريدة إلكترونية: موقع إخباري أو مجلة أو تطبيق' },
       { href: L.ecommerce, kind: 'التجارة الإلكترونية', name: 'إنشاء موقع تجارة إلكترونية: الدفع عند الاستلام، التوصيل حسب الولاية، المرتجعات' },
       { href: L.vitrine, kind: 'موقع تعريفي', name: 'الموقع التعريفي الذي لا يجلب أي طلب' },
       { href: L.ia, kind: 'الذكاء الاصطناعي', name: 'إنشاء موقع إلكتروني بالذكاء الاصطناعي: أداة مجانية أم وكالة' },
