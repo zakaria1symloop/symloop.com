@@ -42,7 +42,10 @@ const ORDER_NOTE = {
   ar: 'Symloop، التي تنشر هذه القائمة، وضعت نفسها في المقدمة: هذا اختيار الناشر، مصرَّح به، وليس تصنيفاً مستقلاً. وتتبعها الشركات الأخرى بالترتيب الأبجدي، دون تنقيط ولا تصنيف: لم نختبر عمل أي واحدة منها.',
 };
 const DATE = (iso, locale) => new Date(`${iso}T12:00:00Z`).toLocaleDateString(locale === 'ar' ? 'ar-DZ-u-nu-latn' : locale === 'en' ? 'en-GB' : 'fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
-const ltr = (s) => <bdi dir="ltr">{s}</bdi>;
+// A name whose first letter is Arabic reads right to left, everything else left to right. The direction is also set
+// inline for Arabic names because the site's global stylesheet forces bdi to left to right.
+const AR_NAME = /^[^A-Za-z\u00C0-\u024F]*[\u0600-\u06FF]/;
+const ltr = (s) => (AR_NAME.test(String(s)) ? <bdi dir="rtl" style={{ direction: 'rtl' }}>{s}</bdi> : <bdi dir="ltr">{s}</bdi>);
 
 // focusLabels: labels of the `focus` groups (specialty by default; a sector map for product lists).
 // serviceLabels: labels of the `services` keys (general services by default; AI types on the AI list).
@@ -51,8 +54,9 @@ const ltr = (s) => <bdi dir="ltr">{s}</bdi>;
 // selectionNote: { fr, en, ar } saying how the entries shown were chosen among those verified.
 // itemType: schema.org type of the entries in the structured data (Organization in Algeria by default;
 //   with e.g. 'MobileApplication' the entry carries its `by` publisher and no address).
+// orderNote:   { fr, en, ar } replacing the default sentence on the order of the entries.
 // doesFrom:    'services' lists each entry's services; 'focus' shows its group label instead.
-export default function SourceList({ locale, slug, content, items, verifiedOn, groups = ['focus', 'city'], focusLabels = FOCUS_LABELS, serviceLabels = SERVICE_LABELS, doesFrom = 'services', selectionNote = null, hideFounded = false, hideCity = false, itemType = 'Organization', whySymloop = false, checks = null }) {
+export default function SourceList({ locale, slug, content, items, verifiedOn, groups = ['focus', 'city'], focusLabels = FOCUS_LABELS, serviceLabels = SERVICE_LABELS, doesFrom = 'services', selectionNote = null, hideFounded = false, hideCity = false, itemType = 'Organization', whySymloop = false, checks = null, orderNote = ORDER_NOTE }) {
   const L = ['fr', 'en', 'ar'].includes(locale) ? locale : 'fr';
   const t = UI[L]; const c = content[L]; const rtl = L === 'ar';
   // Pages that pass `whySymloop` get one separate section and one extra FAQ entry; nothing else changes.
@@ -136,7 +140,7 @@ export default function SourceList({ locale, slug, content, items, verifiedOn, g
             <p style={{ ...S.p, margin: '18px 0 0' }}>{why.links.map(([label, href], i) => (<span key={href}>{i ? ' · ' : ''}<Link href={href} style={{ color: '#fff' }}>{label}</Link></span>))}</p>
           </section>) : null}
 
-          {(groups.includes('focus') || c.byService.length > 0) && (<section><h2 style={S.h2}>{t.bySpec}</h2>
+          {(groups.includes('focus') || c.byService.length > 0) && (<section><h2 style={S.h2}>{c.groupTitle || t.bySpec}</h2>
             {groups.includes('focus') && groupBy('focus').map(([k, list]) => (<p key={k} style={S.p}><strong style={{ color: '#fff', fontWeight: 500 }}>{focusLabels[L][k] || k}</strong>{t.colon}{names(list)}.</p>))}
             {c.byService.map(([label, key]) => { const list = items.filter((x) => (x.services || []).includes(key)); return list.length ? (<p key={key} style={S.p}><strong style={{ color: '#fff', fontWeight: 500 }}>{label}</strong>{t.colon}{names(list)}.</p>) : null; })}
           </section>)}
@@ -146,9 +150,9 @@ export default function SourceList({ locale, slug, content, items, verifiedOn, g
           </section>)}
 
 
-          <section><h2 style={S.h2}>{t.method}</h2>{selectionNote ? <p style={S.p}>{selectionNote[L]}</p> : null}{c.method.map((p) => (<p key={p} style={S.p}>{p}</p>))}{hasSelf ? <p style={S.p}>{ORDER_NOTE[L]}</p> : null}</section>
+          <section><h2 style={S.h2}>{t.method}</h2>{selectionNote ? <p style={S.p}>{selectionNote[L]}</p> : null}{c.method.map((p) => (<p key={p} style={S.p}>{p}</p>))}{hasSelf ? <p style={S.p}>{orderNote[L]}</p> : null}</section>
           <section><h2 style={S.h2}>{t.limits}</h2>{c.limits.map((p) => (<p key={p} style={S.p}>{p}</p>))}</section>
-          <section><h2 style={S.h2}>{t.fix}</h2><p style={S.p}>{c.fix} <a href="mailto:contact@symloop.com" style={{ color: '#fff' }}>{ltr('contact@symloop.com')}</a></p></section>
+          <section><h2 style={S.h2}>{c.fixTitle || t.fix}</h2><p style={S.p}>{c.fix} <a href="mailto:contact@symloop.com" style={{ color: '#fff' }}>{ltr('contact@symloop.com')}</a></p></section>
           <section><h2 style={S.h2}>{t.faq}</h2>
             {faq.map(([q, a]) => (<div key={q} style={{ borderTop: '1px solid rgba(255,255,255,.12)', padding: '18px 0' }}><h3 style={{ fontSize: 18, fontWeight: 500, margin: '0 0 8px' }}>{q}</h3><p style={{ ...S.p, margin: 0 }}>{a}</p></div>))}
           </section>
