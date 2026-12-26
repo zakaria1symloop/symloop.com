@@ -90,6 +90,7 @@ const CONTENT = {
       { href: L.livrer, kind: '2027', name: 'Livrer sans adresse : point GPS, repère, zones de livraison' },
       { href: L.produit, kind: '2027', name: 'La fiche produit : variantes, conditionnements, codes-barres, prix' },
       { href: L.annulees, kind: '2026', name: 'Commandes annulées à la livraison : causes et parades' },
+      { href: '/confirmation-commandes-algerie/', kind: '2027', name: 'Confirmation de commandes en Algérie : services, centres d’appel et logiciels' },
     ] },
   },
   en: {
@@ -164,6 +165,7 @@ const CONTENT = {
       { href: L.livrer, kind: '2027', name: 'Delivering without an address: GPS point, landmark, delivery zones' },
       { href: L.produit, kind: '2027', name: 'The product record: variants, packaging, barcodes, prices' },
       { href: L.annulees, kind: '2026', name: 'Orders cancelled on delivery: causes and remedies' },
+      { href: '/confirmation-commandes-algerie/', kind: '2027', name: 'Order confirmation in Algeria: services, call centres and software' },
     ] },
   },
   ar: {
@@ -238,6 +240,7 @@ const CONTENT = {
       { href: L.livrer, kind: '2027', name: 'التوصيل دون عنوان: نقطة GPS، معلَم، ومناطق التوصيل' },
       { href: L.produit, kind: '2027', name: 'بطاقة المنتَج: المتغيّرات، التعبئة، الرموز الشريطية، والأسعار' },
       { href: L.annulees, kind: '2026', name: 'الطلبيات الملغاة عند التسليم: الأسباب والعلاج' },
+      { href: '/confirmation-commandes-algerie/', kind: '2027', name: 'تأكيد الطلبيات في الجزائر: خدمات ومراكز اتصال وبرامج' },
     ] },
   },
 };
