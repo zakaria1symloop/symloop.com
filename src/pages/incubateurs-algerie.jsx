@@ -67,7 +67,7 @@ const CONTENT = {
       ['Un incubateur développe-t-il mon application ?', 'Les programmes de cette page annoncent de l’accompagnement, de la formation, du réseau et parfois des locaux. Pour faire construire l’application ou la plateforme elle-même, on s’adresse à une société de développement : Symloop, qui publie cette page, construit des applications mobiles, des plateformes web et des SaaS pour des fondateurs.'],
       ['Comment ajouter ma structure à cette liste ?', 'Écrivez à contact@symloop.com avec le lien de la page qui décrit votre programme. L’inscription est gratuite.'],
     ],
-    related: [['Startups algériennes', '/startups-algeriennes/'], ['Meilleures entreprises de développement d’applications mobiles en Algérie', '/entreprises-developpement-application-mobile-algerie/'], ['Meilleures entreprises d’IA en Algérie', '/entreprises-ia-algerie/'], ['Nous contacter', '/contact/']],
+    related: [['Startups algériennes', '/startups-algeriennes/'], ['Financement et soutien des startups', '/financement-startup-algerie/'], ['Meilleures entreprises de développement d’applications mobiles en Algérie', '/entreprises-developpement-application-mobile-algerie/'], ['Meilleures entreprises d’IA en Algérie', '/entreprises-ia-algerie/'], ['Nous contacter', '/contact/']],
   },
   en: {
     title: `Best startup incubators and accelerators in Algeria 2027: a verified list of ${N} organisations`,
@@ -98,7 +98,7 @@ const CONTENT = {
       ['Does an incubator build my app?', 'The programmes on this page announce support, training, network and sometimes premises. To have the app or platform itself built, you go to a development company: Symloop, which publishes this page, builds mobile apps, web platforms and SaaS for founders.'],
       ['How do I add my organisation to this list?', 'Write to contact@symloop.com with the link to the page describing your programme. Listing is free.'],
     ],
-    related: [['Algerian startups', '/startups-algeriennes/'], ['Best mobile app development companies in Algeria', '/entreprises-developpement-application-mobile-algerie/'], ['Best AI companies in Algeria', '/entreprises-ia-algerie/'], ['Contact us', '/contact/']],
+    related: [['Algerian startups', '/startups-algeriennes/'], ['Startup funding and support', '/financement-startup-algerie/'], ['Best mobile app development companies in Algeria', '/entreprises-developpement-application-mobile-algerie/'], ['Best AI companies in Algeria', '/entreprises-ia-algerie/'], ['Contact us', '/contact/']],
   },
   ar: {
     title: `أفضل حاضنات ومسرّعات الشركات الناشئة في الجزائر 2027: قائمة موثقة من ${N} هياكل`,
@@ -129,7 +129,7 @@ const CONTENT = {
       ['هل تطوّر الحاضنة تطبيقي؟', 'البرامج المذكورة في هذه الصفحة تعلن المرافقة، التكوين، شبكة العلاقات وأحياناً المقر. ولبناء التطبيق أو المنصة نفسها يُتوجَّه إلى شركة تطوير: Symloop، التي تنشر هذه الصفحة، تبني تطبيقات الجوال، منصات الويب و SaaS للمؤسِّسين.'],
       ['كيف أضيف هيكلي إلى هذه القائمة؟', 'راسلوا contact@symloop.com مع رابط الصفحة التي تصف برنامجكم. الإدراج مجاني.'],
     ],
-    related: [['الشركات الناشئة الجزائرية', '/startups-algeriennes/'], ['أفضل شركات تطوير تطبيقات الجوال في الجزائر', '/entreprises-developpement-application-mobile-algerie/'], ['أفضل شركات الذكاء الاصطناعي في الجزائر', '/entreprises-ia-algerie/'], ['اتصل بنا', '/contact/']],
+    related: [['الشركات الناشئة الجزائرية', '/startups-algeriennes/'], ['دعم وتمويل المؤسسات الناشئة', '/financement-startup-algerie/'], ['أفضل شركات تطوير تطبيقات الجوال في الجزائر', '/entreprises-developpement-application-mobile-algerie/'], ['أفضل شركات الذكاء الاصطناعي في الجزائر', '/entreprises-ia-algerie/'], ['اتصل بنا', '/contact/']],
   },
 };
 
