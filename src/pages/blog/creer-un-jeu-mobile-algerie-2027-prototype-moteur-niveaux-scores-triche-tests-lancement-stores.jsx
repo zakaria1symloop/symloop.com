@@ -16,6 +16,7 @@ const L = {
   listMobile: '/entreprises-developpement-application-mobile-algerie/',
   topApp: '/top-entreprises-developpement-application-algerie/',
   listApps: '/applications-algeriennes/',
+  jeux: '/jeux-video-algeriens/',
   listSur: '/developpement-logiciel-sur-mesure-algerie/',
   publier: '/blog/comment-publier-une-application-algerie-2027-google-play-app-store-compte-au-nom-de-l-entreprise-tests-revue-refus-huit-semaines/',
   horsligne: '/blog/application-hors-ligne-synchronisation-algerie-2027-base-locale-file-d-attente-idempotence-conflits/',
@@ -330,6 +331,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre jeu mobile', title: 'Parlons de ce que fait le doigt du joueur', body: 'Envoyez trois lignes : l’action du jeu, qui joue et où, et ce qui doit rester après la partie. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: L.jeux, kind: 'Liste', name: 'Jeux vidéo algériens : 52 jeux vérifiés' },
       { href: L.publier, kind: 'Stores', name: 'Publier une application sur Google Play et l’App Store, compte à votre nom' },
       { href: L.ia, kind: 'IA', name: 'Créer une application avec l’IA : du prototype à l’application en service' },
       { href: L.horsligne, kind: 'Sans réseau', name: 'Application hors ligne : base locale, file d’envoi, conflits' },
@@ -641,6 +643,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your mobile game', title: 'Let’s talk about what the player’s finger does', body: 'Send three lines: the game’s action, who plays and where, and what must remain after the game. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: L.jeux, kind: 'List', name: 'Algerian video games: 52 verified games' },
       { href: L.publier, kind: 'Stores', name: 'Publishing an app on Google Play and the App Store, account in your name' },
       { href: L.ia, kind: 'AI', name: 'Building an app with AI: from the prototype to the app in service' },
       { href: L.horsligne, kind: 'No network', name: 'Offline app: local database, sending queue, conflicts' },
@@ -952,6 +955,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: `لعبتكم للهاتف`, title: `لنتحدث عمّا يفعله إصبع اللاعب`, body: `أرسلوا ثلاثة أسطر: حركة اللعبة، ومن يلعب وأين، وما الذي يجب أن يبقى بعد المباراة. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I('100')} مشروع. نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسمكم.` },
     related: { label: `اقرأ أيضاً`, items: [
+      { href: L.jeux, kind: 'قائمة', name: 'ألعاب جزائرية: 52 لعبة موثقة' },
       { href: L.publier, kind: `المتاجر`, name: `نشر تطبيق على ${I('Google Play')} و${I('App Store')}، بحساب باسمكم` },
       { href: L.ia, kind: `ذكاء اصطناعي`, name: `إنشاء تطبيق بالذكاء الاصطناعي: من النموذج الأولي إلى الخدمة` },
       { href: L.horsligne, kind: `دون شبكة`, name: `تطبيق دون اتصال: قاعدة محلية، وطابور إرسال، وتعارضات` },
