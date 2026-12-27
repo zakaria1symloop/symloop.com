@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "431",
+    slug: "creer-un-site-de-voyage-algerie-2027-site-touristique-application-guide-circuits-reservation",
+    title: "Créer un site de voyage en Algérie (2027) : site touristique, application guide, circuits et réservation",
+    subtitle: "Une photo donne envie de partir, une réponse donne envie d'écrire. Exemples construits : huit questions qui coûtent jusqu'à 4 messages et 5 jours, un programme de 11 h quand le jour dure 9 h 40 à Alger en décembre et 14 h 40 en juin, cinq étapes qui prennent 8 h 55 ou 5 h 45 de route selon l'ordre, une soirée de Montréal qui tombe à minuit à Alger, et un guide de 81,6 Mo ou 320 Mo à garder avant la visite. Puis photos, langues, demande, option ou réservation, avis, site ou application, plateforme, IA, et quand un constructeur de site suffit",
+    excerpt: "Créer un site de voyage pour une agence, une maison d'hôtes, un guide, une commune ou une plateforme : une fiche qui répond à huit questions, un programme par saison, une carte tirée des mêmes données, des photos vraies et datées, des langues entières, une demande qui arrive au bon endroit la nuit, un guide sur téléphone qui marche sans réseau, et les cas où une seule page suffit.",
+    category: "Software", author: "Symloop Team", date: "2026-12-27", readTime: "31 min", featured: true,
+    tags: ["créer un site de voyage", "site touristique", "site de voyage en Algérie", "application touristique", "application guide touristique", "site web agence de voyage", "réservation de circuits en ligne", "créer un site de voyage en ligne"],
+    metaTitle: "Créer un site de voyage en Algérie (2027) : site touristique, guide | Symloop",
+    metaDescription: "Créer un site de voyage en Algérie : fiche de circuit, saisons, carte, langues, demandes, guide sans réseau, et quand une seule page suffit.",
+    translations: {
+      en: { title: "Create a travel website in Algeria (2027): tourism website, tour guide app, tours and booking", subtitle: "A photo makes people want to go, an answer makes them write. Constructed examples: eight questions that cost up to 4 messages and 5 days, a programme of 11 h when the day lasts 9 h 40 min in Algiers in December and 14 h 40 min in June, five stops that take 8 h 55 min or 5 h 45 min of road depending on the order, an evening in Montreal that falls at midnight in Algiers, and a guide of 81.6 MB or 320 MB to keep before the visit. Then photos, languages, asking, holding or booking, reviews, website or app, platform, AI, and when a site builder is enough", excerpt: "Create a travel website for an agency, a guesthouse, a guide, a town or a platform: a sheet that answers eight questions, a programme for each season, a map drawn from the same data, true photos with a date, whole languages, a request that arrives in the right place at night, a guide on the phone that works without a network, and the cases where a single page is enough." },
+      ar: { title: "تصميم موقع سياحي في الجزائر (2027): إنشاء موقع سفر، وتطبيق مرشد سياحي، ورحلات وحجز", subtitle: "الصورة تجعلنا نرغب في السفر، والجواب يجعلنا نكتب. أمثلة مركّبة: ثمانية أسئلة تكلّف حتى 4 رسائل و5 أيام، وبرنامج من 11 ساعة حين يدوم النهار 9 ساعات و40 دقيقة في الجزائر العاصمة في ديسمبر و14 ساعة و40 دقيقة في جوان، وخمس محطات تأخذ 8 ساعات و55 دقيقة أو 5 ساعات و45 دقيقة من الطريق بحسب الترتيب، وسهرة في مونتريال تقع عند منتصف الليل في الجزائر العاصمة، ودليل من 81.6 أو 320 ميغابايت نحفظه قبل الزيارة. ثم الصور واللغات والطلب والتثبيت المؤقت والحجز والآراء، وموقع أم تطبيق، والمنصة، والذكاء الاصطناعي، ومتى تكفي أداة إنشاء مواقع", excerpt: "تصميم موقع سياحي لوكالة أو دار ضيافة أو مرشد أو بلدية أو منصة: بطاقة تجيب عن ثمانية أسئلة، وبرنامج لكل موسم، وخريطة من البيانات نفسها، وصور حقيقية لها تاريخ، ولغات كاملة، وطلب يصل ليلاً إلى المكان الصحيح، ودليل على الهاتف يعمل من غير شبكة، والحالات التي تكفي فيها صفحة واحدة." },
+    }
+  },
+  {
     id: "430",
     slug: "creer-une-bibliotheque-numerique-algerie-2027-numeriser-livres-pdf-recherche-lecture-en-ligne",
     title: "Créer une bibliothèque numérique en Algérie (2027) : numériser des livres, PDF, recherche et lecture en ligne",
