@@ -88,6 +88,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous combien d'appels vous recevez, combien se perdent, et dans quelles langues : nous commençons par écouter", title: "Appels sans réponse à l'heure de pointe, téléphone qui sonne après la fermeture, mêmes questions toute la journée, rendez-vous à prendre par téléphone, ou service que vous montez en Algérie depuis la France", body: "Symloop construit l'agent vocal qui correspond à vos appels : raccordement au standard, trois demandes traitées de bout en bout, outils reliés, transfert avec résumé, suivi hebdomadaire. Décrivez-nous votre accueil, vos appels et vos outils." },
     related: { label: 'À lire aussi', items: [
+      { href: '/ia-darija-algerienne/', kind: 'Liste vérifiée', name: 'IA et darija algérienne : traducteurs, voix, modèles et corpus' },
       { href: L.ipbx, kind: '2027', name: 'Standard téléphonique IP : lignes, postes, menu vocal, appels manqués' },
       { href: L.whatsapp, kind: '2027', name: 'Agent IA sur WhatsApp : architecture, passage à une personne, coût par message' },
       { href: L.agent, kind: '2027', name: 'Agent IA en entreprise : par où commencer, ce qui marche' },
@@ -162,6 +163,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us how many calls you receive, how many are lost, and in which languages: we start by listening", title: "Unanswered calls at peak hour, a phone ringing after closing, the same questions all day, appointments to take by phone, or a service you are setting up in Algeria from France", body: "Symloop builds the voice agent that fits your calls: connection to the switchboard, three requests handled end to end, connected tools, handover with a summary, weekly follow-up. Describe your reception to us, your calls and your tools." },
     related: { label: 'Also read', items: [
+      { href: '/ia-darija-algerienne/', kind: 'Verified list', name: 'AI for Algerian darija: translators, voices, models and corpora' },
       { href: L.ipbx, kind: '2027', name: 'IP switchboard: lines, extensions, voice menu, missed calls' },
       { href: L.whatsapp, kind: '2027', name: 'AI agent on WhatsApp: architecture, handover to a person, cost per message' },
       { href: L.agent, kind: '2027', name: 'AI agent in a company: where to start, what works' },
@@ -236,6 +238,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا كم مكالمة تتلقون، كم تضيع، وبأي لغات: نبدأ بالإصغاء", title: "مكالمات دون رد في ساعة الذروة، هاتف يرن بعد الإغلاق، الأسئلة نفسها طوال اليوم، مواعيد تُؤخذ بالهاتف، أو خدمة تقيمونها في الجزائر من فرنسا", body: "Symloop تبني العون الصوتي الذي يناسب مكالماتكم: الربط بالمقسم، ثلاثة طلبات تُعالَج من البداية إلى النهاية، أدوات مربوطة، تحويل مع ملخّص، ومتابعة أسبوعية. صِفوا لنا استقبالكم، مكالماتكم، وأدواتكم." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/ia-darija-algerienne/', kind: 'قائمة موثقة', name: 'الذكاء الاصطناعي بالدارجة الجزائرية: مترجمون وأصوات ونماذج' },
       { href: L.ipbx, kind: '2027', name: 'المقسم الهاتفي عبر الإنترنت: الخطوط، الأجهزة، القائمة الصوتية، والمكالمات الفائتة' },
       { href: L.whatsapp, kind: '2027', name: 'العون الذكي على واتساب: البنية، التحويل إلى شخص، والكلفة لكل رسالة' },
       { href: L.agent, kind: '2027', name: 'العون الذكي في المؤسسة: من أين يُبدأ، وما ينجح' },
