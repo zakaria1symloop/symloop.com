@@ -340,6 +340,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre application web', title: 'Quelle décision votre feuille ne sait-elle pas prendre ?', body: 'Racontez-nous la dernière fois que cela a mal tourné. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/creer-une-application-windows-algerie-2027-logiciel-pc-hors-ligne-imprimante-balance-code-barres/', kind: 'Windows', name: 'Créer une application Windows : hors ligne, imprimante, balance' },
       { href: L.gestion, kind: 'Gestion', name: 'Créer un logiciel de gestion quand Excel ne suffit plus' },
       { href: L.pwa, kind: 'Forme', name: 'Application web installable ou application native' },
       { href: L.lente, kind: 'Vitesse', name: 'Une application rapide, même avec un réseau faible' },
@@ -658,6 +659,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your web application', title: 'Which decision can your spreadsheet not take?', body: 'Tell us about the last time it went wrong. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Also read', items: [
+      { href: '/blog/creer-une-application-windows-algerie-2027-logiciel-pc-hors-ligne-imprimante-balance-code-barres/', kind: 'Windows', name: 'Create a Windows app: offline, printer, scale' },
       { href: L.gestion, kind: 'Management', name: 'Create management software when Excel is no longer enough' },
       { href: L.pwa, kind: 'Form', name: 'Installable web app or native app' },
       { href: L.lente, kind: 'Speed', name: 'A fast application, even on a weak network' },
@@ -976,6 +978,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: `تطبيق الويب الخاص بكم`, title: `أي قرار لا يستطيع جدولكم اتّخاذه؟`, body: `احكوا لنا آخر مرة ساءت فيها الأمور. سلّمت Symloop، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من 100 مشروع. نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسمكم.` },
     related: { label: `اقرأ أيضاً`, items: [
+      { href: '/blog/creer-une-application-windows-algerie-2027-logiciel-pc-hors-ligne-imprimante-balance-code-barres/', kind: `ويندوز`, name: `إنشاء برنامج للكمبيوتر: دون إنترنت، مع الطابعة والميزان` },
       { href: L.gestion, kind: `التسيير`, name: `إنشاء برنامج تسيير حين لا يكفي إكسل` },
       { href: L.pwa, kind: `الشكل`, name: `تطبيق ويب قابل للتثبيت أم تطبيق أصلي` },
       { href: L.lente, kind: `السرعة`, name: `تطبيق سريع حتى مع شبكة ضعيفة` },
