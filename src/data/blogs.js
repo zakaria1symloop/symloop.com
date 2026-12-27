@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "432",
+    slug: "creer-une-visite-virtuelle-algerie-2027-360-immobilier-hotel-musee-application-logiciel",
+    title: "Créer une visite virtuelle en Algérie (2027) : 360, immobilier, hôtel, musée, application et logiciel",
+    subtitle: "Une photo choisit pour vous, une visite vous laisse tourner la tête. Exemples construits : un appartement de huit points où sept vues prises sans le couloir n'en laissent voir que trois, une armoire de 220 cm qui « n'entre pas » parce que l'on a écrit 150 cm au lieu de 155, une image de 8 192 pixels qui pèse 8,4 Mo et prend 16,8 s envoyée d'un bloc, cinq sortes de visites face à sept questions, et 24 personnes intéressées dont vous choisissez combien renoncent. Puis prise de vue, points d'information, téléphone, accessibilité, avant construction, IA, accès privé, mise à jour, plateforme, et quand un service hébergé suffit",
+    excerpt: "Créer une visite virtuelle pour des logements, un hôtel, une salle, un musée, une usine ou une plateforme : le plan des liens avant la première image, le jour de la prise de vue, la sorte de visite à choisir, les mesures à afficher comme une indication, des images nettes et rapides, une page qui dit les faits en toutes lettres, des accès privés, une date sur chaque vue, et les cas où cinq points et un service hébergé suffisent.",
+    category: "Software", author: "Symloop Team", date: "2026-12-27", readTime: "31 min", featured: true,
+    tags: ["créer une visite virtuelle", "visite virtuelle 360", "visite virtuelle immobilier", "application visite virtuelle", "logiciel visite virtuelle", "visite virtuelle musée", "visite virtuelle hôtel", "visite virtuelle en Algérie"],
+    metaTitle: "Créer une visite virtuelle en Algérie (2027) : 360, immobilier, hôtel | Symloop",
+    metaDescription: "Créer une visite virtuelle en Algérie : points, liens, mesures, images 360, logement avant construction, accès privé, et quand un service suffit.",
+    translations: {
+      en: { title: "Create a virtual tour in Algeria (2027): 360, real estate, hotel, museum, app and software", subtitle: "A photograph chooses for you, a tour lets you turn your head. Constructed examples: a flat of eight points where seven views taken without the corridor let you see only three, a wardrobe of 220 cm that “does not fit” because 150 cm was typed instead of 155, a picture of 8,192 pixels that weighs 8.4 MB and takes 16.8 s sent in one block, five kinds of tour facing seven questions, and 24 interested people of whom you choose how many give up. Then the shoot, information points, phone, accessibility, before construction, AI, private access, updating, platform, and when a hosted service is enough", excerpt: "Create a virtual tour for homes, a hotel, a hall, a museum, a plant or a platform: the plan of the links before the first picture, the day of the shoot, the kind of tour to choose, measures displayed as an indication, sharp and quick pictures, a page that spells out the facts, private access, a date on each view, and the cases in which five points and a hosted service are enough." },
+      ar: { title: "إنشاء جولة افتراضية في الجزائر (2027): جولة 360 للعقارات والفنادق والمتاحف، وتطبيق وبرنامج", subtitle: "الصورة تختار بدلاً منك، والجولة تدعك تدير رأسك. أمثلة مركّبة: شقة من ثماني نقاط لا تُظهر فيها سبعة مشاهد مصوّرة بلا الرواق إلا ثلاثة، وخزانة عرضها 220 سم «لا تدخل» لأننا كتبنا 150 سم بدلاً من 155، وصورة من 8,192 بكسل تزن 8.4 ميغابايت وتأخذ 16.8 ثانية إن أُرسلت كتلة واحدة، وخمسة أنواع من الجولات أمام سبعة أسئلة، و24 شخصاً مهتماً تختار أنت كم منهم يتخلّى عن الزيارة. ثم التصوير ونقاط المعلومات والهاتف وتيسير الاستعمال وما قبل البناء والذكاء الاصطناعي والدخول الخاص والتحديث والمنصة، ومتى تكفي خدمة مستضافة", excerpt: "إنشاء جولة افتراضية لمساكن أو فندق أو قاعة أو متحف أو مصنع أو منصة: مخطط الوصلات قبل أول صورة، ويوم التصوير، ونوع الجولة المناسب، وقياسات تُعرض على سبيل التقريب، وصور واضحة وسريعة، وصفحة تكتب الوقائع كاملة، ودخول خاص، وتاريخ على كل مشهد، والحالات التي تكفي فيها خمس نقاط وخدمة مستضافة." }
+    }
+  },
+  {
     id: "431",
     slug: "creer-un-site-de-voyage-algerie-2027-site-touristique-application-guide-circuits-reservation",
     title: "Créer un site de voyage en Algérie (2027) : site touristique, application guide, circuits et réservation",

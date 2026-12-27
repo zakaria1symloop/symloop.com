@@ -373,6 +373,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Trois objets, dix lieux, un mètre', title: 'Quelle question vos clients posent-ils avant de dire « je vais réfléchir » ?', body: 'Envoyez-la-nous, avec trois produits et leurs cotes. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/creer-une-visite-virtuelle-algerie-2027-360-immobilier-hotel-musee-application-logiciel/', kind: 'Visite virtuelle', name: 'Créer une visite virtuelle : 360, immobilier, hôtel, musée' },
       { href: L.catalogue, kind: 'Catalogue', name: 'Créer un catalogue en ligne toujours à jour' },
       { href: L.config, kind: 'Configurateur', name: 'Produit sur mesure : options, contraintes, devis' },
       { href: L.ecommerce, kind: 'E-commerce', name: 'Créer un site e-commerce : livraison, retours' },
@@ -710,6 +711,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Three objects, ten places, one tape measure', title: 'What do your customers ask before they say “I’ll think about it”?', body: 'Send us that question, with three products and their dimensions. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demonstration every two weeks, code and accounts in your name.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/creer-une-visite-virtuelle-algerie-2027-360-immobilier-hotel-musee-application-logiciel/', kind: 'Virtual tour', name: 'Create a virtual tour: 360, real estate, hotel, museum' },
       { href: L.catalogue, kind: 'Catalogue', name: 'Building an online catalogue that stays up to date' },
       { href: L.config, kind: 'Configurator', name: 'Made-to-measure products: options, constraints, quote' },
       { href: L.ecommerce, kind: 'E-commerce', name: 'Building an e-commerce site: delivery, returns' },
@@ -1047,6 +1049,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'ثلاث قطع، وعشرة أماكن، ومتر', title: 'ما السؤال الذي يطرحه زبائنكم قبل أن يقولوا «سأفكر في الأمر»؟', body: 'أرسلوه إلينا، مع ثلاثة منتجات وقياساتها. Symloop، شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والشيفرة والحسابات باسمكم.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/creer-une-visite-virtuelle-algerie-2027-360-immobilier-hotel-musee-application-logiciel/', kind: 'جولة افتراضية', name: 'إنشاء جولة افتراضية: 360 والعقارات والفنادق والمتاحف' },
       { href: L.catalogue, kind: 'كتالوج', name: 'إنشاء كتالوج إلكتروني محدّث دائماً' },
       { href: L.config, kind: 'تخصيص', name: 'منتج حسب الطلب: الخيارات والقيود وعرض السعر' },
       { href: L.ecommerce, kind: 'تجارة إلكترونية', name: 'إنشاء موقع تجارة إلكترونية: التوصيل والإرجاع' },
