@@ -71,6 +71,7 @@ export const SOURCE_PAGES = [
   { slug: 'logiciels-superette-algerie', verifiedOn: '2026-11-27', group: 'software', title: { fr: 'Logiciels pour supérette et supermarché', en: 'Superette and supermarket software', ar: 'برامج السوبيرات والمتاجر الكبرى' } },
   { slug: 'voip-algerie', verifiedOn: '2026-11-29', group: 'providers', title: { fr: 'VoIP et téléphonie IP pour entreprises', en: 'Business VoIP and IP telephony', ar: 'VoIP والهاتف عبر IP للمؤسسات' } },
   { slug: 'annuaires-entreprises-algeriennes', verifiedOn: '2026-12-03', group: 'ecosystem', title: { fr: 'Annuaires et registres d’entreprises algériennes', en: 'Directories and registers of Algerian companies', ar: 'أدلة وسجلات الشركات الجزائرية' } },
+  { slug: 'journaux-algeriens-en-ligne', verifiedOn: '2026-12-27', group: 'apps', title: { fr: 'Journaux algériens en ligne', en: 'Algerian newspapers online', ar: 'الجرائد الجزائرية على الإنترنت' } },
   { slug: 'sites-algeriens', verifiedOn: '2026-12-02', group: 'apps', title: { fr: 'Sites algériens par usage', en: 'Algerian websites by use', ar: 'مواقع جزائرية حسب الاستعمال' } },
   { slug: 'jeux-video-algeriens', verifiedOn: '2026-12-26', group: 'apps', title: { fr: 'Jeux vidéo algériens', en: 'Algerian video games', ar: 'ألعاب جزائرية' } },
   { slug: 'applications-algeriennes', verifiedOn: '2026-12-02', group: 'apps', title: { fr: 'Applications algériennes par usage', en: 'Algerian apps by use', ar: 'تطبيقات جزائرية حسب الاستعمال' } },
