@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "435",
+    slug: "creer-un-bot-telegram-algerie-2027-commandes-alertes-clients-equipe-mini-app-entreprise",
+    title: "Créer un bot Telegram en Algérie (2027) : commandes, alertes, équipe et Mini App pour entreprise",
+    subtitle: "Un mât de signaux répond à chaque navire, mais n'appelle pas un inconnu. Exemples construits : les mêmes 20 commandes prises de quatre façons, 6 complètes en texte libre, 10 avec des commandes tapées, 18 avec des boutons, 17 avec un formulaire ; 12 clients qui donnent 17 commandes quand le bot réagit après 3 s, et 12 avec un numéro par panier ; cinq verrous pour le bot de l'équipe ; 6 000 abonnés prévenus en 3 min 20 s, et les 150 concernés en 5 s ; un serveur arrêté 28 h qui perd 14 messages. Puis langues, fichiers, groupe, registre, jeton, paiement, IA, main passée, essais, et quand ne pas faire de bot",
+    excerpt: "Créer un bot Telegram pour une boutique, un grossiste, une académie, une équipe de terrain, un média ou des alertes : essayer ce soir avec @BotFather, savoir si vos clients y sont déjà, choisir trois boutons, éviter la commande en double, garder le registre chez vous, relier le stock, protéger le jeton, prévenir d'abord les personnes concernées, passer la main à une personne, et les cas où un canal et un formulaire suffisent.",
+    category: "Software", author: "Symloop Team", date: "2026-12-28", readTime: "30 min", featured: true,
+    tags: ["créer un bot Telegram", "bot Telegram", "bot Telegram entreprise", "chatbot Telegram", "Telegram Mini App", "bot Telegram IA", "bot Telegram pour boutique", "bot Telegram Algérie"],
+    metaTitle: "Créer un bot Telegram en Algérie (2027) : commandes, alertes, Mini App | Symloop",
+    metaDescription: "Créer un bot Telegram en Algérie : commandes sans doublon, alertes, équipe, Mini App, IA, jeton protégé, et une personne qui prend la suite.",
+    translations: {
+      en: { title: "Create a Telegram bot in Algeria (2027): orders, alerts, team and Mini App for business", subtitle: "A signal mast answers every ship, but does not hail a stranger. Constructed examples: the same 20 orders taken in four ways, 6 complete in free text, 10 with typed commands, 18 with buttons, 17 with a form; 12 customers who give 17 orders when the bot reacts after 3 s, and 12 with one number per basket; five locks for the team's bot; 6,000 subscribers told in 3 min 20 s, and the 150 concerned in 5 s; a server stopped for 28 h that loses 14 messages. Then languages, files, groups, log book, token, payment, AI, handover, tests, and when not to build a bot", excerpt: "Create a Telegram bot for a shop, a wholesaler, an academy, a field team, a media outlet or alerts: try tonight with @BotFather, find out whether your customers are already there, choose three buttons, avoid the duplicate order, keep the log book on your side, connect the stock, protect the token, tell the people concerned first, hand over to a person, and the cases where a channel and a form are enough." },
+      ar: { title: "إنشاء بوت تيليجرام في الجزائر (2027): الطلبيات والتنبيهات والفريق والتطبيق المصغر للشركات", subtitle: "صاري الإشارات يجيب كل سفينة، لكنه لا ينادي غريباً. أمثلة مركّبة: الطلبيات نفسها، وعددها 20، مأخوذة بأربع طرق، الكاملة منها 6 بالنص الحر، و10 بالأوامر المكتوبة، و18 بالأزرار، و17 بالاستمارة؛ و12 زبوناً تصدر عنهم 17 طلبية حين يتفاعل البوت بعد 3 ثوانٍ، و12 مع رقم لكل سلة؛ وخمسة أقفال لبوت الفريق؛ و6000 مشترك يصلهم الخبر في 3 دقائق و20 ثانية، والمعنيون، وعددهم 150، في 5 ثوانٍ؛ وخادم توقف 28 ساعة فأضاع 14 رسالة. ثم اللغات والملفات والمجموعة والسجل والرمز السري والدفع والذكاء الاصطناعي وتسليم الحديث والتجارب، ومتى لا يلزم بوت", excerpt: "إنشاء بوت تيليجرام لمتجر أو تاجر جملة أو أكاديمية أو فريق ميداني أو وسيلة إعلام أو للتنبيهات: التجربة هذا المساء مع @BotFather، ومعرفة هل زبائنك هناك أصلاً، واختيار ثلاثة أزرار، وتجنب الطلبية المكررة، وإبقاء السجل عندك، وربط المخزون، وحماية الرمز السري، وتنبيه المعنيين أولاً، وتسليم الحديث إلى شخص، والحالات التي تكفي فيها قناة واستمارة." }
+    }
+  },
+  {
     id: "434",
     slug: "borne-interactive-algerie-2027-borne-tactile-accueil-application-kiosque-logiciel-libre-service",
     title: "Borne interactive en Algérie (2027) : borne tactile d'accueil, application kiosque et logiciel libre-service",
