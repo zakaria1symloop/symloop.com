@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "446",
+    slug: "audit-de-code-source-application-algerie-2027-garder-reparer-ou-reecrire-preuves-a-demander",
+    title: "Audit de code source d'une application en Algérie (2027) : garder, réparer ou réécrire, les preuves à demander sans savoir coder",
+    subtitle: "À l'écran, tout répond ; des frais de livraison différents le vendredi cassent les factures, et personne ne sait dire pourquoi. Une démonstration montre le cadran, un audit ouvre le mouvement. Des exemples construits : huit preuves à voir sans lire une ligne et quatorze questions, 12 fermées et 2 qu'aucune preuve ne ferme ; dix parties et quatre plans, de « ne rien toucher » à « tout réécrire » ; une règle écrite dans cinq endroits et 4 écrans sur 9 qui affichent un autre montant ; quarante-huit remarques à mettre en ordre ; trente bibliothèques, mois après mois. Puis une fiche de constat remplie, trois rapports à refuser, le message au développeur, ce que les magasins demandent en 2026, sept questions avant d'acheter et la feuille d'une page",
+    excerpt: "Une personne qui n'a pas écrit votre application la lit, et vous dit quoi garder, quoi réparer et quoi réécrire, avec une preuve pour chaque constat. Quand le demander, quoi demander à voir, et comment décider partie par partie, sans savoir coder.",
+    category: "Software", author: "Symloop Team", date: "2026-12-28", readTime: "37 min", featured: true,
+    tags: ["audit de code", "audit de code source", "audit application mobile", "dette technique", "qualité du code", "reprise d'une application existante", "due diligence technique", "code et comptes au nom du client"],
+    metaTitle: "Audit de code source d'une application en Algérie (2027)",
+    metaDescription: "Audit de code : quoi garder, réparer ou réécrire dans votre application, huit preuves à demander sans savoir coder, une fiche de constat remplie, à copier.",
+    translations: {
+      en: { title: "Source code audit for an app in Algeria (2027): keep, repair or rewrite, and the proofs to ask for without knowing how to code", subtitle: "On screen, everything works; a different delivery charge on Fridays breaks the invoices, and nobody can say why. A demonstration shows the dial, an audit opens the movement. Constructed examples: eight proofs to see without reading a line and fourteen questions, 12 closed and 2 that no proof closes; ten parts and four plans, from “touch nothing” to “rewrite everything”; one rule written in five places and 4 screens out of 9 showing another amount; forty-eight remarks to put in order; thirty libraries, month after month. Then a finding card already filled in, three reports to turn down, the message to the developer, what the stores ask for in 2026, seven questions before buying and the one-page sheet", excerpt: "Somebody who did not write your application reads it, and tells you what to keep, what to repair and what to rewrite, with a proof for each finding. When to ask for it, what to ask to see, and how to decide part by part, without knowing how to code." },
+      ar: { title: "تدقيق الشيفرة المصدرية لتطبيق في الجزائر (2027): إبقاء أو إصلاح أو إعادة كتابة، والأدلة التي تطلبها دون معرفة البرمجة", subtitle: "على الشاشة، كل شيء يستجيب؛ لكن رسوم توصيل مختلفة يوم الجمعة تُفسد الفواتير، ولا أحد يعرف السبب. العرض التوضيحي يُريك وجه الساعة، أما التدقيق فيفتح آليتها. أمثلة مركّبة: ثمانية أدلة تراها دون قراءة سطر واحد وأربعة عشر سؤالاً، يُغلق منها 12 ويبقى سؤالان لا يجيب عنهما أي دليل؛ وعشرة أجزاء وأربع خطط، من «عدم لمس أي شيء» إلى «إعادة كتابة كل شيء»؛ وقاعدة مكتوبة في خمسة مواضع وأربع شاشات من أصل تسع تعرض مبلغاً آخر؛ وثمانٍ وأربعون ملاحظة تحتاج إلى ترتيب؛ وثلاثون مكتبة برمجية شهراً بعد شهر. ثم بطاقة ملاحظة مملوءة، وثلاثة تقارير ترفضها، والرسالة إلى المطوّر، وما تطلبه المتاجر في 2026، وسبعة أسئلة قبل الشراء، والورقة ذات الصفحة الواحدة", excerpt: "شخص لم يكتب تطبيقك يقرؤه، ثم يقول لك ما الذي تُبقيه، وما الذي تُصلحه، وما الذي تُعيد كتابته، مع دليل على كل ملاحظة. متى تطلبه، وماذا تطلب أن ترى، وكيف تقرّر جزءاً بعد جزء، دون معرفة البرمجة." }
+    }
+  },
+  {
     id: "445",
     slug: "comment-proteger-une-idee-d-application-algerie-2027-qui-voit-quoi-preuves-datees-comptes-code",
     title: "Comment protéger une idée d'application en Algérie (2027) : qui voit quoi, preuves datées, comptes et code",

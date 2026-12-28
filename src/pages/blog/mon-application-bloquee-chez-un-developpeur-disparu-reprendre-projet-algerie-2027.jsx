@@ -79,6 +79,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Décrivez la situation', title: "Ce que fait l'application, depuis quand le prestataire ne répond plus, et ce que vous avez : comptes, contrat, accès. Nous vous rendons l'inventaire, la procédure de récupération par actif, et l'audit écrit avec les trois options et leur prix total.", body: "Symloop reprend des applications et des plateformes bloquées en Algérie : récupération des comptes stores, du domaine, de l'hébergement, du code, des données et des clés, audit écrit, maintenance ou réécriture avec reprise des données et des utilisateurs, kit de propriété installé le premier jour. Ingénieurs seniors à Alger et Sétif, cadrage écrit, code et comptes à votre nom." },
     related: { label: 'À lire ensuite', items: [
+      { href: '/blog/audit-de-code-source-application-algerie-2027-garder-reparer-ou-reecrire-preuves-a-demander/', kind: '2027', name: 'Audit de code source : garder, réparer ou réécrire' },
       { href: '/blog/connaitre-prix-total-application-avant-de-commencer-algerie-2026/', kind: 'Problème', name: 'Peut-on connaître le prix total avant de commencer ?' },
       { href: '/blog/freelance-vs-agence-vs-atelier-ingenierie-algerie-2026/', kind: 'Guide', name: "Freelance, agence ou atelier d'ingénierie" },
       { href: '/blog/creer-une-application-mobile-en-algerie-2027-sept-decisions-avant-janvier/', kind: '2027', name: 'Une application mobile en Algérie en 2027 : sept décisions' },
@@ -156,6 +157,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Describe the situation', title: 'What the app does, since when the vendor stopped answering, and what you have: accounts, contract, access. We return the inventory, the recovery procedure per asset, and the written audit with the three options and their total price.', body: 'Symloop takes over stuck apps and platforms in Algeria: recovery of store accounts, domain, hosting, code, data and keys, written audit, maintenance or rewrite with data and users carried over, ownership kit installed on day one. Senior engineers in Algiers and Setif, written scoping, code and accounts in your name.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/audit-de-code-source-application-algerie-2027-garder-reparer-ou-reecrire-preuves-a-demander/', kind: '2027', name: 'Source code audit: keep, repair or rewrite' },
       { href: '/blog/connaitre-prix-total-application-avant-de-commencer-algerie-2026/', kind: 'Problem', name: 'Can you know the total price before starting?' },
       { href: '/blog/freelance-vs-agence-vs-atelier-ingenierie-algerie-2026/', kind: 'Guide', name: 'Freelancer, agency or engineering studio' },
       { href: '/blog/creer-une-application-mobile-en-algerie-2027-sept-decisions-avant-janvier/', kind: '2027', name: 'A mobile app in Algeria in 2027: seven decisions' },
@@ -233,6 +235,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'صف الوضع', title: 'ما يفعله التطبيق، منذ متى توقف المزوّد عن الإجابة، وما تملكه: حسابات، عقد، وصول. نعيد إليك الجرد وإجراء الاسترجاع لكل أصل والتدقيق المكتوب بالخيارات الثلاثة وسعرها الإجمالي.', body: 'تستعيد سيملوب التطبيقات والمنصات المعلّقة في الجزائر: استرجاع حسابات المتاجر والنطاق والاستضافة والكود والبيانات والمفاتيح، تدقيق مكتوب، صيانة أو إعادة كتابة مع استرجاع البيانات والمستخدمين، عدّة ملكية تُثبَّت في اليوم الأول. مهندسون خبراء في الجزائر وسطيف، تأطير مكتوب، كود وحسابات باسمك.' },
     related: { label: 'اقرأ بعد ذلك', items: [
+      { href: '/blog/audit-de-code-source-application-algerie-2027-garder-reparer-ou-reecrire-preuves-a-demander/', kind: '2027', name: 'تدقيق الشيفرة المصدرية: إبقاء أو إصلاح أو إعادة كتابة' },
       { href: '/blog/connaitre-prix-total-application-avant-de-commencer-algerie-2026/', kind: 'مشكلة', name: 'هل يمكن معرفة السعر الإجمالي قبل البدء؟' },
       { href: '/blog/freelance-vs-agence-vs-atelier-ingenierie-algerie-2026/', kind: 'دليل', name: 'مستقل أم وكالة أم ورشة هندسية' },
       { href: '/blog/creer-une-application-mobile-en-algerie-2027-sept-decisions-avant-janvier/', kind: '2027', name: 'تطبيق جوّال في الجزائر 2027: سبعة قرارات' },
