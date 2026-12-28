@@ -92,6 +92,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Comptez ce matin vos devis envoyés depuis trente jours et ceux qui ont été relancés, ou dites-nous simplement combien de commerciaux vous avez : nous revenons avec vos étapes, vos règles de relance et ce que montrerait votre tableau", title: "Gérant dont les clients sont dans les téléphones, directeur commercial qui veut une prévision qui tienne, ou fondateur en France qui pilote une équipe de vente en Algérie : nous écrivons les étapes, reprenons vos fichiers, mettons en place le CRM et le relions à vos outils", body: "Une page de règles écrite avec vos commerciaux, un fichier repris et nettoyé, un pipeline ouvert en quatre semaines, et des données qui restent à vous. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/carte-de-visite-numerique-algerie-2027-carte-nfc-qr-code-application-equipe-commerciale/', kind: '2027', name: 'Carte de visite numérique : puce NFC, QR code et suivi' },
       { href: L.fichier, kind: '2027', name: 'Un seul client, pas trois : le fichier client unique' },
       { href: L.devis, kind: '2027', name: 'Du devis à la facture sans ressaisie : prix, remises, approbation' },
       { href: L.telephonie, kind: '2027', name: 'Standard téléphonique IP : appels manqués, file d’attente, lien avec le CRM' },
@@ -167,6 +168,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Count this morning the quotations you sent in the last thirty days and those that were followed up, or simply tell us how many salespeople you have: we come back with your stages, your follow-up rules and what your board would show", title: "A manager whose customers are in the phones, a sales director who wants a forecast that holds, or a founder in France steering a sales team in Algeria: we write the stages, migrate your files, set up the CRM and connect it to your tools", body: "One page of rules written with your salespeople, a file migrated and cleaned, a pipeline open in four weeks, and data that stays yours. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
+      { href: '/blog/carte-de-visite-numerique-algerie-2027-carte-nfc-qr-code-application-equipe-commerciale/', kind: '2027', name: 'Digital business card: NFC chip, QR code and follow-up' },
       { href: L.fichier, kind: '2027', name: 'One customer, not three: the single customer file' },
       { href: L.devis, kind: '2027', name: 'From quotation to invoice with no retyping: prices, discounts, approval' },
       { href: L.telephonie, kind: '2027', name: 'IP phone system: missed calls, queue, link with the CRM' },
@@ -242,6 +244,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "عُدّوا هذا الصباح عروض السعر التي أرسلتموها منذ ثلاثين يوماً وتلك التي تمّت متابعتها، أو قولوا لنا فقط كم بائعاً عندكم: نعود إليكم بمراحلكم وقواعد متابعتكم وما كانت ستُظهره لوحتكم", title: "مسيّر زبائنه في الهواتف، مدير مبيعات يريد توقعاً يصمد، أو مؤسس في فرنسا يقود فريق بيع في الجزائر: نكتب المراحل، نسترجع ملفاتكم، نضع برنامج إدارة الزبائن ونربطه بأدواتكم", body: "صفحة قواعد تُكتب مع بائعيكم، ملف مسترجَع ومنظَّف، مسار صفقات مفتوح في أربعة أسابيع، وبيانات تبقى لكم. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/carte-de-visite-numerique-algerie-2027-carte-nfc-qr-code-application-equipe-commerciale/', kind: '2027', name: 'بطاقة أعمال رقمية: شريحة NFC ورمز QR ومتابعة' },
       { href: L.fichier, kind: '2027', name: 'زبون واحد لا ثلاثة: ملف الزبون الواحد' },
       { href: L.devis, kind: '2027', name: 'من عرض السعر إلى الفاتورة دون إعادة إدخال: الأسعار، التخفيضات، المصادقة' },
       { href: L.telephonie, kind: '2027', name: 'المقسم الهاتفي عبر الإنترنت: المكالمات الفائتة، طابور الانتظار، والربط مع برنامج الزبائن' },
