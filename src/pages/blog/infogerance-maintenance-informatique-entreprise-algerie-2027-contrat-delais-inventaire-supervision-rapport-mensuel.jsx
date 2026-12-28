@@ -83,6 +83,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Notez pendant un mois chaque panne et sa durée, ou dites-nous simplement combien de postes et de sites vous avez : nous revenons avec un état des lieux et ce que contiendrait votre rapport du mois", title: "Entreprise dont l'informatique repose sur une seule personne, société qui cherche un prestataire pour reprendre l'ensemble, ou fondateur en France qui veut une entreprise qui tourne sans lui : nous faisons l'inventaire, remettons à niveau, supervisons, entretenons le soir, répondons dans des délais écrits et vous remettons une page par mois", body: "Un état des lieux d'une semaine, une remise à niveau, un premier rapport au bout d'un mois, et un dossier qui reste chez vous. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: '/maintenance-informatique-algerie/', kind: 'Liste vérifiée', name: 'Maintenance informatique et infogérance en Algérie : 31 entreprises' },
       { href: L.reseau, kind: '2027', name: 'Installation réseau informatique : câblage, Wi-Fi, pare-feu, lien de secours' },
       { href: L.ransomware, kind: '2027', name: 'Ransomware en entreprise : la première heure, les cinq barrières' },
       { href: L.messagerie, kind: '2027', name: 'Messagerie professionnelle : domaine, boîtes, SPF, DKIM, DMARC, départs' },
@@ -154,6 +155,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Note every breakdown and its duration for a month, or simply tell us how many workstations and sites you have: we come back with a stock-take and what your monthly report would contain", title: "A company whose IT rests on one person, a business looking for a provider to take the whole thing over, or a founder in France who wants a company that runs without them: we take the inventory, bring things up to standard, monitor, maintain in the evening, answer within written times and hand you one page a month", body: "A one-week stock-take, a bringing up to standard, a first report after a month, and a file that stays with you. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
+      { href: '/maintenance-informatique-algerie/', kind: 'Verified list', name: 'IT support and maintenance in Algeria: 31 companies' },
       { href: L.reseau, kind: '2027', name: 'Company network installation: cabling, Wi-Fi, firewall, backup link' },
       { href: L.ransomware, kind: '2027', name: 'Ransomware in a company: the first hour, the five barriers' },
       { href: L.messagerie, kind: '2027', name: 'Professional email: domain, mailboxes, SPF, DKIM, DMARC, leavers' },
@@ -225,6 +227,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "دوّنوا كل عطل ومدته طوال شهر، أو قولوا لنا فقط كم حاسوباً وموقعاً عندكم: نعود إليكم بمعاينة للوضع وما كان سيحويه تقرير شهركم", title: "مؤسسة يقوم إعلامها الآلي على شخص واحد، شركة تبحث عن متعهّد يتكفل بالكل، أو مؤسس في فرنسا يريد مؤسسة تشتغل دونه: نجرد، ونعيد التأهيل، ونراقب، ونصون في المساء، ونجيب في آجال مكتوبة، ونسلّمكم صفحة كل شهر", body: "معاينة من أسبوع، إعادة تأهيل، أول تقرير بعد شهر، وملف يبقى عندكم. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/maintenance-informatique-algerie/', kind: 'قائمة موثقة', name: 'صيانة الإعلام الآلي للمؤسسات في الجزائر: 31 شركة' },
       { href: L.reseau, kind: '2027', name: 'تركيب شبكة معلوماتية: الكوابل، الواي فاي، جدار الحماية، الخط الاحتياطي' },
       { href: L.ransomware, kind: '2027', name: 'فيروس الفدية في المؤسسة: الساعة الأولى، والحواجز الخمسة' },
       { href: L.messagerie, kind: '2027', name: 'بريد إلكتروني مهني: النطاق، العلب، إثبات الإرسال، المغادرات' },
