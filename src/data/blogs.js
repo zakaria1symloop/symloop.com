@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "440",
+    slug: "logiciel-ambulance-algerie-2027-application-transport-sanitaire-regulation-equipages-trajets",
+    title: "Logiciel ambulance en Algérie (2027) : transport sanitaire, régulation, équipages et trajets",
+    subtitle: "La ligne reste ouverte jusqu'à la remise du patient. Exemples construits : au 4e étage sans ascenseur, l'ambulance la plus proche est à 4 minutes sans le matériel, la première qui convient à 18 ; sans marge entre les trajets, 11 sur 12 commencent en retard, avec 15 minutes 5 sur 9 ; sans l'heure de l'appel, le journal montre 26 minutes quand la famille en a attendu 32. Puis la fiche d'appel, la dialyse et ses retours, l'application de l'équipage sans réseau, le lien pour la famille, les données de santé, les agréments à demander, l'IA qui ne juge jamais un patient, les essais, et quand ne pas construire",
+    excerpt: "Construire un logiciel ambulance qui suit chaque demande de l'appel à la remise : une fiche de dix questions, un véhicule qui convient et pas seulement le plus proche, des retours de dialyse que personne n'oublie, sept heures notées d'un appui, six imprévus avec leur réponse écrite, et les cas où un calendrier et une fiche suffisent. En cas d'urgence, appelez les secours publics.",
+    category: "Software", author: "Symloop Team", date: "2026-12-28", readTime: "34 min", featured: true,
+    tags: ["logiciel ambulance", "application ambulance", "logiciel transport sanitaire", "logiciel régulation ambulance", "gestion société d'ambulance", "planning ambulancier", "ambulance privée Alger", "ambulance software"],
+    metaTitle: "Logiciel ambulance en Algérie (2027) : transport sanitaire | Symloop",
+    metaDescription: "Logiciel ambulance en Algérie : fiche d'appel, choix du véhicule, dialyse et retours, équipages sans réseau, heures de mission, et quand s'en passer.",
+    translations: {
+      en: { title: "Ambulance software in Algeria (2027): patient transport, dispatch, crews and journeys", subtitle: "The line stays open until the patient is handed over. Constructed examples: on the 4th floor without a lift, the nearest ambulance is 4 minutes away without the equipment, the first one that suits 18; without a margin between journeys, 11 out of 12 start late, with 15 minutes 5 out of 9; without the time of the call, the log shows 26 minutes when the family waited 32. Then the call sheet, dialysis and its returns, the crew's app without a network, the link for the family, health data, the approvals to ask for, AI that never judges a patient, tests, and when not to build", excerpt: "Build ambulance software that follows each request from the call to the handover: a sheet of ten questions, a vehicle that suits and not only the nearest, dialysis returns that nobody forgets, seven times noted with one press, six unexpected events with their written answer, and the cases where a calendar and a sheet are enough. In an emergency, call the public emergency services." },
+      ar: { title: "برنامج إدارة سيارات الإسعاف في الجزائر (2027): النقل الصحي وتنسيق الطلبات والأطقم والرحلات", subtitle: "يبقى الخط مفتوحاً حتى تسليم المريض. أمثلة مركّبة: في الطابق الرابع بلا مصعد، تبعد أقرب سيارة إسعاف أربع دقائق لكن بلا التجهيز اللازم، وأول سيارة مناسبة على بعد 18 دقيقة؛ وبلا هامش بين الرحلات تبدأ 11 رحلة من 12 متأخرة، ومع 15 دقيقة تتأخر خمس من تسع؛ وبلا ساعة المكالمة يُظهر السجل 26 دقيقة بينما انتظرت العائلة 32 دقيقة. ثم استمارة المكالمة، وغسيل الكلى وعوداته، وتطبيق الطاقم بلا شبكة، ورابط العائلة، والبيانات الصحية، والاعتمادات التي يجب طلبها، وذكاء اصطناعي لا يحكم أبداً على مريض، والتجارب، ومتى لا ينبغي البناء", excerpt: "بناء برنامج إدارة سيارات الإسعاف يتابع كل طلب من المكالمة إلى التسليم: استمارة من عشرة أسئلة، وسيارة مناسبة لا الأقرب فقط، وعودات من غسيل الكلى لا ينساها أحد، وسبعة أوقات تُسجَّل بضغطة، وستة أمور غير متوقَّعة لكل منها جواب مكتوب، والحالات التي يكفي فيها تقويم واستمارة. وفي حالة طارئة، اتصل بمصالح الطوارئ العمومية." }
+    }
+  },
+  {
     id: "439",
     slug: "creer-une-application-radio-algerie-2027-web-radio-podcast-direct-reecoute-grille",
     title: "Application radio en Algérie (2027) : créer une web radio et un podcast, du direct à la réécoute",

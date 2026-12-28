@@ -91,6 +91,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Envoyez-nous une boîte de tickets et vos compteurs, nous montrons la consommation réelle par véhicule', title: "Distributeur, société de livraison, mainteneur ou fondateur en France : nous construisons les relevés photographiés, la consommation calculée, l'entretien au kilomètre et le coût par kilomètre qui décide", body: "Un calcul à blanc sur vos propres tickets, les plans d'entretien et la bande écrits avec vous, et un calendrier en semaines. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/logiciel-ambulance-algerie-2027-application-transport-sanitaire-regulation-equipages-trajets/', kind: '2027', name: 'Logiciel ambulance : de l’appel à la remise du patient' },
       { href: L.tournees, kind: '2027', name: 'Le camion repasse deux fois : tournées, ordre des arrêts, replanification' },
       { href: L.fieldservice, kind: '2027', name: 'Le technicien est reparti sans la pièce : équipements, ordres de travail' },
       { href: L.photos, kind: '2027', name: 'Photos qui font foi : capture, horodatage, stockage' },
@@ -162,6 +163,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Send us a box of receipts and your odometers, we show the real consumption per vehicle', title: "Distributor, delivery company, maintainer or founder in France: we build photographed readings, computed consumption, maintenance by kilometre and the cost per kilometre that decides", body: "A dry-run computation on your own receipts, maintenance plans and the band written with you, and a calendar in weeks. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Read next', items: [
+      { href: '/blog/logiciel-ambulance-algerie-2027-application-transport-sanitaire-regulation-equipages-trajets/', kind: '2027', name: 'Ambulance software: from the call to the handover' },
       { href: L.tournees, kind: '2027', name: 'The van drives through twice: rounds, stop order, re-planning' },
       { href: L.fieldservice, kind: '2027', name: 'The technician left without the part: equipment, work orders' },
       { href: L.photos, kind: '2027', name: 'Trustworthy photos: capture, timestamp, storage' },
@@ -233,6 +235,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أرسلوا لنا علبة وصول وعداداتكم، نُريكم الاستهلاك الحقيقي لكل مركبة', title: "موزّع أو شركة توصيل أو صائن أو مؤسس في فرنسا: نبني القراءات المصوَّرة، والاستهلاك المحسوب، والصيانة بالكيلومتر، والكلفة للكيلومتر التي تقرر", body: "حساب على الفارغ على وصولكم أنتم، وخطط الصيانة والنطاق تُكتب معكم، وتقويم بالأسابيع. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/logiciel-ambulance-algerie-2027-application-transport-sanitaire-regulation-equipages-trajets/', kind: '2027', name: 'برنامج إدارة سيارات الإسعاف: من المكالمة إلى تسليم المريض' },
       { href: L.tournees, kind: '2027', name: 'الشاحنة تمر مرتين: جولات، ترتيب المحطات، إعادة تخطيط' },
       { href: L.fieldservice, kind: '2027', name: 'التقني غادر بلا القطعة: معدّات، أوامر عمل' },
       { href: L.photos, kind: '2027', name: 'الصور التي تثبت: التقاط، توقيت، تخزين' },
