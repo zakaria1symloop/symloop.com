@@ -101,6 +101,7 @@ export const SOURCE_PAGES = [
   { slug: 'top-entreprises-ia-algerie', verifiedOn: '2026-11-29', group: 'companies', title: { fr: 'Top entreprises d’intelligence artificielle (critères publiés)', en: 'Top artificial intelligence companies (published criteria)', ar: 'أفضل شركات الذكاء الاصطناعي (معايير منشورة)' } },
   { slug: 'top-entreprises-informatiques-algerie', verifiedOn: '2026-11-29', group: 'companies', title: { fr: 'Top entreprises informatiques (critères publiés)', en: 'Top IT companies (published criteria)', ar: 'أفضل شركات المعلوماتية (معايير منشورة)' } },
   { slug: 'automatisme-industriel-algerie', verifiedOn: '2026-11-29', group: 'companies', title: { fr: 'Top entreprises d’automatisme et d’informatique industrielle', en: 'Top industrial automation and industrial IT companies', ar: 'أفضل شركات الأتمتة والمعلوماتية الصناعية' } },
+  { slug: 'entreprises-domotique-iot-algerie', verifiedOn: '2026-12-28', group: 'companies', title: { fr: 'Domotique et objets connectés (IoT)', en: 'Smart home and connected objects (IoT)', ar: 'المنزل الذكي والأجهزة المتصلة (IoT)' } },
   // one page per wilaya with verified companies
   ...WILAYA_KEYS.map((k) => ({ slug: `entreprises-informatiques/${k}`, verifiedOn: verifiedOn(k), wilaya: k })),
 ];
