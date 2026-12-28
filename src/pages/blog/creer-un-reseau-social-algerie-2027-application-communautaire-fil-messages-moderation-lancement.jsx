@@ -351,6 +351,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre communauté', title: 'Parlons des premières personnes qui se répondront', body: 'Envoyez une page : qui parle à qui, de quoi, pourquoi ici, et qui accueillera les premiers membres. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/creer-un-site-de-rencontre-algerie-2027-application-de-mariage-serieuse-profils-verifies-securite/', kind: 'Mariage, rencontre', name: 'Créer un site de rencontre sérieux' },
       { href: L.briques, kind: 'Application', name: 'Créer une application comme Uber, Vinted ou WhatsApp : les briques' },
       { href: L.notif, kind: 'Notifications', name: 'Quel canal pour quel message, et pourquoi il n’arrive pas' },
       { href: L.recherche, kind: 'Recherche', name: 'La recherche en arabe, français et darija dans une application' },
@@ -682,6 +683,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your community', title: 'Let’s talk about the first people who will answer each other', body: 'Send one page: who talks to whom, about what, why here, and who will welcome the first members. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: '/blog/creer-un-site-de-rencontre-algerie-2027-application-de-mariage-serieuse-profils-verifies-securite/', kind: 'Marriage, dating', name: 'Creating a serious dating site' },
       { href: L.briques, kind: 'App', name: 'Creating an app like Uber, Vinted or WhatsApp: the bricks' },
       { href: L.notif, kind: 'Notifications', name: 'Which channel for which message, and why it does not arrive' },
       { href: L.recherche, kind: 'Search', name: 'Searching in Arabic, French and darija in an application' },
@@ -1013,6 +1015,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: `مجتمعكم`, title: `لنتحدث عن أول أشخاص سيجيب بعضهم بعضاً`, body: `أرسلوا صفحة واحدة: من يتحدّث مع من، وعن ماذا، ولماذا هنا، ومن سيستقبل أول الأعضاء. سلّمت Symloop، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من 100 مشروع. نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسمكم.` },
     related: { label: `اقرأ أيضاً`, items: [
+      { href: '/blog/creer-un-site-de-rencontre-algerie-2027-application-de-mariage-serieuse-profils-verifies-securite/', kind: 'زواج وتعارف', name: 'إنشاء موقع زواج جاد' },
       { href: L.briques, kind: `التطبيق`, name: `إنشاء تطبيق مثل أوبر أو فينتد أو واتساب: اللبنات` },
       { href: L.notif, kind: `الإشعارات`, name: `أي قناة لأي رسالة، ولماذا لا تصل` },
       { href: L.recherche, kind: `البحث`, name: `البحث بالعربية والفرنسية والدارجة داخل تطبيق` },

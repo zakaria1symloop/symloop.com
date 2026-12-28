@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "436",
+    slug: "creer-un-site-de-rencontre-algerie-2027-application-de-mariage-serieuse-profils-verifies-securite",
+    title: "Créer un site de rencontre en Algérie (2027) : application de mariage sérieuse, profils vérifiés, sécurité",
+    subtitle: "Un fermoir a deux moitiés, et aucune ne se ferme seule. Exemples construits : 1 200 membres sur 1 zone donnent 72 personnes compatibles à chacun, 12 au membre du milieu sur 8 zones, 4 sur 24 zones ; 12 informations d'une fiche, dont un visiteur voit 0 et un membre connecté 6 ; 10 demandes permises par semaine laissent 44 demandes jamais lues, et 20 en laissent 148 ; cinq verrous face à 7 tentatives, dont 1 passe toujours ; un signalement lu après 24 h arrive après 9 personnes de plus. Puis photos, rôle d'un proche, IA, messages, langues, premier rendez-vous, départ, stores, données, équipe, essais, et quand ne pas le construire",
+    excerpt: "Créer un site de rencontre ou de mariage sérieux, pour adultes : choisir une promesse, ouvrir une seule zone, écrire vingt fiches à la main, laisser chacun régler ses photos et le rôle d'un proche, n'ouvrir rien sans le oui des deux côtés, limiter les demandes, poser les verrous avant les messages, lire les signalements, supprimer vraiment un compte, et les cas où une soirée bien organisée suffit.",
+    category: "Software", author: "Symloop Team", date: "2026-12-28", readTime: "31 min", featured: true,
+    tags: ["créer un site de rencontre", "créer une application de rencontre", "développer une application de rencontre", "créer un site de mariage", "application de mariage", "application de mariage musulman", "site de mariage Algérie", "site de rencontre sérieux"],
+    metaTitle: "Créer un site de rencontre en Algérie (2027) : mariage, sécurité | Symloop",
+    metaDescription: "Créer un site de rencontre ou de mariage sérieux en Algérie : profils contrôlés, oui des deux côtés, photos floues, signalements, règles des stores.",
+    translations: {
+      en: { title: "Create a dating site in Algeria (2027): serious marriage app, checked profiles, safety", subtitle: "A clasp has two halves, and neither closes alone. Constructed examples: 1,200 members in 1 zone give 72 compatible people to each one, 12 to the member in the middle over 8 zones, 4 over 24 zones; 12 items of a profile, of which a visitor sees 0 and a signed-in member 6; 10 requests allowed per week leave 44 requests never read, and 20 leave 148; five locks against 7 attempts, of which 1 always gets through; a report read after 24 h comes after 9 more people. Then photos, the role of a relative, AI, messages, languages, first meeting, leaving, stores, data, team, tests, and when not to build it", excerpt: "Create a serious dating or marriage site, for adults: choose one promise, open a single zone, write twenty profiles by hand, let each person set their photos and the role of a relative, open nothing without a yes from both sides, limit requests, fit the locks before the messages, read the reports, really delete an account, and the cases where a well-organised evening is enough." },
+      ar: { title: "إنشاء موقع زواج في الجزائر (2027): تطبيق زواج جاد وملفات متحقَّق منها وأمان", subtitle: "للمشبك نصفان، ولا يُغلق أحدهما وحده. أمثلة مركّبة: 1200 عضو في منطقة واحدة يجد كل منهم 72 شخصاً مناسباً، ويجد العضو الأوسط 12 مع 8 مناطق، و4 مع 24 منطقة؛ و12 معلومة في البطاقة يرى الزائر منها 0 والعضو المسجَّل 6؛ و10 طلبات مسموح بها في الأسبوع تترك 44 طلباً بلا قراءة، و20 تترك 148؛ وخمسة أقفال أمام 7 محاولات تمر منها 1 دائماً؛ وبلاغ يُقرأ بعد 24 ساعة يأتي بعد 9 أشخاص آخرين. ثم الصور ودور القريب والذكاء الاصطناعي والرسائل واللغات واللقاء الأول والمغادرة والمتاجر والمعطيات والفريق والتجارب، ومتى لا ينبغي بناؤه", excerpt: "إنشاء موقع زواج أو تعارف جاد للبالغين: اختيار وعد واحد، وفتح منطقة واحدة، وكتابة عشرين بطاقة باليد، وترك كل شخص يضبط صوره ودور قريبه، وعدم فتح شيء من دون موافقة الطرفين، وتحديد عدد الطلبات، ووضع الأقفال قبل الرسائل، وقراءة البلاغات، وحذف الحساب حقاً، والحالات التي تكفي فيها أمسية منظمة جيداً." }
+    }
+  },
+  {
     id: "435",
     slug: "creer-un-bot-telegram-algerie-2027-commandes-alertes-clients-equipe-mini-app-entreprise",
     title: "Créer un bot Telegram en Algérie (2027) : commandes, alertes, équipe et Mini App pour entreprise",
