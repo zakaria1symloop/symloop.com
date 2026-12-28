@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "439",
+    slug: "creer-une-application-radio-algerie-2027-web-radio-podcast-direct-reecoute-grille",
+    title: "Application radio en Algérie (2027) : créer une web radio et un podcast, du direct à la réécoute",
+    subtitle: "Le direct passe une fois, la jarre garde. Exemples construits : à 8 h 20, 2 parties d'une heure sur 6 sont manquées en entier et il reste 40 minutes de direct ; sur un trajet de 8 trous de réseau, 15 secondes de réserve en laissent entendre 4, 55 secondes aucun ; avec un titre et une date, 1 recherche sur 6 aboutit, avec un résumé 3, avec le texte complet 6. Calcul réel : une heure à 64 kbit/s pèse 28,8 Mo. Puis la grille, l'écran verrouillé, la voiture, le flux RSS, les droits, les voix des auditeurs, l'IA, les archives, les essais, et quand ne pas construire",
+    excerpt: "Construire une application radio qui diffuse et qui garde : une grille tenue à un seul endroit, une réserve de son contre les trous du réseau, un lecteur qui tient écran verrouillé, des épisodes nommés que l'on retrouve, un flux RSS à votre adresse, une réponse écrite aux six pannes d'antenne, et les cas où un micro, un flux et une page suffisent.",
+    category: "Software", author: "Symloop Team", date: "2026-12-28", readTime: "34 min", featured: true,
+    tags: ["application radio", "application web radio", "créer une web radio", "créer une application radio", "application podcast", "créer un podcast", "web radio Algérie", "radio app"],
+    metaTitle: "Application radio en Algérie (2027) : web radio et podcast | Symloop",
+    metaDescription: "Application radio en Algérie : créer une web radio ou un podcast, direct, réécoute, grille, données, écran verrouillé, flux RSS, et quand s'en passer.",
+    translations: {
+      en: { title: "Radio app in Algeria (2027): create an online radio station and a podcast, from live to catch-up", subtitle: "Live radio passes once, the jar keeps. Constructed examples: at 8:20, 2 pieces of an hour out of 6 are missed entirely and 40 minutes of live programme are left; on a journey with 8 network holes, 15 seconds of reserve leave 4 to be heard, 55 seconds none; with a title and a date, 1 search out of 6 succeeds, with a summary 3, with the full text 6. Real calculation: one hour at 64 kbit/s weighs 28.8 MB. Then the schedule, the locked screen, the car, the RSS feed, rights, the voices of listeners, AI, the archive, tests, and when not to build", excerpt: "Build a radio app that broadcasts and keeps: a schedule held in one single place, a reserve of sound against network holes, a player that lasts with the screen locked, named episodes that people find again, an RSS feed at your own address, a written answer to six failures on the air, and the cases where a microphone, a feed and a page are enough." },
+      ar: { title: "تطبيق راديو في الجزائر (2027): إنشاء إذاعة على الإنترنت وبودكاست، من البث المباشر إلى إعادة الاستماع", subtitle: "البث المباشر يمرّ مرة واحدة، والجرّة تحفظ. أمثلة مركّبة: على الساعة 8:20 تكون فقرتان من ست قد فاتتا كلياً، وتبقى 40 دقيقة من البث المباشر؛ وفي رحلة فيها ثمانية انقطاعات، يترك احتياطي من 15 ثانية أربعة منها مسموعة، ولا يترك احتياطي من 55 ثانية أي انقطاع؛ وبعنوان وتاريخ ينجح بحث واحد من ستة، ومع ملخص ثلاثة، ومع النص الكامل ستة. حساب حقيقي: ساعة عند 64 كيلوبت في الثانية تزن 28.8 ميغابايت. ثم شبكة البرامج، والشاشة المقفلة، والسيارة، وخلاصة RSS، والحقوق، وأصوات المستمعين، والذكاء الاصطناعي، والأرشيف، والتجارب، ومتى لا ينبغي البناء", excerpt: "بناء تطبيق راديو يبثّ ويحفظ: شبكة برامج في مكان واحد، واحتياطي من الصوت لانقطاعات الشبكة، ومشغّل يصمد والشاشة مقفلة، وحلقات مسمّاة يجدها الناس، وخلاصة RSS في عنوانك أنت، وجواب مكتوب لستة أعطال في البث، والحالات التي يكفي فيها ميكروفون وخلاصة وصفحة." }
+    }
+  },
+  {
     id: "438",
     slug: "logiciel-psychologue-algerie-2027-application-psychologue-en-ligne-agenda-seances-notes",
     title: "Logiciel psychologue en Algérie (2027) : agenda, séances en ligne, notes protégées et rappels discrets",

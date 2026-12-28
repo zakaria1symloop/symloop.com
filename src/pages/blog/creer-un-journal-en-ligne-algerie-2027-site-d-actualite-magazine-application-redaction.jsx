@@ -457,6 +457,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre rédaction, votre pire jour', title: 'Où votre dernière erreur est-elle encore écrite ?', body: 'Prenez un article corrigé le mois dernier, et cherchez l’ancien chiffre aux huit endroits. Envoyez-nous ce que vous trouvez, avec les langues et le nombre de personnes qui publient. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/creer-une-application-radio-algerie-2027-web-radio-podcast-direct-reecoute-grille/', kind: 'Radio', name: 'Application radio : direct, réécoute, podcast' },
       { href: '/journaux-algeriens-en-ligne/', kind: 'Liste vérifiée', name: 'Journaux algériens en ligne : sites, langues et PDF' },
       { href: L.wp, kind: 'Choisir', name: 'WordPress, Shopify ou sur mesure' },
       { href: L.refonte, kind: 'Refonte', name: 'Refaire son site sans perdre Google' },
@@ -876,6 +877,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your newsroom, your worst day', title: 'Where is your last mistake still written?', body: 'Take an article corrected last month, and look for the old figure in the eight places. Send us what you find, with the languages and the number of people who publish. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. A written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: '/blog/creer-une-application-radio-algerie-2027-web-radio-podcast-direct-reecoute-grille/', kind: 'Radio', name: 'Radio app: live, catch-up, podcast' },
       { href: '/journaux-algeriens-en-ligne/', kind: 'Verified list', name: 'Algerian newspapers online: websites, languages and PDF' },
       { href: L.wp, kind: 'Choosing', name: 'WordPress, Shopify or custom' },
       { href: L.refonte, kind: 'Redesign', name: 'Redo your site without losing Google' },
@@ -1295,6 +1297,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'هيئة تحريرك وأسوأ أيامك', title: 'أين ما زال آخر خطأ لك مكتوباً؟', body: 'خذ مقالاً صُحّح الشهر الماضي، وابحث عن الرقم القديم في الأماكن الثمانية. أرسل إلينا ما وجدته، مع اللغات وعدد من ينشرون. Symloop، شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق مكتوب قبل البدء، وعرض كل أسبوعين، والكود والحسابات باسمك.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/creer-une-application-radio-algerie-2027-web-radio-podcast-direct-reecoute-grille/', kind: 'راديو', name: 'تطبيق راديو: بث مباشر وإعادة استماع وبودكاست' },
       { href: '/journaux-algeriens-en-ligne/', kind: 'قائمة موثقة', name: 'الجرائد الجزائرية على الإنترنت: المواقع واللغات و PDF' },
       { href: L.wp, kind: 'اختيار', name: 'WordPress أو Shopify أو على المقاس' },
       { href: L.refonte, kind: 'إعادة تصميم', name: 'تجديد الموقع من غير خسارة Google' },
