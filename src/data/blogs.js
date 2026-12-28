@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "444",
+    slug: "creer-une-application-de-paiement-algerie-2027-portefeuille-electronique-transfert-d-argent",
+    title: "Créer une application de paiement en Algérie (2027) : portefeuille électronique, transfert d'argent et registre",
+    subtitle: "Un cercle tourne, le réseau tombe, la personne appuie encore, et trois écrans racontent trois histoires. Avant une ligne de code, la question posée par écrit à la Banque d'Algérie. Puis des exemples construits : sur 40 paiements difficiles, 12 justes sans protection et 40 avec les six ; six états d'un paiement de 1 800 DA et ce que lit chaque côté ; un code redemandé au-dessus de 3 000 DA, 33 paiements en un geste et 15 000 DA exposés en un jour ; huit portes, 30 personnes, et personne ne fait le tour tant qu'aucune sortie n'est ouverte ; 18 écarts le soir, dont 4 vrais. Puis le téléphone perdu, les réclamations, le jour des salaires, la panne, l'IA, la propriété, et quand ne pas construire",
+    excerpt: "Créer une application de paiement dont le solde est une somme de mouvements jamais effacés, où chaque intention a un numéro avant le premier appui, où « on ne sait pas encore » est une vraie réponse, où l'argent peut ressortir, et où l'on commence par demander par écrit à l'autorité.",
+    category: "Software", author: "Symloop Team", date: "2026-12-28", readTime: "39 min", featured: true,
+    tags: ["créer une application de paiement", "application de paiement mobile", "portefeuille électronique", "porte-monnaie électronique", "application de transfert d'argent", "développement application fintech", "registre en partie double", "rapprochement"],
+    metaTitle: "Créer une application de paiement en Algérie (2027) | Symloop",
+    metaDescription: "Créer une application de paiement en Algérie : la question à poser d'abord, un solde toujours juste, le réseau qui tombe, la sortie, et quand ne pas construire.",
+    translations: {
+      en: { title: "E-wallet app development in Algeria (2027): digital wallet, money transfer and the ledger behind them", subtitle: "A circle turns, the network drops, the person presses again, and three screens tell three stories. Before a line of code, the question put in writing to the Bank of Algeria. Then constructed examples: out of 40 difficult payments, 12 right with no protection and 40 with all six; six states of a payment of 1,800 DA and what each side reads; a code asked for again above 3,000 DA, 33 payments in one gesture and 15,000 DA exposed in a day; eight doors, 30 people, and nobody goes all the way round until a way out is open; 18 differences in the evening, 4 of them real. Then the lost phone, complaints, payday, the breakdown, AI, ownership, and when not to build", excerpt: "E-wallet app development where the balance is a sum of movements that are never erased, where each intention has a number before the first press, where “we do not know yet” is a real answer, where money can come out again, and where you start by asking the authority in writing." },
+      ar: { title: "إنشاء تطبيق دفع إلكتروني في الجزائر (2027): محفظة إلكترونية وتحويل الأموال والسجل الذي يحفظ الرصيد", subtitle: "تدور الدائرة، وتنقطع الشبكة، فيضغط الشخص مرة أخرى، وتروي ثلاث شاشات ثلاث قصص. قبل أي سطر من البرنامج، سؤال مكتوب إلى بنك الجزائر. ثم أمثلة مركّبة: من بين 40 دفعة صعبة، 12 صحيحة دون حماية و40 مع الحمايات الست؛ وست حالات لدفعة من 1 800 دينار وما يقرؤه كل طرف؛ ورمز يُطلب فوق 3 000 دينار، و33 دفعة بلمسة واحدة، و15 000 دينار معرَّضة في يوم؛ وثمانية أبواب و30 شخصاً، ولا أحد يُكمل الدورة ما دام لا مخرج مفتوحاً؛ و18 فرقاً في المساء، منها أربعة حقيقية. ثم الهاتف الضائع، والشكاوى، ويوم الرواتب، والعطل، والذكاء الاصطناعي، والملكية، ومتى يكون عدم البناء أفضل", excerpt: "إنشاء تطبيق دفع إلكتروني رصيده مجموع حركات لا تُمحى أبداً، ولكل نية دفع فيه رقم قبل الضغطة الأولى، و«لا نعرف بعد» فيه جواب حقيقي، والمال فيه يستطيع أن يخرج، ويبدأ بسؤال السلطة كتابياً." }
+    }
+  },
+  {
     id: "443",
     slug: "developpement-logiciel-metier-algerie-2027-regles-exceptions-application-metier-sur-mesure",
     title: "Développement logiciel métier en Algérie (2027) : règles, exceptions et application métier sur mesure",
