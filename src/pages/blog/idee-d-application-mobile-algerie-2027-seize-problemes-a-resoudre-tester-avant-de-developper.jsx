@@ -211,6 +211,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Une idée, ou juste un problème', title: 'Parlons de la perte, puis de la première version', body: "Une scène, une personne, une phrase : c'est assez pour commencer à parler. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, code et comptes à votre nom, une démo toutes les deux semaines." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/comment-proteger-une-idee-d-application-algerie-2027-qui-voit-quoi-preuves-datees-comptes-code/', kind: '2027', name: 'Comment protéger une idée d’application' },
       { href: L.mobile, kind: 'Services', name: 'Applications iOS et Android' },
       { href: L.apps, kind: 'Liste', name: 'Applications algériennes vérifiées' },
       { href: L.ia, kind: 'IA', name: "Créer une application avec IA" },
@@ -400,6 +401,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'An idea, or just a problem', title: 'Let us talk about the loss, then the first version', body: 'A scene, a person, a sentence: that is enough to start talking. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, code and accounts in your name, a demo every two weeks.' },
     related: { label: 'Read also', items: [
+      { href: '/blog/comment-proteger-une-idee-d-application-algerie-2027-qui-voit-quoi-preuves-datees-comptes-code/', kind: '2027', name: 'How to protect an app idea: who sees what' },
       { href: L.mobile, kind: 'Services', name: 'iOS and Android apps' },
       { href: L.apps, kind: 'List', name: 'Verified Algerian apps' },
       { href: L.ia, kind: 'AI', name: 'Building an app with AI' },
@@ -589,6 +591,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'فكرة، أو مجرد مشكلة', title: 'لنتحدث عن الخسارة، ثم عن النسخة الأولى', body: 'مشهد وشخص وجملة: هذا يكفي لبداية الحديث. سلّمت ' + I('Symloop') + '، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ' + I('100') + ' مشروع. نطاق مكتوب قبل البداية، والكود والحسابات باسمك، وعرض كل أسبوعين.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/comment-proteger-une-idee-d-application-algerie-2027-qui-voit-quoi-preuves-datees-comptes-code/', kind: '2027', name: 'كيف تحمي فكرة تطبيق: من يرى ماذا' },
       { href: L.mobile, kind: 'خدمات', name: 'تطبيقات ' + I('iOS') + ' و' + I('Android') },
       { href: L.apps, kind: 'قائمة', name: 'تطبيقات جزائرية متحقَّق منها' },
       { href: L.ia, kind: 'ذكاء اصطناعي', name: 'إنشاء تطبيق بالذكاء الاصطناعي' },

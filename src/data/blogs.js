@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "445",
+    slug: "comment-proteger-une-idee-d-application-algerie-2027-qui-voit-quoi-preuves-datees-comptes-code",
+    title: "Comment protéger une idée d'application en Algérie (2027) : qui voit quoi, preuves datées, comptes et code",
+    subtitle: "Deux ans avec une idée, quatre personnes au courant, aucun client, et la seule copie des notes dans un téléphone. Dites le problème à tous, la recette à quelques-uns, les clés à personne. Des exemples construits : douze éléments d'un projet et sept personnes, avec la phrase à dire à chacune ; trente façons de perdre un projet et sept habitudes, 27 fermées et 3 qu'aucune ne ferme ; ce qui se lit dans un téléphone et ce qui reste sur le serveur ; vingt-quatre futurs clients et le coût du silence ; dix-huit mois vus de l'extérieur. Puis le premier message en dix lignes, l'accord de confidentialité, les comptes, le code, l'associé, le nom, l'IA, et les questions à poser à l'INAPI, à l'ONDA et à un avocat",
+    excerpt: "Une idée seule est difficile à protéger. Ce qui se protège, c'est ce que vous en faites et ce que vous tenez : la description datée, le nom, les comptes, le code, les données, et la règle qui reste sur le serveur. Quoi dire, à qui, et quoi garder.",
+    category: "Software", author: "Symloop Team", date: "2026-12-28", readTime: "36 min", featured: true,
+    tags: ["protéger une idée d'application", "protéger une idée de projet", "breveter une application", "protéger une application mobile", "protéger un logiciel", "accord de confidentialité", "secret d'affaires", "comptes et code au nom du client"],
+    metaTitle: "Comment protéger une idée d'application en Algérie (2027)",
+    metaDescription: "Comment protéger une idée d'application : quoi dire à chacun, le premier message en dix lignes, preuves datées, comptes et code à votre nom, INAPI et ONDA.",
+    translations: {
+      en: { title: "How to protect an app idea in Algeria (2027): who sees what, dated records, accounts and code", subtitle: "Two years with an idea, four people in the know, no customer, and the only copy of the notes in a phone. Tell the problem to everybody, the recipe to a few, the keys to nobody. Constructed examples: twelve pieces of a project and seven people, with the sentence to say to each; thirty ways to lose a project and seven habits, 27 closed and 3 that none closes; what can be read in a phone and what stays on the server; twenty-four future customers and the cost of silence; eighteen months seen from outside. Then the first message in ten lines, the NDA, the accounts, the code, the co-founder, the name, AI, and the questions to ask INAPI, ONDA and a lawyer", excerpt: "An idea on its own is hard to protect. What can be protected is what you make of it and what you control: the dated description, the name, the accounts, the code, the data, and the rule that stays on the server. What to say, to whom, and what to keep." },
+      ar: { title: "كيف تحمي فكرة تطبيق في الجزائر (2027): من يرى ماذا، وآثار مؤرَّخة، وحسابات وشيفرة باسمك", subtitle: "فكرة عمرها سنتان، وأربعة أشخاص يعرفونها، ولا زبون واحد، والنسخة الوحيدة من الملاحظات في هاتف. قل المشكلة للجميع، والوصفة للقليل، ولا تعطِ المفاتيح لأحد. أمثلة مركّبة: اثنا عشر عنصراً من مشروع وسبعة أطراف، مع الجملة التي تُقال لكل منها؛ وثلاثون طريقة لضياع مشروع وسبع عادات، 27 حادثة مغلقة وثلاث لا تغلقها أي عادة؛ وما يُقرأ من الهاتف وما يبقى على الخادم؛ و24 زبوناً محتملاً وثمن الصمت؛ وثمانية عشر شهراً من الخارج. ثم الرسالة الأولى في عشرة أسطر، واتفاقية عدم إفشاء، والحسابات، والشيفرة، والشريك المؤسس، والاسم، والذكاء الاصطناعي، والأسئلة التي تُطرح على INAPI وONDA وعلى محامٍ", excerpt: "الفكرة وحدها صعبة الحماية. وما يمكن حمايته هو ما تصنعه منها وما تمسكه بيدك: الوصف المؤرَّخ، والاسم، والحسابات، والشيفرة، والبيانات، والقاعدة التي تبقى على الخادم. ماذا تقول، ولمن، وبماذا تحتفظ." }
+    }
+  },
+  {
     id: "444",
     slug: "creer-une-application-de-paiement-algerie-2027-portefeuille-electronique-transfert-d-argent",
     title: "Créer une application de paiement en Algérie (2027) : portefeuille électronique, transfert d'argent et registre",
