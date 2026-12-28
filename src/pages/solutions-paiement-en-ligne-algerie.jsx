@@ -57,7 +57,7 @@ const CONTENT = {
       ['Peut-on accepter Visa et Mastercard sur un site algérien ?', 'Le CPA (CPAzonepay) et la BDL (International E-Commerce) annoncent une offre pour les cartes internationales. Vérifiez auprès de la banque quels réseaux sont réellement ouverts au moment de votre demande.'],
       ['Comment ajouter ma solution à cette liste ?', 'Écrivez à contact@symloop.com avec le lien de la page qui décrit votre offre pour les marchands. L’inscription est gratuite.'],
     ],
-    related: [['Startups algériennes', '/startups-algeriennes/'], ['Meilleures entreprises informatiques en Algérie', '/entreprises-informatiques-algerie/'], ['Meilleures agences web en Algérie', '/agences-web-algerie/'], ['Nous contacter', '/contact/']],
+    related: [['PayPal, Stripe, Google Play en Algérie', '/paypal-stripe-google-play-chatgpt-algerie/'], ['Startups algériennes', '/startups-algeriennes/'], ['Meilleures entreprises informatiques en Algérie', '/entreprises-informatiques-algerie/'], ['Meilleures agences web en Algérie', '/agences-web-algerie/'], ['Nous contacter', '/contact/']],
   },
   en: {
     title: `Best online payment solutions in Algeria 2027: a verified list of ${N} solutions to accept CIB and Edahabia`,
@@ -84,7 +84,7 @@ const CONTENT = {
       ['Can an Algerian site accept Visa and Mastercard?', 'CPA (CPAzonepay) and BDL (International E-Commerce) announce an offer for international cards. Check with the bank which networks are actually open when you apply.'],
       ['How do I add my solution to this list?', 'Write to contact@symloop.com with the link to the page describing your offer for merchants. Listing is free.'],
     ],
-    related: [['Algerian startups', '/startups-algeriennes/'], ['Best IT companies in Algeria', '/entreprises-informatiques-algerie/'], ['Best web agencies in Algeria', '/agences-web-algerie/'], ['Contact us', '/contact/']],
+    related: [['PayPal, Stripe, Google Play in Algeria', '/paypal-stripe-google-play-chatgpt-algerie/'], ['Algerian startups', '/startups-algeriennes/'], ['Best IT companies in Algeria', '/entreprises-informatiques-algerie/'], ['Best web agencies in Algeria', '/agences-web-algerie/'], ['Contact us', '/contact/']],
   },
   ar: {
     title: `أفضل حلول الدفع الإلكتروني في الجزائر 2027: قائمة موثقة من ${N} حلول لقبول بطاقة CIB والذهبية`,
@@ -111,7 +111,7 @@ const CONTENT = {
       ['هل يمكن لموقع جزائري قبول Visa و Mastercard؟', 'يعلن القرض الشعبي الجزائري (CPAzonepay) وبنك التنمية المحلية (International E-Commerce) عرضاً للبطاقات الدولية. تحققوا لدى البنك من الشبكات المفتوحة فعلاً وقت طلبكم.'],
       ['كيف أضيف حلّي إلى هذه القائمة؟', 'راسلوا contact@symloop.com مع رابط الصفحة التي تصف عرضكم للتجار. الإدراج مجاني.'],
     ],
-    related: [['الشركات الناشئة الجزائرية', '/startups-algeriennes/'], ['أفضل شركات المعلوماتية في الجزائر', '/entreprises-informatiques-algerie/'], ['أفضل وكالات الويب في الجزائر', '/agences-web-algerie/'], ['اتصل بنا', '/contact/']],
+    related: [['باي بال وStripe وGoogle Play في الجزائر', '/paypal-stripe-google-play-chatgpt-algerie/'], ['الشركات الناشئة الجزائرية', '/startups-algeriennes/'], ['أفضل شركات المعلوماتية في الجزائر', '/entreprises-informatiques-algerie/'], ['أفضل وكالات الويب في الجزائر', '/agences-web-algerie/'], ['اتصل بنا', '/contact/']],
   },
 };
 

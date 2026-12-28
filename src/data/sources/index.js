@@ -87,6 +87,7 @@ export const SOURCE_PAGES = [
   { slug: 'freelance-algerie', verifiedOn: '2026-12-03', group: 'ecosystem', title: { fr: 'Plateformes de freelance', en: 'Freelance platforms', ar: 'منصات العمل الحر' } },
   { slug: 'applications-transport-algerie', verifiedOn: '2026-12-03', group: 'apps', title: { fr: 'Applications de transport', en: 'Transport apps', ar: 'تطبيقات النقل' } },
   { slug: 'sites-vente-voiture-algerie', verifiedOn: '2026-12-03', group: 'apps', title: { fr: 'Sites de vente de voitures', en: 'Car-sale sites', ar: 'مواقع بيع السيارات' } },
+  { slug: 'paypal-stripe-google-play-chatgpt-algerie', verifiedOn: '2026-12-28', group: 'ecosystem', title: { fr: 'PayPal, Stripe, Google Play, ChatGPT : services disponibles en Algérie', en: 'PayPal, Stripe, Google Play, ChatGPT: services available in Algeria', ar: 'باي بال وStripe وGoogle Play وChatGPT: الخدمات المتاحة في الجزائر' } },
   { slug: 'plateformes-produits-numeriques-algerie', verifiedOn: '2026-12-03', group: 'apps', title: { fr: 'Plateformes pour vendre des produits numériques', en: 'Platforms to sell digital products', ar: 'منصات بيع المنتجات الرقمية' } },
   { slug: 'sites-emploi-algerie', verifiedOn: '2026-12-03', group: 'apps', title: { fr: 'Sites d’emploi et de recrutement', en: 'Job and recruitment sites', ar: 'مواقع التوظيف' } },
   { slug: 'sites-immobiliers-algerie', verifiedOn: '2026-12-02', group: 'apps', title: { fr: 'Sites et applications immobiliers', en: 'Property websites and apps', ar: 'مواقع وتطبيقات العقارات' } },

@@ -74,6 +74,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Décrivez votre SaaS', title: "Le métier visé, ce que le client perd chaque mois, et la date à laquelle vous voulez vos dix premiers payeurs. Nous vous dirons en quelques jours si le segment tient, ce que le produit doit contenir, et le prix total écrit.", body: "Symloop conçoit des plateformes SaaS pour l'Algérie : web et application mobile, facturation en dinars et paiement CIB/Edahabia intégrés, codes revendeurs, hébergement documenté, relances et support par IA en arabe et en français. Ingénieurs seniors à Alger et Sétif, cadrage écrit, code à votre nom, accompagnement de la démarche web-marchand." },
     related: { label: 'À lire ensuite', items: [
+      { href: '/paypal-stripe-google-play-chatgpt-algerie/', kind: 'Liste vérifiée', name: 'PayPal, Stripe, Google Play, ChatGPT en Algérie : ce que disent les pages officielles' },
       { href: '/blog/lancer-startup-tech-algerie-depuis-france-diaspora-2026/', kind: 'Guide', name: 'Lancer une startup tech en Algérie depuis la France' },
       { href: '/blog/label-startup-algerie-2026-conditions-dossier-avantages/', kind: 'Guide', name: 'Le label startup en Algérie : conditions, dossier, avantages' },
       { href: '/blog/payer-cloud-ia-depuis-algerie-carte-internationale-solutions-2026/', kind: 'Problème', name: "Payer le cloud et l'IA depuis l'Algérie" },
@@ -146,6 +147,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Describe your SaaS', title: 'The trade you target, what the customer loses every month, and the date you want your first ten payers. Within days we will tell you whether the segment holds, what the product must contain, and the written total price.', body: 'Symloop designs SaaS platforms for Algeria: web and mobile app, invoicing in dinars and CIB/Edahabia payment built in, reseller codes, documented hosting, AI reminders and support in Arabic and French. Senior engineers in Algiers and Setif, written scoping, code in your name, support through the online-merchant process.' },
     related: { label: 'Read next', items: [
+      { href: '/paypal-stripe-google-play-chatgpt-algerie/', kind: 'Verified list', name: 'PayPal, Stripe, Google Play, ChatGPT in Algeria: what the official pages say' },
       { href: '/blog/lancer-startup-tech-algerie-depuis-france-diaspora-2026/', kind: 'Guide', name: 'Launching a tech startup in Algeria from France' },
       { href: '/blog/label-startup-algerie-2026-conditions-dossier-avantages/', kind: 'Guide', name: 'The startup label in Algeria: conditions, file, benefits' },
       { href: '/blog/payer-cloud-ia-depuis-algerie-carte-internationale-solutions-2026/', kind: 'Problem', name: 'Paying for cloud and AI from Algeria' },
@@ -218,6 +220,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'صف مشروع SaaS الخاص بك', title: 'المهنة المستهدفة، ما يخسره الزبون كل شهر، والتاريخ الذي تريد فيه أول عشرة دافعين. سنخبرك خلال أيام إن كان القطاع يصمد، وما يجب أن يحتويه المنتج، والسعر الإجمالي المكتوب.', body: 'تصمم سيملوب منصات SaaS للجزائر: ويب وتطبيق جوّال، فوترة بالدينار ودفع CIB/الذهبية مدمجان، رموز موزعين، استضافة موثّقة، تذكيرات ودعم بالذكاء الاصطناعي بالعربية والفرنسية. مهندسون خبراء في الجزائر وسطيف، تأطير مكتوب، كود باسمك، مرافقة في إجراء التاجر الإلكتروني.' },
     related: { label: 'اقرأ بعد ذلك', items: [
+      { href: '/paypal-stripe-google-play-chatgpt-algerie/', kind: 'قائمة موثقة', name: 'باي بال وStripe وGoogle Play وChatGPT في الجزائر: ما تقوله الصفحات الرسمية' },
       { href: '/blog/lancer-startup-tech-algerie-depuis-france-diaspora-2026/', kind: 'دليل', name: 'إطلاق ستارت-أب تقنية في الجزائر من فرنسا' },
       { href: '/blog/label-startup-algerie-2026-conditions-dossier-avantages/', kind: 'دليل', name: 'علامة ستارت-أب في الجزائر: الشروط، الملف، المزايا' },
       { href: '/blog/payer-cloud-ia-depuis-algerie-carte-internationale-solutions-2026/', kind: 'مشكلة', name: 'الدفع للسحابة والذكاء الاصطناعي من الجزائر' },

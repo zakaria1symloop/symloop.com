@@ -58,7 +58,7 @@ const CONTENT = {
       ['Comment créer sa propre plateforme de vente de produits numériques ?', 'Décidez d’abord ce qui est livré (fichier, accès, licence) et ce qui prouve le droit d’accès. Puis le paiement, la livraison automatique après confirmation, la reprise en cas d’échec, les remboursements et la protection des fichiers. Nos guides détaillent ces étapes.'],
       ['Comment ajouter une plateforme à cette page ?', 'Écrivez à contact@symloop.com avec le lien d’une page datée. L’inscription est gratuite.'],
     ],
-    related: [['La tech en Algérie : toutes nos listes', '/tech-algerie/'], ['Créer une plateforme de formation en ligne', ELEARN], ['Créer une plateforme en ligne', PLATFORM], ['Créer une marketplace', MARKET], ['Cours en ligne en Algérie', '/cours-en-ligne-algerie/'], ['Créer sa boutique en ligne', '/creer-boutique-en-ligne-algerie/'], ['Paiement en ligne', '/solutions-paiement-en-ligne-algerie/'], ['Ce que Symloop construit', '/services/software-engineering/']],
+    related: [['La tech en Algérie : toutes nos listes', '/tech-algerie/'], ['Créer une plateforme de formation en ligne', ELEARN], ['Créer une plateforme en ligne', PLATFORM], ['Créer une marketplace', MARKET], ['Cours en ligne en Algérie', '/cours-en-ligne-algerie/'], ['Créer sa boutique en ligne', '/creer-boutique-en-ligne-algerie/'], ['Paiement en ligne', '/solutions-paiement-en-ligne-algerie/'], ['PayPal, Stripe, Google Play en Algérie', '/paypal-stripe-google-play-chatgpt-algerie/'], ['Ce que Symloop construit', '/services/software-engineering/']],
   },
   en: {
     title: `Platforms to sell digital products in Algeria (2027): ${M} verified platforms`,
@@ -83,7 +83,7 @@ const CONTENT = {
       ['How do I create my own platform to sell digital products?', 'First decide what is delivered (file, access, licence) and what proves the right of access. Then payment, automatic delivery after confirmation, retry on failure, refunds and file protection. Our guides detail these steps.'],
       ['How do I add a platform to this page?', 'Write to contact@symloop.com with the link to a dated page. Listing is free.'],
     ],
-    related: [['Tech in Algeria: all our lists', '/tech-algerie/'], ['Creating an online training platform', ELEARN], ['Creating an online platform', PLATFORM], ['Creating a marketplace', MARKET], ['Online courses in Algeria', '/cours-en-ligne-algerie/'], ['Creating an online store', '/creer-boutique-en-ligne-algerie/'], ['Online payment', '/solutions-paiement-en-ligne-algerie/'], ['What Symloop builds', '/services/software-engineering/']],
+    related: [['Tech in Algeria: all our lists', '/tech-algerie/'], ['Creating an online training platform', ELEARN], ['Creating an online platform', PLATFORM], ['Creating a marketplace', MARKET], ['Online courses in Algeria', '/cours-en-ligne-algerie/'], ['Creating an online store', '/creer-boutique-en-ligne-algerie/'], ['Online payment', '/solutions-paiement-en-ligne-algerie/'], ['PayPal, Stripe, Google Play in Algeria', '/paypal-stripe-google-play-chatgpt-algerie/'], ['What Symloop builds', '/services/software-engineering/']],
   },
   ar: {
     title: `منصات بيع المنتجات الرقمية في الجزائر (2027): ${M} منصات موثقة`,
@@ -108,7 +108,7 @@ const CONTENT = {
       ['كيف أنشئ منصتي الخاصة لبيع المنتجات الرقمية؟', 'حددوا أولاً ما يُسلَّم (ملف أو دخول أو ترخيص) وما يثبت حق الدخول. ثم الدفع، والتسليم الآلي بعد التأكيد، وإعادة المحاولة عند الفشل، والاسترجاع، وحماية الملفات. وتفصّل أدلتنا هذه الخطوات.'],
       ['كيف أضيف منصة إلى هذه الصفحة؟', 'راسلوا contact@symloop.com مع رابط صفحة مؤرخة. الإدراج مجاني.'],
     ],
-    related: [['التكنولوجيا في الجزائر: كل قوائمنا', '/tech-algerie/'], ['إنشاء منصة تكوين عبر الإنترنت', ELEARN], ['إنشاء منصة إلكترونية', PLATFORM], ['إنشاء سوق إلكتروني', MARKET], ['الدروس عبر الإنترنت في الجزائر', '/cours-en-ligne-algerie/'], ['إنشاء متجر إلكتروني', '/creer-boutique-en-ligne-algerie/'], ['الدفع الإلكتروني', '/solutions-paiement-en-ligne-algerie/'], ['ما تبنيه Symloop', '/services/software-engineering/']],
+    related: [['التكنولوجيا في الجزائر: كل قوائمنا', '/tech-algerie/'], ['إنشاء منصة تكوين عبر الإنترنت', ELEARN], ['إنشاء منصة إلكترونية', PLATFORM], ['إنشاء سوق إلكتروني', MARKET], ['الدروس عبر الإنترنت في الجزائر', '/cours-en-ligne-algerie/'], ['إنشاء متجر إلكتروني', '/creer-boutique-en-ligne-algerie/'], ['الدفع الإلكتروني', '/solutions-paiement-en-ligne-algerie/'], ['باي بال وStripe وGoogle Play في الجزائر', '/paypal-stripe-google-play-chatgpt-algerie/'], ['ما تبنيه Symloop', '/services/software-engineering/']],
   },
 };
 export default function Page({ locale }) {
