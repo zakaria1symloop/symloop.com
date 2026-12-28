@@ -497,6 +497,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Le filet passe, la jarre garde', title: 'Retrouve-t-on votre émission de ce matin ?', body: 'Demandez à quelqu’un de chercher le nom de votre dernier invité, puis dites-nous ce qui s’affiche. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/creer-une-plateforme-de-streaming-algerie-2027-application-video-vod-chaine-tv-en-ligne-abonnes/', kind: 'Vidéo', name: 'Créer une plateforme de streaming' },
       { href: L.journal, kind: 'Média', name: 'Créer un journal en ligne et sa rédaction' },
       { href: L.transcription, kind: 'IA', name: 'Transcrire de l’audio en texte, en arabe et en darija' },
       { href: L.formation, kind: 'Leçons', name: 'Créer une plateforme de formation en ligne' },
@@ -955,6 +956,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'The stream passes, the jar keeps', title: 'Can people find this morning’s show?', body: 'Ask somebody to search for the name of your latest guest, then tell us what appears. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: '/blog/creer-une-plateforme-de-streaming-algerie-2027-application-video-vod-chaine-tv-en-ligne-abonnes/', kind: 'Video', name: 'Creating a streaming platform' },
       { href: L.journal, kind: 'Media', name: 'Creating an online newspaper and its newsroom' },
       { href: L.transcription, kind: 'AI', name: 'Turning audio into text, in Arabic and Darija' },
       { href: L.formation, kind: 'Lessons', name: 'Creating an online training platform' },
@@ -1413,6 +1415,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'الساقية تمرّ، والجرّة تحفظ', title: 'هل يجد الناس حصة هذا الصباح؟', body: 'اطلب من شخص أن يبحث عن اسم آخر ضيف لك، ثم قل لنا ما الذي يظهر. Symloop، شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق عمل مكتوب قبل البدء، وعرض كل أسبوعين، والشيفرة والحسابات باسمك.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/creer-une-plateforme-de-streaming-algerie-2027-application-video-vod-chaine-tv-en-ligne-abonnes/', kind: 'الفيديو', name: 'إنشاء منصة بث' },
       { href: L.journal, kind: 'إعلام', name: 'إنشاء جريدة إلكترونية وغرفة تحريرها' },
       { href: L.transcription, kind: 'ذكاء اصطناعي', name: 'تحويل الصوت إلى نص، بالعربية وبالدارجة' },
       { href: L.formation, kind: 'دروس', name: 'إنشاء منصة تكوين على الإنترنت' },
