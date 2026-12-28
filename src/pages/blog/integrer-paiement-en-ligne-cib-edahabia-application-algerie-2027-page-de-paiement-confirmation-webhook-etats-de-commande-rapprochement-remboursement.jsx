@@ -120,6 +120,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Envoyez-nous ce que vous vendez et à qui', title: "Commerçant en Algérie ou fondateur en France : nous intégrons le paiement CIB et Edahabia dans votre application sans perdre un paiement ni en compter un deux fois", body: "Symloop construit des applications et des plateformes en production pour les entreprises en Algérie et les fondateurs installés en France, et y intègre le paiement par carte : machine à états de la commande, montants côté serveur, page de paiement hébergée, confirmation à la source, webhook signé, clé d'idempotence, expiration, rapprochement du relevé, remboursement par API, environnement de test puis pilote à petits montants. Code et documentation dans votre dépôt ; une démonstration toutes les deux semaines." },
     related: { label: 'À lire aussi', items: [
+      { href: '/terminal-de-paiement-tpe-algerie/', kind: 'Liste', name: 'TPE en Algérie : où demander un terminal' },
       { href: L.caisse, kind: '2027', name: 'La caisse : QR, carte, TPE et rapprochement' },
       { href: L.saas, kind: '2027', name: 'Lancer un SaaS : abonnement et paiement' },
       { href: L.offline, kind: '2027', name: 'Application hors ligne et idempotence' },
@@ -216,6 +217,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Send us what you sell and to whom', title: 'Merchant in Algeria or founder in France: we integrate CIB and Edahabia payment into your application without losing a payment or counting one twice', body: 'Symloop builds applications and platforms in production for companies in Algeria and founders settled in France, and integrates card payment into them: order state machine, server-side amounts, hosted payment page, confirmation at the source, signed webhook, idempotency key, expiry, statement reconciliation, refund through the API, test environment then small-amount pilot. Code and documentation in your repository; a demo every two weeks.' },
     related: { label: 'Read next', items: [
+      { href: '/terminal-de-paiement-tpe-algerie/', kind: 'List', name: 'Payment terminals in Algeria: where to apply' },
       { href: L.caisse, kind: '2027', name: 'Point of sale: QR, card, terminal and reconciliation' },
       { href: L.saas, kind: '2027', name: 'Launching a SaaS: subscription and payment' },
       { href: L.offline, kind: '2027', name: 'Offline application and idempotency' },
@@ -312,6 +314,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أرسلوا لنا ما تبيعون ولمن', title: 'تاجر في الجزائر أو مؤسس في فرنسا: ندمج الدفع ببطاقة CIB والذهبية في تطبيقكم دون ضياع دفعة أو عدّها مرتين', body: 'تبني Symloop تطبيقات ومنصات في الإنتاج للشركات في الجزائر والمؤسسين المقيمين في فرنسا، وتدمج فيها الدفع بالبطاقة: آلة حالات الطلبية، المبالغ في الخادم، صفحة دفع مستضافة، تأكيد من المصدر، webhook موقَّع، مفتاح عدم تكرار، انتهاء، مطابقة الكشف، استرداد عبر الواجهة، بيئة اختبار ثم تجريب بمبالغ صغيرة. الكود والوثائق في مستودعكم؛ وعرض كل أسبوعين.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/terminal-de-paiement-tpe-algerie/', kind: 'قائمة', name: 'جهاز الدفع الإلكتروني TPE في الجزائر: أين تطلبه' },
       { href: L.caisse, kind: '2027', name: 'الصندوق: QR، البطاقة، الجهاز والمطابقة' },
       { href: L.saas, kind: '2027', name: 'إطلاق SaaS: الاشتراك والدفع' },
       { href: L.offline, kind: '2027', name: 'تطبيق دون اتصال وعدم التكرار' },

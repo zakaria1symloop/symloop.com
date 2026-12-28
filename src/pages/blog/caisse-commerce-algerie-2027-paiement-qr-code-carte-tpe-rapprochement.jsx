@@ -85,6 +85,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Décrivez votre commerce', title: "Supérette, boutique, café, pharmacie, chaîne ou caisse à lancer pour d'autres commerçants : le nombre de caisses et de magasins, la part des paiements par carte et QR aujourd'hui, votre banque et votre terminal. Nous vous rendons le périmètre, le calendrier et le prix total, écrits, avant de commencer.", body: "Symloop construit des caisses, des systèmes de rapprochement des paiements, des carnets de crédit numériques et des tableaux de bord pour les commerces et chaînes algériens, en arabe, en français et en anglais. Ingénieurs seniors à Alger et Sétif, prix total et calendrier écrits, serveur et données à votre nom." },
     related: { label: 'À lire ensuite', items: [
+      { href: '/terminal-de-paiement-tpe-algerie/', kind: 'Liste', name: 'TPE en Algérie : où demander un terminal' },
       { href: '/blog/gerer-son-commerce-en-algerie-depuis-la-france-2027-caisse-stock-ventes-a-distance/', kind: '2027', name: 'Gérer son commerce en Algérie depuis la France en 2027' },
       { href: '/blog/caisse-pos-restaurant-commandes-salle-cuisine-algerie-2026/', kind: 'Caisse', name: 'Caisse de restaurant : commandes, salle et cuisine' },
       { href: '/blog/digitaliser-pme-algerie-2027-feuille-de-route-12-mois-par-ou-commencer/', kind: '2027', name: 'Digitaliser une PME en Algérie en 2027' },
@@ -168,6 +169,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Tell us about your shop', title: 'Grocery store, shop, café, pharmacy, chain, or a till to launch for other retailers: the number of tills and shops, today’s share of card and QR payments, your bank and your terminal. We send back the scope, the calendar and the total price, in writing, before we start.', body: 'Symloop builds tills, payment reconciliation systems, digital credit tabs and dashboards for Algerian shops and chains, in Arabic, French and English. Senior engineers in Algiers and Sétif, total price and calendar in writing, server and data in your name.' },
     related: { label: 'Read next', items: [
+      { href: '/terminal-de-paiement-tpe-algerie/', kind: 'List', name: 'Payment terminals in Algeria: where to apply' },
       { href: '/blog/gerer-son-commerce-en-algerie-depuis-la-france-2027-caisse-stock-ventes-a-distance/', kind: '2027', name: 'Running a business in Algeria from France in 2027' },
       { href: '/blog/caisse-pos-restaurant-commandes-salle-cuisine-algerie-2026/', kind: 'Till', name: 'Restaurant tills: orders, floor and kitchen' },
       { href: '/blog/digitaliser-pme-algerie-2027-feuille-de-route-12-mois-par-ou-commencer/', kind: '2027', name: 'Digitalising an SME in Algeria in 2027' },
@@ -251,6 +253,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'صف لنا محلك', title: "محل مواد غذائية، أو متجر، أو مقهى، أو صيدلية، أو سلسلة، أو صندوق للإطلاق لتجار آخرين: عدد الصناديق والمحلات، وحصة المدفوعات بالبطاقة والـQR اليوم، وبنكك وجهازك. نعيد إليك النطاق والجدول والسعر الإجمالي مكتوبة قبل البدء.", body: "تبني Symloop الصناديق وأنظمة مطابقة المدفوعات ودفاتر الكريدي الرقمية ولوحات القيادة للمحلات والسلاسل الجزائرية، بالعربية والفرنسية والإنجليزية. مهندسون ذوو خبرة في الجزائر العاصمة وسطيف، سعر إجمالي وجدول مكتوبان، والخادم والبيانات باسمك." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/terminal-de-paiement-tpe-algerie/', kind: 'قائمة', name: 'جهاز الدفع الإلكتروني TPE في الجزائر: أين تطلبه' },
       { href: '/blog/gerer-son-commerce-en-algerie-depuis-la-france-2027-caisse-stock-ventes-a-distance/', kind: '2027', name: 'تسيير تجارتك في الجزائر من فرنسا سنة 2027' },
       { href: '/blog/caisse-pos-restaurant-commandes-salle-cuisine-algerie-2026/', kind: 'صندوق', name: 'صندوق المطعم: الطلبات والقاعة والمطبخ' },
       { href: '/blog/digitaliser-pme-algerie-2027-feuille-de-route-12-mois-par-ou-commencer/', kind: '2027', name: 'رقمنة المؤسسة الصغيرة والمتوسطة في الجزائر سنة 2027' },
