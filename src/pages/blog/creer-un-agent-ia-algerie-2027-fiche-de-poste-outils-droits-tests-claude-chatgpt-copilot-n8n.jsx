@@ -378,6 +378,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'De la démonstration à la première vraie nuit', title: 'Quel message ne doit jamais entrer dans la cabine ?', body: 'Racontez-nous une demande de client et la personne qui y répond aujourd’hui, nous partirons de là. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/formation-intelligence-artificielle-algerie/', kind: 'Liste vérifiée', name: 'Formation en intelligence artificielle en Algérie : écoles et cours' },
       { href: L.commencer, kind: 'Commencer', name: 'Un agent IA dans mon entreprise : par où commencer' },
       { href: L.erp, kind: 'ERP', name: 'Un agent IA dans l’ERP : lire, écrire, approuver' },
       { href: L.mesurer, kind: 'Essais', name: 'Mesurer qu’une IA marche avant la production' },
@@ -719,6 +720,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'From the demonstration to the first real night', title: 'Which message must never enter the cabin?', body: 'Tell us about one customer request and the person who answers it today, and we will start from there. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: '/formation-intelligence-artificielle-algerie/', kind: 'Verified list', name: 'AI training in Algeria: schools and courses' },
       { href: L.commencer, kind: 'Starting', name: 'An AI agent in my company: where to start' },
       { href: L.erp, kind: 'ERP', name: 'An AI agent in the ERP: read, write, approve' },
       { href: L.mesurer, kind: 'Tests', name: 'Measuring that an AI works before production' },
@@ -1060,6 +1062,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'من العرض إلى أول ليلة حقيقية', title: 'أي رسالة لا يجب أن تدخل المقصورة أبداً؟', body: 'احكوا لنا عن طلب زبون وعن الشخص الذي يجيب عنه اليوم، ومنه ننطلق. Symloop، شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق مكتوب قبل البدء، وعرض كل أسبوعين، والشيفرة والحسابات باسمكم.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/formation-intelligence-artificielle-algerie/', kind: 'قائمة موثقة', name: 'تخصص الذكاء الاصطناعي في الجزائر: مدارس وتكوينات' },
       { href: L.commencer, kind: 'البداية', name: 'وكيل ذكاء اصطناعي في شركتي: من أين أبدأ' },
       { href: L.erp, kind: 'ERP', name: 'وكيل ذكاء اصطناعي داخل ERP: يقرأ ويكتب بموافقة' },
       { href: L.mesurer, kind: 'الاختبار', name: 'قياس أن الذكاء الاصطناعي يعمل قبل الإنتاج' },
