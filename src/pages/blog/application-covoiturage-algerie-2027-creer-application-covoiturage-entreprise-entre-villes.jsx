@@ -383,6 +383,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Un site, un poste, deux quartiers', title: 'Ce soir, si une voiture part plus tôt, qui le saura à temps ?', body: 'Envoyez-nous quatre nombres : vos personnes, vos voitures, vos places, et combien habitent le même quartier à la même heure. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/application-parking-algerie-2027-logiciel-gestion-parking-reservation-barriere-lecture-plaque/', kind: 'Parking', name: 'Application parking : places, barrière et sortie' },
       { href: L.briques, kind: 'Fondateurs', name: 'Une application comme Uber ou Yango : les briques' },
       { href: L.voyageurs, kind: 'Transport', name: 'Transporteur de voyageurs : billets, caisse, colis' },
       { href: L.planning, kind: 'Équipes', name: 'Planning : qui travaille demain ?' },
@@ -726,6 +727,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'One site, one shift, two areas', title: 'Tonight, if a car leaves early, who will know in time?', body: 'Send us four numbers: your people, your cars, your places, and how many live in the same area at the same hour. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demonstration every two weeks, code and accounts in your name.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/application-parking-algerie-2027-logiciel-gestion-parking-reservation-barriere-lecture-plaque/', kind: 'Car parks', name: 'Parking app: spaces, barrier and exit' },
       { href: L.briques, kind: 'Founders', name: 'An app like Uber or Yango: the building blocks' },
       { href: L.voyageurs, kind: 'Transport', name: 'Passenger carrier: tickets, cash desk, parcels' },
       { href: L.planning, kind: 'Teams', name: 'Planning: who works tomorrow?' },
@@ -1069,6 +1071,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'موقع واحد، ومناوبة واحدة، وحيّان', title: 'هذا المساء، إن غادرت سيارة باكراً، فمن سيعرف في الوقت المناسب؟', body: 'أرسلوا إلينا أربعة أرقام: أشخاصكم، وسياراتكم، وأماكنكم، وكم شخصاً يسكنون الحي نفسه في الساعة نفسها. Symloop، شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق مكتوب قبل البدء، وعرض حيّ كل أسبوعين، والبرنامج والحسابات باسمكم.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-parking-algerie-2027-logiciel-gestion-parking-reservation-barriere-lecture-plaque/', kind: 'المواقف', name: 'تطبيق مواقف السيارات: الأماكن والحاجز والخروج' },
       { href: L.briques, kind: 'للمؤسسين', name: 'تطبيق مثل أوبر أو يانغو: اللبنات' },
       { href: L.voyageurs, kind: 'النقل', name: 'ناقل المسافرين: تذاكر وصندوق وطرود' },
       { href: L.planning, kind: 'الفرق', name: 'التخطيط: من يعمل غداً؟' },

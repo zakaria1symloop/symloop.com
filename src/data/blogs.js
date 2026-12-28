@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "441",
+    slug: "application-parking-algerie-2027-logiciel-gestion-parking-reservation-barriere-lecture-plaque",
+    title: "Application parking en Algérie (2027) : gestion des places, réservation, barrière et lecture de plaque",
+    subtitle: "Le panneau dit complet, et sept places sont vides. Exemples construits : à 17 h 20 le compteur affiche 112 véhicules quand 93 sont garés dans 100 places, et corriger une seule erreur porte l'écart de 19 à 25 ; aucune méthode, du ticket à la lecture de plaque, ne fait passer les dix arrivées difficiles ; 120 abonnements pour 100 places renvoient six véhicules à 11 h, et 74 places sont vides à 20 h ; à la sortie, passer de 15 à 12 secondes par véhicule ramène la file de 9 à 4. Puis la réservation, les places réservées, les motos, le paiement, l'application du gardien sans réseau, le boîtier local, les plaques et les images, et quand un carnet de tickets suffit",
+    excerpt: "Construire une application parking qui regarde ses places et pas seulement sa barrière : un compteur que l'on corrige avec une trace, une réservation que l'on tient vraiment, une sortie qui avance, six incidents avec leur réponse écrite, une barrière qui peut toujours s'ouvrir, et les cas où un carnet de tickets numérotés suffit.",
+    category: "Software", author: "Symloop Team", date: "2026-12-28", readTime: "35 min", featured: true,
+    tags: ["application parking", "logiciel parking", "logiciel gestion parking", "système de gestion de parking", "parking intelligent", "réservation parking", "barrière parking", "lecture de plaque d'immatriculation"],
+    metaTitle: "Application parking en Algérie (2027) : gestion et barrière | Symloop",
+    metaDescription: "Application parking en Algérie : places, réservation, barrière et lecture de plaque, un compteur que l'on corrige, et quand un carnet de tickets suffit.",
+    translations: {
+      en: { title: "Parking app in Algeria (2027): spaces, reservation, barrier and licence plate recognition", subtitle: "The panel says full, and seven spaces are empty. Constructed examples: at 17:20 the counter shows 112 vehicles when 93 are parked in 100 spaces, and correcting one single error takes the gap from 19 to 25; no method, from the ticket to plate reading, lets all ten difficult arrivals through; 120 subscriptions for 100 spaces send six vehicles away at 11:00, and 74 spaces are empty at 20:00; at the exit, going from 15 to 12 seconds per vehicle brings the queue from 9 down to 4. Then reservation, reserved spaces, motorbikes, payment, the guard's app without a network, the local box, plates and pictures, and when a ticket book is enough", excerpt: "Build a parking app that watches its spaces and not only its barrier: a counter corrected with a trace, a reservation that is really held, an exit that keeps moving, six incidents with their written answer, a barrier that can always open, and the cases where a book of numbered tickets is enough." },
+      ar: { title: "تطبيق مواقف السيارات في الجزائر (2027): إدارة الأماكن والحجز والحاجز وقراءة لوحة الترقيم", subtitle: "اللافتة تقول ممتلئ، وسبعة أماكن فارغة. أمثلة مركّبة: على الساعة 17:20 يُظهر العدّاد 112 مركبة بينما 93 مركونة في مئة مكان، وتصحيح خطأ واحد يرفع الفارق من 19 إلى 25؛ ولا توجد طريقة، من التذكرة إلى قراءة اللوحة، تُمرّر حالات الوصول الصعبة العشر كلها؛ و120 اشتراكاً لمئة مكان تُرجع ست مركبات على الساعة 11:00، بينما يكون 74 مكاناً فارغاً على الساعة 20:00؛ وعند المخرج، ينزل الطابور من تسع مركبات إلى أربع حين ننتقل من 15 إلى 12 ثانية لكل مركبة. ثم الحجز، والأماكن المخصّصة، والدراجات النارية، والدفع، وتطبيق الحارس بلا شبكة، والعلبة المحلية، واللوحات والصور، ومتى يكفي دفتر تذاكر", excerpt: "بناء تطبيق مواقف السيارات الذي ينظر إلى أماكنه لا إلى حاجزه فقط: عدّاد يُصحَّح مع أثر، وحجز يُحتفظ به فعلاً، وخروج يتقدّم، وستة حوادث لكل منها جواب مكتوب، وحاجز يمكن فتحه دائماً، والحالات التي يكفي فيها دفتر تذاكر مرقّمة." }
+    }
+  },
+  {
     id: "440",
     slug: "logiciel-ambulance-algerie-2027-application-transport-sanitaire-regulation-equipages-trajets",
     title: "Logiciel ambulance en Algérie (2027) : transport sanitaire, régulation, équipages et trajets",
