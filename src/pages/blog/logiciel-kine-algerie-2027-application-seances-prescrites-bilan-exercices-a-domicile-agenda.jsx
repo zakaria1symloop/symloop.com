@@ -291,6 +291,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre logiciel kiné', title: 'Parlons de votre agenda, de vos prescriptions et de vos patients', body: 'Envoyez trois lignes : le nombre de praticiens et de tables, si vous faites des séances à domicile, et ce qui vous fait perdre le plus de temps. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/logiciel-psychologue-algerie-2027-application-psychologue-en-ligne-agenda-seances-notes/', kind: '2027', name: 'Logiciel psychologue : agenda, notes à part, rappels discrets' },
       { href: L.cabinet, kind: 'Cabinet médical', name: 'Logiciel de gestion de cabinet médical : agenda, dossier patient, qui voit quoi' },
       { href: L.resa, kind: 'Réservation', name: 'Même créneau réservé deux fois : créneaux, verrou, liste d’attente, rappels' },
       { href: L.horsligne, kind: 'Hors ligne', name: 'Application hors ligne : base locale, file d’attente, conflits' },
@@ -563,6 +564,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your physiotherapy software', title: 'Let’s talk about your diary, your prescriptions and your patients', body: 'Send three lines: the number of practitioners and tables, whether you do home visits, and what costs you the most time. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. A written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: '/blog/logiciel-psychologue-algerie-2027-application-psychologue-en-ligne-agenda-seances-notes/', kind: '2027', name: 'Psychologist software: diary, notes kept apart, discreet reminders' },
       { href: L.cabinet, kind: 'Medical practice', name: 'Medical practice management software: diary, patient file, who sees what' },
       { href: L.resa, kind: 'Booking', name: 'The same slot booked twice: slots, lock, waiting list, reminders' },
       { href: L.horsligne, kind: 'Offline', name: 'Offline app: local database, queue, conflicts' },
@@ -835,6 +837,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'برنامج عيادتكم', title: 'لنتحدث عن جدول مواعيدكم، ووصفاتكم، ومرضاكم', body: `أرسلوا ثلاثة أسطر: عدد المعالجين والطاولات، وهل تقومون بزيارات منزلية، وما يأخذ أكثر وقتكم. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I(100)} مشروع. نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسمكم.` },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/logiciel-psychologue-algerie-2027-application-psychologue-en-ligne-agenda-seances-notes/', kind: '2027', name: 'برنامج للأخصائي النفسي: المواعيد والملاحظات والتذكيرات' },
       { href: L.cabinet, kind: 'العيادة الطبية', name: 'برنامج تسيير العيادة الطبية: جدول المواعيد، وملف المريض، ومن يرى ماذا' },
       { href: L.resa, kind: 'الحجز', name: 'الموعد نفسه محجوز مرتين: المواعيد، والقفل، وقائمة الانتظار، والتذكيرات' },
       { href: L.horsligne, kind: 'دون شبكة', name: 'التطبيق الذي يعمل دون شبكة: قاعدة محلية، وطابور، وتعارضات' },

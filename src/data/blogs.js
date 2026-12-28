@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "438",
+    slug: "logiciel-psychologue-algerie-2027-application-psychologue-en-ligne-agenda-seances-notes",
+    title: "Logiciel psychologue en Algérie (2027) : agenda, séances en ligne, notes protégées et rappels discrets",
+    subtitle: "La porte du cabinet ferme bien, le secret peut sortir par un rappel, un agenda ou une salle d'attente. Exemples construits : sur 12 éléments d'un dossier, le secrétariat en voit 6, 3 en partie et 3 lui sont fermés ; 10 minutes de pause donnent 6 séances et 3 croisements, 25 minutes 6 séances et aucun ; le rappel de la scène apprend 4 choses sur 6 à un voisin de bureau ; un rappel 24 heures avant rend 9 créneaux sur 12 à temps, 72 heures avant 6. Puis les notes à part, les enfants, la séance en ligne et ses imprévus, l'urgence, l'IA, la plateforme, les essais, et quand ne pas construire",
+    excerpt: "Construire un logiciel de psychologue qui laisse passer ce qu'il faut, et rien de plus : un agenda sans motif, un rappel neutre, des notes de séance dans leur propre pièce, une salle en ligne sans enregistrement, une phrase claire sur l'urgence, des droits écrits pour chaque personne, et les cas où un agenda en papier dans un tiroir fermé suffit.",
+    category: "Software", author: "Symloop Team", date: "2026-12-28", readTime: "34 min", featured: true,
+    tags: ["logiciel psychologue", "application psychologue", "application psychologue en ligne", "logiciel gestion cabinet psychologue", "logiciel psychologue libéral", "application thérapie en ligne", "psychologue en ligne Algérie", "psychologist software"],
+    metaTitle: "Logiciel psychologue en Algérie (2027) : agenda, séances, notes | Symloop",
+    metaDescription: "Logiciel psychologue en Algérie : agenda sans motif, rappels discrets, notes de séance à part, séances en ligne, qui voit quoi, et quand le papier suffit.",
+    translations: {
+      en: { title: "Psychologist software in Algeria (2027): diary, online sessions, protected notes and discreet reminders", subtitle: "The door of the practice closes well, the secret can leave through a reminder, a diary or a waiting room. Constructed examples: out of 12 pieces of a file, the secretary sees 6, 3 in part, and 3 are closed to them; a pause of 10 minutes gives 6 sessions and 3 crossings, 25 minutes 6 sessions and none; the reminder of the scene teaches 4 things out of 6 to the person at the next desk; a reminder 24 hours before gives back 9 slots out of 12 in time, 72 hours before 6. Then notes kept apart, children, the online session and what can go wrong, urgency, AI, the platform, tests, and when not to build", excerpt: "Build software for psychologists that lets through what is needed, and nothing more: a diary without reasons, a neutral reminder, session notes in a room of their own, an online room without recording, a clear sentence about urgency, written rights for each person, and the cases where a paper diary in a locked drawer is enough." },
+      ar: { title: "برنامج للأخصائي النفسي في الجزائر (2027): المواعيد، والجلسات عن بعد، وملاحظات محمية، وتذكيرات متكتمة", subtitle: "باب العيادة يُغلق جيداً، أما السرّ فقد يخرج من تذكير أو جدول مواعيد أو قاعة انتظار. أمثلة مركّبة: من 12 عنصراً في الملف ترى السكرتارية ستة، وثلاثة جزئياً، وثلاثة مغلقة عليها؛ واستراحة من عشر دقائق تعطي ست جلسات وثلاث مرات تلاقٍ، و25 دقيقة تعطي ست جلسات بلا تلاقٍ؛ وتذكير المشهد يُعلم الجار في المكتب بأربعة أشياء من ستة؛ والتذكير قبل 24 ساعة يعيد تسعة مواعيد من 12 في وقتها، وقبل 72 ساعة ستة. ثم الملاحظات على حدة، والأطفال، والجلسة عن بعد وطوارئها، والاستعجال، والذكاء الاصطناعي، والمنصة، والتجارب، ومتى لا ينبغي البناء", excerpt: "بناء برنامج للأخصائي النفسي يُمرّر ما يلزم ولا شيء غيره: جدول مواعيد بلا أسباب، وتذكير محايد، وملاحظات جلسات في غرفة خاصة بها، وقاعة عن بعد بلا تسجيل، وجملة واضحة عن الاستعجال، وصلاحيات مكتوبة لكل شخص، والحالات التي يكفي فيها دفتر ورقي في درج مقفل." }
+    }
+  },
+  {
     id: "437",
     slug: "carte-de-visite-numerique-algerie-2027-carte-nfc-qr-code-application-equipe-commerciale",
     title: "Carte de visite numérique en Algérie (2027) : carte NFC, QR code et application pour l'équipe commerciale",
