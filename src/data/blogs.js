@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "443",
+    slug: "developpement-logiciel-metier-algerie-2027-regles-exceptions-application-metier-sur-mesure",
+    title: "Développement logiciel métier en Algérie (2027) : règles, exceptions et application métier sur mesure",
+    subtitle: "Trois règles sur une page, toutes justes, et une boulangerie attend quand même. Exemples construits sur 40 demandes d'un atelier : trois règles générales en placent mal 14, leurs trois exceptions font descendre ce nombre à 2 ; avec une limite de 10 heures, le programme accepte 23 demandes seul et une personne passe 204 minutes sur les autres ; le jour où une règle change, 5 demandes gardent l'ancienne, 5 suivent la nouvelle et 2 gardent une promesse ; en 60 secondes de questions, 35 demandes s'arrêtent plus tard ou 14, selon ce que l'on demande. Puis l'après-midi des cas passés, la table de décision, les essais, la semaine côte à côte, l'IA, la propriété des règles, et quand ne pas construire",
+    excerpt: "Développer un logiciel métier où chaque règle a une exception, une date, un auteur et une raison, où les cas passés deviennent les essais, où la direction change une limite sans développeur, où le programme explique sa réponse, et où il passe la main quand aucune règle ne parle.",
+    category: "Software", author: "Symloop Team", date: "2026-12-28", readTime: "37 min", featured: true,
+    tags: ["développement logiciel métier", "logiciel métier", "logiciel métier sur mesure", "création de logiciel métier", "application métier", "développeur logiciel métier", "règles métier", "table de décision"],
+    metaTitle: "Développement logiciel métier en Algérie (2027) | Symloop",
+    metaDescription: "Développement logiciel métier en Algérie : trouver vos règles et leurs exceptions, les essayer sur des cas passés, les changer, et quand ne pas construire.",
+    translations: {
+      en: { title: "Custom business software development in Algeria (2027): rules, exceptions and line of business applications", subtitle: "Three rules on one page, all of them right, and a bakery waits all the same. Constructed examples on 40 requests of a workshop: three general rules place 14 of them wrongly, their three exceptions bring that down to 2; with a limit of 10 hours, the program accepts 23 requests alone and a person spends 204 minutes on the others; the day a rule changes, 5 requests keep the old one, 5 follow the new one and 2 keep a promise; in 60 seconds of questions, 35 requests stop later or 14, depending on what is asked. Then the afternoon of past cases, the decision table, the tests, the week side by side, AI, who owns the rules, and when not to build", excerpt: "Custom business software where each rule has an exception, a date, an author and a reason, where past cases become the tests, where the management changes a limit without a developer, where the program explains its answer, and where it hands over when no rule speaks." },
+      ar: { title: "تطوير برنامج خاص بمهنتك في الجزائر (2027): القواعد والاستثناءات وبرنامج تسيير على المقاس", subtitle: "ثلاث قواعد في ورقة واحدة، وكلها صحيحة، ومع ذلك تنتظر مخبزة. أمثلة مركّبة على 40 طلباً في ورشة: ثلاث قواعد عامة تضع 14 طلباً في غير مكانه، واستثناءاتها الثلاثة تُنزل العدد إلى اثنين؛ وبحد عشر ساعات يقبل البرنامج وحده 23 طلباً ويقضي شخص 204 دقائق في الباقي؛ ويوم تتغيّر قاعدة، تبقى خمسة طلبات على القديمة، وتتبع خمسة الجديدة، ويحتفظ طلبان بوعد؛ وفي 60 ثانية من الأسئلة يتوقف لاحقاً 35 طلباً أو 14، حسب ما نسأل عنه. ثم جلسة الحالات السابقة، وجدول القرار، والاختبارات، وأسبوع جنباً إلى جنب، والذكاء الاصطناعي، وملكية القواعد، ومتى يكون عدم البناء أفضل", excerpt: "تطوير برنامج خاص بمهنتك تحمل فيه كل قاعدة استثناءها وتاريخها وصاحبها وسببها، وتصبح فيه الحالات السابقة اختبارات، وتغيّر فيه الإدارة حداً دون مطوّر، ويشرح فيه البرنامج جوابه، ويحيل الأمر إلى شخص حين لا تتكلم أي قاعدة." }
+    }
+  },
+  {
     id: "442",
     slug: "creer-une-plateforme-de-streaming-algerie-2027-application-video-vod-chaine-tv-en-ligne-abonnes",
     title: "Créer une plateforme de streaming en Algérie (2027) : application vidéo, VOD, chaîne TV en ligne et abonnés",

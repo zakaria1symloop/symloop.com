@@ -359,6 +359,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'De votre classeur à votre application', title: 'Que veut dire le jaune dans votre fichier ?', body: 'Racontez-nous une couleur, une formule ou un bouton que personne n’ose toucher, nous partirons de là. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/developpement-logiciel-metier-algerie-2027-regles-exceptions-application-metier-sur-mesure/', kind: 'Métier', name: 'Développer un logiciel métier : règles et exceptions' },
       { href: L.reprise, kind: 'Données', name: 'Reprendre ses données Excel : nettoyage, doublons, bascule' },
       { href: L.gestion, kind: 'Choisir', name: 'Créer un logiciel de gestion quand Excel ne suffit plus' },
       { href: L.importer, kind: 'Import', name: 'Importer un fichier Excel chaque semaine sans rien casser' },
@@ -683,6 +684,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'From your workbook to your app', title: 'What does yellow mean in your file?', body: 'Tell us about one colour, one formula or one button nobody dares to touch, and we will start from there. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/developpement-logiciel-metier-algerie-2027-regles-exceptions-application-metier-sur-mesure/', kind: 'Your trade', name: 'Custom business software: rules and exceptions' },
       { href: L.reprise, kind: 'Data', name: 'Moving your Excel data: cleaning, duplicates, switchover' },
       { href: L.gestion, kind: 'Choosing', name: 'Building management software when Excel is no longer enough' },
       { href: L.importer, kind: 'Import', name: 'Importing an Excel file every week without breaking anything' },
@@ -1007,6 +1009,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'من مصنّفكم إلى تطبيقكم', title: 'ماذا يعني الأصفر في ملفكم؟', body: 'احكوا لنا عن لون أو صيغة أو زر لا يجرؤ أحد على لمسه، ومنه ننطلق. Symloop، شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق مكتوب قبل البدء، وعرض كل أسبوعين، والشيفرة والحسابات باسمكم.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/developpement-logiciel-metier-algerie-2027-regles-exceptions-application-metier-sur-mesure/', kind: 'المهنة', name: 'تطوير برنامج خاص بمهنتك: القواعد والاستثناءات' },
       { href: L.reprise, kind: 'البيانات', name: 'نقل بيانات اكسل: التنظيف والتكرارات والانتقال' },
       { href: L.gestion, kind: 'الاختيار', name: 'إنشاء برنامج تسيير حين لا يعود اكسل كافياً' },
       { href: L.importer, kind: 'الاستيراد', name: 'استيراد ملف اكسل كل أسبوع دون إفساد شيء' },
