@@ -103,6 +103,7 @@ export const SOURCE_PAGES = [
   { slug: 'automatisme-industriel-algerie', verifiedOn: '2026-11-29', group: 'companies', title: { fr: 'Top entreprises d’automatisme et d’informatique industrielle', en: 'Top industrial automation and industrial IT companies', ar: 'أفضل شركات الأتمتة والمعلوماتية الصناعية' } },
   { slug: 'entreprises-domotique-iot-algerie', verifiedOn: '2026-12-28', group: 'companies', title: { fr: 'Domotique et objets connectés (IoT)', en: 'Smart home and connected objects (IoT)', ar: 'المنزل الذكي والأجهزة المتصلة (IoT)' } },
   { slug: 'maintenance-informatique-algerie', verifiedOn: '2026-12-28', group: 'companies', title: { fr: 'Maintenance informatique et infogérance pour entreprises en Algérie', en: 'IT support and maintenance companies in Algeria', ar: 'شركات صيانة الإعلام الآلي للمؤسسات في الجزائر' } },
+  { slug: 'api-livraison-paiement-algerie', verifiedOn: '2026-12-29', group: 'software', title: { fr: 'API en Algérie : livraison, paiement, SMS et leur documentation', en: 'APIs in Algeria: delivery, payment, SMS and their documentation', ar: 'الواجهات البرمجية (API) في الجزائر: التوصيل والدفع والرسائل القصيرة' } },
   // one page per wilaya with verified companies
   ...WILAYA_KEYS.map((k) => ({ slug: `entreprises-informatiques/${k}`, verifiedOn: verifiedOn(k), wilaya: k })),
 ];
