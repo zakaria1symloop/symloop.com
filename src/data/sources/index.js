@@ -105,6 +105,7 @@ export const SOURCE_PAGES = [
   { slug: 'maintenance-informatique-algerie', verifiedOn: '2026-12-28', group: 'companies', title: { fr: 'Maintenance informatique et infogérance pour entreprises en Algérie', en: 'IT support and maintenance companies in Algeria', ar: 'شركات صيانة الإعلام الآلي للمؤسسات في الجزائر' } },
   { slug: 'api-livraison-paiement-algerie', verifiedOn: '2026-12-29', group: 'software', title: { fr: 'API en Algérie : livraison, paiement, SMS et leur documentation', en: 'APIs in Algeria: delivery, payment, SMS and their documentation', ar: 'الواجهات البرمجية (API) في الجزائر: التوصيل والدفع والرسائل القصيرة' } },
   { slug: 'liste-69-wilayas-algerie-codes-excel-json', verifiedOn: '2026-12-29', group: 'software', title: { fr: 'Liste des 69 wilayas d’Algérie : codes, Excel et JSON', en: 'List of the 69 wilayas of Algeria: codes, Excel and JSON', ar: 'قائمة ولايات الجزائر الـ69: الترقيم وملفات Excel و JSON' } },
+  { slug: 'liste-communes-algerie-par-wilaya-excel-json', verifiedOn: '2026-12-29', group: 'software', title: { fr: 'Liste des communes d’Algérie par wilaya : Excel, CSV et JSON', en: 'List of communes in Algeria by wilaya: Excel, CSV and JSON', ar: 'قائمة بلديات الجزائر حسب الولاية: Excel و CSV و JSON' } },
   // one page per wilaya with verified companies
   ...WILAYA_KEYS.map((k) => ({ slug: `entreprises-informatiques/${k}`, verifiedOn: verifiedOn(k), wilaya: k })),
 ];
