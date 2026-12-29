@@ -90,6 +90,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Envoyez-nous un mois de plannings et de pointages, nous montrons les trous et les échanges que l’application aurait vus', title: "Restaurant, pharmacie, clinique, chaîne de magasins, centre d'appels ou fondateur en France : nous construisons les besoins par créneau, les contraintes écrites, la proposition expliquée, les échanges vérifiés et le pointage comparé", body: "Une reprise à blanc sur vos propres plannings, les postes, les qualifications et les seuils écrits avec votre gérant, et un calendrier en semaines. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: '/jours-feries-algerie-2027-calendrier-excel-ics-json/', kind: 'Données', name: 'Jours fériés 2027 en Algérie : calendrier, Excel et ICS' },
       { href: L.booking, kind: '2027', name: 'Le même créneau réservé deux fois : réservation en ligne, créneaux, verrou' },
       { href: L.scheduling, kind: '2027', name: 'On promet des délais qu’on ne tient pas : capacité, charge, goulot' },
       { href: L.fieldservice, kind: '2027', name: 'Le technicien est reparti sans la pièce : répartition des interventions' },
@@ -160,6 +161,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Send us a month of rosters and clock-ins, we show the gaps and swaps the application would have seen', title: "Restaurant, pharmacy, clinic, retail chain, call centre or founder in France: we build the needs per slot, the written constraints, the explained proposal, the checked swaps and the compared clock-in", body: "A dry-run take-over on your own rosters, positions, qualifications and thresholds written with your manager, and a calendar in weeks. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
+      { href: '/jours-feries-algerie-2027-calendrier-excel-ics-json/', kind: 'Data', name: 'Algeria public holidays 2027: calendar, Excel and ICS' },
       { href: L.booking, kind: '2027', name: 'The same slot booked twice: online booking, slots, lock' },
       { href: L.scheduling, kind: '2027', name: 'We promise dates we cannot keep: capacity, load, bottleneck' },
       { href: L.fieldservice, kind: '2027', name: 'The technician left without the part: dispatching jobs' },
@@ -230,6 +232,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أرسلوا لنا شهراً من التخطيطات والتسجيلات، نُريكم الثغرات والتبادلات التي كان التطبيق سيراها', title: "مطعم أو صيدلية أو عيادة أو سلسلة محلات أو مركز اتصال أو مؤسس في فرنسا: نبني الاحتياجات لكل فترة، والقيود المكتوبة، والاقتراح المشروح، والتبادلات المفحوصة، والتسجيل المقارَن", body: "استعادة تجريبية على تخطيطاتكم، ومناصب ومؤهلات وعتبات تُكتب مع مسيّركم، وتقويم بالأسابيع. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/jours-feries-algerie-2027-calendrier-excel-ics-json/', kind: 'بيانات', name: 'العطل الرسمية في الجزائر 2027: تقويم و Excel و ICS' },
       { href: L.booking, kind: '2027', name: 'الفترة نفسها محجوزة مرتين: حجز إلكتروني، فترات، قفل' },
       { href: L.scheduling, kind: '2027', name: 'نعد بآجال لا نفي بها: طاقة، حمل، عنق زجاجة' },
       { href: L.fieldservice, kind: '2027', name: 'التقني غادر دون القطعة: توزيع التدخلات' },
