@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "453",
+    slug: "application-rh-algerie-2027-gestion-des-conges-absences-demande-de-conge-planning-d-equipe",
+    title: "Application RH en Algérie (2027) : la demande de congé, qui reste jeudi, un solde que l'on peut expliquer",
+    subtitle: "Trois congés accordés pour le même jeudi, par trois personnes qui en avaient le droit, et une seule personne reste au comptoir. Des exemples construits : six demandes et trois postes à tenir, dont 3 postes vides si tout est accepté ; douze demandes dans trois circuits, avec 6, 7 ou 11 réponses avant le départ ; un congé de 7 jours qui en compte 8 quand la fête commence un jour plus tard ; un relevé de douze lignes où les RH lisent 9 et la personne 6 ; dix informations dont un collègue lit 3. Puis une demande remplie, le modèle vide, la sortie d'Excel, les absences imprévues, l'IA qui prépare sans décider, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "Une demande qui montre la journée entière avant l'accord, une réponse avant la date même quand le responsable est absent, un solde que l'on explique ligne par ligne : par où commencer une application RH que toute l'équipe ouvre.",
+    category: "Software", author: "Symloop Team", date: "2026-12-29", readTime: "37 min", featured: true,
+    tags: ["application RH", "application gestion des congés", "logiciel gestion des congés", "gestion des absences", "demande de congé", "planning des congés", "solde de congé", "calendrier d'équipe"],
+    metaTitle: "Application RH : congés, absences et soldes (Algérie 2027)",
+    metaDescription: "Application RH : une demande de congé qui montre la journée, une réponse à temps, un solde expliqué ligne par ligne, un modèle et douze phrases à copier.",
+    translations: {
+      en: { title: "HR app in Algeria (2027): the leave request, who is left on Thursday, a balance you can explain", subtitle: "Three leave requests approved for the same Thursday, by three people who were all entitled to approve, and one person is left at the counter. Constructed examples: six requests and three posts to cover, with 3 posts empty if everything is approved; twelve requests on three routes, with 6, 7 or 11 answers before the leave; 7 days of leave that count as 8 when the feast begins one day later; a ledger of twelve lines where HR reads 9 and the person reads 6; ten pieces of information, of which a colleague reads 3. Then a request filled in, the empty template, moving out of Excel, unplanned absences, AI that prepares without deciding, twelve situations and twelve sentences for the specification", excerpt: "A request that shows the whole day before anyone approves, an answer before the date even when the manager is away, a balance explained line by line: where to start with an HR app that the whole team opens." },
+      ar: { title: "تطبيق الموارد البشرية في الجزائر (2027): طلب العطلة، ومن يبقى يوم الخميس، ورصيد يمكن شرحه", subtitle: "ثلاث عطل قُبلت ليوم الخميس نفسه، ومن وافق عليها ثلاثة أشخاص لهم كلهم الحق في الموافقة، فبقي شخص واحد في شباك البيع. أمثلة مركّبة: ستة طلبات وثلاثة مناصب يجب تغطيتها، وثلاثة مناصب فارغة إذا قُبل كل شيء؛ واثنا عشر طلباً في ثلاثة مسارات، مع ستة أو سبعة أو 11 جواباً قبل العطلة؛ وعطلة من سبعة أيام تُحسب ثمانية حين يبدأ العيد بعد يوم؛ وسجل من اثني عشر سطراً تقرأ فيه مصلحة الموارد البشرية تسعة أيام ويقرأ الموظف ستة؛ وعشر معلومات لا يقرأ الزميل منها إلا ثلاثاً. ثم طلب مملوء، والنموذج الفارغ، والانتقال من Excel، والغيابات غير المتوقعة، وذكاء اصطناعي يحضّر ولا يقرّر، واثنا عشر موقفاً، واثنتا عشرة جملة لدفتر الشروط", excerpt: "طلب يُظهر اليوم كله قبل الموافقة، وجواب قبل الموعد حتى حين يغيب المسؤول المباشر، ورصيد يُشرح سطراً بعد سطر: من أين يبدأ تطبيق الموارد البشرية الذي يفتحه الفريق كله." }
+    }
+  },
+  {
     id: "452",
     slug: "creer-un-simulateur-en-ligne-algerie-2027-questions-fourchette-arrondis-demande-de-devis",
     title: "Créer un simulateur en ligne en Algérie (2027) : peu de questions, une fourchette qui tient, une demande complète",
