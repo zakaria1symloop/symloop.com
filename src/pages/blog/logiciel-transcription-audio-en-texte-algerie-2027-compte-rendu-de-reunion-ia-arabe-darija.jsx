@@ -374,6 +374,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Vos réunions, vos langues, vos mots', title: 'Quel mot faux vous coûterait le plus cher ?', body: 'Écrivez-nous ce mot, le type de réunion où on le dit, et comment on le prononce chez vous. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/application-de-traduction-algerie-2027-traduction-vocale-arabe-francais-kabyle-darija-documents-ia/', kind: '2027', name: 'Application de traduction : une belle phrase est-elle juste ?' },
       { href: '/ia-darija-algerienne/', kind: 'Liste vérifiée', name: 'IA et darija algérienne : traducteurs, voix, modèles et corpus' },
       { href: L.chatgpt, kind: 'IA au travail', name: 'Ce que l’on peut confier à un assistant IA, et ce que l’on garde' },
       { href: L.signature, kind: 'Signature', name: 'Faire approuver une version et la geler' },
@@ -712,6 +713,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your meetings, your languages, your words', title: 'Which wrong word would cost you the most?', body: 'Write to us with that word, the type of meeting where it is said, and how it is pronounced in your company. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Also read', items: [
+      { href: '/blog/application-de-traduction-algerie-2027-traduction-vocale-arabe-francais-kabyle-darija-documents-ia/', kind: '2027', name: 'Translation app: the sentence reads well, but is it right?' },
       { href: '/ia-darija-algerienne/', kind: 'Verified list', name: 'AI for Algerian darija: translators, voices, models and corpora' },
       { href: L.chatgpt, kind: 'AI at work', name: 'What can be handed to an AI assistant, and what stays in-house' },
       { href: L.signature, kind: 'Signing', name: 'Having a version approved, then freezing it' },
@@ -1050,6 +1052,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'اجتماعاتكم، ولغاتكم، وكلماتكم', title: 'أي كلمة خاطئة ستكلّفكم أكثر؟', body: 'اكتب إلينا هذه الكلمة، ونوع الاجتماع الذي تُقال فيه، وكيف تُنطق عندكم. Symloop، شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق مكتوب قبل البدء، وعرض كل أسبوعين، والشيفرة والحسابات باسمكم.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-de-traduction-algerie-2027-traduction-vocale-arabe-francais-kabyle-darija-documents-ia/', kind: '2027', name: 'تطبيق ترجمة: الجملة جميلة، فهل هي صحيحة؟' },
       { href: '/ia-darija-algerienne/', kind: 'قائمة موثقة', name: 'الذكاء الاصطناعي بالدارجة الجزائرية: مترجمون وأصوات ونماذج' },
       { href: L.chatgpt, kind: 'الذكاء الاصطناعي في العمل', name: 'ما الذي نعهد به إلى مساعد ذكي، وما الذي نحتفظ به' },
       { href: L.signature, kind: 'التوقيع', name: 'اعتماد نسخة ثم تجميدها' },

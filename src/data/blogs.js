@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "455",
+    slug: "application-de-traduction-algerie-2027-traduction-vocale-arabe-francais-kabyle-darija-documents-ia",
+    title: "Application de traduction en Algérie (2027) : la phrase est belle, est-elle juste ?",
+    subtitle: "Une notice de pompe se lit très bien en arabe, et cinq phrases sur douze disent autre chose que le français : une négation perdue, une unité devenue une distance, un avant devenu un après. Des exemples construits : six protections sur les mêmes douze phrases, de 5 phrases fausses à aucune ; cinq phrases courtes qui gardent 7 morceaux de sens sur 15 en passant par l'anglais, et 15 avec le contexte ; vingt-quatre phrases notées, où lire 21 phrases au lieu de 12 n'arrête rien de plus ; quatre notices où 21 phrases approuvées n'ont pas à être retraduites ; une voix qui attend 4, 7 ou 13 temps. Puis la liste de mots remplie et vide, le kabyle, la darija, les PDF, le hors ligne, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "Vos mots, vos nombres, et une personne pour les phrases douteuses : comment construire une application de traduction à laquelle on peut se fier, en arabe, en français ou en kabyle, et par où commencer.",
+    category: "Software", author: "Symloop Team", date: "2026-12-29", readTime: "40 min", featured: true,
+    tags: ["application de traduction", "application traduction vocale", "application traduction kabyle", "traduction darija", "traduction document PDF", "traduction automatique IA", "application traduction photo", "traduction sans internet"],
+    metaTitle: "Application de traduction : la créer (Algérie 2027)",
+    metaDescription: "Application de traduction : vos mots, des nombres comparés, le kabyle et la darija, la voix, le hors ligne, une liste remplie et douze phrases à copier.",
+    translations: {
+      en: { title: "Translation app in Algeria (2027): the sentence reads well, but is it right?", subtitle: "A pump manual reads very well in Arabic, and five sentences out of twelve say something other than the French: a lost negation, a unit turned into a distance, a before turned into an after. Constructed examples: six safeguards on the same twelve sentences, from 5 wrong sentences to none; five short sentences that keep 7 pieces of meaning out of 15 when they go through English, and 15 with the context; twenty-four scored sentences, where reading 21 instead of 12 stops nothing more; four manuals where 21 approved sentences need no second translation; a voice that waits 4, 7 or 13 beats. Then the word list filled in and empty, Kabyle, darija, PDFs, offline use, twelve situations and twelve sentences for the specification", excerpt: "Your words, your numbers, and a person for the doubtful sentences: how to build a translation app people can rely on, in Arabic, French or Kabyle, and where to begin." },
+      ar: { title: "تطبيق ترجمة في الجزائر (2027): الجملة جميلة، فهل هي صحيحة؟", subtitle: "دليل مضخة يُقرأ جيداً بالعربية، وخمس جمل من أصل اثنتي عشرة تقول غير ما يقوله النص الفرنسي: نفي ضائع، ووحدة صارت مسافة، و«قبل» صارت «بعد». أمثلة مركّبة: ستة ضوابط على الجمل نفسها، من خمس جمل خاطئة إلى لا شيء؛ وخمس جمل قصيرة تحتفظ بسبعة عناصر من المعنى من أصل 15 عند المرور بالإنجليزية، وبها كلها مع السياق؛ و24 جملة ذات علامات، لا توقف فيها قراءة 21 جملة بدل 12 شيئاً إضافياً؛ وأربعة أدلة فيها 21 جملة معتمدة لا تحتاج إلى ترجمة ثانية؛ وصوت ينتظر أربع نبضات أو سبعاً أو 13. ثم قائمة المصطلحات مملوءة وفارغة، والقبائلية، والدارجة، وملفات PDF، والعمل بدون إنترنت، واثنتا عشرة حالة، واثنتا عشرة جملة لدفتر الشروط", excerpt: "مصطلحاتك، وأعدادك، ومراجع للجمل المشكوك فيها: كيف يُبنى تطبيق ترجمة يمكن الوثوق به، بالعربية أو الفرنسية أو القبائلية، ومن أين نبدأ." }
+    }
+  },
+  {
     id: "454",
     slug: "application-gestion-de-budget-algerie-2027-budget-familial-depenses-especes-partage-a-deux",
     title: "Application de gestion de budget en Algérie (2027) : ce qui reste vraiment libre jusqu'au prochain revenu",
