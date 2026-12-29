@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "454",
+    slug: "application-gestion-de-budget-algerie-2027-budget-familial-depenses-especes-partage-a-deux",
+    title: "Application de gestion de budget en Algérie (2027) : ce qui reste vraiment libre jusqu'au prochain revenu",
+    subtitle: "Le 12, l'écran affiche 34 000 DA. Le 20, il n'y a plus rien, et aucun chiffre n'était faux : l'application disait ce qu'il y a, pas ce qui est libre. Des exemples construits, avec des montants ronds : 6 000 DA vraiment libres sur 34 000 ; un retrait de 10 000 DA qui devient 17 000 DA de dépenses quand il est compté deux fois ; vingt dépenses écrites sur deux téléphones, où fusionner sans demander efface deux vrais achats ; cinq dépenses d'une fois par an que huit mois de préparation absorbent ; un week-end à cinq réglé en 3 remboursements au lieu de 20. Puis l'écran rempli, le modèle vide, les SMS, les règles des boutiques, l'IA qui propose sans décider, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "Un seul nombre qui s'explique en une touche, des espèces suivies sans reproche, deux téléphones dans un même ménage : comment construire une application de budget familial que l'on continue d'ouvrir, et par où commencer.",
+    category: "Software", author: "Symloop Team", date: "2026-12-29", readTime: "39 min", featured: true,
+    tags: ["application gestion de budget", "application budget familial", "budget familial", "application pour gérer son argent", "application dépenses", "application budget couple", "partage de dépenses", "budget familial Excel"],
+    metaTitle: "Application de gestion de budget : la créer (Algérie 2027)",
+    metaDescription: "Application de gestion de budget : montrer ce qui reste vraiment, suivre les espèces, accepter deux téléphones, un écran rempli et douze phrases à copier.",
+    translations: {
+      en: { title: "Budget app in Algeria (2027): what is really free until the next income", subtitle: "On the 12th, the screen shows 34,000 DA. On the 20th nothing is left, and no number was wrong: the app said how much is there, not how much is free. Constructed examples, in round amounts: 6,000 DA really free out of 34,000; a withdrawal of 10,000 DA that becomes 17,000 DA of expenses when it is counted twice; twenty expenses written on two phones, where merging without asking deletes two real purchases; five once-a-year expenses that eight months of preparation absorb; a weekend for five settled in 3 repayments instead of 20. Then the screen filled in, the empty template, text messages, store rules, AI that suggests without deciding, twelve situations and twelve sentences for the specification", excerpt: "One number that explains itself in one tap, cash followed without reproach, two phones in the same household: how to build a budget app that people keep opening, and where to begin." },
+      ar: { title: "تطبيق إدارة المصاريف في الجزائر (2027): كم بقي فعلاً حتى الدخل القادم", subtitle: "يوم 12 تعرض الشاشة 34 000 دج. ويوم 20 لم يبقَ شيء، ولم يكن أي رقم خاطئاً: كان التطبيق يقول كم يوجد، لا كم بقي فعلاً. أمثلة مركّبة بمبالغ مدوّرة: 6 000 دج متبقية فعلاً من أصل 34 000؛ وسحب 10 000 دج يصبح 17 000 دج من المصاريف حين يُحسب مرتين؛ وعشرون مصروفاً على هاتفين، يحذف الدمج دون سؤال اثنين حقيقيين منها؛ وخمسة مصاريف سنوية تستوعبها ثمانية أشهر من التحضير؛ وعطلة لخمسة أشخاص تُسوّى بثلاثة تسديدات بدلاً من عشرين. ثم الشاشة مملوءة، والنموذج الفارغ، والرسائل النصية، وقواعد المتاجر، وذكاء اصطناعي يقترح ولا يقرر، واثنتا عشرة حالة، واثنتا عشرة جملة لدفتر الشروط", excerpt: "رقم واحد يُشرح بلمسة، ونقود تُتابَع دون لوم، وهاتفان في أسرة واحدة: كيف يُبنى تطبيق لميزانية المنزل يواصل الناس فتحه، ومن أين نبدأ." }
+    }
+  },
+  {
     id: "453",
     slug: "application-rh-algerie-2027-gestion-des-conges-absences-demande-de-conge-planning-d-equipe",
     title: "Application RH en Algérie (2027) : la demande de congé, qui reste jeudi, un solde que l'on peut expliquer",

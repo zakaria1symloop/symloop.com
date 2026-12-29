@@ -89,6 +89,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous combien de lignes compte votre budget, qui le suit, et quand vous avez appris le dernier dépassement : nous commençons par l'an dernier", title: "Budget en quatorze fichiers, dépassement découvert trop tard, commandes qui n'apparaissent nulle part, transferts sans trace, prévision jamais revue, ou société que vous pilotez en Algérie depuis la France", body: "Symloop construit le suivi budgétaire qui correspond à votre entreprise : lignes par centre, engagé, réalisé, reste à engager, atterrissage mensuel, alertes, transferts tracés. Décrivez-nous votre budget, vos outils d'achats et votre comptabilité." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/application-gestion-de-budget-algerie-2027-budget-familial-depenses-especes-partage-a-deux/', kind: '2027', name: 'Application de gestion de budget : ce qui reste vraiment libre dans un ménage' },
       { href: L.achats, kind: '2027', name: 'Demandes d’achat : approbation, budget engagé, bon de commande' },
       { href: L.contrats, kind: '2027', name: 'Logiciel de gestion des contrats : échéances, préavis, reconduction' },
       { href: L.tresorerie, kind: '2027', name: 'Trésorerie : plan sur 13 semaines, échéances clients et fournisseurs' },
@@ -163,6 +164,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us how many lines your budget has, who tracks it, and when you learned of the last overrun: we start from last year", title: "A budget in fourteen files, an overrun discovered too late, orders that appear nowhere, transfers with no record, a forecast never revised, or a company you steer in Algeria from France", body: "Symloop builds the budget tracking that fits your company: lines per centre, committed, actual, left to commit, monthly forecast, alerts, recorded transfers. Describe your budget to us, your purchasing tools and your accounting." },
     related: { label: 'Also read', items: [
+      { href: '/blog/application-gestion-de-budget-algerie-2027-budget-familial-depenses-especes-partage-a-deux/', kind: '2027', name: 'Budget app: what is really free in a household' },
       { href: L.achats, kind: '2027', name: 'Purchase requests: approval, committed budget, purchase order' },
       { href: L.contrats, kind: '2027', name: 'Contract management software: deadlines, notice dates, renewal' },
       { href: L.tresorerie, kind: '2027', name: 'Cash management: 13-week plan, customer and supplier due dates' },
@@ -237,6 +239,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا كم بنداً في ميزانيتكم، من يتابعها، ومتى علمتم بآخر تجاوز: نبدأ بالسنة الماضية", title: "ميزانية في أربعة عشر ملفاً، تجاوز يُكتشَف متأخراً، طلبيات لا تظهر في أي مكان، تحويلات دون أثر، توقع لا يُراجَع، أو شركة تسيّرونها في الجزائر من فرنسا", body: "Symloop تبني متابعة الميزانية التي تناسب مؤسستكم: بنود لكل مركز، الملتزَم به، المنجَز، الباقي للالتزام، توقع شهري، تنبيهات، وتحويلات مسجَّلة. صِفوا لنا ميزانيتكم، أدوات مشترياتكم، ومحاسبتكم." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-gestion-de-budget-algerie-2027-budget-familial-depenses-especes-partage-a-deux/', kind: '2027', name: 'تطبيق إدارة المصاريف: كم بقي فعلاً لدى الأسرة' },
       { href: L.achats, kind: '2027', name: 'طلبات الشراء: المصادقة، الميزانية الملتزَم بها، وأمر الشراء' },
       { href: L.contrats, kind: '2027', name: 'برنامج تسيير العقود: الآجال، الإشعار، والتجديد' },
       { href: L.tresorerie, kind: '2027', name: 'الخزينة: مخطط على 13 أسبوعاً، وآجال الزبائن والموردين' },
