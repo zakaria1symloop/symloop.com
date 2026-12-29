@@ -492,6 +492,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Une main libre, une minute', title: 'À quelle question personne n’a pu répondre, la dernière fois ?', body: 'Racontez-nous un désaccord, sans aucun nom : ce que le client a dit, et ce qui manquait pour lui répondre. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/application-suivi-colis-algerie-2027-numero-de-suivi-plusieurs-transporteurs-alerte-colis-bloque/', kind: '2027', name: 'Application suivi colis : la prochaine étape, et sa date' },
       { href: L.plateforme, kind: 'Société de livraison', name: 'La plateforme complète : livreurs, paiements, retours' },
       { href: L.tournees, kind: 'Tournées', name: 'Le camion repasse deux fois dans le même quartier' },
       { href: L.adresses, kind: 'Adresses', name: 'Livrer sans numéro de rue : point et repère' },
@@ -946,6 +947,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'One free hand, one minute', title: 'Last time, which question could nobody answer?', body: 'Tell us about one disagreement, without any names: what the customer said, and what was missing to answer them. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. A written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: '/blog/application-suivi-colis-algerie-2027-numero-de-suivi-plusieurs-transporteurs-alerte-colis-bloque/', kind: '2027', name: 'Parcel tracking app: the next step, and its date' },
       { href: L.plateforme, kind: 'Delivery company', name: 'The complete platform: couriers, payments, returns' },
       { href: L.tournees, kind: 'Rounds', name: 'The van goes through the same district twice' },
       { href: L.adresses, kind: 'Addresses', name: 'Delivering without a street number: point and landmark' },
@@ -1400,6 +1402,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'يد واحدة حرة، ودقيقة واحدة', title: 'في المرة الأخيرة، أي سؤال لم يستطع أحد أن يجيب عنه؟', body: 'احكِ لنا خلافاً واحداً، دون أي اسم: ما قاله الزبون، وما الذي كان ناقصاً كي يُجاب. Symloop شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق عمل مكتوب قبل البدء، وعرض للعمل كل أسبوعين، والشيفرة والحسابات باسمك.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-suivi-colis-algerie-2027-numero-de-suivi-plusieurs-transporteurs-alerte-colis-bloque/', kind: '2027', name: 'تطبيق تتبع الشحنات: الخطوة التالية وموعدها' },
       { href: L.plateforme, kind: 'شركة توصيل', name: 'المنصة الكاملة: الموصّلون والدفعات والمرتجعات' },
       { href: L.tournees, kind: 'الجولات', name: 'الشاحنة تمرّ مرتين في الحي نفسه' },
       { href: L.adresses, kind: 'العناوين', name: 'التوصيل بلا رقم شارع: النقطة والعلامة الدالة' },

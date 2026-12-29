@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "457",
+    slug: "application-suivi-colis-algerie-2027-numero-de-suivi-plusieurs-transporteurs-alerte-colis-bloque",
+    title: "Application suivi colis en Algérie (2027) : en cours de livraison depuis trois jours, et après ?",
+    subtitle: "Le mot « en cours de livraison » est vrai, et il ne dit rien : un suivi de colis voit des passages, pas un camion. Des exemples construits : quatre pages pour le même manteau, de Sétif à Tlemcen, qui répondent à 1, 3, 6 ou 9 questions sur dix ; vingt colis et une alerte réglée de 12 à 96 heures, puis une limite par étape qui trouve les six colis bloqués pour un seul signalement inutile ; 300 colis et cinq façons de demander des nouvelles, de 28800 à 600 demandes par jour ; six colis aux passages reçus en retard sous trois règles. Et un calcul réel : le chiffre de contrôle d'un numéro postal, avec l'erreur qu'il ne voit pas. Puis une page remplie et vide, huit états, la traduction des mots de chaque transporteur, la liste du matin, cinq messages au plus, ce qu'un inconnu peut voir, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "Trois jours sans nouvelle, et après : comment construire un suivi de colis qui annonce la prochaine étape, réunit plusieurs transporteurs et trouve le colis bloqué avant l'appel de l'acheteur.",
+    category: "Software", author: "Symloop Team", date: "2026-12-29", readTime: "40 min", featured: true,
+    tags: ["application de suivi de colis", "application suivi colis", "logiciel suivi de colis", "suivi colis algérie", "numéro de suivi", "plusieurs transporteurs", "alerte colis bloqué", "page de suivi boutique en ligne"],
+    metaTitle: "Application suivi colis en Algérie : la construire (2027)",
+    metaDescription: "Application suivi colis en Algérie : dernier passage, prochaine étape et sa date, plusieurs transporteurs, alerte colis bloqué, modèle de page à copier.",
+    translations: {
+      en: { title: "Parcel tracking app in Algeria (2027): delivery in progress for three days, then what?", subtitle: "The words “delivery in progress” are true, and they say nothing: parcel tracking sees scans, not a truck. Constructed examples: four pages for the same coat, from Sétif to Tlemcen, which answer 1, 3, 6 or 9 questions out of ten; twenty parcels and an alert set from 12 to 96 hours, then one limit per step that finds all six stuck parcels for a single needless alert; 300 parcels and five ways to ask for news, from 28800 to 600 requests a day; six parcels whose scans arrive late, under three rules. And real arithmetic: the check digit of a postal number, with the error it does not see. Then a page filled in and empty, eight statuses, the translation of each carrier’s words, the morning list, five messages at most, what a stranger can see, twelve situations and twelve sentences for the specification", excerpt: "Three days without news, then what: how to build parcel tracking that shows the next step, brings several carriers together and finds the stuck parcel before the buyer calls." },
+      ar: { title: "تطبيق تتبع الشحنات في الجزائر (2027): قيد التوصيل منذ ثلاثة أيام، وماذا بعد؟", subtitle: "عبارة «قيد التوصيل» صحيحة، ولا تقول شيئاً: فالتتبع يرى عمليات مسح، لا شاحنة. أمثلة مركّبة: أربع صفحات للمعطف نفسه، من سطيف إلى تلمسان، تجيب عن سؤال واحد أو ثلاثة أو ستة أو تسعة من عشرة؛ وعشرون طرداً وتنبيه من 12 إلى 96 ساعة، ثم حد لكل مرحلة يجد الطرود العالقة الستة مقابل تنبيه واحد بلا داعٍ؛ و300 طرد وخمس طرق للسؤال عن الأخبار، من 28800 إلى 600 طلب في اليوم؛ وستة طرود تصل عمليات مسحها متأخرة وفق ثلاث قواعد. ومعها حساب حقيقي: رقم التحقق في رقم بريدي، والخطأ الذي لا يراه. ثم صفحة مملوءة وأخرى فارغة، وثماني حالات، وترجمة كلمات كل شركة توصيل، وقائمة الصباح، وخمس رسائل على الأكثر، وما يراه شخص غريب، واثنتا عشرة حالة، واثنتا عشرة جملة لدفتر الشروط", excerpt: "ثلاثة أيام بلا خبر، وماذا بعد: كيف تبني تتبعاً يعلن الخطوة التالية، ويجمع عدة شركات توصيل، ويجد الطرد العالق قبل أن يتصل المشتري." }
+    }
+  },
+  {
     id: "456",
     slug: "logiciel-de-suivi-du-temps-algerie-2027-feuille-de-temps-heures-par-client-et-par-projet",
     title: "Logiciel de suivi du temps en Algérie (2027) : huit heures sur la feuille, mais pour quel client ?",
