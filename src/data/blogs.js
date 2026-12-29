@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "450",
+    slug: "application-educative-pour-enfants-algerie-2027-apprendre-a-lire-voix-arabe-francais-parents",
+    title: "Application éducative pour enfants en Algérie (2027) : la construire pour celui qui ne lit pas encore",
+    subtitle: "Dans le bureau d'une école, tout le monde approuve une belle application. On donne la tablette à une enfant de cinq ans, elle appuie sur la seule chose qui bouge, et la voilà dans une boutique. L'application a été approuvée par les seules personnes de la pièce qui savaient lire. Des exemples construits : vingt éléments d'écran, dont 6 utilisables sans aide par un enfant qui ne lit pas ; quatre règles après une erreur, réussies au hasard 24, 6, 24 ou 12 fois sur 24 ; une durée choisie par le parent, avec ou sans activité coupée ; ce qu'il faut enregistrer, dessiner et relire pour une première version ; six ajouts devant les pages d'Apple et de Google. Puis sept choses à regarder pour un parent, une fiche d'activité remplie, le modèle vide, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "L'enfant tient la tablette et ne lit pas ; le parent décide et ne joue pas. La voix, l'erreur, la fin de la séance, l'arabe et le français, la porte des adultes, le contenu à fabriquer et l'essai avec un enfant : comment construire une application éducative, et par où commencer.",
+    category: "Software", author: "Symloop Team", date: "2026-12-29", readTime: "38 min", featured: true,
+    tags: ["application éducative pour enfants", "application pour enfant", "application pour apprendre à lire", "application pour apprendre l'arabe", "application histoire enfant", "contrôle parental", "porte parentale", "application éducative"],
+    metaTitle: "Application éducative pour enfants : la créer (Algérie 2027)",
+    metaDescription: "Application éducative pour enfants : la voix, l'erreur, l'arabe et le français, la porte des parents, une fiche remplie et douze phrases à copier.",
+    translations: {
+      en: { title: "Educational app for children in Algeria (2027): building it for the one who cannot read yet", subtitle: "In a school office, everyone approves a beautiful app. The tablet is given to a five-year-old, they press the only thing that moves, and they are in a shop. The app had been approved by the only people in the room who could read. Constructed examples: twenty screen elements, 6 of which a child who cannot read can use without help; four rules after a mistake, passed by chance 24, 6, 24 or 12 times out of 24; a length of time chosen by the parent, with or without an activity cut short; what has to be recorded, drawn and checked for a first version; six additions set against the pages of Apple and Google. Then seven things for a parent to look at, one activity sheet filled in, the empty template, twelve situations and twelve sentences for the specification", excerpt: "The child holds the tablet and cannot read; the parent decides and does not play. The voice, the mistake, the end of the session, Arabic and French, the door for adults, the content to make and the trial with a child: how to build an educational app, and where to start." },
+      ar: { title: "تطبيق تعليمي للأطفال في الجزائر (2027): كيف يُبنى لمن لا يقرأ بعد", subtitle: "في مكتب مدرسة، يوافق الجميع على تطبيق جميل. تُعطى اللوحة لطفل في الخامسة، فيضغط على الشيء الوحيد الذي يتحرك، ويجد نفسه في متجر. وافق على التطبيق الأشخاص الوحيدون في الغرفة الذين يعرفون القراءة. أمثلة مركّبة: عشرون عنصراً من الشاشة، ستة منها يستعملها طفل لا يقرأ دون مساعدة؛ وأربع قواعد بعد الخطأ؛ ومدة يختارها وليّ الأمر، مع قطع النشاط أو دونه؛ وما يجب تسجيله ورسمه ومراجعته لنسخة أولى؛ وست إضافات أمام صفحتي Apple وGoogle. ثم سبعة أمور ينظر إليها وليّ الأمر، وبطاقة نشاط مملوءة، والنموذج الفارغ، واثنا عشر موقفاً، واثنتا عشرة جملة لدفتر الشروط", excerpt: "الطفل يمسك اللوحة ولا يقرأ، ووليّ الأمر يقرّر ولا يلعب. الصوت، والخطأ، ونهاية الجلسة، والعربية والفرنسية، وبوّابة الأولياء، والمحتوى الذي يجب صنعه، والتجربة مع طفل: كيف يُبنى تطبيق تعليمي، ومن أين تبدأ." }
+    }
+  },
+  {
     id: "449",
     slug: "application-pour-livreur-algerie-2027-preuve-de-livraison-photo-code-signature-hors-ligne",
     title: "Application pour livreur en Algérie (2027) : la preuve de livraison qui répond à « je n'ai rien reçu »",
