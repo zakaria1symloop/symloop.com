@@ -94,6 +94,7 @@ const CONTENT = {
       { href: L.sauvegarde, kind: '2027', name: 'Si le serveur meurt demain : sauvegardes et restauration testée' },
       { href: '/blog/logiciel-hopital-clinique-algerie-2027-dossier-patient-admissions-bloc-facturation-des-sejours/', kind: '2027', name: 'Logiciel hôpital et clinique : dossier patient, admissions, lits, bloc, facturation des séjours' },
       { href: '/blog/logiciel-kine-algerie-2027-application-seances-prescrites-bilan-exercices-a-domicile-agenda/', kind: '2027', name: 'Logiciel kiné : séances prescrites, bilan, exercices à domicile, agenda par table' },
+      { href: '/nomenclature-nationale-medicaments-algerie-liste-dci-recherche-excel-csv-json/', kind: 'Données', name: 'Nomenclature des médicaments en Algérie : recherche par nom, DCI ou numéro' },
     ] },
   },
   en: {
@@ -170,6 +171,7 @@ const CONTENT = {
       { href: L.sauvegarde, kind: '2027', name: 'If the server dies tomorrow: backups and tested restoration' },
       { href: '/blog/logiciel-hopital-clinique-algerie-2027-dossier-patient-admissions-bloc-facturation-des-sejours/', kind: '2027', name: 'Hospital and clinic software: patient file, admissions, beds, theatre, billing of stays' },
       { href: '/blog/logiciel-kine-algerie-2027-application-seances-prescrites-bilan-exercices-a-domicile-agenda/', kind: '2027', name: 'Physiotherapy software: prescribed sessions, assessment, home exercises, diary by table' },
+      { href: '/nomenclature-nationale-medicaments-algerie-liste-dci-recherche-excel-csv-json/', kind: 'Data', name: 'Medicines registered in Algeria: search by brand, INN or number' },
     ] },
   },
   ar: {
@@ -246,6 +248,7 @@ const CONTENT = {
       { href: L.sauvegarde, kind: '2027', name: 'إذا مات الخادم غداً: النسخ الاحتياطية والاسترجاع المجرَّب' },
       { href: '/blog/logiciel-hopital-clinique-algerie-2027-dossier-patient-admissions-bloc-facturation-des-sejours/', kind: '2027', name: 'برنامج المستشفى والمصحّة: ملف المريض، والقبول، والأسرّة، وقاعة العمليات، وفوترة الإقامات' },
       { href: '/blog/logiciel-kine-algerie-2027-application-seances-prescrites-bilan-exercices-a-domicile-agenda/', kind: '2027', name: 'برنامج عيادة العلاج الطبيعي: الحصص الموصوفة، والتقييم، والتمارين في المنزل، والمواعيد حسب الطاولة' },
+      { href: '/nomenclature-nationale-medicaments-algerie-liste-dci-recherche-excel-csv-json/', kind: 'بيانات', name: 'قائمة الأدوية في الجزائر: بحث بالاسم أو التسمية الدولية أو الرقم' },
     ] },
   },
 };

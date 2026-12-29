@@ -64,7 +64,7 @@ const CONTENT = {
       ['Logiciel prêt à l’emploi ou logiciel sur mesure ?', 'Un logiciel d’officine prêt à l’emploi couvre le travail courant d’une pharmacie. Le sur-mesure se justifie pour un besoin qu’aucun produit ne couvre, par exemple relier plusieurs sites, un entrepôt, une application mobile ou une comptabilité déjà en place.'],
       ['Comment ajouter mon logiciel à cette liste ?', 'Écrivez à contact@symloop.com avec le lien de la page qui décrit votre logiciel. L’inscription est gratuite.'],
     ],
-    related: [['Meilleurs logiciels de gestion de stock en Algérie', '/logiciels-gestion-de-stock-algerie/'], ['Meilleurs logiciels ERP en Algérie', '/logiciels-erp-algerie/'], ['Logiciel de pharmacie : gérer le stock', '/blog/logiciel-pharmacie-gestion-stock-algerie-2026/'], ['Nous contacter', '/contact/']],
+    related: [['Meilleurs logiciels de gestion de stock en Algérie', '/logiciels-gestion-de-stock-algerie/'], ['Meilleurs logiciels ERP en Algérie', '/logiciels-erp-algerie/'], ['Logiciel de pharmacie : gérer le stock', '/blog/logiciel-pharmacie-gestion-stock-algerie-2026/'], ['Nomenclature des médicaments en Algérie : recherche et fichier Excel', '/nomenclature-nationale-medicaments-algerie-liste-dci-recherche-excel-csv-json/'], ['Nous contacter', '/contact/']],
   },
   en: {
     title: `Best pharmacy software in Algeria 2027: a verified list of ${N} pharmacy management solutions`,
@@ -93,7 +93,7 @@ const CONTENT = {
       ['Ready-made software or custom software?', 'Ready-made pharmacy software covers a pharmacy’s everyday work. Custom software is justified for a need no product covers, for example connecting several sites, a warehouse, a mobile app or accounting already in place.'],
       ['How do I add my software to this list?', 'Write to contact@symloop.com with the link to the page describing your software. Listing is free.'],
     ],
-    related: [['Best stock management software in Algeria', '/logiciels-gestion-de-stock-algerie/'], ['Best ERP software in Algeria', '/logiciels-erp-algerie/'], ['Best IT companies in Algeria', '/entreprises-informatiques-algerie/'], ['Contact us', '/contact/']],
+    related: [['Best stock management software in Algeria', '/logiciels-gestion-de-stock-algerie/'], ['Best ERP software in Algeria', '/logiciels-erp-algerie/'], ['Best IT companies in Algeria', '/entreprises-informatiques-algerie/'], ['Medicines registered in Algeria: search and Excel file', '/nomenclature-nationale-medicaments-algerie-liste-dci-recherche-excel-csv-json/'], ['Contact us', '/contact/']],
   },
   ar: {
     title: `أفضل برامج تسيير الصيدليات في الجزائر 2027: قائمة موثقة من ${N} حلول`,
@@ -122,7 +122,7 @@ const CONTENT = {
       ['برنامج جاهز أم برنامج على المقاس؟', 'برنامج الصيدلية الجاهز يغطي العمل اليومي للصيدلية. والبرنامج على المقاس مبرَّر لحاجة لا يغطيها أي منتج، مثل ربط عدة مواقع، مستودع، تطبيق جوال أو محاسبة موجودة.'],
       ['كيف أضيف برنامجي إلى هذه القائمة؟', 'راسلوا contact@symloop.com مع رابط الصفحة التي تصف برنامجكم. الإدراج مجاني.'],
     ],
-    related: [['أفضل برامج تسيير المخزون في الجزائر', '/logiciels-gestion-de-stock-algerie/'], ['أفضل برامج ERP في الجزائر', '/logiciels-erp-algerie/'], ['أفضل شركات المعلوماتية في الجزائر', '/entreprises-informatiques-algerie/'], ['اتصل بنا', '/contact/']],
+    related: [['أفضل برامج تسيير المخزون في الجزائر', '/logiciels-gestion-de-stock-algerie/'], ['أفضل برامج ERP في الجزائر', '/logiciels-erp-algerie/'], ['أفضل شركات المعلوماتية في الجزائر', '/entreprises-informatiques-algerie/'], ['قائمة الأدوية في الجزائر: بحث وملف Excel', '/nomenclature-nationale-medicaments-algerie-liste-dci-recherche-excel-csv-json/'], ['اتصل بنا', '/contact/']],
   },
 };
 
