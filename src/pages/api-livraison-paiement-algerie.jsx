@@ -78,7 +78,7 @@ const CONTENT = {
       ['Qui peut connecter ces API à mon site ou à mon application ?', 'Une équipe de développement. Symloop, à Alger et à Sétif, construit des logiciels, des sites et des applications iOS et Android reliés à des services de livraison, de paiement et de SMS, avec un périmètre écrit avant de commencer, une démonstration toutes les deux semaines, et le code et les comptes à votre nom.'],
       ['Comment ajouter mon API à cette liste ?', 'Écrivez à contact@symloop.com avec le lien de la page qui la décrit. L’ajout est gratuit.'],
     ],
-    related: [['Relier un logiciel existant : API, webhooks, exports (guide)', GUIDE], ['Logiciels et applications : ce que Symloop construit', '/services/software-engineering/'], ['API SMS en Algérie', '/api-sms-algerie/'], ['Solutions de paiement en ligne', '/solutions-paiement-en-ligne-algerie/'], ['Sociétés de livraison de colis', '/societes-livraison-colis-algerie/'], ['Créer une boutique en ligne', '/creer-boutique-en-ligne-algerie/'], ['La tech en Algérie : toutes nos listes', '/tech-algerie/'], ['Parler de votre projet', '/contact/']],
+    related: [['Relier un logiciel existant : API, webhooks, exports (guide)', GUIDE], ['Logiciels et applications : ce que Symloop construit', '/services/software-engineering/'], ['API SMS en Algérie', '/api-sms-algerie/'], ['Solutions de paiement en ligne', '/solutions-paiement-en-ligne-algerie/'], ['Sociétés de livraison de colis', '/societes-livraison-colis-algerie/'], ['Créer une boutique en ligne', '/creer-boutique-en-ligne-algerie/'], ['Liste des 69 wilayas : codes, Excel et JSON', '/liste-69-wilayas-algerie-codes-excel-json/'], ['La tech en Algérie : toutes nos listes', '/tech-algerie/'], ['Parler de votre projet', '/contact/']],
   },
   en: {
     title: `APIs in Algeria 2027: delivery, payment and SMS, ${TOTAL} verified interfaces with their documentation`,
@@ -120,7 +120,7 @@ const CONTENT = {
       ['Who can connect these APIs to my website or app?', 'A development team. Symloop, in Algiers and Sétif, builds software, websites and iOS and Android apps connected to delivery, payment and SMS services, with a written scope before starting, a demo every two weeks, and the code and accounts in your name.'],
       ['How do I add my API to this list?', 'Write to contact@symloop.com with the link to the page that describes it. Adding it is free.'],
     ],
-    related: [['Connecting existing software: APIs, webhooks, exports (guide)', GUIDE], ['Software and apps: what Symloop builds', '/services/software-engineering/'], ['SMS APIs in Algeria', '/api-sms-algerie/'], ['Online payment solutions', '/solutions-paiement-en-ligne-algerie/'], ['Parcel delivery companies', '/societes-livraison-colis-algerie/'], ['Creating an online store', '/creer-boutique-en-ligne-algerie/'], ['Tech in Algeria: all our lists', '/tech-algerie/'], ['Talk about your project', '/contact/']],
+    related: [['Connecting existing software: APIs, webhooks, exports (guide)', GUIDE], ['Software and apps: what Symloop builds', '/services/software-engineering/'], ['SMS APIs in Algeria', '/api-sms-algerie/'], ['Online payment solutions', '/solutions-paiement-en-ligne-algerie/'], ['Parcel delivery companies', '/societes-livraison-colis-algerie/'], ['Creating an online store', '/creer-boutique-en-ligne-algerie/'], ['List of the 69 wilayas: codes, Excel and JSON', '/liste-69-wilayas-algerie-codes-excel-json/'], ['Tech in Algeria: all our lists', '/tech-algerie/'], ['Talk about your project', '/contact/']],
   },
   ar: {
     title: `الواجهات البرمجية (API) في الجزائر 2027: التوصيل والدفع والرسائل القصيرة، ${TOTAL} واجهة موثقة مع وثائقها`,
@@ -162,7 +162,7 @@ const CONTENT = {
       ['من يستطيع ربط هذه الواجهات بموقعي أو تطبيقي؟', 'فريق تطوير. تبني Symloop، في الجزائر العاصمة وسطيف، برامج ومواقع وتطبيقات iOS و Android مرتبطة بخدمات التوصيل والدفع والرسائل القصيرة، بنطاق مكتوب قبل البدء، وعرض توضيحي كل أسبوعين، والشيفرة والحسابات باسمكم.'],
       ['كيف أضيف واجهتي إلى هذه القائمة؟', 'اكتبوا إلى contact@symloop.com مع رابط الصفحة التي تصفها. الإضافة مجانية.'],
     ],
-    related: [['ربط برنامج موجود: API و webhooks والتصدير (دليل)', GUIDE], ['البرامج والتطبيقات: ما تبنيه Symloop', '/services/software-engineering/'], ['واجهات SMS في الجزائر', '/api-sms-algerie/'], ['حلول الدفع الإلكتروني', '/solutions-paiement-en-ligne-algerie/'], ['شركات توصيل الطرود', '/societes-livraison-colis-algerie/'], ['إنشاء متجر إلكتروني', '/creer-boutique-en-ligne-algerie/'], ['التكنولوجيا في الجزائر: كل قوائمنا', '/tech-algerie/'], ['حدّثونا عن مشروعكم', '/contact/']],
+    related: [['ربط برنامج موجود: API و webhooks والتصدير (دليل)', GUIDE], ['البرامج والتطبيقات: ما تبنيه Symloop', '/services/software-engineering/'], ['واجهات SMS في الجزائر', '/api-sms-algerie/'], ['حلول الدفع الإلكتروني', '/solutions-paiement-en-ligne-algerie/'], ['شركات توصيل الطرود', '/societes-livraison-colis-algerie/'], ['إنشاء متجر إلكتروني', '/creer-boutique-en-ligne-algerie/'], ['قائمة ولايات الجزائر الـ69 وأرقامها', '/liste-69-wilayas-algerie-codes-excel-json/'], ['التكنولوجيا في الجزائر: كل قوائمنا', '/tech-algerie/'], ['حدّثونا عن مشروعكم', '/contact/']],
   },
 };
 
