@@ -63,6 +63,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Décrivez votre activité de livraison', title: "Combien de colis par jour, combien de livreurs et d'agences, comment le COD circule aujourd'hui et quand vous versez. Nous vous rendons la pile à construire, l'ordre, et le prix total écrit, avec la wilaya pilote.", body: "Symloop conçoit des plateformes de livraison et de transport pour l'Algérie : application livreur hors-ligne avec scan, preuve et COD, portail e-commerçant avec suivi et versements, dispatch par hub, paiement à la porte par SoftPos et QR, confirmation automatisée et prédiction de refus par IA, facture conforme, hébergement selon la loi 18-07. Ingénieurs seniors à Alger et Sétif, cadrage écrit, code à votre nom." },
     related: { label: 'À lire ensuite', items: [
+      { href: '/blog/application-pour-livreur-algerie-2027-preuve-de-livraison-photo-code-signature-hors-ligne/', kind: '2027', name: 'Application pour livreur : la preuve de livraison prise à la porte' },
       { href: '/blog/commandes-annulees-a-la-livraison-ecommerce-algerie-2026/', kind: 'Problème', name: 'Commandes refusées à la livraison : diviser le taux par deux' },
       { href: '/blog/gerer-50-employes-terrain-tout-passe-par-telephone-algerie-2026/', kind: 'Problème', name: 'Je gère cinquante employés terrain et tout passe par téléphone' },
       { href: '/blog/creer-une-marketplace-en-algerie-2027-commission-tva-paiement-modele/', kind: '2027', name: 'Une marketplace en Algérie en 2027 : comment l’argent circule' },
@@ -124,6 +125,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Describe your delivery business', title: 'How many parcels a day, how many couriers and agencies, how COD moves today and when you pay out. We return the stack to build, the order, and the written total price, with the pilot wilaya.', body: 'Symloop designs delivery and transport platforms for Algeria: offline courier app with scan, proof and COD, e-merchant portal with tracking and payouts, dispatch by hub, payment at the door via SoftPos and QR, AI automated confirmation and refusal prediction, compliant invoicing, Law 18-07 hosting. Senior engineers in Algiers and Setif, written scoping, code in your name.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/application-pour-livreur-algerie-2027-preuve-de-livraison-photo-code-signature-hors-ligne/', kind: '2027', name: 'Delivery driver app: the proof of delivery taken at the door' },
       { href: '/blog/commandes-annulees-a-la-livraison-ecommerce-algerie-2026/', kind: 'Problem', name: 'Orders refused at delivery: halving the rate' },
       { href: '/blog/gerer-50-employes-terrain-tout-passe-par-telephone-algerie-2026/', kind: 'Problem', name: 'I manage fifty field employees and everything goes through the phone' },
       { href: '/blog/creer-une-marketplace-en-algerie-2027-commission-tva-paiement-modele/', kind: '2027', name: 'A marketplace in Algeria in 2027: how the money flows' },
@@ -185,6 +187,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'صف نشاط التوصيل الخاص بك', title: 'كم طرداً في اليوم، كم موصّلاً ووكالة، كيف تتحرك المبالغ اليوم ومتى تحوّل. نعيد إليك الطبقات التي تُبنى، الترتيب، والسعر الإجمالي المكتوب، مع الولاية التجريبية.', body: 'تصمم سيملوب منصات التوصيل والنقل للجزائر: تطبيق موصّل دون اتصال بمسح وإثبات ومبلغ، بوابة تاجر بتتبع وتحويلات، توزيع حسب المحور، دفع عند الباب بـSoftPos وQR، تأكيد آلي وتوقّع رفض بالذكاء الاصطناعي، فاتورة مطابقة، استضافة وفق القانون 18-07. مهندسون خبراء في الجزائر وسطيف، تأطير مكتوب، كود باسمك.' },
     related: { label: 'اقرأ بعد ذلك', items: [
+      { href: '/blog/application-pour-livreur-algerie-2027-preuve-de-livraison-photo-code-signature-hors-ligne/', kind: '2027', name: 'تطبيق توصيل للموصّلين: إثبات التسليم الذي يؤخذ عند الباب' },
       { href: '/blog/commandes-annulees-a-la-livraison-ecommerce-algerie-2026/', kind: 'مشكلة', name: 'الطلبات المرفوضة عند التسليم: تقليص النسبة إلى النصف' },
       { href: '/blog/gerer-50-employes-terrain-tout-passe-par-telephone-algerie-2026/', kind: 'مشكلة', name: 'أسيّر خمسين موظفاً ميدانياً وكل شيء يمر بالهاتف' },
       { href: '/blog/creer-une-marketplace-en-algerie-2027-commission-tva-paiement-modele/', kind: '2027', name: 'سوق إلكترونية في الجزائر 2027: كيف يتحرك المال' },
