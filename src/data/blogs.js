@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "456",
+    slug: "logiciel-de-suivi-du-temps-algerie-2027-feuille-de-temps-heures-par-client-et-par-projet",
+    title: "Logiciel de suivi du temps en Algérie (2027) : huit heures sur la feuille, mais pour quel client ?",
+    subtitle: "Six personnes écrivent huit heures par jour, le total est toujours juste, et un projet vendu 120 heures en a pris 171. Des exemples construits : une même journée notée à quatre moments, de 0 à 255 minutes chez le mauvais client pour un total qui ne bouge pas ; vingt durées arrondies, où le quart d'heure donne le total exact et efface quatre activités ; six projets et une alerte réglée de 50 à 100 %, puis un second signal, utilisé plus reste à faire ; cinq minuteurs oubliés sous trois règles ; six informations face à huit questions de gestion. Puis une semaine remplie et vide, la feuille de temps dans Excel, la liste des codes, le calendrier, le hors ligne, la facture, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "Vers quel client partent les heures, et quel projet va dépasser : comment construire un suivi du temps qui prévient avant la fin, sans surveiller l'équipe, et par où commencer.",
+    category: "Software", author: "Symloop Team", date: "2026-12-29", readTime: "40 min", featured: true,
+    tags: ["logiciel de suivi du temps", "application de suivi du temps", "logiciel de gestion du temps", "feuille de temps", "feuille de temps Excel", "logiciel feuille de temps", "application pour noter ses heures", "heures par client et par projet"],
+    metaTitle: "Logiciel de suivi du temps : heures par client (2027)",
+    metaDescription: "Logiciel de suivi du temps : heures vendues, utilisées et restantes, feuille de temps remplie et vide, pièges d'Excel et douze phrases à copier. Algérie 2027.",
+    translations: {
+      en: { title: "Time tracking software in Algeria (2027): eight hours on the timesheet, but for which client?", subtitle: "Six people write eight hours a day, the total is always right, and a project sold for 120 hours has taken 171. Constructed examples: the same day noted at four different moments, from 0 to 255 minutes under the wrong client for a total that never moves; twenty durations rounded, where the quarter of an hour gives the exact total and erases four activities; six projects and a warning set from 50 to 100%, then a second signal, used plus still needed; five forgotten timers under three rules; six pieces of information against eight management questions. Then a week filled in and empty, the Excel timesheet, the list of codes, the calendar, offline use, the invoice, twelve situations and twelve sentences for the specification", excerpt: "Which client the hours go to, and which project will go over: how to build time tracking that warns you before the end, without watching the team, and where to begin." },
+      ar: { title: "برنامج حساب ساعات العمل في الجزائر (2027): لأي عميل ولأي مشروع تذهب الساعات؟", subtitle: "ستة أشخاص يكتبون ثماني ساعات في اليوم، والمجموع صحيح دائماً، ومشروع اتُّفق عليه بـ120 ساعة استهلك 171. أمثلة مركّبة: اليوم نفسه مسجَّلاً في أربع لحظات، من لا شيء إلى 255 دقيقة لدى العميل الخطأ والمجموع لا يتغيّر؛ وعشرون مدة بعد التقريب، حيث يعطي ربع الساعة المجموع الدقيق ويمحو أربعة أنشطة؛ وستة مشاريع وتنبيه من 50 إلى 100%، ثم تنبيه ثانٍ: المستهلكة زائد المتبقية؛ وخمسة مؤقّتات منسية وفق ثلاث قواعد؛ وست معلومات أمام ثمانية أسئلة إدارية. ثم أسبوع مملوء وفارغ، وورقة الساعات في Excel، وقائمة الرموز، والتقويم، والعمل بدون إنترنت، والفاتورة، واثنتا عشرة حالة، واثنتا عشرة جملة لدفتر الشروط", excerpt: "لأي عميل تذهب الساعات، وأي مشروع سيتجاوز عدد ساعاته: كيف يُبنى برنامج لتتبع الوقت ينبّه قبل النهاية، دون مراقبة الفريق، ومن أين نبدأ." }
+    }
+  },
+  {
     id: "455",
     slug: "application-de-traduction-algerie-2027-traduction-vocale-arabe-francais-kabyle-darija-documents-ia",
     title: "Application de traduction en Algérie (2027) : la phrase est belle, est-elle juste ?",
