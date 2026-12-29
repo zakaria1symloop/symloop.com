@@ -90,6 +90,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Envoyez-nous trois devis passés, nous les rejouons dans un configurateur', title: "Menuisier, cuisiniste, enseigniste ou fondateur en France : nous construisons le modèle d'options, les contraintes, les règles de prix, le devis en deux minutes et la nomenclature générée", body: "Trois de vos devis recalculés à blanc, les règles écrites avec votre atelier, et un calendrier en semaines. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/creer-un-simulateur-en-ligne-algerie-2027-questions-fourchette-arrondis-demande-de-devis/', kind: '2027', name: 'Créer un simulateur en ligne pour les visiteurs du site' },
       { href: L.devis, kind: '2027', name: 'Du devis à la facture : moteur de prix, remises, versions' },
       { href: L.production, kind: '2027', name: 'Personne ne sait ce que coûte un produit fini : nomenclature, ordre de fabrication' },
       { href: L.fieldservice, kind: '2027', name: 'Le technicien est reparti sans la pièce : interventions terrain' },
@@ -160,6 +161,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Send us three past quotes, we replay them in a configurator', title: "Joiner, kitchen maker, sign maker or founder in France: we build the option model, constraints, price rules, the two-minute quote and the generated bill of materials", body: "Three of your quotes recomputed as a dry run, the rules written with your workshop, and a calendar in weeks. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Read next', items: [
+      { href: '/blog/creer-un-simulateur-en-ligne-algerie-2027-questions-fourchette-arrondis-demande-de-devis/', kind: '2027', name: 'Creating an online calculator for website visitors' },
       { href: L.devis, kind: '2027', name: 'From quote to invoice: pricing engine, discounts, versions' },
       { href: L.production, kind: '2027', name: 'Nobody knows what a finished product costs: BOM, production order' },
       { href: L.fieldservice, kind: '2027', name: 'The technician left without the part: field service' },
@@ -230,6 +232,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أرسلوا لنا ثلاثة عروض ماضية، نعيدها في مهيّئ', title: "نجار أو صانع مطابخ أو صانع لافتات أو مؤسس في فرنسا: نبني نموذج الخيارات، والقيود، وقواعد السعر، وعرض السعر في دقيقتين، وقائمة المواد المولَّدة", body: "ثلاثة من عروضكم تُعاد حساباً على الفارغ، والقواعد تُكتب مع ورشتكم، وتقويم بالأسابيع. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/creer-un-simulateur-en-ligne-algerie-2027-questions-fourchette-arrondis-demande-de-devis/', kind: '2027', name: 'إنشاء حاسبة أونلاين لزوار الموقع' },
       { href: L.devis, kind: '2027', name: 'من عرض السعر إلى الفاتورة: محرك الأسعار، خصومات، نسخ' },
       { href: L.production, kind: '2027', name: 'لا أحد يعرف كم يكلّف المنتج النهائي: قائمة مواد، أمر تصنيع' },
       { href: L.fieldservice, kind: '2027', name: 'التقني غادر بلا القطعة: التدخلات الميدانية' },

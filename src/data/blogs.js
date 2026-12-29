@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "452",
+    slug: "creer-un-simulateur-en-ligne-algerie-2027-questions-fourchette-arrondis-demande-de-devis",
+    title: "Créer un simulateur en ligne en Algérie (2027) : peu de questions, une fourchette qui tient, une demande complète",
+    subtitle: "Une personne tape « 49 m² » sur le site d'un magasin de carrelage et lit : 37 cartons. Au comptoir, on lui en compte 40. Les deux calculs sont justes : le site arrondit le total, le magasin arrondit pièce par pièce. Des exemples construits : sept questions, dont deux ramènent l'écart de 23 à 4 cartons ; trois façons d'arrondir, 37, 38 ou 40 ; vingt anciens chantiers rejoués avec une fourchette de 0 à 25 % ; le numéro de téléphone demandé avant, après ou jamais ; un lien rouvert trois semaines plus tard, avec une règle qui a changé. Puis un écran de résultat rempli, le modèle vide, la demande qui arrive dans l'entreprise, dix cas d'essai, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "Peu de questions, une fourchette que l'on peut tenir, des hypothèses écrites et une demande complète au lieu d'un numéro : comment créer un simulateur en ligne dont le résultat tient encore le jour du vrai devis, et par où commencer.",
+    category: "Software", author: "Symloop Team", date: "2026-12-29", readTime: "38 min", featured: true,
+    tags: ["créer un simulateur en ligne", "simulateur de devis", "simulateur de prix", "calculateur en ligne", "simulateur sur Excel", "simulateur de crédit", "simulateur panneau solaire", "demande de devis"],
+    metaTitle: "Créer un simulateur en ligne : le guide (Algérie 2027)",
+    metaDescription: "Créer un simulateur en ligne : quelles questions poser, où arrondir, une fourchette qui tient, un écran rempli, dix cas d'essai et douze phrases à copier.",
+    translations: {
+      en: { title: "Create an online calculator in Algeria (2027): few questions, a range that holds, a complete request", subtitle: "Somebody types “49 m²” on a tile shop's website and reads: 37 boxes. At the counter, the salesperson counts 40. Both calculations are right: the website rounds the total, the shop rounds room by room. Constructed examples: seven questions, two of which bring the gap from 23 boxes to 4; three ways of rounding, 37, 38 or 40; twenty past jobs replayed with a range of 0 to 25%; the telephone number asked for before, after or never; a link reopened three weeks later, with a rule that has changed. Then a result screen filled in, the empty template, the request that reaches the company, ten test cases, twelve situations and twelve sentences for the specification", excerpt: "Few questions, a range you can keep, written assumptions and a complete request instead of a bare number: how to create an online calculator whose result still holds on the day of the real quote, and where to start." },
+      ar: { title: "إنشاء حاسبة أونلاين لموقعك في الجزائر (2027): أسئلة قليلة، ومجال يصمد، وطلب كامل", subtitle: "يكتب زائر «49 م²» على موقع محل للبلاط فيقرأ: 37 علبة. وفي المحل يحسب له البائع 40. الحسابان صحيحان: الموقع يقرّب المجموع، والمحل يقرّب غرفة بغرفة. أمثلة مركّبة: سبعة أسئلة، سؤالان منها ينزلان بالفارق من 23 علبة إلى أربع علب؛ وثلاث طرق للتقريب، 37 أو 38 أو 40؛ وعشرون ورشة سابقة يُعاد حسابها بهامش من 0 إلى 25%؛ ورقم الهاتف يُطلب قبل النتيجة أو بعدها أو لا يُطلب أبداً؛ ورابط يُفتح بعد ثلاثة أسابيع وقد تغيّرت القاعدة. ثم شاشة نتيجة مملوءة، والنموذج الفارغ، والطلب الذي يصل إلى الشركة، وعشر حالات اختبار، واثنا عشر موقفاً، واثنتا عشرة جملة لدفتر الشروط", excerpt: "أسئلة قليلة، ومجال يمكن الالتزام به، وافتراضات مكتوبة، وطلب كامل بدل رقم هاتف وحده: كيف تُنشأ حاسبة أونلاين تبقى نتيجتها صحيحة يوم عرض السعر الحقيقي، ومن أين تبدأ." }
+    }
+  },
+  {
     id: "451",
     slug: "application-femme-de-menage-algerie-2027-menage-a-domicile-meme-personne-cles-remplacement",
     title: "Application femme de ménage en Algérie (2027) : la même personne chaque lundi, les clés, le remplacement",
