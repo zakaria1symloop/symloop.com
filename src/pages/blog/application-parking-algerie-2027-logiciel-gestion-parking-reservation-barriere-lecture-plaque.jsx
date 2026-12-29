@@ -535,6 +535,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Un creux, un caillou', title: 'Combien de places sont vides quand le panneau dit complet ?', body: 'Comptez-les une fois, à pied, à votre heure la plus chargée, puis racontez-nous. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/matricule-algerie-codes-wilayas-plaque-immatriculation-excel-json/', kind: 'Données', name: 'Matricules algériens : codes des 69 wilayas et lecture d’une plaque' },
       { href: L.creneau, kind: 'Réservation', name: 'Le même créneau réservé deux fois' },
       { href: L.covoit, kind: 'Transport', name: 'Créer une application de covoiturage' },
       { href: L.syndic, kind: 'Résidence', name: 'Le logiciel de syndic et ses résidents' },
@@ -1026,6 +1027,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'One hollow, one pebble', title: 'How many spaces are empty when the panel says full?', body: 'Count them once, on foot, at your busiest hour, then tell us. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Scope written before starting, a demonstration every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
+      { href: '/matricule-algerie-codes-wilayas-plaque-immatriculation-excel-json/', kind: 'Data', name: 'Algerian license plates: 69 wilaya codes and how to read a number' },
       { href: L.creneau, kind: 'Reservation', name: 'The same slot booked twice' },
       { href: L.covoit, kind: 'Transport', name: 'Creating a carpooling app' },
       { href: L.syndic, kind: 'Residence', name: 'Co-ownership software and its residents' },
@@ -1517,6 +1519,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'حفرة وحصاة', title: 'كم مكاناً فارغاً حين تقول اللافتة «ممتلئ»؟', body: 'عُدّها مرة، سيراً على القدمين، في الساعة الأكثر ازدحاماً، ثم أخبرنا. Symloop، شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق عمل مكتوب قبل البدء، وعرض كل أسبوعين، والشيفرة والحسابات باسمك.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/matricule-algerie-codes-wilayas-plaque-immatriculation-excel-json/', kind: 'بيانات', name: 'ترقيم السيارات في الجزائر: رموز الولايات الـ 69 وقراءة اللوحة' },
       { href: L.creneau, kind: 'الحجز', name: 'الموعد نفسه محجوز مرتين' },
       { href: L.covoit, kind: 'النقل', name: 'إنشاء تطبيق للنقل التشاركي' },
       { href: L.syndic, kind: 'الإقامة', name: 'برنامج الملكية المشتركة وسكانها' },

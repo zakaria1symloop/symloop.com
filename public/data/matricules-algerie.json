@@ -1,0 +1,530 @@
+{
+ "verified_on": "2026-12-29",
+ "source": "https://symloop.com/fr/matricule-algerie-codes-wilayas-plaque-immatriculation-excel-json/",
+ "format": {
+  "left_to_right": "serial-category+year-wilaya",
+  "serial": "1 to 999999 (5 digits at most until 2021)",
+  "middle": "category digit, then the last two digits of the year the vehicle was first put on the road",
+  "wilaya": "01 to 69; 59 to 69 from 1 January 2027",
+  "official_example": "132870-472-01"
+ },
+ "notes": [
+  "Only the complete number identifies a vehicle: the serial restarts for each category, year and wilaya.",
+  "The wilaya is the wilaya of registration.",
+  "Two-digit years do not tell 19xx from 20xx. 22 (until 2021) and 33 (from 2021) also meant \"year unknown\".",
+  "No text describing a new plate was found on the date above."
+ ],
+ "texts": [
+  "https://www.joradp.dz/FTP/jo-francais/1988/F1988033.pdf",
+  "https://www.joradp.dz/FTP/jo-francais/1993/F1993053.pdf",
+  "https://www.joradp.dz/FTP/jo-francais/2021/F2021058.pdf",
+  "https://www.joradp.dz/FTP/jo-francais/2023/F2023003.pdf",
+  "https://www.joradp.dz/FTP/jo-francais/2026/F2026050.pdf"
+ ],
+ "wilayas": [
+  {
+   "code": "01",
+   "fr": "Adrar",
+   "ar": "أدرار",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "02",
+   "fr": "Chlef",
+   "ar": "الشلف",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "03",
+   "fr": "Laghouat",
+   "ar": "الأغواط",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "04",
+   "fr": "Oum El Bouaghi",
+   "ar": "أم البواقي",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "05",
+   "fr": "Batna",
+   "ar": "باتنة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "06",
+   "fr": "Béjaïa",
+   "ar": "بجاية",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "07",
+   "fr": "Biskra",
+   "ar": "بسكرة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "08",
+   "fr": "Béchar",
+   "ar": "بشار",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "09",
+   "fr": "Blida",
+   "ar": "البليدة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "10",
+   "fr": "Bouira",
+   "ar": "البويرة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "11",
+   "fr": "Tamanghasset",
+   "ar": "تامنغست",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "12",
+   "fr": "Tébessa",
+   "ar": "تبسة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "13",
+   "fr": "Tlemcen",
+   "ar": "تلمسان",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "14",
+   "fr": "Tiaret",
+   "ar": "تيارت",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "15",
+   "fr": "Tizi Ouzou",
+   "ar": "تيزي وزو",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "16",
+   "fr": "Alger",
+   "ar": "الجزائر",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "17",
+   "fr": "Djelfa",
+   "ar": "الجلفة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "18",
+   "fr": "Jijel",
+   "ar": "جيجل",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "19",
+   "fr": "Sétif",
+   "ar": "سطيف",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "20",
+   "fr": "Saïda",
+   "ar": "سعيدة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "21",
+   "fr": "Skikda",
+   "ar": "سكيكدة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "22",
+   "fr": "Sidi Bel Abbès",
+   "ar": "سيدي بلعباس",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "23",
+   "fr": "Annaba",
+   "ar": "عنابة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "24",
+   "fr": "Guelma",
+   "ar": "قالمة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "25",
+   "fr": "Constantine",
+   "ar": "قسنطينة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "26",
+   "fr": "Médéa",
+   "ar": "المدية",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "27",
+   "fr": "Mostaganem",
+   "ar": "مستغانم",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "28",
+   "fr": "M’Sila",
+   "ar": "المسيلة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "29",
+   "fr": "Mascara",
+   "ar": "معسكر",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "30",
+   "fr": "Ouargla",
+   "ar": "ورقلة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "31",
+   "fr": "Oran",
+   "ar": "وهران",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "32",
+   "fr": "El Bayadh",
+   "ar": "البيض",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "33",
+   "fr": "Illizi",
+   "ar": "إيليزي",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "34",
+   "fr": "Bordj Bou Arréridj",
+   "ar": "برج بوعريريج",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "35",
+   "fr": "Boumerdès",
+   "ar": "بومرداس",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "36",
+   "fr": "El Tarf",
+   "ar": "الطارف",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "37",
+   "fr": "Tindouf",
+   "ar": "تندوف",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "38",
+   "fr": "Tissemsilt",
+   "ar": "تيسمسيلت",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "39",
+   "fr": "El Oued",
+   "ar": "الوادي",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "40",
+   "fr": "Khenchela",
+   "ar": "خنشلة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "41",
+   "fr": "Souk Ahras",
+   "ar": "سوق أهراس",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "42",
+   "fr": "Tipaza",
+   "ar": "تيبازة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "43",
+   "fr": "Mila",
+   "ar": "ميلة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "44",
+   "fr": "Aïn Defla",
+   "ar": "عين الدفلى",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "45",
+   "fr": "Naâma",
+   "ar": "النعامة",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "46",
+   "fr": "Aïn Témouchent",
+   "ar": "عين تموشنت",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "47",
+   "fr": "Ghardaïa",
+   "ar": "غرداية",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "48",
+   "fr": "Relizane",
+   "ar": "غليزان",
+   "on_plates_since": "1988-05-05"
+  },
+  {
+   "code": "49",
+   "fr": "Timimoun",
+   "ar": "تيميمون",
+   "on_plates_since": "2022-01-01"
+  },
+  {
+   "code": "50",
+   "fr": "Bordj Badji Mokhtar",
+   "ar": "برج باجي مختار",
+   "on_plates_since": "2022-01-01"
+  },
+  {
+   "code": "51",
+   "fr": "Ouled Djellal",
+   "ar": "أولاد جلال",
+   "on_plates_since": "2022-01-01"
+  },
+  {
+   "code": "52",
+   "fr": "Béni Abbès",
+   "ar": "بني عباس",
+   "on_plates_since": "2022-01-01"
+  },
+  {
+   "code": "53",
+   "fr": "In Salah",
+   "ar": "إن صالح",
+   "on_plates_since": "2022-01-01"
+  },
+  {
+   "code": "54",
+   "fr": "In Guezzam",
+   "ar": "إن قزام",
+   "on_plates_since": "2022-01-01"
+  },
+  {
+   "code": "55",
+   "fr": "Touggourt",
+   "ar": "توقرت",
+   "on_plates_since": "2022-01-01"
+  },
+  {
+   "code": "56",
+   "fr": "Djanet",
+   "ar": "جانت",
+   "on_plates_since": "2022-01-01"
+  },
+  {
+   "code": "57",
+   "fr": "El M’Ghaier",
+   "ar": "المغير",
+   "on_plates_since": "2022-01-01"
+  },
+  {
+   "code": "58",
+   "fr": "El Meniaâ",
+   "ar": "المنيعة",
+   "on_plates_since": "2022-01-01"
+  },
+  {
+   "code": "59",
+   "fr": "Aflou",
+   "ar": "أفلو",
+   "on_plates_since": "2027-01-01"
+  },
+  {
+   "code": "60",
+   "fr": "Barika",
+   "ar": "بريكة",
+   "on_plates_since": "2027-01-01"
+  },
+  {
+   "code": "61",
+   "fr": "El Kantara",
+   "ar": "القنطرة",
+   "on_plates_since": "2027-01-01"
+  },
+  {
+   "code": "62",
+   "fr": "Bir El Ater",
+   "ar": "بئر العاتر",
+   "on_plates_since": "2027-01-01"
+  },
+  {
+   "code": "63",
+   "fr": "El Aricha",
+   "ar": "العريشة",
+   "on_plates_since": "2027-01-01"
+  },
+  {
+   "code": "64",
+   "fr": "Ksar Chellala",
+   "ar": "قصر الشلالة",
+   "on_plates_since": "2027-01-01"
+  },
+  {
+   "code": "65",
+   "fr": "Aïn Ouessara",
+   "ar": "عين وسارة",
+   "on_plates_since": "2027-01-01"
+  },
+  {
+   "code": "66",
+   "fr": "Messaad",
+   "ar": "مسعد",
+   "on_plates_since": "2027-01-01"
+  },
+  {
+   "code": "67",
+   "fr": "Ksar El Boukhari",
+   "ar": "قصر البخاري",
+   "on_plates_since": "2027-01-01"
+  },
+  {
+   "code": "68",
+   "fr": "Bou Saâda",
+   "ar": "بوسعادة",
+   "on_plates_since": "2027-01-01"
+  },
+  {
+   "code": "69",
+   "fr": "El Abiodh Sidi Cheikh",
+   "ar": "الأبيض سيدي الشيخ",
+   "on_plates_since": "2027-01-01"
+  }
+ ],
+ "categories": [
+  {
+   "digit": 1,
+   "fr": "Véhicules de tourisme (véhicules particuliers)",
+   "en": "Passenger cars (private vehicles)",
+   "ar": "مركبات سياحية (مركبات الخواص)"
+  },
+  {
+   "digit": 2,
+   "fr": "Camions",
+   "en": "Trucks",
+   "ar": "شاحنات"
+  },
+  {
+   "digit": 3,
+   "fr": "Camionnettes",
+   "en": "Vans",
+   "ar": "شاحنات صغيرة"
+  },
+  {
+   "digit": 4,
+   "fr": "Autocars et autobus",
+   "en": "Coaches and buses",
+   "ar": "حافلات كبيرة وحافلات صغيرة"
+  },
+  {
+   "digit": 5,
+   "fr": "Tracteurs routiers",
+   "en": "Road tractors",
+   "ar": "جرارات خاصة بالطريق"
+  },
+  {
+   "digit": 6,
+   "fr": "Autres tracteurs",
+   "en": "Other tractors",
+   "ar": "جرارات أخرى"
+  },
+  {
+   "digit": 7,
+   "fr": "Véhicules spéciaux",
+   "en": "Special vehicles",
+   "ar": "مركبات خاصة"
+  },
+  {
+   "digit": 8,
+   "fr": "Remorques et semi-remorques",
+   "en": "Trailers and semi-trailers",
+   "ar": "مقطورات وشبه مقطورات"
+  },
+  {
+   "digit": 9,
+   "fr": "Motocyclettes (deux roues ou plus)",
+   "en": "Motorcycles (two or more wheels)",
+   "ar": "الدراجات (بعجلتين أو أكثر)"
+  }
+ ],
+ "special_series": [
+  {
+   "middle": "00",
+   "fr": "Circulation provisoire (anciens W et WW)",
+   "en": "Provisional (formerly W and WW)",
+   "ar": "السير المؤقت (W وWW سابقاً)",
+   "official_example": "19564-00-09",
+   "colours": "Black digits on white"
+  },
+  {
+   "middle": "66",
+   "fr": "Importation temporaire, agents diplomatiques et assimilés",
+   "en": "Temporary import, diplomatic staff and equivalent",
+   "ar": "استيراد مؤقت، الأعوان الدبلوماسيون ومن في حكمهم",
+   "official_example": "0123-66-56-16",
+   "colours": "Black digits on light green"
+  },
+  {
+   "middle": "88",
+   "fr": "Transit temporaire",
+   "en": "Temporary transit",
+   "ar": "عبور مؤقت",
+   "official_example": "0147-88-03",
+   "colours": "Red digits on white"
+  },
+  {
+   "middle": "99",
+   "fr": "Coopération technique et culturelle",
+   "en": "Technical and cultural cooperation",
+   "ar": "التعاون التقني والثقافي",
+   "official_example": "11953-99-31",
+   "colours": "Yellow digits on sky blue"
+  }
+ ]
+}
