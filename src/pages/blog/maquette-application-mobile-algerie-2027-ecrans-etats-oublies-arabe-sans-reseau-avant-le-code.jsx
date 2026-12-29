@@ -248,6 +248,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Une maquette, un croquis, un problème', title: "Parlons de l'écran qui compte le plus", body: "Qui s'en sert, à quel endroit, et le jour où cela se passe mal : c'est assez pour commencer à parler. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, code et comptes à votre nom, une démo toutes les deux semaines." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/accessibilite-site-web-application-mobile-algerie-2027-malvoyant-lecteur-d-ecran-contraste-tests/', kind: '2027', name: 'Accessibilité d’un site web : enlever les marches devant la porte' },
       { href: L.mobile, kind: 'Services', name: 'Applications iOS et Android' },
       { href: L.idee, kind: 'Idées', name: "Idée d'application : seize problèmes" },
       { href: L.cahier, kind: 'Méthode', name: "Cahier des charges d'une application" },
@@ -464,6 +465,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'A mockup, a sketch, a problem', title: 'Let us talk about the screen that matters most', body: 'Who uses it, where, and the day it goes wrong: that is enough to start talking. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, code and accounts in your name, a demo every two weeks.' },
     related: { label: 'Read also', items: [
+      { href: '/blog/accessibilite-site-web-application-mobile-algerie-2027-malvoyant-lecteur-d-ecran-contraste-tests/', kind: '2027', name: 'Web accessibility: removing the steps in front of the door' },
       { href: L.mobile, kind: 'Services', name: 'iOS and Android apps' },
       { href: L.idee, kind: 'Ideas', name: 'App ideas: sixteen problems' },
       { href: L.cahier, kind: 'Method', name: 'Brief for an app' },
@@ -680,6 +682,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'تصميم أو رسم أو مشكلة', title: 'لنتحدث عن أهم شاشة', body: 'من يستعملها، وأين، واليوم الذي تسوء فيه الأمور: هذا يكفي لبداية الحديث. سلّمت ' + I('Symloop') + '، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ' + I('100') + ' مشروع. نطاق مكتوب قبل البداية، والكود والحسابات باسمك، وعرض كل أسبوعين.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/accessibilite-site-web-application-mobile-algerie-2027-malvoyant-lecteur-d-ecran-contraste-tests/', kind: '2027', name: 'سهولة الوصول إلى المواقع والتطبيقات: كيف تُزال الدرجات أمام الباب' },
       { href: L.mobile, kind: 'خدمات', name: 'تطبيقات ' + I('iOS') + ' و' + I('Android') },
       { href: L.idee, kind: 'أفكار', name: 'أفكار تطبيقات: ست عشرة مشكلة' },
       { href: L.cahier, kind: 'منهج', name: 'دفتر شروط تطبيق' },

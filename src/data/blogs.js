@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "448",
+    slug: "accessibilite-site-web-application-mobile-algerie-2027-malvoyant-lecteur-d-ecran-contraste-tests",
+    title: "Accessibilité d'un site web et d'une application en Algérie (2027) : que tout le monde puisse commander sans aide",
+    subtitle: "Une boutique ouvre sa vente en ligne ; une cliente fidèle qui voit mal règle son téléphone sur un grand texte, et le bouton « Commander » disparaît sous le bord. La porte est ouverte, mais il y a trois marches devant. Des exemples construits : six marches et vingt-quatre visiteurs, dont 4 finissent leur commande au départ et 22 quand toutes les marches sont enlevées ; le même écran écouté avec quatre sortes de noms ; un texte de 100 à 200 % dans un écran figé et dans un écran souple ; six essais et trente obstacles, dont 2 qu'aucun essai ne montre. Et cinq rapports de contraste réels, calculés. Puis les dix réparations, les cinq essais de la semaine, l'invitation d'une personne concernée, une fiche remplie, le modèle vide, dix phrases pour le cahier des charges et un message pour la page de contact",
+    excerpt: "Une personne n'arrive pas à utiliser votre site ou votre application. Ce qui l'arrête, comment le réparer, les lecteurs d'écran déjà présents dans le téléphone, et cinq essais à faire cette semaine, sans savoir coder.",
+    category: "Software", author: "Symloop Team", date: "2026-12-29", readTime: "38 min", featured: true,
+    tags: ["accessibilité site web", "accessibilité web", "accessibilité numérique", "application pour malvoyant", "lecteur d'écran", "WCAG", "contraste", "test accessibilité site web"],
+    metaTitle: "Accessibilité d'un site web et d'une application (Algérie 2027)",
+    metaDescription: "Accessibilité d'un site web : ce qui arrête une personne qui voit mal, dix réparations, contraste, lecteur d'écran, cinq essais simples et fiche à copier.",
+    translations: {
+      en: { title: "Web accessibility in Algeria (2027): a website and an app that everyone can order from without help", subtitle: "A shop opens its online store; a regular customer with low vision sets their phone to large text, and the “Place order” button disappears below the edge. The door is open, but there are three steps in front of it. Constructed examples: six steps and twenty-four visitors, 4 of whom finish their order at the start and 22 when every step is gone; the same screen listened to with four kinds of names; text from 100 to 200% on a fixed screen and on a flexible one; six tests and thirty obstacles, 2 of which no test shows. And five real contrast ratios, calculated. Then the ten repairs, the five tests of the week, the invitation of a person concerned, a sheet filled in, the empty template, ten sentences for the specification and a message for the contact page", excerpt: "Someone cannot use your site or your app. What stops them, how to repair it, the screen readers already on the phone, and five tests to do this week without knowing how to code." },
+      ar: { title: "سهولة الوصول إلى المواقع والتطبيقات في الجزائر (2027): كي يستطيع الجميع أن يطلب دون مساعدة", subtitle: "يفتح متجر بيعه على الإنترنت؛ وتضبط زبونة وفية ترى بصعوبة هاتفها على نص كبير، فيختفي زر «تأكيد الطلب» تحت حافة الشاشة. الباب مفتوح، لكن أمامه ثلاث درجات. أمثلة مركّبة: ست درجات وأربعة وعشرون زائراً، يُتمّ أربعة منهم الطلب في البداية، و22 حين تُزال كل الدرجات؛ والشاشة نفسها مسموعة بأربعة أنواع من الأسماء؛ ونص من 100% إلى 200% في شاشة جامدة وأخرى مرنة؛ وستة اختبارات وثلاثون عائقاً، منها عائقان لا يُظهرهما أي اختبار. وخمس نسب تباين حقيقية محسوبة. ثم الإصلاحات العشرة، واختبارات الأسبوع الخمسة، ودعوة شخص معنيّ، وجدول مملوء، والنموذج الفارغ، وعشر جمل لدفتر الشروط، ورسالة لصفحة الاتصال", excerpt: "شخص لا يستطيع استعمال موقعك أو تطبيقك. ما الذي يوقفه، وكيف تصلحه، وقارئ الشاشة الموجود في الهاتف من قبل، وخمسة اختبارات تجريها هذا الأسبوع دون معرفة البرمجة." }
+    }
+  },
+  {
     id: "447",
     slug: "cahier-de-recette-informatique-algerie-2027-exemple-rempli-tester-une-application-avant-de-signer",
     title: "Cahier de recette informatique en Algérie (2027) : un exemple rempli pour tester une application avant de dire oui",
