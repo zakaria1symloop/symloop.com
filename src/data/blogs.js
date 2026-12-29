@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "447",
+    slug: "cahier-de-recette-informatique-algerie-2027-exemple-rempli-tester-une-application-avant-de-signer",
+    title: "Cahier de recette informatique en Algérie (2027) : un exemple rempli pour tester une application avant de dire oui",
+    subtitle: "Jeudi, on crée une commande, le total est juste, quelqu'un dit oui ; dimanche, deux vendeurs vendent la même dernière boîte. Traverser un pont à pied prouve qu'il existe ; avant de l'ouvrir, on y fait passer des camions chargés. Des exemples construits : six familles de situations et trente-six défauts, dont 3 vus avec la seule journée ordinaire et 2 qu'aucune famille ne montre ; la même vérification écrite de quatre façons pour dix personnes ; sept appareils et quarante utilisateurs ; vingt-sept remarques et quatre réponses honnêtes ; les anciennes lignes à rejouer après chaque correction. Puis quatorze lignes remplies, le modèle vide, douze gestes sur un téléphone, la remarque que l'on peut corriger, le PV de recette rempli, la première semaine et la feuille d'une page",
+    excerpt: "La liste écrite des situations réelles que vous jouez vous-même dans un logiciel avant de l'accepter, avec le résultat attendu pour chacune. Quoi jouer, comment l'écrire, sur quels téléphones, et quoi répondre le jour venu, sans savoir coder.",
+    category: "Software", author: "Symloop Team", date: "2026-12-29", readTime: "38 min", featured: true,
+    tags: ["cahier de recette informatique", "recette informatique", "recette logiciel", "PV de recette", "plan de test", "tester une application mobile", "tester une application web", "cas de test"],
+    metaTitle: "Cahier de recette informatique : exemple rempli (Algérie 2027)",
+    metaDescription: "Cahier de recette informatique : quoi tester avant d'accepter une application, quatorze lignes remplies, modèle vide, PV de recette et quatre réponses honnêtes.",
+    translations: {
+      en: { title: "User acceptance testing (UAT) for an app in Algeria (2027): a filled example to test an application before you say yes", subtitle: "On Thursday an order is created, the total is right, someone says yes; on Sunday, two sellers sell the same last box. Walking across a bridge proves that it exists; before opening it, you drive loaded lorries across. Constructed examples: six families of situations and thirty-six defects, 3 of them seen with the ordinary day alone and 2 that no family shows; the same check written in four ways for ten people; seven devices and forty users; twenty-seven issues and four honest answers; the old lines to rerun after each fix. Then fourteen filled lines, the empty template, twelve checks on a phone, the issue that can be fixed, the acceptance report filled in, the first week and the one-page sheet", excerpt: "The written list of real situations that you run yourself in a piece of software before accepting it, with the expected result for each one. What to run, how to write it, on which phones, and what to answer on the day, without knowing how to code." },
+      ar: { title: "اختبار قبول البرمجيات في الجزائر (2027): دفتر اختبار مملوء لتجربة تطبيق قبل أن تقول نعم", subtitle: "يوم الخميس يُنشأ طلب، والمجموع صحيح، ويقول أحدهم نعم؛ ويوم الأحد يبيع بائعان العلبة الأخيرة نفسها. عبور الجسر مشياً يثبت أنه موجود؛ وقبل فتحه تمرّ عليه شاحنات محمَّلة. أمثلة مركّبة: ست مجموعات من المواقف وستة وثلاثون عيباً، يظهر ثلاثة منها مع اليوم العادي وحده، ويبقى عيبان لا تُظهرهما أي مجموعة؛ والتحقق نفسه مكتوباً بأربع طرق لعشرة أشخاص؛ وسبعة أجهزة وأربعون مستخدماً؛ وسبع وعشرون ملاحظة وأربعة أجوبة صادقة؛ والأسطر القديمة التي تُعاد بعد كل تصحيح. ثم أربعة عشر سطراً مملوءاً، والنموذج الفارغ، واثنتا عشرة حركة على الهاتف، والملاحظة التي يمكن تصحيحها، ومحضر اختبار القبول مملوءاً، والأسبوع الأول، والورقة ذات الصفحة الواحدة", excerpt: "القائمة المكتوبة للمواقف الحقيقية التي تجرّبها بنفسك في برنامج قبل أن تقبله، مع النتيجة المتوقعة لكل موقف. ماذا تجرّب، وكيف تكتبه، وعلى أي هواتف، وبماذا تجيب في اليوم الموعود، دون معرفة البرمجة." }
+    }
+  },
+  {
     id: "446",
     slug: "audit-de-code-source-application-algerie-2027-garder-reparer-ou-reecrire-preuves-a-demander",
     title: "Audit de code source d'une application en Algérie (2027) : garder, réparer ou réécrire, les preuves à demander sans savoir coder",

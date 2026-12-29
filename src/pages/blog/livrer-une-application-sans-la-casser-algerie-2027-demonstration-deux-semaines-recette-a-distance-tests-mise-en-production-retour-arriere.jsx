@@ -104,6 +104,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Envoyez-nous votre projet et le temps dont vous disposez pour recetter', title: "Fondateur en France ou entreprise en Algérie : nous livrons toutes les deux semaines, sur un environnement de recette que vous ouvrez sur votre téléphone, avec les tests, l'acceptation écrite et le retour arrière démontré à chaque livraison", body: "Symloop construit des applications, des plateformes et des agents IA pour les fondateurs installés en France et les entreprises en Algérie, et les livre par lots de deux semaines : scénarios de recette écrits avant le code, tests automatisés et intégration continue, environnement de recette à votre adresse, démonstration et acceptation écrite, mise en production progressive sans coupure, retour arrière en minutes, migrations réversibles. Code, scripts, environnements et comptes au nom de votre entreprise, dans votre dépôt." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/cahier-de-recette-informatique-algerie-2027-exemple-rempli-tester-une-application-avant-de-signer/', kind: '2027', name: 'Cahier de recette : un exemple rempli pour tester avant de dire oui' },
       { href: '/blog/cahier-des-charges-application-plateforme-algerie-2027-quoi-ecrire-comparer-trois-devis/', kind: '2027', name: 'Cahier des charges : quoi écrire, comparer trois devis' },
       { href: '/blog/combien-de-temps-pour-developper-application-plateforme-algerie-2027-delais-reels/', kind: '2027', name: 'Combien de temps pour développer une application : les délais réels' },
       { href: '/blog/mon-application-bloquee-chez-un-developpeur-disparu-reprendre-projet-algerie-2027/', kind: '2027', name: 'Application bloquée chez un développeur disparu' },
@@ -206,6 +207,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Send us your project and the time you have to accept', title: 'Founder in France or company in Algeria: we deliver every two weeks, on an acceptance environment you open on your phone, with the tests, the written acceptance and the rollback demonstrated at every delivery', body: 'Symloop builds apps, platforms and AI agents for founders settled in France and companies in Algeria, and delivers them in two-week batches: acceptance scenarios written before the code, automated tests and continuous integration, acceptance environment at your address, demo and written acceptance, zero-downtime progressive release, rollback in minutes, reversible migrations. Code, scripts, environments and accounts in your company’s name, in your repository.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/cahier-de-recette-informatique-algerie-2027-exemple-rempli-tester-une-application-avant-de-signer/', kind: '2027', name: 'User acceptance testing: a filled example before you say yes' },
       { href: '/blog/cahier-des-charges-application-plateforme-algerie-2027-quoi-ecrire-comparer-trois-devis/', kind: '2027', name: 'Specification: what to write, comparing three quotes' },
       { href: '/blog/combien-de-temps-pour-developper-application-plateforme-algerie-2027-delais-reels/', kind: '2027', name: 'How long to build an app: the real delays' },
       { href: '/blog/mon-application-bloquee-chez-un-developpeur-disparu-reprendre-projet-algerie-2027/', kind: '2027', name: 'App stuck with a vanished developer' },
@@ -308,6 +310,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أرسلوا لنا مشروعكم والوقت المتاح لكم للقبول', title: 'مؤسس في فرنسا أو شركة في الجزائر: نسلّم كل أسبوعين، على بيئة قبول تفتحونها على هاتفكم، مع الاختبارات والقبول المكتوب والتراجع المعروض في كل تسليم', body: 'تبني Symloop تطبيقات ومنصات ووكلاء ذكاء اصطناعي للمؤسسين المقيمين في فرنسا والشركات في الجزائر، وتسلّمها على دفعات من أسبوعين: سيناريوهات قبول تُكتب قبل الكود، اختبارات آلية وتكامل مستمر، بيئة قبول على عنوانكم، عرض وقبول مكتوب، إطلاق تدريجي دون انقطاع، تراجع في دقائق، ترحيلات قابلة للتراجع. الكود والسكريبتات والبيئات والحسابات باسم شركتكم، في مستودعكم.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/cahier-de-recette-informatique-algerie-2027-exemple-rempli-tester-une-application-avant-de-signer/', kind: '2027', name: 'اختبار قبول البرمجيات: دفتر اختبار مملوء قبل أن تقول نعم' },
       { href: '/blog/cahier-des-charges-application-plateforme-algerie-2027-quoi-ecrire-comparer-trois-devis/', kind: '2027', name: 'دفتر الشروط: ماذا نكتب، ومقارنة ثلاثة عروض' },
       { href: '/blog/combien-de-temps-pour-developper-application-plateforme-algerie-2027-delais-reels/', kind: '2027', name: 'كم من الوقت لتطوير تطبيق: الآجال الحقيقية' },
       { href: '/blog/mon-application-bloquee-chez-un-developpeur-disparu-reprendre-projet-algerie-2027/', kind: '2027', name: 'تطبيق عالق عند مطوّر اختفى' },
