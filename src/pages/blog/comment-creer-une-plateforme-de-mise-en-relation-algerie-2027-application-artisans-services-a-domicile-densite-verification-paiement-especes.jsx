@@ -89,6 +89,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous quelle zone, quels métiers, et comment vous pensez vous rémunérer : nous commençons par une semaine de cadrage", title: "Application d'artisans ou de services à domicile à lancer, demandes sans réponse, espèces qui ne passent pas par vous, clients qui se passent de la plateforme, ou projet que vous montez en Algérie depuis la France", body: "Symloop construit la plateforme qui correspond à votre projet : application client, application artisan, répartition, vérification, crédit prépayé, tableau de bord. Décrivez-nous votre zone, vos métiers et votre modèle." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/application-femme-de-menage-algerie-2027-menage-a-domicile-meme-personne-cles-remplacement/', kind: '2027', name: 'Application femme de ménage : la même personne chaque lundi, et un remplacement connu' },
       { href: L.annonces, kind: '2027', name: 'Créer un site d’annonces : modération, fausses annonces, comptes pro' },
       { href: L.marketplace, kind: '2027', name: 'Créer une marketplace : commission, paiement, modèle' },
       { href: L.paiement, kind: '2027', name: 'Intégrer le paiement en ligne : CIB, Edahabia, confirmation, rapprochement' },
@@ -163,6 +164,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us which zone, which trades, and how you plan to earn: we start with a week of scoping", title: "An app for tradespeople or home services to launch, requests with no answer, cash that does not go through you, customers who bypass the platform, or a project you are setting up in Algeria from France", body: "Symloop builds the platform that fits your project: customer app, tradesperson app, dispatch, vetting, prepaid credit, dashboard. Describe your zone to us, your trades and your model." },
     related: { label: 'Also read', items: [
+      { href: '/blog/application-femme-de-menage-algerie-2027-menage-a-domicile-meme-personne-cles-remplacement/', kind: '2027', name: 'Home cleaning app: the same person every Monday, and a replacement you know' },
       { href: L.annonces, kind: '2027', name: 'Creating a classifieds site: moderation, fake listings, pro accounts' },
       { href: L.marketplace, kind: '2027', name: 'Creating a marketplace: commission, payment, model' },
       { href: L.paiement, kind: '2027', name: 'Integrating online payment: CIB, Edahabia, confirmation, reconciliation' },
@@ -237,6 +239,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا أي منطقة، أي مهن، وكيف تفكرون في الكسب: نبدأ بأسبوع تأطير", title: "تطبيق حرفيين أو خدمات منزلية تريدون إطلاقه، طلبات دون جواب، نقد لا يمر عبركم، زبائن يستغنون عن المنصة، أو مشروع تقيمونه في الجزائر من فرنسا", body: "Symloop تبني المنصة التي تناسب مشروعكم: تطبيق الزبون، تطبيق الحرفي، التوزيع، التحقق، الرصيد المسبق، ولوحة القيادة. صِفوا لنا منطقتكم، مهنكم، ونموذجكم." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-femme-de-menage-algerie-2027-menage-a-domicile-meme-personne-cles-remplacement/', kind: '2027', name: 'تطبيق خدمات منزلية للتنظيف: الشخص نفسه كل اثنين، وبديل معروف' },
       { href: L.annonces, kind: '2027', name: 'إنشاء موقع إعلانات: الإشراف، الإعلانات الوهمية، وحسابات المحترفين' },
       { href: L.marketplace, kind: '2027', name: 'إنشاء سوق إلكترونية: العمولة، الدفع، والنموذج' },
       { href: L.paiement, kind: '2027', name: 'إدماج الدفع عبر الإنترنت: التأكيد، المطابقة، والاسترجاع' },
