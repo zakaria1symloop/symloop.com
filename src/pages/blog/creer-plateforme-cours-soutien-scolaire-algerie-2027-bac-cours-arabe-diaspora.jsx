@@ -86,6 +86,7 @@ const CONTENT = {
     cta: { eyebrow: 'Décrivez votre projet', title: "École de soutien, réseau de centres, cours d'arabe pour la diaspora ou place de marché à lancer : le nombre d'élèves et de professeurs, comment vous inscrivez, suivez et encaissez aujourd'hui, et la date visée. Nous vous rendons le périmètre, le calendrier et le prix total, écrits, avant de commencer.", body: "Symloop construit des plateformes de cours de soutien, des applications parents, des classes en ligne et des outils de suivi pour les écoles et centres algériens, en arabe, en français et en anglais, avec le paiement en dinars et en euros. Ingénieurs seniors à Alger et Sétif, prix total et calendrier écrits, serveur et données à votre nom." },
     related: { label: 'À lire ensuite', items: [
       { href: '/blog/ecole-privee-centre-formation-inscriptions-paiements-presences-algerie-2026/', kind: 'Éducation', name: 'École privée et centre de formation : inscriptions, paiements, présences' },
+      { href: '/vacances-scolaires-algerie-2027-calendrier-2026-2027-dates-officielles-excel-ics-json/', kind: 'Données', name: 'Vacances scolaires en Algérie 2027 : dates, ICS et Excel' },
       { href: '/blog/creer-application-salle-de-sport-algerie-2027-abonnement-acces-renouvellement/', kind: 'Série #12', name: 'Créer une application de salle de sport en Algérie en 2027' },
       { href: '/blog/creer-une-marketplace-en-algerie-2027-commission-tva-paiement-modele/', kind: '2027', name: 'Créer une marketplace en Algérie en 2027' },
       { href: '/blog/ia-education-elearning-algerie-2026/', kind: 'IA', name: "L'IA dans l'éducation en Algérie" },
@@ -169,6 +170,7 @@ const CONTENT = {
     cta: { eyebrow: 'Tell us about your project', title: 'Tutoring school, network of centres, Arabic lessons for the diaspora or marketplace to launch: the number of pupils and tutors, how you enrol, follow up and collect fees today, and the target date. We send back the scope, the calendar and the total price, in writing, before we start.', body: 'Symloop builds tutoring platforms, parent apps, online classrooms and follow-up tools for Algerian schools and centres, in Arabic, French and English, with payment in dinars and euros. Senior engineers in Algiers and Sétif, total price and calendar in writing, server and data in your name.' },
     related: { label: 'Read next', items: [
       { href: '/blog/ecole-privee-centre-formation-inscriptions-paiements-presences-algerie-2026/', kind: 'Education', name: 'Private schools and training centres: enrolment, payments, attendance' },
+      { href: '/vacances-scolaires-algerie-2027-calendrier-2026-2027-dates-officielles-excel-ics-json/', kind: 'Data', name: 'School holidays in Algeria 2027: dates, ICS and Excel' },
       { href: '/blog/creer-application-salle-de-sport-algerie-2027-abonnement-acces-renouvellement/', kind: 'Series #12', name: 'Building a gym app and platform in Algeria in 2027' },
       { href: '/blog/creer-une-marketplace-en-algerie-2027-commission-tva-paiement-modele/', kind: '2027', name: 'Building a marketplace in Algeria in 2027' },
       { href: '/blog/ia-education-elearning-algerie-2026/', kind: 'AI', name: 'AI in education in Algeria' },
@@ -252,6 +254,7 @@ const CONTENT = {
     cta: { eyebrow: 'صف لنا مشروعك', title: "مدرسة دعم، أو شبكة مراكز، أو دروس عربية للجالية، أو سوق للإطلاق: عدد التلاميذ والأساتذة، كيف تسجّل وتتابع وتحصّل اليوم، والتاريخ المستهدف. نعيد إليك النطاق والجدول والسعر الإجمالي مكتوبة قبل البدء.", body: "تبني Symloop منصات دروس الدعم وتطبيقات الأولياء والأقسام عن بُعد وأدوات المتابعة للمدارس والمراكز الجزائرية، بالعربية والفرنسية والإنجليزية، مع الدفع بالدينار واليورو. مهندسون ذوو خبرة في الجزائر العاصمة وسطيف، سعر إجمالي وجدول مكتوبان، والخادم والبيانات باسمك." },
     related: { label: 'اقرأ أيضاً', items: [
       { href: '/blog/ecole-privee-centre-formation-inscriptions-paiements-presences-algerie-2026/', kind: 'تعليم', name: 'المدرسة الخاصة ومركز التكوين: التسجيلات والمدفوعات والحضور' },
+      { href: '/vacances-scolaires-algerie-2027-calendrier-2026-2027-dates-officielles-excel-ics-json/', kind: 'بيانات', name: 'العطل المدرسية 2027 في الجزائر: التواريخ و ICS و Excel' },
       { href: '/blog/creer-application-salle-de-sport-algerie-2027-abonnement-acces-renouvellement/', kind: 'سلسلة #12', name: 'إنشاء تطبيق لقاعة رياضة في الجزائر سنة 2027' },
       { href: '/blog/creer-une-marketplace-en-algerie-2027-commission-tva-paiement-modele/', kind: '2027', name: 'إنشاء سوق إلكترونية في الجزائر سنة 2027' },
       { href: '/blog/ia-education-elearning-algerie-2026/', kind: 'ذكاء اصطناعي', name: 'الذكاء الاصطناعي في التعليم بالجزائر' },

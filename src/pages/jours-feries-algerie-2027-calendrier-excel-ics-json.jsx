@@ -105,7 +105,7 @@ const T = {
     code: 'Calculer une date de l’Hégire', codeP: 'JavaScript connaît déjà le calendrier Umm al-Qura. Il donne une estimation, jamais la date annoncée en Algérie.',
     sym: 'Symloop construit des logiciels de planning, des plateformes de réservation et des applications iOS et Android, depuis Alger et Sétif. Vous validez un périmètre écrit avant le départ, vous voyez une démonstration toutes les deux semaines, et le code comme les comptes sont à votre nom.', cta: 'Parler de votre projet',
     method: 'Méthode', methodP: ['La liste des fêtes vient du Journal officiel : la loi de 1963 et les cinq textes qui l’ont modifiée, lus un par un. Nous n’avons pas trouvé de modification plus récente que celle de 2023.', ['Les dates de l’Hégire viennent du ', ['tableau de l’université d’Utrecht', UQ], ', et les heures de nouvelle lune du ', ['tableau de la NASA', NASA], ', converties à l’heure d’Alger. Les dates annoncées de 2024 à 2026 ont été lues sur Radio Algérie, APS et Algérie Eco, en lien dans le tableau.']],
-    limits: 'Limites', limitsP: ['Les neuf jours de l’Hégire sont des estimations. Au 29 décembre 2026, nous n’avons trouvé aucune annonce officielle de ces dates pour 2027.', 'Les vacances scolaires n’y sont pas : nous n’avons pas pu les lire sur le site du ministère de l’Éducation nationale.', 'Cette page n’est pas un avis juridique et ne traite pas de la paie. Certaines activités continuent les jours fériés ; seul le Journal officiel fait foi.'],
+    limits: 'Limites', limitsP: ['Les neuf jours de l’Hégire sont des estimations. Au 29 décembre 2026, nous n’avons trouvé aucune annonce officielle de ces dates pour 2027.', ['Les vacances scolaires sont sur une autre page : ', ['vacances scolaires en Algérie 2027', '/vacances-scolaires-algerie-2027-calendrier-2026-2027-dates-officielles-excel-ics-json/'], '.'], 'Cette page n’est pas un avis juridique et ne traite pas de la paie. Certaines activités continuent les jours fériés ; seul le Journal officiel fait foi.'],
     texts: 'Les textes officiels', fix: 'Signaler une date', fixP: 'Une date vient d’être annoncée, ou un texte a changé ? Écrivez-nous avec la source.', faqT: 'Questions fréquentes',
     faq: [
       ['Combien y a-t-il de jours fériés en Algérie en 2027 ?', `${TOTAL}. Cinq ont une date fixe : ${FIXED.map((h) => dm(h.date, 'fr')).join(', ')}. Les neuf autres sont les trois jours de l’Aïd El Fitr, les trois jours de l’Aïd El Adha, le 1er Moharram, Achoura et le Mawlid.`],
@@ -150,7 +150,7 @@ const T = {
     code: 'Calculating a Hijri date', codeP: 'JavaScript already knows the Umm al-Qura calendar. It gives an estimate, never the date announced in Algeria.',
     sym: 'Symloop builds scheduling software, booking platforms and iOS and Android apps, from Algiers and Sétif. You approve a written scope before we start, you see a demo every two weeks, and the code and the accounts are in your name.', cta: 'Talk about your project',
     method: 'Method', methodP: ['The list of holidays comes from the official gazette (Journal officiel): the 1963 law and the five texts that amended it, read one by one. We found no amendment more recent than 2023.', ['Hijri dates come from the ', ['table of Utrecht University', UQ], ', and new moon times from the ', ['NASA table', NASA], ', converted to Algiers time. The dates announced from 2024 to 2026 were read on Radio Algérie, APS and Algérie Eco, linked in the table.']],
-    limits: 'Limits', limitsP: ['The nine Hijri days are estimates. On 29 December 2026 we had found no official announcement of these dates for 2027.', 'School holidays are not included: we could not read them on the website of the Ministry of National Education.', 'This page is not legal advice and does not cover payroll. Some activities continue on public holidays; only the official gazette is authoritative.'],
+    limits: 'Limits', limitsP: ['The nine Hijri days are estimates. On 29 December 2026 we had found no official announcement of these dates for 2027.', ['School holidays are on another page: ', ['school holidays in Algeria 2027', '/vacances-scolaires-algerie-2027-calendrier-2026-2027-dates-officielles-excel-ics-json/'], '.'], 'This page is not legal advice and does not cover payroll. Some activities continue on public holidays; only the official gazette is authoritative.'],
     texts: 'The official texts (in French)', fix: 'Report a date', fixP: 'A date has just been announced, or a text has changed? Write to us with the source.', faqT: 'Frequently asked questions',
     faq: [
       ['How many public holidays does Algeria have in 2027?', `${TOTAL}. Five have a fixed date: ${FIXED.map((h) => dm(h.date, 'en')).join(', ')}. The other nine are three days for Eid al-Fitr, three days for Eid al-Adha, 1 Muharram, Ashura and the Mawlid.`],
@@ -195,7 +195,7 @@ const T = {
     code: 'حساب تاريخ هجري', codeP: 'لغة JavaScript تعرف تقويم أم القرى. وهي تعطي تقديراً، لا التاريخ المعلن في الجزائر.',
     sym: 'تبني Symloop، من الجزائر العاصمة وسطيف، برامج التخطيط ومنصات الحجز وتطبيقات iOS و Android. توافقون على نطاق عمل مكتوب قبل البدء، وتشاهدون عرضاً كل أسبوعين، وتكون الشيفرة والحسابات باسمكم.', cta: 'لنتحدث عن مشروعكم',
     method: 'المنهج', methodP: ['قائمة الأعياد مأخوذة من الجريدة الرسمية: قانون 1963 والنصوص الخمسة التي عدّلته، وقد قرأناها واحداً واحداً. ولم نجد تعديلاً أحدث من تعديل 2023.', ['التواريخ الهجرية مأخوذة من ', ['جدول جامعة أوتريخت', UQ], '، وأوقات الاقتران من ', ['جدول وكالة NASA', NASA], '، محوّلة إلى توقيت الجزائر. أما التواريخ المعلنة من 2024 إلى 2026 فقرأناها في الإذاعة الجزائرية ووكالة الأنباء الجزائرية و Algérie Eco، والروابط في الجدول.']],
-    limits: 'الحدود', limitsP: ['الأيام الهجرية التسعة تقديرية. وإلى غاية 29 ديسمبر 2026 لم نجد أي إعلان رسمي عن تواريخها في 2027.', 'لا تتضمن الصفحة العطل المدرسية، لأننا لم نتمكن من قراءتها على موقع وزارة التربية الوطنية.', 'هذه الصفحة ليست استشارة قانونية ولا تتناول الأجور. بعض الأنشطة تستمر أيام العطل الرسمية، والجريدة الرسمية وحدها هي المرجع.'],
+    limits: 'الحدود', limitsP: ['الأيام الهجرية التسعة تقديرية. وإلى غاية 29 ديسمبر 2026 لم نجد أي إعلان رسمي عن تواريخها في 2027.', ['العطل المدرسية في صفحة أخرى: ', ['العطل المدرسية 2027 في الجزائر', '/vacances-scolaires-algerie-2027-calendrier-2026-2027-dates-officielles-excel-ics-json/'], '.'], 'هذه الصفحة ليست استشارة قانونية ولا تتناول الأجور. بعض الأنشطة تستمر أيام العطل الرسمية، والجريدة الرسمية وحدها هي المرجع.'],
     texts: 'النصوص الرسمية (النسخة الفرنسية)', fix: 'الإبلاغ عن تاريخ', fixP: 'هل أُعلن تاريخ جديد أو تغيّر نص؟ اكتبوا إلينا مع المصدر.', faqT: 'أسئلة متكررة',
     faq: [
       ['كم عدد أيام العطل الرسمية في الجزائر سنة 2027؟', `${TOTAL} يوماً. خمسة منها بتاريخ ثابت: ${FIXED.map((h) => dm(h.date, 'ar')).join('، ')}. والتسعة الباقية هي ثلاثة أيام لعيد الفطر، وثلاثة أيام لعيد الأضحى، وأول محرم، وعاشوراء، والمولد النبوي.`],
@@ -228,7 +228,7 @@ const S = {
 };
 const CSS = `.jf-f{min-height:50px;padding:0 14px;font-size:17px;color:#fff;background:#0f0f0f;border:1px solid rgba(255,255,255,.4);border-radius:6px;width:100%;color-scheme:dark}.jf-f:focus-visible{outline:2px solid #E9CD86;outline-offset:2px}.jf-x{overflow-x:auto}`;
 const RESTS = [[5, 6], [5], [6, 0]];
-const A = { color: '#fff', textDecorationColor: 'rgba(255,255,255,.4)', textUnderlineOffset: 3 };
+const A = { color: '#fff', textDecoration: 'underline', textDecorationColor: 'rgba(255,255,255,.4)', textUnderlineOffset: 3 };
 
 export default function Page({ locale }) {
   const L = ['fr', 'en', 'ar'].includes(locale) ? locale : 'fr';
@@ -237,7 +237,7 @@ export default function Page({ locale }) {
   const ok = /^2027-/.test(from) && /^2027-/.test(to) && from <= to;
   const r = ok ? count(from, to, RESTS[rest], offDays(() => late === 1)) : null;
   const base = `https://symloop.com${L === 'en' ? '' : `/${L}`}/${SLUG}/`;
-  const flat = (x) => (typeof x === 'string' ? x : x.map((y) => (typeof y === 'string' ? y : <a key={y[1]} href={y[1]} rel="noopener" target="_blank" style={A}>{y[0]}</a>)));
+  const flat = (x) => (typeof x === 'string' ? x : x.map((y) => (typeof y === 'string' ? y : y[1].startsWith('/') ? <Link key={y[1]} href={y[1]} style={A}>{y[0]}</Link> : <a key={y[1]} href={y[1]} rel="noopener" target="_blank" style={A}>{y[0]}</a>)));
   const structuredData = [
     { '@context': 'https://schema.org', '@type': 'Dataset', name: t.title, description: t.seoDescription, url: base, inLanguage: ['fr', 'en', 'ar'], dateModified: VERIFIED_ON, temporalCoverage: '2027', isAccessibleForFree: true, spatialCoverage: { '@type': 'Country', name: 'Algeria' }, creator: { '@type': 'Organization', name: 'Symloop', url: 'https://symloop.com/' }, isBasedOn: [...TEXTS.map(([f]) => JO + f), UQ], distribution: FILES.map(([name, f, type]) => ({ '@type': 'DataDownload', name, encodingFormat: type, contentUrl: `https://symloop.com${f}` })) },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: t.faq.map(([a, b]) => ({ '@type': 'Question', name: a, acceptedAnswer: { '@type': 'Answer', text: b } })) },
@@ -291,7 +291,7 @@ export default function Page({ locale }) {
           <section><h2 style={S.h2}>{t.faqT}</h2>{t.faq.map(([a, b]) => (<div key={a} style={{ borderTop: '1px solid rgba(255,255,255,.12)', padding: '18px 0' }}><h3 style={{ fontSize: 18, fontWeight: 500, margin: '0 0 8px' }}>{a}</h3><p style={{ ...S.p, margin: 0 }}>{b}</p></div>))}</section>
 
           <section><h2 style={S.h2}>{t.method}</h2>{t.methodP.map((x, i) => (<p key={i} style={S.p}>{flat(x)}</p>))}</section>
-          <section><h2 style={S.h2}>{t.limits}</h2>{t.limitsP.map((x) => (<p key={x} style={S.p}>{x}</p>))}</section>
+          <section><h2 style={S.h2}>{t.limits}</h2>{t.limitsP.map((x, i) => (<p key={i} style={S.p}>{flat(x)}</p>))}</section>
           <section><h2 style={S.h2}>{t.texts}</h2><ul style={{ margin: 0, padding: 0, listStyle: 'none' }}>{TEXTS.map(([f, x]) => (<li key={f} style={{ ...S.p, margin: '0 0 10px' }}><a href={JO + f} rel="noopener" target="_blank" style={A}>{x[L]}</a></li>))}</ul></section>
           <section><h2 style={S.h2}>{t.fix}</h2><p style={S.p}>{t.fixP} <a href="mailto:contact@symloop.com" style={{ color: '#fff' }}><bdi dir="ltr">contact@symloop.com</bdi></a></p></section>
 
