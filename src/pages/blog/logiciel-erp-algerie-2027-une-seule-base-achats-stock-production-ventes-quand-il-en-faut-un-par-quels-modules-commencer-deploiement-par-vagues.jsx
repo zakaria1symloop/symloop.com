@@ -91,6 +91,7 @@ const CONTENT = {
       { href: L.reprendre, kind: '2027', name: 'Reprendre ses données : nettoyage, doublons, bascule sans perte' },
       { href: L.migrer, kind: '2027', name: 'Migrer un vieux logiciel de gestion sans arrêter l’activité' },
       { href: L.integrer, kind: '2027', name: 'Intégrer un logiciel existant : API, exports, webhooks' },
+      { href: '/plan-comptable-algerien-scf-liste-comptes-arabe-francais-excel-json/', kind: 'Liste', name: 'Plan comptable algérien (SCF) : les comptes en français et en arabe' },
     ] },
   },
   en: {
@@ -165,6 +166,7 @@ const CONTENT = {
       { href: L.reprendre, kind: '2027', name: 'Taking over your data: cleaning, duplicates, a switch with no loss' },
       { href: L.migrer, kind: '2027', name: 'Migrating old management software without stopping the business' },
       { href: L.integrer, kind: '2027', name: 'Integrating existing software: API, exports, webhooks' },
+      { href: '/plan-comptable-algerien-scf-liste-comptes-arabe-francais-excel-json/', kind: 'List', name: 'Algerian chart of accounts (SCF), with an English translation' },
     ] },
   },
   ar: {
@@ -239,6 +241,7 @@ const CONTENT = {
       { href: L.reprendre, kind: '2027', name: 'استرجاع البيانات: تنظيف، مكرَّرات، وتبديل دون ضياع' },
       { href: L.migrer, kind: '2027', name: 'ترحيل برنامج تسيير قديم دون إيقاف النشاط' },
       { href: L.integrer, kind: '2027', name: 'إدماج برنامج موجود: واجهات برمجة، وتصديرات' },
+      { href: '/plan-comptable-algerien-scf-liste-comptes-arabe-francais-excel-json/', kind: 'قائمة', name: 'مدونة الحسابات SCF بالعربية والفرنسية' },
     ] },
   },
 };

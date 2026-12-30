@@ -1,0 +1,3105 @@
+{
+ "verified_on": "2026-12-30",
+ "source": "https://symloop.com/fr/plan-comptable-algerien-scf-liste-comptes-arabe-francais-excel-json/",
+ "read_from": [
+  "https://www.joradp.dz/FTP/JO-FRANCAIS/2009/F2009019.pdf",
+  "https://www.joradp.dz/FTP/JO-ARABE/2009/A2009019.pdf"
+ ],
+ "text": "Arrêté du 26 juillet 2008, Journal officiel n° 19 du 25 mars 2009",
+ "notes": [
+  "Account numbers are text. Sort them as text.",
+  "name_en is our translation.",
+  "status: class, framework (two digits, compulsory), available (left free by the text), proposed (three or four digits).",
+  "262 is printed 261 in the Arabic edition.",
+  "Not the chart of the State and not the chart of banks."
+ ],
+ "accounts": [
+  {
+   "code": "1",
+   "name_fr": "Comptes de capitaux",
+   "name_ar": "حسابات رؤوس الأموال",
+   "name_en": "Capital accounts",
+   "parent": null,
+   "family": "balance_sheet",
+   "status": "class"
+  },
+  {
+   "code": "10",
+   "name_fr": "Capital, réserves et assimilés",
+   "name_ar": "رأس المال والاحتياطات، وما يماثلها",
+   "name_en": "Capital, reserves and similar items",
+   "parent": "1",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "101",
+   "name_fr": "Capital émis ou capital social ou fonds de dotation, ou fonds d’exploitation",
+   "name_ar": "رأس المال الصادر أو رأس مال الشركة أو الأموال المخصصة أو أموال الاستغلال",
+   "name_en": "Issued capital, share capital, endowment fund or operating fund",
+   "parent": "10",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "103",
+   "name_fr": "Primes liées au capital social",
+   "name_ar": "العلاوات المرتبطة برأس مال الشركة",
+   "name_en": "Premiums related to share capital",
+   "parent": "10",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "104",
+   "name_fr": "Écart d’évaluation",
+   "name_ar": "فارق التقييم",
+   "name_en": "Valuation difference",
+   "parent": "10",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "105",
+   "name_fr": "Écart de réévaluation",
+   "name_ar": "فارق إعادة التقييم",
+   "name_en": "Revaluation difference",
+   "parent": "10",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "106",
+   "name_fr": "Réserves (légale, statutaire, ordinaire, réglementée)",
+   "name_ar": "الاحتياطات (القانونية، القانونية الأساسية، العادية والمقننة)",
+   "name_en": "Reserves (legal, statutory, ordinary, regulated)",
+   "parent": "10",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "107",
+   "name_fr": "Écart d’équivalence",
+   "name_ar": "فارق المعادلة",
+   "name_en": "Equity method difference",
+   "parent": "10",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "108",
+   "name_fr": "Compte de l’exploitant",
+   "name_ar": "حساب المستغل",
+   "name_en": "Owner’s account (sole trader)",
+   "parent": "10",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "109",
+   "name_fr": "Capital souscrit non appelé",
+   "name_ar": "رأس المال المكتتب غير المطلوب",
+   "name_en": "Subscribed capital, uncalled",
+   "parent": "10",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "11",
+   "name_fr": "Report à nouveau",
+   "name_ar": "الترحيل من جديد",
+   "name_en": "Retained earnings brought forward",
+   "parent": "1",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "12",
+   "name_fr": "Résultat de l’exercice",
+   "name_ar": "نتيجة السنة المالية",
+   "name_en": "Result for the financial year",
+   "parent": "1",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "13",
+   "name_fr": "Produits et charges différés - hors cycle d’exploitation",
+   "name_ar": "المنتوجات والأعباء المؤجلة - خارج دورة الاستغلال",
+   "name_en": "Deferred income and expenses, outside the operating cycle",
+   "parent": "1",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "131",
+   "name_fr": "Subventions d’équipement",
+   "name_ar": "إعانات التجهيز",
+   "name_en": "Equipment grants",
+   "parent": "13",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "132",
+   "name_fr": "Autres subventions d’investissements",
+   "name_ar": "إعانات أخرى للاستثمار",
+   "name_en": "Other investment grants",
+   "parent": "13",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "133",
+   "name_fr": "Impôts différés actif",
+   "name_ar": "الضرائب المؤجلة على الأصول",
+   "name_en": "Deferred tax assets",
+   "parent": "13",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "134",
+   "name_fr": "Impôts différés passif",
+   "name_ar": "الضرائب المؤجلة على الخصوم",
+   "name_en": "Deferred tax liabilities",
+   "parent": "13",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "138",
+   "name_fr": "Autres produits et charges différés",
+   "name_ar": "منتوجات أخرى وأعباء مؤجلة",
+   "name_en": "Other deferred income and expenses",
+   "parent": "13",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "14",
+   "name_fr": "(disponible)",
+   "name_ar": "(متاح)",
+   "name_en": "(Available)",
+   "parent": "1",
+   "family": "balance_sheet",
+   "status": "available"
+  },
+  {
+   "code": "15",
+   "name_fr": "Provisions pour charges - passifs non courants",
+   "name_ar": "المؤونات للأعباء - الخصوم غير الجارية",
+   "name_en": "Provisions for expenses, non-current liabilities",
+   "parent": "1",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "153",
+   "name_fr": "Provisions pour pensions et obligations similaires",
+   "name_ar": "المؤونات للمعاشات والالتزامات المماثلة",
+   "name_en": "Provisions for pensions and similar obligations",
+   "parent": "15",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "155",
+   "name_fr": "Provisions pour impôts",
+   "name_ar": "المؤونات للضرائب",
+   "name_en": "Provisions for taxes",
+   "parent": "15",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "156",
+   "name_fr": "Provisions pour renouvellement des immobilisations (concession)",
+   "name_ar": "المؤونات لتجديد التثبيتات (الامتياز)",
+   "name_en": "Provisions for renewal of fixed assets (concession)",
+   "parent": "15",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "158",
+   "name_fr": "Autres provisions pour charges - passifs non courants",
+   "name_ar": "المؤونات الأخرى للأعباء - الخصوم غير الجارية",
+   "name_en": "Other provisions for expenses, non-current liabilities",
+   "parent": "15",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "16",
+   "name_fr": "Emprunts et dettes assimilés",
+   "name_ar": "الاقتراضات والديون المماثلة",
+   "name_en": "Borrowings and similar debts",
+   "parent": "1",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "161",
+   "name_fr": "Titres participatifs",
+   "name_ar": "السندات التساهمية",
+   "name_en": "Participating securities",
+   "parent": "16",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "162",
+   "name_fr": "Emprunts obligataires convertibles",
+   "name_ar": "الاقتراضات السندية القابلة للتحويل",
+   "name_en": "Convertible bonds",
+   "parent": "16",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "163",
+   "name_fr": "Autres emprunts obligataires",
+   "name_ar": "الاقتراضات السندية الأخرى",
+   "name_en": "Other bonds",
+   "parent": "16",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "164",
+   "name_fr": "Emprunts auprès des établissements de crédit",
+   "name_ar": "الاقتراضات لدى مؤسسات القرض",
+   "name_en": "Borrowings from credit institutions",
+   "parent": "16",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "165",
+   "name_fr": "Dépôts et cautionnements reçus",
+   "name_ar": "الودائع والكفالات المقبوضة",
+   "name_en": "Deposits and guarantees received",
+   "parent": "16",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "167",
+   "name_fr": "Dettes sur contrat de location-financement",
+   "name_ar": "الديون المترتبة على عقد الإيجار - التمويل",
+   "name_en": "Finance lease debts",
+   "parent": "16",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "168",
+   "name_fr": "Autres emprunts et dettes assimilés",
+   "name_ar": "اقتراضات أخرى وديون مماثلة",
+   "name_en": "Other borrowings and similar debts",
+   "parent": "16",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "169",
+   "name_fr": "Primes de remboursement des obligations",
+   "name_ar": "علاوات تسديد السندات",
+   "name_en": "Bond redemption premiums",
+   "parent": "16",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "17",
+   "name_fr": "Dettes rattachées à des participations",
+   "name_ar": "الديون المرتبطة بالمساهمات",
+   "name_en": "Debts related to equity interests",
+   "parent": "1",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "171",
+   "name_fr": "Dettes rattachées à des participations groupe",
+   "name_ar": "الديون المرتبطة بمساهمات المجمع",
+   "name_en": "Debts related to equity interests, group",
+   "parent": "17",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "172",
+   "name_fr": "Dettes rattachées à des participations hors groupe",
+   "name_ar": "الديون المرتبطة بمساهمات خارج المجمع",
+   "name_en": "Debts related to equity interests, outside the group",
+   "parent": "17",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "173",
+   "name_fr": "Dettes rattachées à des sociétés en participation",
+   "name_ar": "الديون المرتبطة بشركات في شكل مساهمة",
+   "name_en": "Debts related to joint ventures",
+   "parent": "17",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "178",
+   "name_fr": "Autres dettes rattachées à des participations",
+   "name_ar": "الديون الأخرى المرتبطة بمساهمات",
+   "name_en": "Other debts related to equity interests",
+   "parent": "17",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "18",
+   "name_fr": "Comptes de liaison des établissements et sociétés en participation",
+   "name_ar": "حسابات الارتباط الخاصة بالمؤسسات والشركات في شكل مساهمة",
+   "name_en": "Liaison accounts of establishments and joint ventures",
+   "parent": "1",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "181",
+   "name_fr": "Comptes de liaison entre établissements",
+   "name_ar": "حسابات الارتباط بين مؤسسات",
+   "name_en": "Liaison accounts between establishments",
+   "parent": "18",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "188",
+   "name_fr": "Comptes de liaison entre sociétés en participation",
+   "name_ar": "حسابات الارتباط بين شركات في شكل مساهمة",
+   "name_en": "Liaison accounts between joint ventures",
+   "parent": "18",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "19",
+   "name_fr": "(disponible)",
+   "name_ar": "(متاح)",
+   "name_en": "(Available)",
+   "parent": "1",
+   "family": "balance_sheet",
+   "status": "available"
+  },
+  {
+   "code": "2",
+   "name_fr": "Comptes d’immobilisations",
+   "name_ar": "حسابات التثبيتات",
+   "name_en": "Fixed asset accounts",
+   "parent": null,
+   "family": "balance_sheet",
+   "status": "class"
+  },
+  {
+   "code": "20",
+   "name_fr": "Immobilisations incorporelles",
+   "name_ar": "التثبيتات المعنوية",
+   "name_en": "Intangible fixed assets",
+   "parent": "2",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "203",
+   "name_fr": "Frais de développement immobilisables",
+   "name_ar": "مصاريف التنمية القابلة للتثبيت",
+   "name_en": "Capitalisable development costs",
+   "parent": "20",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "204",
+   "name_fr": "Logiciels informatiques et assimilés",
+   "name_ar": "برمجيات المعلوماتية وما شابهها",
+   "name_en": "Computer software and similar",
+   "parent": "20",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "205",
+   "name_fr": "Concessions et droits similaires, brevets, licences, marques",
+   "name_ar": "الامتيازات والحقوق المماثلة والبراءات والرخص والعلامات",
+   "name_en": "Concessions and similar rights, patents, licences, trademarks",
+   "parent": "20",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "207",
+   "name_fr": "Écart d’acquisition",
+   "name_ar": "فارق الاقتناء",
+   "name_en": "Goodwill (acquisition difference)",
+   "parent": "20",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "208",
+   "name_fr": "Autres immobilisations incorporelles",
+   "name_ar": "التثبيتات المعنوية الأخرى",
+   "name_en": "Other intangible fixed assets",
+   "parent": "20",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "21",
+   "name_fr": "Immobilisations corporelles",
+   "name_ar": "التثبيتات العينية",
+   "name_en": "Tangible fixed assets",
+   "parent": "2",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "211",
+   "name_fr": "Terrains",
+   "name_ar": "الأراضي",
+   "name_en": "Land",
+   "parent": "21",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "212",
+   "name_fr": "Agencements et aménagements de terrain",
+   "name_ar": "عمليات ترتيب وتهيئة الأراضي",
+   "name_en": "Land improvements",
+   "parent": "21",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "213",
+   "name_fr": "Constructions",
+   "name_ar": "البناءات",
+   "name_en": "Buildings",
+   "parent": "21",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "215",
+   "name_fr": "Installations techniques, matériel et outillage industriels",
+   "name_ar": "المنشآت التقنية، المعدات والأدوات الصناعية",
+   "name_en": "Technical installations, industrial equipment and tools",
+   "parent": "21",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "218",
+   "name_fr": "Autres immobilisations corporelles",
+   "name_ar": "التثبيتات العينية الأخرى",
+   "name_en": "Other tangible fixed assets",
+   "parent": "21",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "22",
+   "name_fr": "Immobilisations en concession",
+   "name_ar": "التثبيتات في شكل امتياز",
+   "name_en": "Fixed assets under concession",
+   "parent": "2",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "221",
+   "name_fr": "Terrains en concession",
+   "name_ar": "الأراضي الممنوح امتيازها",
+   "name_en": "Land under concession",
+   "parent": "22",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "222",
+   "name_fr": "Agencements et aménagements de terrain en concession",
+   "name_ar": "عمليات ترتيب وتهيئة الأراضي الممنوح امتيازها",
+   "name_en": "Land improvements under concession",
+   "parent": "22",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "223",
+   "name_fr": "Constructions en concession",
+   "name_ar": "البناءات الممنوح امتيازها",
+   "name_en": "Buildings under concession",
+   "parent": "22",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "225",
+   "name_fr": "Installations techniques en concession",
+   "name_ar": "المنشآت (التركيبات) التقنية الممنوح امتيازها",
+   "name_en": "Technical installations under concession",
+   "parent": "22",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "228",
+   "name_fr": "Autres immobilisations corporelles en concession",
+   "name_ar": "التثبيتات العينية الأخرى الممنوح امتيازها",
+   "name_en": "Other tangible fixed assets under concession",
+   "parent": "22",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "229",
+   "name_fr": "Droits du concédant",
+   "name_ar": "حقوق مانح الامتياز",
+   "name_en": "Rights of the grantor of the concession",
+   "parent": "22",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "23",
+   "name_fr": "Immobilisations en cours",
+   "name_ar": "التثبيتات الجاري إنجازها",
+   "name_en": "Fixed assets in progress",
+   "parent": "2",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "232",
+   "name_fr": "Immobilisations corporelles en cours",
+   "name_ar": "التثبيتات العينية الجاري إنجازها",
+   "name_en": "Tangible fixed assets in progress",
+   "parent": "23",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "237",
+   "name_fr": "Immobilisations incorporelles en cours",
+   "name_ar": "التثبيتات المعنوية الجاري إنجازها",
+   "name_en": "Intangible fixed assets in progress",
+   "parent": "23",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "238",
+   "name_fr": "Avances et acomptes versés sur commandes d’immobilisations",
+   "name_ar": "التسبيقات والحسابات المدفوعة عن طلبات بالتثبيتات",
+   "name_en": "Advances and payments on account for fixed asset orders",
+   "parent": "23",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "24",
+   "name_fr": "(disponible)",
+   "name_ar": "(متاح)",
+   "name_en": "(Available)",
+   "parent": "2",
+   "family": "balance_sheet",
+   "status": "available"
+  },
+  {
+   "code": "25",
+   "name_fr": "(disponible)",
+   "name_ar": "(متاح)",
+   "name_en": "(Available)",
+   "parent": "2",
+   "family": "balance_sheet",
+   "status": "available"
+  },
+  {
+   "code": "26",
+   "name_fr": "Participations et créances rattachées à des participations",
+   "name_ar": "مساهمات وحسابات دائنة ملحقة بمساهمات",
+   "name_en": "Equity interests and related receivables",
+   "parent": "2",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "261",
+   "name_fr": "Titres de filiales",
+   "name_ar": "سندات الفروع المنتسبة",
+   "name_en": "Shares in subsidiaries",
+   "parent": "26",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "262",
+   "name_fr": "Autres titres de participation",
+   "name_ar": "سندات المساهمة الأخرى",
+   "name_en": "Other equity interests",
+   "parent": "26",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "265",
+   "name_fr": "Titres de participation évalués par équivalence (entreprises associées)",
+   "name_ar": "سندات المساهمة المقومة بواسطة المعادلة (المؤسسات المشاركة)",
+   "name_en": "Equity-accounted interests (associates)",
+   "parent": "26",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "266",
+   "name_fr": "Créances rattachées à des participations groupe",
+   "name_ar": "الحسابات الدائنة الملحقة بمساهمات المجمع",
+   "name_en": "Receivables related to equity interests, group",
+   "parent": "26",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "267",
+   "name_fr": "Créances rattachées à des participations hors groupe",
+   "name_ar": "الحسابات الدائنة الملحقة بمساهمات خارج المجمع",
+   "name_en": "Receivables related to equity interests, outside the group",
+   "parent": "26",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "268",
+   "name_fr": "Créances rattachées à des sociétés en participation",
+   "name_ar": "الحسابات الدائنة الملحقة بشركات في حالة مساهمة",
+   "name_en": "Receivables related to joint ventures",
+   "parent": "26",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "269",
+   "name_fr": "Versements restant à effectuer sur titres de participation non libérés",
+   "name_ar": "عمليات الدفع الباقية الواجب القيام بها عن سندات مساهمة غير مسددة",
+   "name_en": "Outstanding payments on equity interests not fully paid",
+   "parent": "26",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "27",
+   "name_fr": "Autres immobilisations financières",
+   "name_ar": "تثبيتات مالية أخرى",
+   "name_en": "Other financial fixed assets",
+   "parent": "2",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "271",
+   "name_fr": "Titres immobilisés autres que les titres immobilisés de l’activité de portefeuille",
+   "name_ar": "السندات المثبتة الأخرى غير السندات المثبتة التابعة لنشاط الحافظة",
+   "name_en": "Long-term securities other than those of the portfolio activity",
+   "parent": "27",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "272",
+   "name_fr": "Titres représentatifs de droit de créance (obligations, bons)",
+   "name_ar": "السندات التي تمثل حق الدين الدائن (السندات والقسائم)",
+   "name_en": "Debt securities (bonds, notes)",
+   "parent": "27",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "273",
+   "name_fr": "Titres immobilisés de l’activité de portefeuille",
+   "name_ar": "السندات المثبتة التابعة لنشاط الحافظة",
+   "name_en": "Long-term securities of the portfolio activity",
+   "parent": "27",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "274",
+   "name_fr": "Prêts et créances sur contrat de location - financement",
+   "name_ar": "القروض والحسابات الدائنة المترتبة على عقد إيجار - التمويل",
+   "name_en": "Loans and finance lease receivables",
+   "parent": "27",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "275",
+   "name_fr": "Dépôts et cautionnements versés",
+   "name_ar": "الودائع والكفالات المدفوعة",
+   "name_en": "Deposits and guarantees paid",
+   "parent": "27",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "276",
+   "name_fr": "Autres créances immobilisées",
+   "name_ar": "الحسابات الدائنة الأخرى المثبتة",
+   "name_en": "Other long-term receivables",
+   "parent": "27",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "279",
+   "name_fr": "Versements restant à effectuer sur titres immobilisés non libérés",
+   "name_ar": "ما بقي من عمليات الدفع الواجب القيام به عن السندات المثبتة غير المسددة",
+   "name_en": "Outstanding payments on long-term securities not fully paid",
+   "parent": "27",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "28",
+   "name_fr": "Amortissement des immobilisations",
+   "name_ar": "اهتلاك التثبيتات",
+   "name_en": "Depreciation and amortisation of fixed assets",
+   "parent": "2",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "280",
+   "name_fr": "Amortissement des immobilisations incorporelles",
+   "name_ar": "اهتلاك التثبيتات المعنوية",
+   "name_en": "Amortisation of intangible fixed assets",
+   "parent": "28",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2803",
+   "name_fr": "Amortissement des frais de recherche et développement immobilisables",
+   "name_ar": "اهتلاك مصاريف البحث والتنمية القابلة للتثبيت",
+   "name_en": "Amortisation of capitalisable research and development costs",
+   "parent": "280",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2804",
+   "name_fr": "Amortissement des logiciels informatiques et assimilés",
+   "name_ar": "اهتلاك برمجيات المعلوماتية وما شابهها",
+   "name_en": "Amortisation of computer software and similar",
+   "parent": "280",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2805",
+   "name_fr": "Amortissement concessions et droits similaires, brevets, licences, marques",
+   "name_ar": "اهتلاك الامتيازات والحقوق المماثلة، والبراءات، والرخص والعلامات",
+   "name_en": "Amortisation of concessions and similar rights, patents, licences, trademarks",
+   "parent": "280",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2807",
+   "name_fr": "Amortissement écart d’acquisition (goodwill)",
+   "name_ar": "اهتلاك فارق الاقتناء (goodwill)",
+   "name_en": "Amortisation of goodwill",
+   "parent": "280",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2808",
+   "name_fr": "Amortissement autres immobilisations incorporelles",
+   "name_ar": "اهتلاك التثبيتات المعنوية الأخرى",
+   "name_en": "Amortisation of other intangible fixed assets",
+   "parent": "280",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "281",
+   "name_fr": "Amortissement des immobilisations corporelles",
+   "name_ar": "اهتلاك التثبيتات العينية",
+   "name_en": "Depreciation of tangible fixed assets",
+   "parent": "28",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2812",
+   "name_fr": "Amortissement agencements et aménagements de terrain",
+   "name_ar": "اهتلاك أعمال ترتيب وتهيئة الأراضي",
+   "name_en": "Depreciation of land improvements",
+   "parent": "281",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2813",
+   "name_fr": "Amortissement constructions",
+   "name_ar": "اهتلاك البناءات",
+   "name_en": "Depreciation of buildings",
+   "parent": "281",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2815",
+   "name_fr": "Amortissement installations techniques",
+   "name_ar": "اهتلاك المنشآت التقنية",
+   "name_en": "Depreciation of technical installations",
+   "parent": "281",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2818",
+   "name_fr": "Amortissement autres immobilisations corporelles",
+   "name_ar": "اهتلاك التثبيتات العينية الأخرى",
+   "name_en": "Depreciation of other tangible fixed assets",
+   "parent": "281",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "282",
+   "name_fr": "Amortissement des immobilisations mises en concession",
+   "name_ar": "اهتلاك التثبيتات الموضوعة موضع امتياز",
+   "name_en": "Depreciation of fixed assets put under concession",
+   "parent": "28",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "29",
+   "name_fr": "Pertes de valeur sur immobilisations",
+   "name_ar": "خسائر القيمة عن التثبيتات",
+   "name_en": "Impairment losses on fixed assets",
+   "parent": "2",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "290",
+   "name_fr": "Pertes de valeur sur immobilisations incorporelles",
+   "name_ar": "خسائر القيمة عن التثبيتات المعنوية",
+   "name_en": "Impairment losses on intangible fixed assets",
+   "parent": "29",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2903",
+   "name_fr": "Pertes de valeur sur frais de recherche et développement immobilisables",
+   "name_ar": "خسائر القيمة عن مصاريف البحث والتنمية القابلة للتثبيت",
+   "name_en": "Impairment losses on capitalisable research and development costs",
+   "parent": "290",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2904",
+   "name_fr": "Pertes de valeur sur logiciels informatiques et assimilés",
+   "name_ar": "خسائر القيمة عن برمجيات المعلوماتية وما شابهها",
+   "name_en": "Impairment losses on computer software and similar",
+   "parent": "290",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2905",
+   "name_fr": "Pertes de valeur sur concessions et droits similaires, brevets, licences, marques",
+   "name_ar": "خسائر القيمة عن الامتيازات والحقوق المماثلة والبراءات والرخص والعلامات",
+   "name_en": "Impairment losses on concessions and similar rights, patents, licences, trademarks",
+   "parent": "290",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2907",
+   "name_fr": "Pertes de valeur sur écart d’acquisition",
+   "name_ar": "خسائر القيمة عن فارق الشراء",
+   "name_en": "Impairment losses on goodwill",
+   "parent": "290",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2908",
+   "name_fr": "Pertes de valeur sur autres immobilisations incorporelles",
+   "name_ar": "خسائر القيمة عن التثبيتات المعنوية الأخرى",
+   "name_en": "Impairment losses on other intangible fixed assets",
+   "parent": "290",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "291",
+   "name_fr": "Pertes de valeur sur immobilisations corporelles",
+   "name_ar": "خسائر القيمة عن التثبيتات العينية",
+   "name_en": "Impairment losses on tangible fixed assets",
+   "parent": "29",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2912",
+   "name_fr": "Pertes de valeur sur agencements et aménagements de terrain",
+   "name_ar": "خسائر القيمة عن أعمال ترتيب وتهيئة الأراضي",
+   "name_en": "Impairment losses on land improvements",
+   "parent": "291",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2913",
+   "name_fr": "Pertes de valeur sur constructions",
+   "name_ar": "خسائر القيمة عن البناءات",
+   "name_en": "Impairment losses on buildings",
+   "parent": "291",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2915",
+   "name_fr": "Pertes de valeur sur installations techniques",
+   "name_ar": "خسائر القيمة عن المنشآت التقنية",
+   "name_en": "Impairment losses on technical installations",
+   "parent": "291",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "2918",
+   "name_fr": "Pertes de valeur sur autres immobilisations corporelles",
+   "name_ar": "خسائر القيمة عن التثبيتات العينية الأخرى",
+   "name_en": "Impairment losses on other tangible fixed assets",
+   "parent": "291",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "292",
+   "name_fr": "Pertes de valeur sur immobilisations mises en concession",
+   "name_ar": "خسائر القيمة عن التثبيتات الموضوعة موضع امتياز",
+   "name_en": "Impairment losses on fixed assets put under concession",
+   "parent": "29",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "293",
+   "name_fr": "Pertes de valeur sur immobilisations en cours",
+   "name_ar": "خسائر القيمة عن التثبيتات الجاري إنجازها",
+   "name_en": "Impairment losses on fixed assets in progress",
+   "parent": "29",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "296",
+   "name_fr": "Pertes de valeur sur participations et créances rattachées à participations",
+   "name_ar": "خسائر القيمة عن المساهمات والحسابات الدائنة المرتبطة بالمساهمات",
+   "name_en": "Impairment losses on equity interests and related receivables",
+   "parent": "29",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "297",
+   "name_fr": "Pertes de valeur sur autres titres immobilisés",
+   "name_ar": "خسائر القيمة عن السندات الأخرى المثبتة",
+   "name_en": "Impairment losses on other long-term securities",
+   "parent": "29",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "298",
+   "name_fr": "Pertes de valeur sur autres actifs financiers immobilisés",
+   "name_ar": "خسائر القيمة عن الأصول المالية الأخرى المثبتة",
+   "name_en": "Impairment losses on other long-term financial assets",
+   "parent": "29",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "3",
+   "name_fr": "Comptes de stocks et en-cours",
+   "name_ar": "حسابات المخزونات والمنتوجات قيد التنفيذ",
+   "name_en": "Inventory and work-in-progress accounts",
+   "parent": null,
+   "family": "balance_sheet",
+   "status": "class"
+  },
+  {
+   "code": "30",
+   "name_fr": "Stocks de marchandises",
+   "name_ar": "مخزونات البضائع",
+   "name_en": "Inventories of goods for resale",
+   "parent": "3",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "31",
+   "name_fr": "Matières premières et fournitures",
+   "name_ar": "المواد الأولية واللوازم",
+   "name_en": "Raw materials and supplies",
+   "parent": "3",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "32",
+   "name_fr": "Autres approvisionnements",
+   "name_ar": "تموينات أخرى",
+   "name_en": "Other supplies",
+   "parent": "3",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "321",
+   "name_fr": "Matières consommables",
+   "name_ar": "المواد القابلة للاستهلاك",
+   "name_en": "Consumable materials",
+   "parent": "32",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "322",
+   "name_fr": "Fournitures consommables",
+   "name_ar": "اللوازم القابلة للاستهلاك",
+   "name_en": "Consumable supplies",
+   "parent": "32",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "326",
+   "name_fr": "Emballages",
+   "name_ar": "التغليفات",
+   "name_en": "Packaging",
+   "parent": "32",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "33",
+   "name_fr": "En-cours de production de biens",
+   "name_ar": "سلع قيد الإنتاج",
+   "name_en": "Goods in production",
+   "parent": "3",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "331",
+   "name_fr": "Produits en cours",
+   "name_ar": "المنتجات الجاري إنجازها",
+   "name_en": "Products in progress",
+   "parent": "33",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "335",
+   "name_fr": "Travaux en cours",
+   "name_ar": "الأشغال الجاري إنجازها",
+   "name_en": "Works in progress",
+   "parent": "33",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "34",
+   "name_fr": "En-cours de production de services",
+   "name_ar": "خدمات قيد الإنتاج",
+   "name_en": "Services in production",
+   "parent": "3",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "341",
+   "name_fr": "Études en cours",
+   "name_ar": "الدراسات الجاري إنجازها",
+   "name_en": "Studies in progress",
+   "parent": "34",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "345",
+   "name_fr": "Prestations de services en cours",
+   "name_ar": "الخدمات الجاري تقديمها",
+   "name_en": "Services in progress",
+   "parent": "34",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "35",
+   "name_fr": "Stocks de produits",
+   "name_ar": "مخزونات المنتجات",
+   "name_en": "Inventories of products",
+   "parent": "3",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "351",
+   "name_fr": "Produits intermédiaires",
+   "name_ar": "المنتجات الوسيطة",
+   "name_en": "Intermediate products",
+   "parent": "35",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "355",
+   "name_fr": "Produits finis",
+   "name_ar": "المنتجات المصنعة",
+   "name_en": "Finished products",
+   "parent": "35",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "358",
+   "name_fr": "Produits résiduels ou matières de récupération (déchets, rebuts)",
+   "name_ar": "المنتجات المتبقية أو المواد المسترجعة (النفايات، السقطات)",
+   "name_en": "Residual products or recovered materials (waste, scrap)",
+   "parent": "35",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "36",
+   "name_fr": "Stocks provenant d’immobilisations",
+   "name_ar": "المخزونات المتأتية من التثبيتات",
+   "name_en": "Inventories from fixed assets",
+   "parent": "3",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "37",
+   "name_fr": "Stocks à l’extérieur (en cours de route, en dépôt ou en consignation)",
+   "name_ar": "المخزونات في الخارج (التي هي في الطريق، في المستودع أو في الإيداع)",
+   "name_en": "Inventories held outside (in transit, on deposit or on consignment)",
+   "parent": "3",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "38",
+   "name_fr": "Achats stockés",
+   "name_ar": "المشتريات المخزنة",
+   "name_en": "Purchases held in inventory",
+   "parent": "3",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "380",
+   "name_fr": "Marchandises stockées",
+   "name_ar": "البضائع المخزنة",
+   "name_en": "Goods for resale held in inventory",
+   "parent": "38",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "381",
+   "name_fr": "Matières premières et fournitures stockées",
+   "name_ar": "المواد الأولية واللوازم المخزنة",
+   "name_en": "Raw materials and supplies held in inventory",
+   "parent": "38",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "382",
+   "name_fr": "Autres approvisionnements stockés",
+   "name_ar": "التموينات الأخرى المخزنة",
+   "name_en": "Other supplies held in inventory",
+   "parent": "38",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "39",
+   "name_fr": "Pertes de valeur sur stocks et en-cours",
+   "name_ar": "خسائر القيمة عن المخزونات والمنتوجات قيد التنفيذ",
+   "name_en": "Impairment losses on inventories and work in progress",
+   "parent": "3",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "390",
+   "name_fr": "Pertes de valeur sur stocks de marchandises",
+   "name_ar": "خسائر القيمة عن مخزونات البضائع",
+   "name_en": "Impairment losses on inventories of goods for resale",
+   "parent": "39",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "391",
+   "name_fr": "Pertes de valeur sur matières premières et fournitures",
+   "name_ar": "خسائر القيمة عن المواد الأولية والتوريدات",
+   "name_en": "Impairment losses on raw materials and supplies",
+   "parent": "39",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "392",
+   "name_fr": "Pertes de valeur sur autres approvisionnements",
+   "name_ar": "خسائر القيمة عن التموينات الأخرى",
+   "name_en": "Impairment losses on other supplies",
+   "parent": "39",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "393",
+   "name_fr": "Pertes de valeur sur en-cours de production de biens",
+   "name_ar": "خسائر القيمة عن إنتاج السلع الجاري إنجازه",
+   "name_en": "Impairment losses on goods in production",
+   "parent": "39",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "394",
+   "name_fr": "Pertes de valeur sur en-cours de production de services",
+   "name_ar": "خسائر القيمة عن إنتاج الخدمات الجاري إنجازه",
+   "name_en": "Impairment losses on services in production",
+   "parent": "39",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "395",
+   "name_fr": "Pertes de valeur sur stocks de produits",
+   "name_ar": "خسائر القيمة عن المخزونات من المنتجات",
+   "name_en": "Impairment losses on inventories of products",
+   "parent": "39",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "397",
+   "name_fr": "Pertes de valeur sur stocks à l’extérieur",
+   "name_ar": "خسائر القيمة عن المخزونات الخارجية",
+   "name_en": "Impairment losses on inventories held outside",
+   "parent": "39",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "4",
+   "name_fr": "Comptes de tiers",
+   "name_ar": "حسابات الغير",
+   "name_en": "Third-party accounts",
+   "parent": null,
+   "family": "balance_sheet",
+   "status": "class"
+  },
+  {
+   "code": "40",
+   "name_fr": "Fournisseurs et comptes rattachés",
+   "name_ar": "الموردون والحسابات الملحقة",
+   "name_en": "Suppliers and related accounts",
+   "parent": "4",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "401",
+   "name_fr": "Fournisseurs de stocks et services",
+   "name_ar": "موردو المخزونات والخدمات",
+   "name_en": "Suppliers of inventories and services",
+   "parent": "40",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "403",
+   "name_fr": "Fournisseurs, effets à payer",
+   "name_ar": "موردو السندات الواجب دفعها",
+   "name_en": "Suppliers, bills payable",
+   "parent": "40",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "404",
+   "name_fr": "Fournisseurs d’immobilisations",
+   "name_ar": "موردو التثبيتات",
+   "name_en": "Suppliers of fixed assets",
+   "parent": "40",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "405",
+   "name_fr": "Fournisseurs d’immobilisations, effets à payer",
+   "name_ar": "موردو تثبيتات السندات المطلوب دفعها",
+   "name_en": "Suppliers of fixed assets, bills payable",
+   "parent": "40",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "408",
+   "name_fr": "Fournisseurs factures non parvenues",
+   "name_ar": "موردو الفواتير التي لم تصل إلى صاحبها",
+   "name_en": "Suppliers, invoices not yet received",
+   "parent": "40",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "409",
+   "name_fr": "Fournisseurs - débiteurs : avances et acomptes versés, RRR à obtenir, autres créances",
+   "name_ar": "الموردون المدينون: التسبيقات والمدفوعات على الحساب، RRR الواجب الحصول عليه، والحسابات الدائنة الأخرى",
+   "name_en": "Suppliers with debit balances: advances and payments on account, rebates to be received, other receivables",
+   "parent": "40",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "41",
+   "name_fr": "Clients et comptes rattachés",
+   "name_ar": "الزبائن والحسابات الملحقة",
+   "name_en": "Customers and related accounts",
+   "parent": "4",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "411",
+   "name_fr": "Clients",
+   "name_ar": "الزبائن",
+   "name_en": "Customers",
+   "parent": "41",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "413",
+   "name_fr": "Clients, effets à recevoir",
+   "name_ar": "الزبائن والسندات المطلوب تحصيلها",
+   "name_en": "Customers, bills receivable",
+   "parent": "41",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "416",
+   "name_fr": "Clients douteux",
+   "name_ar": "الزبائن المشكوك فيهم",
+   "name_en": "Doubtful customers",
+   "parent": "41",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "417",
+   "name_fr": "Créances sur travaux ou prestations en cours",
+   "name_ar": "الحسابات الدائنة عن أشغال أو خدمات جار إنجازها",
+   "name_en": "Receivables on works or services in progress",
+   "parent": "41",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "418",
+   "name_fr": "Clients - produits non encore facturés",
+   "name_ar": "الزبائن - المنتجات التي لم تعد فواتيرها بعد",
+   "name_en": "Customers, income not yet invoiced",
+   "parent": "41",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "419",
+   "name_fr": "Clients créditeurs, avances reçues, RRR à accorder et autres avoirs à établir",
+   "name_ar": "الزبائن الدائنون - التسبيقات المستلمة، RRR المطلوب منحه والموجودات الأخرى الواجب إعدادها",
+   "name_en": "Customers with credit balances, advances received, rebates to be granted and other credit notes to be issued",
+   "parent": "41",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "42",
+   "name_fr": "Personnel et comptes rattachés",
+   "name_ar": "المستخدمون والحسابات الملحقة",
+   "name_en": "Personnel and related accounts",
+   "parent": "4",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "421",
+   "name_fr": "Personnel, rémunérations dues",
+   "name_ar": "المستخدمون - الأجور المستحقة",
+   "name_en": "Personnel, remuneration due",
+   "parent": "42",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "422",
+   "name_fr": "Fonds des œuvres sociales",
+   "name_ar": "أموال الخدمات الاجتماعية",
+   "name_en": "Social welfare funds",
+   "parent": "42",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "423",
+   "name_fr": "Participation des salariés au résultat",
+   "name_ar": "مساهمة الأجراء في النتيجة",
+   "name_en": "Employee profit-sharing",
+   "parent": "42",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "425",
+   "name_fr": "Personnel, avances et acomptes accordés",
+   "name_ar": "المستخدمون - التسبيقات والمدفوعات على الحساب الممنوحة",
+   "name_en": "Personnel, advances and payments on account granted",
+   "parent": "42",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "426",
+   "name_fr": "Personnel, dépôts reçus",
+   "name_ar": "المستخدمون - الودائع المستلمة",
+   "name_en": "Personnel, deposits received",
+   "parent": "42",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "427",
+   "name_fr": "Personnel, oppositions sur salaires",
+   "name_ar": "المستخدمون - الاعتراضات على الأجور",
+   "name_en": "Personnel, attachments on salaries",
+   "parent": "42",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "428",
+   "name_fr": "Personnel, charges à payer et produits à recevoir",
+   "name_ar": "المستخدمون - الأعباء الواجب دفعها والمنتوجات المطلوب استلامها",
+   "name_en": "Personnel, accrued expenses and income receivable",
+   "parent": "42",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "43",
+   "name_fr": "Organismes sociaux et comptes rattachés",
+   "name_ar": "الهيئات الاجتماعية والحسابات الملحقة",
+   "name_en": "Social bodies and related accounts",
+   "parent": "4",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "431",
+   "name_fr": "Sécurité sociale",
+   "name_ar": "الضمان الاجتماعي",
+   "name_en": "Social security",
+   "parent": "43",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "432",
+   "name_fr": "Autres organismes sociaux",
+   "name_ar": "الهيئات الاجتماعية الأخرى",
+   "name_en": "Other social bodies",
+   "parent": "43",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "438",
+   "name_fr": "Organismes sociaux, charges à payer et produits à recevoir",
+   "name_ar": "الهيئات الاجتماعية - الأعباء الواجب دفعها والمنتوجات المطلوب استلامها",
+   "name_en": "Social bodies, accrued expenses and income receivable",
+   "parent": "43",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "44",
+   "name_fr": "État, collectivités publiques, organismes internationaux et comptes rattachés",
+   "name_ar": "الدولة، والجماعات العمومية، والهيئات الدولية والحسابات الملحقة",
+   "name_en": "State, public authorities, international bodies and related accounts",
+   "parent": "4",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "441",
+   "name_fr": "État et autres collectivités publiques, subventions à recevoir",
+   "name_ar": "الدولة والجماعات العمومية الأخرى، الإعانات المطلوب استلامها",
+   "name_en": "State and other public authorities, grants receivable",
+   "parent": "44",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "442",
+   "name_fr": "État, impôts et taxes recouvrables sur des tiers",
+   "name_ar": "الدولة، الضرائب والرسوم القابلة للتحصيل من أطراف أخرى",
+   "name_en": "State, taxes recoverable from third parties",
+   "parent": "44",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "443",
+   "name_fr": "Opérations particulières avec l’État et les collectivités publiques",
+   "name_ar": "العمليات الخاصة مع الدولة والجماعات العمومية",
+   "name_en": "Special transactions with the State and public authorities",
+   "parent": "44",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "444",
+   "name_fr": "État, impôts sur les résultats",
+   "name_ar": "الدولة - الضرائب على النتائج",
+   "name_en": "State, income taxes",
+   "parent": "44",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "445",
+   "name_fr": "État, taxes sur le chiffre d’affaires",
+   "name_ar": "الدولة - الرسوم على رقم الأعمال",
+   "name_en": "State, turnover taxes",
+   "parent": "44",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "446",
+   "name_fr": "Organismes internationaux",
+   "name_ar": "الهيئات الدولية",
+   "name_en": "International bodies",
+   "parent": "44",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "447",
+   "name_fr": "Autres impôts, taxes et versements assimilés",
+   "name_ar": "الضرائب الأخرى والرسوم والتسديدات المماثلة",
+   "name_en": "Other taxes, duties and similar payments",
+   "parent": "44",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "448",
+   "name_fr": "État, charges à payer et produits à recevoir (hors impôts)",
+   "name_ar": "الدولة، الأعباء الواجب دفعها والمنتجات المطلوب استلامها (خارج الضرائب)",
+   "name_en": "State, accrued expenses and income receivable (excluding taxes)",
+   "parent": "44",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "45",
+   "name_fr": "Groupe et associés",
+   "name_ar": "المجمع والشركاء",
+   "name_en": "Group and partners",
+   "parent": "4",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "451",
+   "name_fr": "Opérations groupe",
+   "name_ar": "عمليات المجمع",
+   "name_en": "Group transactions",
+   "parent": "45",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "455",
+   "name_fr": "Associés, comptes courants",
+   "name_ar": "الشركاء - الحسابات الجارية",
+   "name_en": "Partners, current accounts",
+   "parent": "45",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "456",
+   "name_fr": "Associés, opérations sur le capital",
+   "name_ar": "الشركاء العمليات عن رأس المال",
+   "name_en": "Partners, capital transactions",
+   "parent": "45",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "457",
+   "name_fr": "Associés, dividendes à payer",
+   "name_ar": "الشركاء - الحصص الواجب دفعها",
+   "name_en": "Partners, dividends payable",
+   "parent": "45",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "458",
+   "name_fr": "Associés, opérations faites en commun ou en groupement",
+   "name_ar": "الشركاء، العمليات التي تمت بالاشتراك معا أو في تجمع",
+   "name_en": "Partners, joint or consortium transactions",
+   "parent": "45",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "46",
+   "name_fr": "Débiteurs divers et créditeurs divers",
+   "name_ar": "مختلف الدائنين ومختلف المدينين",
+   "name_en": "Sundry debtors and sundry creditors",
+   "parent": "4",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "462",
+   "name_fr": "Créances sur cessions d’immobilisations",
+   "name_ar": "الحسابات الدائنة عن عمليات التنازل عن تثبيتات",
+   "name_en": "Receivables on disposals of fixed assets",
+   "parent": "46",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "464",
+   "name_fr": "Dettes sur acquisitions valeurs mobilières de placement et instruments financiers dérivés",
+   "name_ar": "الديون عن عمليات اقتناء قيم منقولة توظيفية، وأدوات مالية مشتقة",
+   "name_en": "Debts on acquisitions of marketable securities and derivatives",
+   "parent": "46",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "465",
+   "name_fr": "Créances sur cessions valeurs mobilières de placement et instruments financiers dérivés",
+   "name_ar": "الحسابات الدائنة عن عمليات التنازل عن قيم منقولة توظيفية، وأدوات مالية مشتقة",
+   "name_en": "Receivables on disposals of marketable securities and derivatives",
+   "parent": "46",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "467",
+   "name_fr": "Autres comptes débiteurs ou créditeurs",
+   "name_ar": "الحسابات الأخرى الدائنة أو المدينة",
+   "name_en": "Other debit or credit accounts",
+   "parent": "46",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "468",
+   "name_fr": "Diverses charges à payer et produits à recevoir",
+   "name_ar": "الأعباء الأخرى الواجب دفعها والمنتجات المطلوب استلامها",
+   "name_en": "Sundry accrued expenses and income receivable",
+   "parent": "46",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "47",
+   "name_fr": "Comptes transitoires ou d’attente",
+   "name_ar": "الحسابات الانتقالية أو الانتظارية",
+   "name_en": "Transitional or suspense accounts",
+   "parent": "4",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "48",
+   "name_fr": "Charges ou produits constatés d’avance et provisions",
+   "name_ar": "الأعباء أو المنتجات المعاينة مسبقا والمؤونات",
+   "name_en": "Prepaid expenses or deferred income, and provisions",
+   "parent": "4",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "481",
+   "name_fr": "Provisions, passifs courants",
+   "name_ar": "المؤونات - الخصوم الجارية",
+   "name_en": "Provisions, current liabilities",
+   "parent": "48",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "486",
+   "name_fr": "Charges constatées d’avance",
+   "name_ar": "الأعباء المعاينة مسبقا",
+   "name_en": "Prepaid expenses",
+   "parent": "48",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "487",
+   "name_fr": "Produits constatés d’avance",
+   "name_ar": "المنتوجات المعاينة مسبقا",
+   "name_en": "Deferred income",
+   "parent": "48",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "49",
+   "name_fr": "Pertes de valeur sur comptes de tiers",
+   "name_ar": "خسائر القيمة عن حسابات الغير",
+   "name_en": "Impairment losses on third-party accounts",
+   "parent": "4",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "491",
+   "name_fr": "Pertes de valeur sur comptes de clients",
+   "name_ar": "خسائر القيمة عن حسابات الزبائن",
+   "name_en": "Impairment losses on customer accounts",
+   "parent": "49",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "495",
+   "name_fr": "Pertes de valeur sur comptes du groupe et sur associés",
+   "name_ar": "خسائر القيمة عن حسابات المجمع وعن الشركاء",
+   "name_en": "Impairment losses on group and partner accounts",
+   "parent": "49",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "496",
+   "name_fr": "Pertes de valeur sur comptes de débiteurs divers",
+   "name_ar": "خسائر القيمة عن حسابات مدينين مختلفين",
+   "name_en": "Impairment losses on sundry debtor accounts",
+   "parent": "49",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "498",
+   "name_fr": "Pertes de valeur sur autres comptes de tiers",
+   "name_ar": "خسائر القيمة عن حسابات أخرى للغير",
+   "name_en": "Impairment losses on other third-party accounts",
+   "parent": "49",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "5",
+   "name_fr": "Comptes financiers",
+   "name_ar": "الحسابات المالية",
+   "name_en": "Financial accounts",
+   "parent": null,
+   "family": "balance_sheet",
+   "status": "class"
+  },
+  {
+   "code": "50",
+   "name_fr": "Valeurs mobilières de placement",
+   "name_ar": "القيم المنقولة للتوظيف",
+   "name_en": "Marketable securities",
+   "parent": "5",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "501",
+   "name_fr": "Part dans des entreprises liées",
+   "name_ar": "الحصص في المؤسسات المرتبطة",
+   "name_en": "Shares in related companies",
+   "parent": "50",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "502",
+   "name_fr": "Actions propres",
+   "name_ar": "الأسهم الخاصة",
+   "name_en": "Own shares",
+   "parent": "50",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "503",
+   "name_fr": "Autres actions ou titres conférant un droit de propriété",
+   "name_ar": "الأسهم الأخرى أو السندات المخولة حقا في الملكية",
+   "name_en": "Other shares or securities conferring ownership rights",
+   "parent": "50",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "506",
+   "name_fr": "Obligations, bons du Trésor et bons de caisse à court terme",
+   "name_ar": "السندات، قسائم الخزينة وقسائم الصندوق القصيرة الأجل",
+   "name_en": "Bonds, Treasury bills and short-term notes",
+   "parent": "50",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "508",
+   "name_fr": "Autres valeurs mobilières de placement et créances assimilées",
+   "name_ar": "قيم التوظيف المنقولة الأخرى والحسابات الدائنة المماثلة",
+   "name_en": "Other marketable securities and similar receivables",
+   "parent": "50",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "509",
+   "name_fr": "Versements restant à effectuer sur valeurs mobilières de placement non libérées",
+   "name_ar": "التسديدات الباقي القيام بها عن قيم التوظيف المنقولة غير المسددة",
+   "name_en": "Outstanding payments on marketable securities not fully paid",
+   "parent": "50",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "51",
+   "name_fr": "Banque, établissements financiers et assimilés",
+   "name_ar": "البنوك والمؤسسات المالية، وما يماثلها",
+   "name_en": "Banks, financial institutions and similar",
+   "parent": "5",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "511",
+   "name_fr": "Valeurs à l’encaissement",
+   "name_ar": "قيم التحصيل",
+   "name_en": "Items for collection",
+   "parent": "51",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "512",
+   "name_fr": "Banques comptes courants",
+   "name_ar": "بنوك الحسابات الجارية",
+   "name_en": "Banks, current accounts",
+   "parent": "51",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "515",
+   "name_fr": "Trésor public et établissements publics",
+   "name_ar": "الخزينة العمومية والمؤسسات العمومية",
+   "name_en": "Public Treasury and public institutions",
+   "parent": "51",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "517",
+   "name_fr": "Autres organismes financiers",
+   "name_ar": "الهيئات المالية الأخرى",
+   "name_en": "Other financial bodies",
+   "parent": "51",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "518",
+   "name_fr": "Intérêts courus",
+   "name_ar": "الفوائد المنتظرة",
+   "name_en": "Accrued interest",
+   "parent": "51",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "519",
+   "name_fr": "Concours bancaires courants",
+   "name_ar": "المساهمات البنكية الجارية",
+   "name_en": "Current bank overdrafts",
+   "parent": "51",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "52",
+   "name_fr": "Instruments financiers dérivés",
+   "name_ar": "الأدوات المالية المشتقة",
+   "name_en": "Derivative financial instruments",
+   "parent": "5",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "53",
+   "name_fr": "Caisse",
+   "name_ar": "الصندوق",
+   "name_en": "Cash on hand",
+   "parent": "5",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "54",
+   "name_fr": "Régies d’avances et accréditifs",
+   "name_ar": "وكالات التسبيقات والاعتمادات",
+   "name_en": "Imprest accounts and letters of credit",
+   "parent": "5",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "541",
+   "name_fr": "Régies d’avances",
+   "name_ar": "وكالات التسبيقات",
+   "name_en": "Imprest accounts",
+   "parent": "54",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "542",
+   "name_fr": "Accréditifs",
+   "name_ar": "الاعتمادات",
+   "name_en": "Letters of credit",
+   "parent": "54",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "55",
+   "name_fr": "(disponible)",
+   "name_ar": "(متاح)",
+   "name_en": "(Available)",
+   "parent": "5",
+   "family": "balance_sheet",
+   "status": "available"
+  },
+  {
+   "code": "56",
+   "name_fr": "(disponible)",
+   "name_ar": "(متاح)",
+   "name_en": "(Available)",
+   "parent": "5",
+   "family": "balance_sheet",
+   "status": "available"
+  },
+  {
+   "code": "57",
+   "name_fr": "(disponible)",
+   "name_ar": "(متاح)",
+   "name_en": "(Available)",
+   "parent": "5",
+   "family": "balance_sheet",
+   "status": "available"
+  },
+  {
+   "code": "58",
+   "name_fr": "Virements internes",
+   "name_ar": "التحويلات الداخلية",
+   "name_en": "Internal transfers",
+   "parent": "5",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "581",
+   "name_fr": "Virements de fonds",
+   "name_ar": "تحويلات الأموال",
+   "name_en": "Transfers of funds",
+   "parent": "58",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "588",
+   "name_fr": "Autres virements internes",
+   "name_ar": "تحويلات داخلية أخرى",
+   "name_en": "Other internal transfers",
+   "parent": "58",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "59",
+   "name_fr": "Pertes de valeur sur actifs financiers courants",
+   "name_ar": "خسائر القيمة عن الأصول المالية الجارية",
+   "name_en": "Impairment losses on current financial assets",
+   "parent": "5",
+   "family": "balance_sheet",
+   "status": "framework"
+  },
+  {
+   "code": "591",
+   "name_fr": "Pertes de valeur sur valeurs en banque et établissements financiers",
+   "name_ar": "خسائر القيمة عن القيم المودعة في البنوك والمؤسسات المالية",
+   "name_en": "Impairment losses on amounts held with banks and financial institutions",
+   "parent": "59",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "594",
+   "name_fr": "Pertes de valeur sur régies d’avances et accréditifs",
+   "name_ar": "خسائر القيمة عن الوكالات المالية للتسبيقات والاعتمادات",
+   "name_en": "Impairment losses on imprest accounts and letters of credit",
+   "parent": "59",
+   "family": "balance_sheet",
+   "status": "proposed"
+  },
+  {
+   "code": "6",
+   "name_fr": "Comptes de charges",
+   "name_ar": "حسابات الأعباء",
+   "name_en": "Expense accounts",
+   "parent": null,
+   "family": "management",
+   "status": "class"
+  },
+  {
+   "code": "60",
+   "name_fr": "Achats consommés",
+   "name_ar": "المشتريات المستهلكة",
+   "name_en": "Purchases consumed",
+   "parent": "6",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "600",
+   "name_fr": "Achats de marchandises vendues",
+   "name_ar": "مشتريات البضائع المبيعة",
+   "name_en": "Purchases of goods sold",
+   "parent": "60",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "601",
+   "name_fr": "Matières premières",
+   "name_ar": "المواد الأولية",
+   "name_en": "Raw materials",
+   "parent": "60",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "602",
+   "name_fr": "Autres approvisionnements",
+   "name_ar": "التموينات الأخرى",
+   "name_en": "Other supplies",
+   "parent": "60",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "603",
+   "name_fr": "Variations des stocks",
+   "name_ar": "تغيرات المخزونات",
+   "name_en": "Changes in inventories",
+   "parent": "60",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "604",
+   "name_fr": "Achats d’études et de prestations de services",
+   "name_ar": "مشتريات الدراسات والخدمات المؤداة",
+   "name_en": "Purchases of studies and services",
+   "parent": "60",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "605",
+   "name_fr": "Achats de matériels, équipements et travaux",
+   "name_ar": "مشتريات المعدات والتجهيزات والأشغال",
+   "name_en": "Purchases of materials, equipment and works",
+   "parent": "60",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "607",
+   "name_fr": "Achats non stockés de matières et fournitures",
+   "name_ar": "المشتريات غير المخزنة من المواد والتوريدات",
+   "name_en": "Purchases of materials and supplies not held in inventory",
+   "parent": "60",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "608",
+   "name_fr": "Frais accessoires d’achat",
+   "name_ar": "مصاريف الشراء التابعة",
+   "name_en": "Incidental purchase costs",
+   "parent": "60",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "609",
+   "name_fr": "Rabais, remises, ristournes obtenus sur achats",
+   "name_ar": "التخفيضات، والتنزيلات، والمحسومات المتحصل عليها عن مشتريات",
+   "name_en": "Discounts, allowances and rebates obtained on purchases",
+   "parent": "60",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "61",
+   "name_fr": "Services extérieurs",
+   "name_ar": "الخدمات الخارجية",
+   "name_en": "External services",
+   "parent": "6",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "611",
+   "name_fr": "Sous-traitance générale",
+   "name_ar": "التقاول العام",
+   "name_en": "General subcontracting",
+   "parent": "61",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "613",
+   "name_fr": "Locations",
+   "name_ar": "الإيجارات",
+   "name_en": "Rentals",
+   "parent": "61",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "614",
+   "name_fr": "Charges locatives et charges de copropriété",
+   "name_ar": "الأعباء الإيجارية وأعباء الملكية المشتركة",
+   "name_en": "Rental charges and co-ownership charges",
+   "parent": "61",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "615",
+   "name_fr": "Entretien, réparations et maintenance",
+   "name_ar": "الصيانة والتصليحات، والرعاية",
+   "name_en": "Upkeep, repairs and maintenance",
+   "parent": "61",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "616",
+   "name_fr": "Primes d’assurances",
+   "name_ar": "أقساط التأمينات",
+   "name_en": "Insurance premiums",
+   "parent": "61",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "617",
+   "name_fr": "Études et recherches",
+   "name_ar": "الدراسات والأبحاث",
+   "name_en": "Studies and research",
+   "parent": "61",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "618",
+   "name_fr": "Documentation et divers",
+   "name_ar": "التوثيق والمستجدات",
+   "name_en": "Documentation and sundry",
+   "parent": "61",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "619",
+   "name_fr": "Rabais, remises, ristournes obtenus sur services extérieurs",
+   "name_ar": "التنزيلات والتخفيضات والمحسومات المتحصل عليها عن خدمات خارجية",
+   "name_en": "Discounts, allowances and rebates obtained on external services",
+   "parent": "61",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "62",
+   "name_fr": "Autres services extérieurs",
+   "name_ar": "الخدمات الخارجية الأخرى",
+   "name_en": "Other external services",
+   "parent": "6",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "621",
+   "name_fr": "Personnel extérieur à l’entreprise",
+   "name_ar": "العاملون الخارجيون عن المؤسسة",
+   "name_en": "Personnel from outside the company",
+   "parent": "62",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "622",
+   "name_fr": "Rémunérations d’intermédiaires et honoraires",
+   "name_ar": "أجور الوسطاء والأتعاب",
+   "name_en": "Agents’ remuneration and fees",
+   "parent": "62",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "623",
+   "name_fr": "Publicité, publication, relations publiques",
+   "name_ar": "الإشهار والنشر والعلاقات العمومية",
+   "name_en": "Advertising, publishing, public relations",
+   "parent": "62",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "624",
+   "name_fr": "Transports de biens et transport collectif du personnel",
+   "name_ar": "نقل السلع والنقل الجماعي للمستخدمين",
+   "name_en": "Transport of goods and collective transport of personnel",
+   "parent": "62",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "625",
+   "name_fr": "Déplacements, missions et réceptions",
+   "name_ar": "التنقلات والمهمات والاستقبالات",
+   "name_en": "Travel, missions and receptions",
+   "parent": "62",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "626",
+   "name_fr": "Frais postaux et de télécommunications",
+   "name_ar": "مصاريف البريد والاتصالات السلكية واللاسلكية",
+   "name_en": "Postal and telecommunications costs",
+   "parent": "62",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "627",
+   "name_fr": "Services bancaires et assimilés",
+   "name_ar": "الخدمات المصرفية وما شابهها",
+   "name_en": "Banking and similar services",
+   "parent": "62",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "628",
+   "name_fr": "Cotisations et divers",
+   "name_ar": "الاشتراكات والمستجدات",
+   "name_en": "Subscriptions and sundry",
+   "parent": "62",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "629",
+   "name_fr": "Rabais, remises, ristournes obtenus sur autres services extérieurs",
+   "name_ar": "التخفيضات والتنزيلات والمحسومات المتحصل عليها عن الخدمات الخارجية الأخرى",
+   "name_en": "Discounts, allowances and rebates obtained on other external services",
+   "parent": "62",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "63",
+   "name_fr": "Charges de personnel",
+   "name_ar": "أعباء المستخدمين",
+   "name_en": "Personnel expenses",
+   "parent": "6",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "631",
+   "name_fr": "Rémunérations du personnel",
+   "name_ar": "أجور المستخدمين",
+   "name_en": "Personnel remuneration",
+   "parent": "63",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "634",
+   "name_fr": "Rémunérations de l’exploitant individuel",
+   "name_ar": "أجور المستغل الفردي",
+   "name_en": "Remuneration of the sole trader",
+   "parent": "63",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "635",
+   "name_fr": "Cotisations aux organismes sociaux",
+   "name_ar": "الاشتراكات المدفوعة للهيئات الاجتماعية",
+   "name_en": "Contributions to social bodies",
+   "parent": "63",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "636",
+   "name_fr": "Charges sociales de l’exploitant individuel",
+   "name_ar": "الأعباء الاجتماعية للمستغل الفردي",
+   "name_en": "Social charges of the sole trader",
+   "parent": "63",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "637",
+   "name_fr": "Autres charges sociales",
+   "name_ar": "الأعباء الاجتماعية الأخرى",
+   "name_en": "Other social charges",
+   "parent": "63",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "638",
+   "name_fr": "Autres charges de personnel",
+   "name_ar": "أعباء المستخدمين الأخرى",
+   "name_en": "Other personnel expenses",
+   "parent": "63",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "64",
+   "name_fr": "Impôts, taxes et versements assimilés",
+   "name_ar": "الضرائب والرسوم والمدفوعات المماثلة",
+   "name_en": "Taxes, duties and similar payments",
+   "parent": "6",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "641",
+   "name_fr": "Impôts, taxes et versements assimilés sur rémunérations",
+   "name_ar": "الضرائب والرسوم والمدفوعات المماثلة عن الأجور",
+   "name_en": "Taxes, duties and similar payments on remuneration",
+   "parent": "64",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "642",
+   "name_fr": "Impôts et taxes non récupérables sur chiffre d’affaires",
+   "name_ar": "الضرائب والرسوم غير المسترجعة عن رقم الأعمال",
+   "name_en": "Non-recoverable turnover taxes",
+   "parent": "64",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "645",
+   "name_fr": "Autres impôts et taxes (hors impôts sur les résultats)",
+   "name_ar": "الضرائب والرسوم الأخرى (خارج الضرائب عن النتائج)",
+   "name_en": "Other taxes and duties (excluding income taxes)",
+   "parent": "64",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "65",
+   "name_fr": "Autres charges opérationnelles",
+   "name_ar": "الأعباء العملياتية الأخرى",
+   "name_en": "Other operating expenses",
+   "parent": "6",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "651",
+   "name_fr": "Redevances pour concessions, brevets, licences, logiciels, droits et valeurs similaires",
+   "name_ar": "الأتاوى المترتبة على الامتيازات والبراءات والرخص وبرامج المعلوماتية والحقوق والقيم المماثلة",
+   "name_en": "Royalties for concessions, patents, licences, software, rights and similar assets",
+   "parent": "65",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "652",
+   "name_fr": "Moins-values sur sortie d’actifs immobilisés non financiers",
+   "name_ar": "نواقص القيم عن خروج أصول مثبتة غير مالية",
+   "name_en": "Losses on disposal of non-financial fixed assets",
+   "parent": "65",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "653",
+   "name_fr": "Jetons de présence",
+   "name_ar": "أتعاب حضور",
+   "name_en": "Attendance fees",
+   "parent": "65",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "654",
+   "name_fr": "Pertes sur créances irrécouvrables",
+   "name_ar": "خسائر عن حسابات دائنة غير قابلة للتحصيل",
+   "name_en": "Losses on irrecoverable receivables",
+   "parent": "65",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "655",
+   "name_fr": "Quote-part de résultat sur opérations faites en commun",
+   "name_ar": "قسط النتائج عن العمليات المنجزة بصورة مشتركة",
+   "name_en": "Share of result on joint operations",
+   "parent": "65",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "656",
+   "name_fr": "Amendes et pénalités, subventions accordées, dons et libéralités",
+   "name_ar": "الغرامات والعقوبات والإعانات الممنوحة، والهبات والتبرعات",
+   "name_en": "Fines and penalties, grants given, gifts and donations",
+   "parent": "65",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "657",
+   "name_fr": "Charges exceptionnelles de gestion courante",
+   "name_ar": "الأعباء الاستثنائية للتسيير الجاري",
+   "name_en": "Exceptional current management expenses",
+   "parent": "65",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "658",
+   "name_fr": "Autres charges de gestion courante",
+   "name_ar": "أعباء أخرى للتسيير الجاري",
+   "name_en": "Other current management expenses",
+   "parent": "65",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "66",
+   "name_fr": "Charges financières",
+   "name_ar": "الأعباء المالية",
+   "name_en": "Financial expenses",
+   "parent": "6",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "661",
+   "name_fr": "Charges d’intérêts",
+   "name_ar": "أعباء الفوائد",
+   "name_en": "Interest expenses",
+   "parent": "66",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "664",
+   "name_fr": "Pertes sur créances liées à des participations",
+   "name_ar": "الخسائر عن الحسابات الدائنة المرتبطة بمساهمات",
+   "name_en": "Losses on receivables related to equity interests",
+   "parent": "66",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "665",
+   "name_fr": "Écart d’évaluation sur actifs financiers - moins-values",
+   "name_ar": "فارق التقييم عن أصول مالية - نواقص القيمة",
+   "name_en": "Valuation difference on financial assets, losses",
+   "parent": "66",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "666",
+   "name_fr": "Pertes de change",
+   "name_ar": "خسائر الصرف",
+   "name_en": "Foreign exchange losses",
+   "parent": "66",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "667",
+   "name_fr": "Pertes nettes sur cessions d’actifs financiers",
+   "name_ar": "الخسائر الصافية عن التنازل عن الأصول المالية",
+   "name_en": "Net losses on disposals of financial assets",
+   "parent": "66",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "668",
+   "name_fr": "Autres charges financières",
+   "name_ar": "الأعباء المالية الأخرى",
+   "name_en": "Other financial expenses",
+   "parent": "66",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "67",
+   "name_fr": "Éléments extraordinaires (charges)",
+   "name_ar": "العناصر غير العادية - الأعباء",
+   "name_en": "Extraordinary items (expenses)",
+   "parent": "6",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "68",
+   "name_fr": "Dotations aux amortissements, provisions et pertes de valeur",
+   "name_ar": "المخصصات للاهتلاكات والمؤونات وخسائر القيمة",
+   "name_en": "Depreciation, provisions and impairment charges",
+   "parent": "6",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "681",
+   "name_fr": "Dotations aux amortissements, provisions et pertes de valeur, actifs non courants",
+   "name_ar": "المخصصات للاهتلاكات والمؤونات وخسائر القيمة والأصول غير الجارية",
+   "name_en": "Depreciation, provisions and impairment charges, non-current assets",
+   "parent": "68",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "682",
+   "name_fr": "Dotations aux amortissements, provisions et pertes de valeur des biens mis en concession",
+   "name_ar": "المخصصات للاهتلاكات والمؤونات وخسائر قيمة السلع الموضوعة موضع الامتياز",
+   "name_en": "Depreciation, provisions and impairment charges on assets put under concession",
+   "parent": "68",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "685",
+   "name_fr": "Dotations aux amortissements, provisions et pertes de valeur, actifs courants",
+   "name_ar": "المخصصات للاهتلاكات والمؤونات وخسائر القيمة - الأصول الجارية",
+   "name_en": "Depreciation, provisions and impairment charges, current assets",
+   "parent": "68",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "686",
+   "name_fr": "Dotations aux amortissements, provisions et pertes de valeur, éléments financiers",
+   "name_ar": "المخصصات للاهتلاكات والمؤونات وخسائر القيمة - العناصر المالية",
+   "name_en": "Depreciation, provisions and impairment charges, financial items",
+   "parent": "68",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "69",
+   "name_fr": "Impôts sur les résultats et assimilés",
+   "name_ar": "الضرائب عن النتائج وما يماثلها",
+   "name_en": "Income taxes and similar",
+   "parent": "6",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "692",
+   "name_fr": "Imposition différée actif",
+   "name_ar": "فرض الضريبة المؤجلة عن الأصول",
+   "name_en": "Deferred taxation, assets",
+   "parent": "69",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "693",
+   "name_fr": "Imposition différée passif",
+   "name_ar": "فرض الضريبة المؤجلة عن الخصوم",
+   "name_en": "Deferred taxation, liabilities",
+   "parent": "69",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "695",
+   "name_fr": "Impôts sur les bénéfices basés sur le résultat des activités ordinaires",
+   "name_ar": "الضرائب عن الأرباح المبنية على نتائج الأنشطة العادية",
+   "name_en": "Income taxes based on the result of ordinary activities",
+   "parent": "69",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "698",
+   "name_fr": "Autres impôts sur les résultats",
+   "name_ar": "الضرائب الأخرى عن النتائج",
+   "name_en": "Other income taxes",
+   "parent": "69",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "7",
+   "name_fr": "Comptes de produits",
+   "name_ar": "حسابات المنتوجات",
+   "name_en": "Income accounts",
+   "parent": null,
+   "family": "management",
+   "status": "class"
+  },
+  {
+   "code": "70",
+   "name_fr": "Ventes de marchandises et de produits fabriqués, ventes de prestations de service et produits annexes",
+   "name_ar": "المبيعات من البضائع والمنتجات المصنعة، الخدمات المقدمة والمنتوجات الملحقة",
+   "name_en": "Sales of goods and manufactured products, services rendered and ancillary income",
+   "parent": "7",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "700",
+   "name_fr": "Ventes de marchandises",
+   "name_ar": "المبيعات من البضائع",
+   "name_en": "Sales of goods for resale",
+   "parent": "70",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "701",
+   "name_fr": "Ventes de produits finis",
+   "name_ar": "المبيعات من المنتوجات التامة المصنعة",
+   "name_en": "Sales of finished products",
+   "parent": "70",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "702",
+   "name_fr": "Ventes de produits intermédiaires",
+   "name_ar": "المبيعات من المنتوجات الوسيطة",
+   "name_en": "Sales of intermediate products",
+   "parent": "70",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "703",
+   "name_fr": "Ventes de produits résiduels",
+   "name_ar": "المبيعات من المنتوجات المتبقية",
+   "name_en": "Sales of residual products",
+   "parent": "70",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "704",
+   "name_fr": "Vente de travaux",
+   "name_ar": "مبيعات الأشغال",
+   "name_en": "Sales of works",
+   "parent": "70",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "705",
+   "name_fr": "Vente d’études",
+   "name_ar": "مبيعات الدراسات",
+   "name_en": "Sales of studies",
+   "parent": "70",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "706",
+   "name_fr": "Autres prestations de services",
+   "name_ar": "تقديم الخدمات الأخرى",
+   "name_en": "Other services rendered",
+   "parent": "70",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "708",
+   "name_fr": "Produits des activités annexes",
+   "name_ar": "منتوجات الأنشطة الملحقة",
+   "name_en": "Income from ancillary activities",
+   "parent": "70",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "709",
+   "name_fr": "Rabais, remises et ristournes accordés",
+   "name_ar": "التخفيضات والتنزيلات والمحسومات الممنوحة",
+   "name_en": "Discounts, allowances and rebates granted",
+   "parent": "70",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "72",
+   "name_fr": "Production stockée ou déstockée",
+   "name_ar": "الإنتاج المخزن أو المنتقص من المخزون",
+   "name_en": "Change in inventories of own production",
+   "parent": "7",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "723",
+   "name_fr": "Variation de stocks d’en-cours",
+   "name_ar": "تغير المخزونات الجارية",
+   "name_en": "Change in inventories of work in progress",
+   "parent": "72",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "724",
+   "name_fr": "Variation de stocks de produits",
+   "name_ar": "تغير المخزونات من المنتجات",
+   "name_en": "Change in inventories of products",
+   "parent": "72",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "73",
+   "name_fr": "Production immobilisée",
+   "name_ar": "الإنتاج المثبت",
+   "name_en": "Capitalised production",
+   "parent": "7",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "731",
+   "name_fr": "Production immobilisée d’actifs incorporels",
+   "name_ar": "الإنتاج المثبت للأصول المعنوية",
+   "name_en": "Capitalised production of intangible assets",
+   "parent": "73",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "732",
+   "name_fr": "Production immobilisée d’actifs corporels",
+   "name_ar": "الإنتاج المثبت للأصول العينية",
+   "name_en": "Capitalised production of tangible assets",
+   "parent": "73",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "74",
+   "name_fr": "Subventions d’exploitation",
+   "name_ar": "إعانات الاستغلال",
+   "name_en": "Operating grants",
+   "parent": "7",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "741",
+   "name_fr": "Subvention d’équilibre",
+   "name_ar": "إعانة التوازن",
+   "name_en": "Balancing grant",
+   "parent": "74",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "748",
+   "name_fr": "Autres subventions d’exploitation",
+   "name_ar": "إعانات أخرى للاستغلال",
+   "name_en": "Other operating grants",
+   "parent": "74",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "75",
+   "name_fr": "Autres produits opérationnels",
+   "name_ar": "المنتوجات العملياتية الأخرى",
+   "name_en": "Other operating income",
+   "parent": "7",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "751",
+   "name_fr": "Redevances pour concessions, brevets, licences, logiciels et valeurs similaires",
+   "name_ar": "الأتاوى عن الامتياز والبراءات والتراخيص وبرامج المعلوماتية والقيم المماثلة",
+   "name_en": "Royalties from concessions, patents, licences, software and similar assets",
+   "parent": "75",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "752",
+   "name_fr": "Plus-values sur sorties d’actifs immobilisés non financiers",
+   "name_ar": "فوائض القيمة عن خروج الأصول المثبتة غير المالية",
+   "name_en": "Gains on disposal of non-financial fixed assets",
+   "parent": "75",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "753",
+   "name_fr": "Jetons de présence et rémunérations d’administrateurs ou de gérants",
+   "name_ar": "أتعاب الحضور وأتعاب الإداريين أو المسير",
+   "name_en": "Attendance fees and remuneration of directors or managers",
+   "parent": "75",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "754",
+   "name_fr": "Quotes-parts de subventions d’investissement virées au résultat de l’exercice",
+   "name_ar": "أقساط إعانات الاستثمار المحولة لنتيجة السنة المالية",
+   "name_en": "Share of investment grants transferred to the result of the year",
+   "parent": "75",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "755",
+   "name_fr": "Quote-part de résultat sur opérations faites en commun",
+   "name_ar": "قسط النتيجة عن العمليات التي تمت بصورة مشتركة",
+   "name_en": "Share of result on joint operations",
+   "parent": "75",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "756",
+   "name_fr": "Rentrées sur créances amorties",
+   "name_ar": "المدخولات عن الحسابات الدائنة المهتلكة",
+   "name_en": "Recoveries on receivables written off",
+   "parent": "75",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "757",
+   "name_fr": "Produits exceptionnels sur opérations de gestion",
+   "name_ar": "المنتوجات الاستثنائية عن عمليات التسيير",
+   "name_en": "Exceptional income on management operations",
+   "parent": "75",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "758",
+   "name_fr": "Autres produits de gestion courante",
+   "name_ar": "المنتوجات الأخرى للتسيير الجاري",
+   "name_en": "Other current management income",
+   "parent": "75",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "76",
+   "name_fr": "Produits financiers",
+   "name_ar": "المنتوجات المالية",
+   "name_en": "Financial income",
+   "parent": "7",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "761",
+   "name_fr": "Produits des participations",
+   "name_ar": "منتوجات المساهمات",
+   "name_en": "Income from equity interests",
+   "parent": "76",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "762",
+   "name_fr": "Revenus des actifs financiers",
+   "name_ar": "عائدات الأصول المالية",
+   "name_en": "Income from financial assets",
+   "parent": "76",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "763",
+   "name_fr": "Revenus de créances",
+   "name_ar": "عائدات الحسابات الدائنة",
+   "name_en": "Income from receivables",
+   "parent": "76",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "765",
+   "name_fr": "Écart d’évaluation sur actifs financiers, plus-values",
+   "name_ar": "فارق التقييم عن الأصول المالية - فوائض القيمة",
+   "name_en": "Valuation difference on financial assets, gains",
+   "parent": "76",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "766",
+   "name_fr": "Gains de change",
+   "name_ar": "أرباح الصرف",
+   "name_en": "Foreign exchange gains",
+   "parent": "76",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "767",
+   "name_fr": "Profits nets sur cessions d’actifs financiers",
+   "name_ar": "الأرباح الصافية عن عمليات التنازل عن أصول مالية",
+   "name_en": "Net gains on disposals of financial assets",
+   "parent": "76",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "768",
+   "name_fr": "Autres produits financiers",
+   "name_ar": "المنتوجات المالية الأخرى",
+   "name_en": "Other financial income",
+   "parent": "76",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "77",
+   "name_fr": "Éléments extraordinaires (produits)",
+   "name_ar": "العناصر غير العادية - المنتجات",
+   "name_en": "Extraordinary items (income)",
+   "parent": "7",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "78",
+   "name_fr": "Reprises sur pertes de valeur et provisions",
+   "name_ar": "الاسترجاعات عن خسائر القيمة والمؤونات",
+   "name_en": "Reversals of impairment losses and provisions",
+   "parent": "7",
+   "family": "management",
+   "status": "framework"
+  },
+  {
+   "code": "781",
+   "name_fr": "Reprises d’exploitation sur pertes de valeur et provisions - actifs non courants",
+   "name_ar": "استرجاعات الاستغلال عن خسائر القيمة والمؤونات - الأصول غير الجارية",
+   "name_en": "Operating reversals of impairment losses and provisions, non-current assets",
+   "parent": "78",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "785",
+   "name_fr": "Reprises d’exploitation sur pertes de valeur et provisions - actifs courants",
+   "name_ar": "استرجاعات الاستغلال عن خسائر القيمة والمؤونات - الأصول الجارية",
+   "name_en": "Operating reversals of impairment losses and provisions, current assets",
+   "parent": "78",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "786",
+   "name_fr": "Reprises financières sur pertes de valeur et provisions",
+   "name_ar": "الاسترجاعات المالية عن خسائر القيم والمؤونات",
+   "name_en": "Financial reversals of impairment losses and provisions",
+   "parent": "78",
+   "family": "management",
+   "status": "proposed"
+  },
+  {
+   "code": "79",
+   "name_fr": "(disponible)",
+   "name_ar": "(متاح)",
+   "name_en": "(Available)",
+   "parent": "7",
+   "family": "management",
+   "status": "available"
+  }
+ ]
+}
