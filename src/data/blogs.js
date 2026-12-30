@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "461",
+    slug: "application-reconnaissance-plante-algerie-2027-photo-nom-maladie-des-feuilles-ia",
+    title: "Application reconnaissance plante en Algérie (2027) : elle donne un nom, même quand elle ne sait pas",
+    subtitle: "Un modèle choisit un nom dans une liste ; sans la réponse « je ne sais pas », il en donne un pour tout. Des exemples construits : cent photos et sept seuils, de 36 noms faux à 2 ; quarante plantes et quatre façons de les photographier, de 13 à 33 bons noms ; la même application annoncée à 98, 83, 71 ou 68 sur 100 selon la façon de la tester, et 62 ensuite ; une journée de 30 photos entre le téléphone et le serveur ; 24 surprises et cinq réponses qui ne sont pas des noms de plantes. Puis la liste, les photos et leurs licences, une fiche d'identification remplie, un modèle vide à copier, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "Une feuille de figuier, et l'écran répond « Vigne, 91 % ». Comment construire une application qui reconnaît une plante ou une maladie des feuilles, et qui s'arrête quand elle doute : la liste, les photos, un test honnête et une personne pour les cas douteux.",
+    category: "Software", author: "Symloop Team", date: "2026-12-30", readTime: "40 min", featured: true,
+    tags: ["application reconnaissance plante", "application identifier plante", "application maladie des plantes", "application reconnaissance photo", "classification d'images", "seuil de confiance", "photos d'apprentissage", "intelligence artificielle"],
+    metaTitle: "Application reconnaissance plante en Algérie (2027)",
+    metaDescription: "Application reconnaissance plante : la liste, les photos, le seuil, « je ne sais pas », un test honnête et une fiche d'identification à copier.",
+    translations: {
+      en: { title: "Plant identifier app in Algeria (2027): it gives a name, even when it does not know", subtitle: "A model picks a name from a list; without the answer “I do not know”, it gives one to everything. Constructed examples: a hundred photos and seven thresholds, from 36 wrong names down to 2; forty plants and four ways to photograph them, from 13 to 33 right names; the same app shown at 98, 83, 71 or 68 out of 100 depending on how it was tested, and 62 afterwards; a day of 30 photos between the phone and the server; 24 surprises and five answers that are not plant names. Then the list, the photos and their licences, an identification sheet filled in, an empty template to copy, twelve situations and twelve sentences for the specification", excerpt: "A fig leaf, and the screen answers “Vine, 91%”. How to build an app that recognises a plant or a leaf disease, and that stops when it is in doubt: the list, the photos, an honest test and a person for the doubtful cases." },
+      ar: { title: "تطبيق التعرف على النباتات في الجزائر (2027): يعطي اسماً حتى حين لا يعرف", subtitle: "النموذج يختار اسماً من قائمة؛ وبدون الجواب «لا أعرف» يعطي اسماً لكل شيء. أمثلة مركّبة: مئة صورة وسبع عتبات، من 36 اسماً خاطئاً إلى اسمين؛ وأربعون نبتة وأربع طرق لتصويرها، من 13 إلى 33 اسماً صحيحاً؛ والتطبيق نفسه بنتيجة 98 أو 83 أو 71 أو 68 من 100 حسب طريقة الاختبار، ثم 62 بعد ذلك؛ ويوم من 30 صورة بين الهاتف والخادم؛ و24 مفاجأة وخمسة أجوبة ليست أسماء نباتات. ثم القائمة، والصور ورخصها، وبطاقة تعرّف مملوءة، ونموذج فارغ للنسخ، واثنتا عشرة حالة، واثنتا عشرة جملة لدفتر الشروط", excerpt: "ورقة تين، والشاشة تجيب «كرمة، 91%». كيف تبني تطبيقاً يتعرف على نبتة أو على مرض في الأوراق، ويتوقف حين يشك: القائمة، والصور، واختبار نزيه، وشخص للحالات المشكوك فيها." }
+    }
+  },
+  {
     id: "460",
     slug: "application-gps-hors-ligne-algerie-2027-carte-sans-internet-sahara-montagne-trace-retour",
     title: "Application GPS hors ligne en Algérie (2027) : le point bleu est là, la carte a disparu",
