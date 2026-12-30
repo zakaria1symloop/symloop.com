@@ -1,0 +1,344 @@
+﻿numero,libelle_fr,libelle_ar,libelle_en_traduction,classe,numero_parent,nombre_de_chiffres,famille,statut,remarque,lu_le
+1,Comptes de capitaux,حسابات رؤوس الأموال,Capital accounts,1,,1,bilan,classe,,2026-12-30
+10,"Capital, réserves et assimilés",رأس المال والاحتياطات، وما يماثلها,"Capital, reserves and similar items",1,1,2,bilan,cadre obligatoire,,2026-12-30
+101,"Capital émis ou capital social ou fonds de dotation, ou fonds d’exploitation",رأس المال الصادر أو رأس مال الشركة أو الأموال المخصصة أو أموال الاستغلال,"Issued capital, share capital, endowment fund or operating fund",1,10,3,bilan,nomenclature proposée,,2026-12-30
+103,Primes liées au capital social,العلاوات المرتبطة برأس مال الشركة,Premiums related to share capital,1,10,3,bilan,nomenclature proposée,,2026-12-30
+104,Écart d’évaluation,فارق التقييم,Valuation difference,1,10,3,bilan,nomenclature proposée,,2026-12-30
+105,Écart de réévaluation,فارق إعادة التقييم,Revaluation difference,1,10,3,bilan,nomenclature proposée,,2026-12-30
+106,"Réserves (légale, statutaire, ordinaire, réglementée)",الاحتياطات (القانونية، القانونية الأساسية، العادية والمقننة),"Reserves (legal, statutory, ordinary, regulated)",1,10,3,bilan,nomenclature proposée,,2026-12-30
+107,Écart d’équivalence,فارق المعادلة,Equity method difference,1,10,3,bilan,nomenclature proposée,,2026-12-30
+108,Compte de l’exploitant,حساب المستغل,Owner’s account (sole trader),1,10,3,bilan,nomenclature proposée,,2026-12-30
+109,Capital souscrit non appelé,رأس المال المكتتب غير المطلوب,"Subscribed capital, uncalled",1,10,3,bilan,nomenclature proposée,,2026-12-30
+11,Report à nouveau,الترحيل من جديد,Retained earnings brought forward,1,1,2,bilan,cadre obligatoire,,2026-12-30
+12,Résultat de l’exercice,نتيجة السنة المالية,Result for the financial year,1,1,2,bilan,cadre obligatoire,,2026-12-30
+13,Produits et charges différés - hors cycle d’exploitation,المنتوجات والأعباء المؤجلة - خارج دورة الاستغلال,"Deferred income and expenses, outside the operating cycle",1,1,2,bilan,cadre obligatoire,,2026-12-30
+131,Subventions d’équipement,إعانات التجهيز,Equipment grants,1,13,3,bilan,nomenclature proposée,,2026-12-30
+132,Autres subventions d’investissements,إعانات أخرى للاستثمار,Other investment grants,1,13,3,bilan,nomenclature proposée,,2026-12-30
+133,Impôts différés actif,الضرائب المؤجلة على الأصول,Deferred tax assets,1,13,3,bilan,nomenclature proposée,,2026-12-30
+134,Impôts différés passif,الضرائب المؤجلة على الخصوم,Deferred tax liabilities,1,13,3,bilan,nomenclature proposée,,2026-12-30
+138,Autres produits et charges différés,منتوجات أخرى وأعباء مؤجلة,Other deferred income and expenses,1,13,3,bilan,nomenclature proposée,,2026-12-30
+14,(disponible),(متاح),(Available),1,1,2,bilan,disponible,,2026-12-30
+15,Provisions pour charges - passifs non courants,المؤونات للأعباء - الخصوم غير الجارية,"Provisions for expenses, non-current liabilities",1,1,2,bilan,cadre obligatoire,,2026-12-30
+153,Provisions pour pensions et obligations similaires,المؤونات للمعاشات والالتزامات المماثلة,Provisions for pensions and similar obligations,1,15,3,bilan,nomenclature proposée,,2026-12-30
+155,Provisions pour impôts,المؤونات للضرائب,Provisions for taxes,1,15,3,bilan,nomenclature proposée,,2026-12-30
+156,Provisions pour renouvellement des immobilisations (concession),المؤونات لتجديد التثبيتات (الامتياز),Provisions for renewal of fixed assets (concession),1,15,3,bilan,nomenclature proposée,,2026-12-30
+158,Autres provisions pour charges - passifs non courants,المؤونات الأخرى للأعباء - الخصوم غير الجارية,"Other provisions for expenses, non-current liabilities",1,15,3,bilan,nomenclature proposée,,2026-12-30
+16,Emprunts et dettes assimilés,الاقتراضات والديون المماثلة,Borrowings and similar debts,1,1,2,bilan,cadre obligatoire,,2026-12-30
+161,Titres participatifs,السندات التساهمية,Participating securities,1,16,3,bilan,nomenclature proposée,,2026-12-30
+162,Emprunts obligataires convertibles,الاقتراضات السندية القابلة للتحويل,Convertible bonds,1,16,3,bilan,nomenclature proposée,,2026-12-30
+163,Autres emprunts obligataires,الاقتراضات السندية الأخرى,Other bonds,1,16,3,bilan,nomenclature proposée,,2026-12-30
+164,Emprunts auprès des établissements de crédit,الاقتراضات لدى مؤسسات القرض,Borrowings from credit institutions,1,16,3,bilan,nomenclature proposée,,2026-12-30
+165,Dépôts et cautionnements reçus,الودائع والكفالات المقبوضة,Deposits and guarantees received,1,16,3,bilan,nomenclature proposée,,2026-12-30
+167,Dettes sur contrat de location-financement,الديون المترتبة على عقد الإيجار - التمويل,Finance lease debts,1,16,3,bilan,nomenclature proposée,,2026-12-30
+168,Autres emprunts et dettes assimilés,اقتراضات أخرى وديون مماثلة,Other borrowings and similar debts,1,16,3,bilan,nomenclature proposée,,2026-12-30
+169,Primes de remboursement des obligations,علاوات تسديد السندات,Bond redemption premiums,1,16,3,bilan,nomenclature proposée,,2026-12-30
+17,Dettes rattachées à des participations,الديون المرتبطة بالمساهمات,Debts related to equity interests,1,1,2,bilan,cadre obligatoire,,2026-12-30
+171,Dettes rattachées à des participations groupe,الديون المرتبطة بمساهمات المجمع,"Debts related to equity interests, group",1,17,3,bilan,nomenclature proposée,,2026-12-30
+172,Dettes rattachées à des participations hors groupe,الديون المرتبطة بمساهمات خارج المجمع,"Debts related to equity interests, outside the group",1,17,3,bilan,nomenclature proposée,,2026-12-30
+173,Dettes rattachées à des sociétés en participation,الديون المرتبطة بشركات في شكل مساهمة,Debts related to joint ventures,1,17,3,bilan,nomenclature proposée,,2026-12-30
+178,Autres dettes rattachées à des participations,الديون الأخرى المرتبطة بمساهمات,Other debts related to equity interests,1,17,3,bilan,nomenclature proposée,,2026-12-30
+18,Comptes de liaison des établissements et sociétés en participation,حسابات الارتباط الخاصة بالمؤسسات والشركات في شكل مساهمة,Liaison accounts of establishments and joint ventures,1,1,2,bilan,cadre obligatoire,,2026-12-30
+181,Comptes de liaison entre établissements,حسابات الارتباط بين مؤسسات,Liaison accounts between establishments,1,18,3,bilan,nomenclature proposée,,2026-12-30
+188,Comptes de liaison entre sociétés en participation,حسابات الارتباط بين شركات في شكل مساهمة,Liaison accounts between joint ventures,1,18,3,bilan,nomenclature proposée,,2026-12-30
+19,(disponible),(متاح),(Available),1,1,2,bilan,disponible,,2026-12-30
+2,Comptes d’immobilisations,حسابات التثبيتات,Fixed asset accounts,2,,1,bilan,classe,,2026-12-30
+20,Immobilisations incorporelles,التثبيتات المعنوية,Intangible fixed assets,2,2,2,bilan,cadre obligatoire,,2026-12-30
+203,Frais de développement immobilisables,مصاريف التنمية القابلة للتثبيت,Capitalisable development costs,2,20,3,bilan,nomenclature proposée,,2026-12-30
+204,Logiciels informatiques et assimilés,برمجيات المعلوماتية وما شابهها,Computer software and similar,2,20,3,bilan,nomenclature proposée,,2026-12-30
+205,"Concessions et droits similaires, brevets, licences, marques",الامتيازات والحقوق المماثلة والبراءات والرخص والعلامات,"Concessions and similar rights, patents, licences, trademarks",2,20,3,bilan,nomenclature proposée,,2026-12-30
+207,Écart d’acquisition,فارق الاقتناء,Goodwill (acquisition difference),2,20,3,bilan,nomenclature proposée,,2026-12-30
+208,Autres immobilisations incorporelles,التثبيتات المعنوية الأخرى,Other intangible fixed assets,2,20,3,bilan,nomenclature proposée,,2026-12-30
+21,Immobilisations corporelles,التثبيتات العينية,Tangible fixed assets,2,2,2,bilan,cadre obligatoire,,2026-12-30
+211,Terrains,الأراضي,Land,2,21,3,bilan,nomenclature proposée,,2026-12-30
+212,Agencements et aménagements de terrain,عمليات ترتيب وتهيئة الأراضي,Land improvements,2,21,3,bilan,nomenclature proposée,,2026-12-30
+213,Constructions,البناءات,Buildings,2,21,3,bilan,nomenclature proposée,,2026-12-30
+215,"Installations techniques, matériel et outillage industriels",المنشآت التقنية، المعدات والأدوات الصناعية,"Technical installations, industrial equipment and tools",2,21,3,bilan,nomenclature proposée,,2026-12-30
+218,Autres immobilisations corporelles,التثبيتات العينية الأخرى,Other tangible fixed assets,2,21,3,bilan,nomenclature proposée,,2026-12-30
+22,Immobilisations en concession,التثبيتات في شكل امتياز,Fixed assets under concession,2,2,2,bilan,cadre obligatoire,,2026-12-30
+221,Terrains en concession,الأراضي الممنوح امتيازها,Land under concession,2,22,3,bilan,nomenclature proposée,,2026-12-30
+222,Agencements et aménagements de terrain en concession,عمليات ترتيب وتهيئة الأراضي الممنوح امتيازها,Land improvements under concession,2,22,3,bilan,nomenclature proposée,,2026-12-30
+223,Constructions en concession,البناءات الممنوح امتيازها,Buildings under concession,2,22,3,bilan,nomenclature proposée,,2026-12-30
+225,Installations techniques en concession,المنشآت (التركيبات) التقنية الممنوح امتيازها,Technical installations under concession,2,22,3,bilan,nomenclature proposée,,2026-12-30
+228,Autres immobilisations corporelles en concession,التثبيتات العينية الأخرى الممنوح امتيازها,Other tangible fixed assets under concession,2,22,3,bilan,nomenclature proposée,,2026-12-30
+229,Droits du concédant,حقوق مانح الامتياز,Rights of the grantor of the concession,2,22,3,bilan,nomenclature proposée,,2026-12-30
+23,Immobilisations en cours,التثبيتات الجاري إنجازها,Fixed assets in progress,2,2,2,bilan,cadre obligatoire,,2026-12-30
+232,Immobilisations corporelles en cours,التثبيتات العينية الجاري إنجازها,Tangible fixed assets in progress,2,23,3,bilan,nomenclature proposée,,2026-12-30
+237,Immobilisations incorporelles en cours,التثبيتات المعنوية الجاري إنجازها,Intangible fixed assets in progress,2,23,3,bilan,nomenclature proposée,,2026-12-30
+238,Avances et acomptes versés sur commandes d’immobilisations,التسبيقات والحسابات المدفوعة عن طلبات بالتثبيتات,Advances and payments on account for fixed asset orders,2,23,3,bilan,nomenclature proposée,,2026-12-30
+24,(disponible),(متاح),(Available),2,2,2,bilan,disponible,,2026-12-30
+25,(disponible),(متاح),(Available),2,2,2,bilan,disponible,,2026-12-30
+26,Participations et créances rattachées à des participations,مساهمات وحسابات دائنة ملحقة بمساهمات,Equity interests and related receivables,2,2,2,bilan,cadre obligatoire,,2026-12-30
+261,Titres de filiales,سندات الفروع المنتسبة,Shares in subsidiaries,2,26,3,bilan,nomenclature proposée,,2026-12-30
+262,Autres titres de participation,سندات المساهمة الأخرى,Other equity interests,2,26,3,bilan,nomenclature proposée,numéro imprimé 261 dans l’édition arabe,2026-12-30
+265,Titres de participation évalués par équivalence (entreprises associées),سندات المساهمة المقومة بواسطة المعادلة (المؤسسات المشاركة),Equity-accounted interests (associates),2,26,3,bilan,nomenclature proposée,,2026-12-30
+266,Créances rattachées à des participations groupe,الحسابات الدائنة الملحقة بمساهمات المجمع,"Receivables related to equity interests, group",2,26,3,bilan,nomenclature proposée,,2026-12-30
+267,Créances rattachées à des participations hors groupe,الحسابات الدائنة الملحقة بمساهمات خارج المجمع,"Receivables related to equity interests, outside the group",2,26,3,bilan,nomenclature proposée,,2026-12-30
+268,Créances rattachées à des sociétés en participation,الحسابات الدائنة الملحقة بشركات في حالة مساهمة,Receivables related to joint ventures,2,26,3,bilan,nomenclature proposée,,2026-12-30
+269,Versements restant à effectuer sur titres de participation non libérés,عمليات الدفع الباقية الواجب القيام بها عن سندات مساهمة غير مسددة,Outstanding payments on equity interests not fully paid,2,26,3,bilan,nomenclature proposée,,2026-12-30
+27,Autres immobilisations financières,تثبيتات مالية أخرى,Other financial fixed assets,2,2,2,bilan,cadre obligatoire,,2026-12-30
+271,Titres immobilisés autres que les titres immobilisés de l’activité de portefeuille,السندات المثبتة الأخرى غير السندات المثبتة التابعة لنشاط الحافظة,Long-term securities other than those of the portfolio activity,2,27,3,bilan,nomenclature proposée,,2026-12-30
+272,"Titres représentatifs de droit de créance (obligations, bons)",السندات التي تمثل حق الدين الدائن (السندات والقسائم),"Debt securities (bonds, notes)",2,27,3,bilan,nomenclature proposée,,2026-12-30
+273,Titres immobilisés de l’activité de portefeuille,السندات المثبتة التابعة لنشاط الحافظة,Long-term securities of the portfolio activity,2,27,3,bilan,nomenclature proposée,,2026-12-30
+274,Prêts et créances sur contrat de location - financement,القروض والحسابات الدائنة المترتبة على عقد إيجار - التمويل,Loans and finance lease receivables,2,27,3,bilan,nomenclature proposée,,2026-12-30
+275,Dépôts et cautionnements versés,الودائع والكفالات المدفوعة,Deposits and guarantees paid,2,27,3,bilan,nomenclature proposée,,2026-12-30
+276,Autres créances immobilisées,الحسابات الدائنة الأخرى المثبتة,Other long-term receivables,2,27,3,bilan,nomenclature proposée,,2026-12-30
+279,Versements restant à effectuer sur titres immobilisés non libérés,ما بقي من عمليات الدفع الواجب القيام به عن السندات المثبتة غير المسددة,Outstanding payments on long-term securities not fully paid,2,27,3,bilan,nomenclature proposée,,2026-12-30
+28,Amortissement des immobilisations,اهتلاك التثبيتات,Depreciation and amortisation of fixed assets,2,2,2,bilan,cadre obligatoire,,2026-12-30
+280,Amortissement des immobilisations incorporelles,اهتلاك التثبيتات المعنوية,Amortisation of intangible fixed assets,2,28,3,bilan,nomenclature proposée,,2026-12-30
+2803,Amortissement des frais de recherche et développement immobilisables,اهتلاك مصاريف البحث والتنمية القابلة للتثبيت,Amortisation of capitalisable research and development costs,2,280,4,bilan,nomenclature proposée,,2026-12-30
+2804,Amortissement des logiciels informatiques et assimilés,اهتلاك برمجيات المعلوماتية وما شابهها,Amortisation of computer software and similar,2,280,4,bilan,nomenclature proposée,,2026-12-30
+2805,"Amortissement concessions et droits similaires, brevets, licences, marques",اهتلاك الامتيازات والحقوق المماثلة، والبراءات، والرخص والعلامات,"Amortisation of concessions and similar rights, patents, licences, trademarks",2,280,4,bilan,nomenclature proposée,,2026-12-30
+2807,Amortissement écart d’acquisition (goodwill),اهتلاك فارق الاقتناء (goodwill),Amortisation of goodwill,2,280,4,bilan,nomenclature proposée,,2026-12-30
+2808,Amortissement autres immobilisations incorporelles,اهتلاك التثبيتات المعنوية الأخرى,Amortisation of other intangible fixed assets,2,280,4,bilan,nomenclature proposée,,2026-12-30
+281,Amortissement des immobilisations corporelles,اهتلاك التثبيتات العينية,Depreciation of tangible fixed assets,2,28,3,bilan,nomenclature proposée,,2026-12-30
+2812,Amortissement agencements et aménagements de terrain,اهتلاك أعمال ترتيب وتهيئة الأراضي,Depreciation of land improvements,2,281,4,bilan,nomenclature proposée,,2026-12-30
+2813,Amortissement constructions,اهتلاك البناءات,Depreciation of buildings,2,281,4,bilan,nomenclature proposée,,2026-12-30
+2815,Amortissement installations techniques,اهتلاك المنشآت التقنية,Depreciation of technical installations,2,281,4,bilan,nomenclature proposée,,2026-12-30
+2818,Amortissement autres immobilisations corporelles,اهتلاك التثبيتات العينية الأخرى,Depreciation of other tangible fixed assets,2,281,4,bilan,nomenclature proposée,,2026-12-30
+282,Amortissement des immobilisations mises en concession,اهتلاك التثبيتات الموضوعة موضع امتياز,Depreciation of fixed assets put under concession,2,28,3,bilan,nomenclature proposée,,2026-12-30
+29,Pertes de valeur sur immobilisations,خسائر القيمة عن التثبيتات,Impairment losses on fixed assets,2,2,2,bilan,cadre obligatoire,,2026-12-30
+290,Pertes de valeur sur immobilisations incorporelles,خسائر القيمة عن التثبيتات المعنوية,Impairment losses on intangible fixed assets,2,29,3,bilan,nomenclature proposée,,2026-12-30
+2903,Pertes de valeur sur frais de recherche et développement immobilisables,خسائر القيمة عن مصاريف البحث والتنمية القابلة للتثبيت,Impairment losses on capitalisable research and development costs,2,290,4,bilan,nomenclature proposée,,2026-12-30
+2904,Pertes de valeur sur logiciels informatiques et assimilés,خسائر القيمة عن برمجيات المعلوماتية وما شابهها,Impairment losses on computer software and similar,2,290,4,bilan,nomenclature proposée,,2026-12-30
+2905,"Pertes de valeur sur concessions et droits similaires, brevets, licences, marques",خسائر القيمة عن الامتيازات والحقوق المماثلة والبراءات والرخص والعلامات,"Impairment losses on concessions and similar rights, patents, licences, trademarks",2,290,4,bilan,nomenclature proposée,,2026-12-30
+2907,Pertes de valeur sur écart d’acquisition,خسائر القيمة عن فارق الشراء,Impairment losses on goodwill,2,290,4,bilan,nomenclature proposée,,2026-12-30
+2908,Pertes de valeur sur autres immobilisations incorporelles,خسائر القيمة عن التثبيتات المعنوية الأخرى,Impairment losses on other intangible fixed assets,2,290,4,bilan,nomenclature proposée,,2026-12-30
+291,Pertes de valeur sur immobilisations corporelles,خسائر القيمة عن التثبيتات العينية,Impairment losses on tangible fixed assets,2,29,3,bilan,nomenclature proposée,,2026-12-30
+2912,Pertes de valeur sur agencements et aménagements de terrain,خسائر القيمة عن أعمال ترتيب وتهيئة الأراضي,Impairment losses on land improvements,2,291,4,bilan,nomenclature proposée,,2026-12-30
+2913,Pertes de valeur sur constructions,خسائر القيمة عن البناءات,Impairment losses on buildings,2,291,4,bilan,nomenclature proposée,,2026-12-30
+2915,Pertes de valeur sur installations techniques,خسائر القيمة عن المنشآت التقنية,Impairment losses on technical installations,2,291,4,bilan,nomenclature proposée,,2026-12-30
+2918,Pertes de valeur sur autres immobilisations corporelles,خسائر القيمة عن التثبيتات العينية الأخرى,Impairment losses on other tangible fixed assets,2,291,4,bilan,nomenclature proposée,,2026-12-30
+292,Pertes de valeur sur immobilisations mises en concession,خسائر القيمة عن التثبيتات الموضوعة موضع امتياز,Impairment losses on fixed assets put under concession,2,29,3,bilan,nomenclature proposée,,2026-12-30
+293,Pertes de valeur sur immobilisations en cours,خسائر القيمة عن التثبيتات الجاري إنجازها,Impairment losses on fixed assets in progress,2,29,3,bilan,nomenclature proposée,,2026-12-30
+296,Pertes de valeur sur participations et créances rattachées à participations,خسائر القيمة عن المساهمات والحسابات الدائنة المرتبطة بالمساهمات,Impairment losses on equity interests and related receivables,2,29,3,bilan,nomenclature proposée,,2026-12-30
+297,Pertes de valeur sur autres titres immobilisés,خسائر القيمة عن السندات الأخرى المثبتة,Impairment losses on other long-term securities,2,29,3,bilan,nomenclature proposée,,2026-12-30
+298,Pertes de valeur sur autres actifs financiers immobilisés,خسائر القيمة عن الأصول المالية الأخرى المثبتة,Impairment losses on other long-term financial assets,2,29,3,bilan,nomenclature proposée,,2026-12-30
+3,Comptes de stocks et en-cours,حسابات المخزونات والمنتوجات قيد التنفيذ,Inventory and work-in-progress accounts,3,,1,bilan,classe,,2026-12-30
+30,Stocks de marchandises,مخزونات البضائع,Inventories of goods for resale,3,3,2,bilan,cadre obligatoire,,2026-12-30
+31,Matières premières et fournitures,المواد الأولية واللوازم,Raw materials and supplies,3,3,2,bilan,cadre obligatoire,,2026-12-30
+32,Autres approvisionnements,تموينات أخرى,Other supplies,3,3,2,bilan,cadre obligatoire,,2026-12-30
+321,Matières consommables,المواد القابلة للاستهلاك,Consumable materials,3,32,3,bilan,nomenclature proposée,,2026-12-30
+322,Fournitures consommables,اللوازم القابلة للاستهلاك,Consumable supplies,3,32,3,bilan,nomenclature proposée,,2026-12-30
+326,Emballages,التغليفات,Packaging,3,32,3,bilan,nomenclature proposée,,2026-12-30
+33,En-cours de production de biens,سلع قيد الإنتاج,Goods in production,3,3,2,bilan,cadre obligatoire,,2026-12-30
+331,Produits en cours,المنتجات الجاري إنجازها,Products in progress,3,33,3,bilan,nomenclature proposée,,2026-12-30
+335,Travaux en cours,الأشغال الجاري إنجازها,Works in progress,3,33,3,bilan,nomenclature proposée,,2026-12-30
+34,En-cours de production de services,خدمات قيد الإنتاج,Services in production,3,3,2,bilan,cadre obligatoire,,2026-12-30
+341,Études en cours,الدراسات الجاري إنجازها,Studies in progress,3,34,3,bilan,nomenclature proposée,,2026-12-30
+345,Prestations de services en cours,الخدمات الجاري تقديمها,Services in progress,3,34,3,bilan,nomenclature proposée,,2026-12-30
+35,Stocks de produits,مخزونات المنتجات,Inventories of products,3,3,2,bilan,cadre obligatoire,,2026-12-30
+351,Produits intermédiaires,المنتجات الوسيطة,Intermediate products,3,35,3,bilan,nomenclature proposée,,2026-12-30
+355,Produits finis,المنتجات المصنعة,Finished products,3,35,3,bilan,nomenclature proposée,,2026-12-30
+358,"Produits résiduels ou matières de récupération (déchets, rebuts)",المنتجات المتبقية أو المواد المسترجعة (النفايات، السقطات),"Residual products or recovered materials (waste, scrap)",3,35,3,bilan,nomenclature proposée,,2026-12-30
+36,Stocks provenant d’immobilisations,المخزونات المتأتية من التثبيتات,Inventories from fixed assets,3,3,2,bilan,cadre obligatoire,,2026-12-30
+37,"Stocks à l’extérieur (en cours de route, en dépôt ou en consignation)",المخزونات في الخارج (التي هي في الطريق، في المستودع أو في الإيداع),"Inventories held outside (in transit, on deposit or on consignment)",3,3,2,bilan,cadre obligatoire,,2026-12-30
+38,Achats stockés,المشتريات المخزنة,Purchases held in inventory,3,3,2,bilan,cadre obligatoire,,2026-12-30
+380,Marchandises stockées,البضائع المخزنة,Goods for resale held in inventory,3,38,3,bilan,nomenclature proposée,,2026-12-30
+381,Matières premières et fournitures stockées,المواد الأولية واللوازم المخزنة,Raw materials and supplies held in inventory,3,38,3,bilan,nomenclature proposée,,2026-12-30
+382,Autres approvisionnements stockés,التموينات الأخرى المخزنة,Other supplies held in inventory,3,38,3,bilan,nomenclature proposée,,2026-12-30
+39,Pertes de valeur sur stocks et en-cours,خسائر القيمة عن المخزونات والمنتوجات قيد التنفيذ,Impairment losses on inventories and work in progress,3,3,2,bilan,cadre obligatoire,,2026-12-30
+390,Pertes de valeur sur stocks de marchandises,خسائر القيمة عن مخزونات البضائع,Impairment losses on inventories of goods for resale,3,39,3,bilan,nomenclature proposée,,2026-12-30
+391,Pertes de valeur sur matières premières et fournitures,خسائر القيمة عن المواد الأولية والتوريدات,Impairment losses on raw materials and supplies,3,39,3,bilan,nomenclature proposée,,2026-12-30
+392,Pertes de valeur sur autres approvisionnements,خسائر القيمة عن التموينات الأخرى,Impairment losses on other supplies,3,39,3,bilan,nomenclature proposée,,2026-12-30
+393,Pertes de valeur sur en-cours de production de biens,خسائر القيمة عن إنتاج السلع الجاري إنجازه,Impairment losses on goods in production,3,39,3,bilan,nomenclature proposée,,2026-12-30
+394,Pertes de valeur sur en-cours de production de services,خسائر القيمة عن إنتاج الخدمات الجاري إنجازه,Impairment losses on services in production,3,39,3,bilan,nomenclature proposée,,2026-12-30
+395,Pertes de valeur sur stocks de produits,خسائر القيمة عن المخزونات من المنتجات,Impairment losses on inventories of products,3,39,3,bilan,nomenclature proposée,,2026-12-30
+397,Pertes de valeur sur stocks à l’extérieur,خسائر القيمة عن المخزونات الخارجية,Impairment losses on inventories held outside,3,39,3,bilan,nomenclature proposée,,2026-12-30
+4,Comptes de tiers,حسابات الغير,Third-party accounts,4,,1,bilan,classe,,2026-12-30
+40,Fournisseurs et comptes rattachés,الموردون والحسابات الملحقة,Suppliers and related accounts,4,4,2,bilan,cadre obligatoire,,2026-12-30
+401,Fournisseurs de stocks et services,موردو المخزونات والخدمات,Suppliers of inventories and services,4,40,3,bilan,nomenclature proposée,,2026-12-30
+403,"Fournisseurs, effets à payer",موردو السندات الواجب دفعها,"Suppliers, bills payable",4,40,3,bilan,nomenclature proposée,,2026-12-30
+404,Fournisseurs d’immobilisations,موردو التثبيتات,Suppliers of fixed assets,4,40,3,bilan,nomenclature proposée,,2026-12-30
+405,"Fournisseurs d’immobilisations, effets à payer",موردو تثبيتات السندات المطلوب دفعها,"Suppliers of fixed assets, bills payable",4,40,3,bilan,nomenclature proposée,,2026-12-30
+408,Fournisseurs factures non parvenues,موردو الفواتير التي لم تصل إلى صاحبها,"Suppliers, invoices not yet received",4,40,3,bilan,nomenclature proposée,,2026-12-30
+409,"Fournisseurs - débiteurs : avances et acomptes versés, RRR à obtenir, autres créances",الموردون المدينون: التسبيقات والمدفوعات على الحساب، RRR الواجب الحصول عليه، والحسابات الدائنة الأخرى,"Suppliers with debit balances: advances and payments on account, rebates to be received, other receivables",4,40,3,bilan,nomenclature proposée,,2026-12-30
+41,Clients et comptes rattachés,الزبائن والحسابات الملحقة,Customers and related accounts,4,4,2,bilan,cadre obligatoire,,2026-12-30
+411,Clients,الزبائن,Customers,4,41,3,bilan,nomenclature proposée,,2026-12-30
+413,"Clients, effets à recevoir",الزبائن والسندات المطلوب تحصيلها,"Customers, bills receivable",4,41,3,bilan,nomenclature proposée,,2026-12-30
+416,Clients douteux,الزبائن المشكوك فيهم,Doubtful customers,4,41,3,bilan,nomenclature proposée,,2026-12-30
+417,Créances sur travaux ou prestations en cours,الحسابات الدائنة عن أشغال أو خدمات جار إنجازها,Receivables on works or services in progress,4,41,3,bilan,nomenclature proposée,,2026-12-30
+418,Clients - produits non encore facturés,الزبائن - المنتجات التي لم تعد فواتيرها بعد,"Customers, income not yet invoiced",4,41,3,bilan,nomenclature proposée,,2026-12-30
+419,"Clients créditeurs, avances reçues, RRR à accorder et autres avoirs à établir",الزبائن الدائنون - التسبيقات المستلمة، RRR المطلوب منحه والموجودات الأخرى الواجب إعدادها,"Customers with credit balances, advances received, rebates to be granted and other credit notes to be issued",4,41,3,bilan,nomenclature proposée,,2026-12-30
+42,Personnel et comptes rattachés,المستخدمون والحسابات الملحقة,Personnel and related accounts,4,4,2,bilan,cadre obligatoire,,2026-12-30
+421,"Personnel, rémunérations dues",المستخدمون - الأجور المستحقة,"Personnel, remuneration due",4,42,3,bilan,nomenclature proposée,,2026-12-30
+422,Fonds des œuvres sociales,أموال الخدمات الاجتماعية,Social welfare funds,4,42,3,bilan,nomenclature proposée,,2026-12-30
+423,Participation des salariés au résultat,مساهمة الأجراء في النتيجة,Employee profit-sharing,4,42,3,bilan,nomenclature proposée,,2026-12-30
+425,"Personnel, avances et acomptes accordés",المستخدمون - التسبيقات والمدفوعات على الحساب الممنوحة,"Personnel, advances and payments on account granted",4,42,3,bilan,nomenclature proposée,,2026-12-30
+426,"Personnel, dépôts reçus",المستخدمون - الودائع المستلمة,"Personnel, deposits received",4,42,3,bilan,nomenclature proposée,,2026-12-30
+427,"Personnel, oppositions sur salaires",المستخدمون - الاعتراضات على الأجور,"Personnel, attachments on salaries",4,42,3,bilan,nomenclature proposée,,2026-12-30
+428,"Personnel, charges à payer et produits à recevoir",المستخدمون - الأعباء الواجب دفعها والمنتوجات المطلوب استلامها,"Personnel, accrued expenses and income receivable",4,42,3,bilan,nomenclature proposée,,2026-12-30
+43,Organismes sociaux et comptes rattachés,الهيئات الاجتماعية والحسابات الملحقة,Social bodies and related accounts,4,4,2,bilan,cadre obligatoire,,2026-12-30
+431,Sécurité sociale,الضمان الاجتماعي,Social security,4,43,3,bilan,nomenclature proposée,,2026-12-30
+432,Autres organismes sociaux,الهيئات الاجتماعية الأخرى,Other social bodies,4,43,3,bilan,nomenclature proposée,,2026-12-30
+438,"Organismes sociaux, charges à payer et produits à recevoir",الهيئات الاجتماعية - الأعباء الواجب دفعها والمنتوجات المطلوب استلامها,"Social bodies, accrued expenses and income receivable",4,43,3,bilan,nomenclature proposée,,2026-12-30
+44,"État, collectivités publiques, organismes internationaux et comptes rattachés",الدولة، والجماعات العمومية، والهيئات الدولية والحسابات الملحقة,"State, public authorities, international bodies and related accounts",4,4,2,bilan,cadre obligatoire,,2026-12-30
+441,"État et autres collectivités publiques, subventions à recevoir",الدولة والجماعات العمومية الأخرى، الإعانات المطلوب استلامها,"State and other public authorities, grants receivable",4,44,3,bilan,nomenclature proposée,,2026-12-30
+442,"État, impôts et taxes recouvrables sur des tiers",الدولة، الضرائب والرسوم القابلة للتحصيل من أطراف أخرى,"State, taxes recoverable from third parties",4,44,3,bilan,nomenclature proposée,,2026-12-30
+443,Opérations particulières avec l’État et les collectivités publiques,العمليات الخاصة مع الدولة والجماعات العمومية,Special transactions with the State and public authorities,4,44,3,bilan,nomenclature proposée,,2026-12-30
+444,"État, impôts sur les résultats",الدولة - الضرائب على النتائج,"State, income taxes",4,44,3,bilan,nomenclature proposée,,2026-12-30
+445,"État, taxes sur le chiffre d’affaires",الدولة - الرسوم على رقم الأعمال,"State, turnover taxes",4,44,3,bilan,nomenclature proposée,,2026-12-30
+446,Organismes internationaux,الهيئات الدولية,International bodies,4,44,3,bilan,nomenclature proposée,,2026-12-30
+447,"Autres impôts, taxes et versements assimilés",الضرائب الأخرى والرسوم والتسديدات المماثلة,"Other taxes, duties and similar payments",4,44,3,bilan,nomenclature proposée,,2026-12-30
+448,"État, charges à payer et produits à recevoir (hors impôts)",الدولة، الأعباء الواجب دفعها والمنتجات المطلوب استلامها (خارج الضرائب),"State, accrued expenses and income receivable (excluding taxes)",4,44,3,bilan,nomenclature proposée,,2026-12-30
+45,Groupe et associés,المجمع والشركاء,Group and partners,4,4,2,bilan,cadre obligatoire,,2026-12-30
+451,Opérations groupe,عمليات المجمع,Group transactions,4,45,3,bilan,nomenclature proposée,,2026-12-30
+455,"Associés, comptes courants",الشركاء - الحسابات الجارية,"Partners, current accounts",4,45,3,bilan,nomenclature proposée,,2026-12-30
+456,"Associés, opérations sur le capital",الشركاء العمليات عن رأس المال,"Partners, capital transactions",4,45,3,bilan,nomenclature proposée,,2026-12-30
+457,"Associés, dividendes à payer",الشركاء - الحصص الواجب دفعها,"Partners, dividends payable",4,45,3,bilan,nomenclature proposée,,2026-12-30
+458,"Associés, opérations faites en commun ou en groupement",الشركاء، العمليات التي تمت بالاشتراك معا أو في تجمع,"Partners, joint or consortium transactions",4,45,3,bilan,nomenclature proposée,,2026-12-30
+46,Débiteurs divers et créditeurs divers,مختلف الدائنين ومختلف المدينين,Sundry debtors and sundry creditors,4,4,2,bilan,cadre obligatoire,,2026-12-30
+462,Créances sur cessions d’immobilisations,الحسابات الدائنة عن عمليات التنازل عن تثبيتات,Receivables on disposals of fixed assets,4,46,3,bilan,nomenclature proposée,,2026-12-30
+464,Dettes sur acquisitions valeurs mobilières de placement et instruments financiers dérivés,الديون عن عمليات اقتناء قيم منقولة توظيفية، وأدوات مالية مشتقة,Debts on acquisitions of marketable securities and derivatives,4,46,3,bilan,nomenclature proposée,,2026-12-30
+465,Créances sur cessions valeurs mobilières de placement et instruments financiers dérivés,الحسابات الدائنة عن عمليات التنازل عن قيم منقولة توظيفية، وأدوات مالية مشتقة,Receivables on disposals of marketable securities and derivatives,4,46,3,bilan,nomenclature proposée,,2026-12-30
+467,Autres comptes débiteurs ou créditeurs,الحسابات الأخرى الدائنة أو المدينة,Other debit or credit accounts,4,46,3,bilan,nomenclature proposée,,2026-12-30
+468,Diverses charges à payer et produits à recevoir,الأعباء الأخرى الواجب دفعها والمنتجات المطلوب استلامها,Sundry accrued expenses and income receivable,4,46,3,bilan,nomenclature proposée,,2026-12-30
+47,Comptes transitoires ou d’attente,الحسابات الانتقالية أو الانتظارية,Transitional or suspense accounts,4,4,2,bilan,cadre obligatoire,,2026-12-30
+48,Charges ou produits constatés d’avance et provisions,الأعباء أو المنتجات المعاينة مسبقا والمؤونات,"Prepaid expenses or deferred income, and provisions",4,4,2,bilan,cadre obligatoire,,2026-12-30
+481,"Provisions, passifs courants",المؤونات - الخصوم الجارية,"Provisions, current liabilities",4,48,3,bilan,nomenclature proposée,,2026-12-30
+486,Charges constatées d’avance,الأعباء المعاينة مسبقا,Prepaid expenses,4,48,3,bilan,nomenclature proposée,,2026-12-30
+487,Produits constatés d’avance,المنتوجات المعاينة مسبقا,Deferred income,4,48,3,bilan,nomenclature proposée,,2026-12-30
+49,Pertes de valeur sur comptes de tiers,خسائر القيمة عن حسابات الغير,Impairment losses on third-party accounts,4,4,2,bilan,cadre obligatoire,,2026-12-30
+491,Pertes de valeur sur comptes de clients,خسائر القيمة عن حسابات الزبائن,Impairment losses on customer accounts,4,49,3,bilan,nomenclature proposée,,2026-12-30
+495,Pertes de valeur sur comptes du groupe et sur associés,خسائر القيمة عن حسابات المجمع وعن الشركاء,Impairment losses on group and partner accounts,4,49,3,bilan,nomenclature proposée,,2026-12-30
+496,Pertes de valeur sur comptes de débiteurs divers,خسائر القيمة عن حسابات مدينين مختلفين,Impairment losses on sundry debtor accounts,4,49,3,bilan,nomenclature proposée,,2026-12-30
+498,Pertes de valeur sur autres comptes de tiers,خسائر القيمة عن حسابات أخرى للغير,Impairment losses on other third-party accounts,4,49,3,bilan,nomenclature proposée,,2026-12-30
+5,Comptes financiers,الحسابات المالية,Financial accounts,5,,1,bilan,classe,,2026-12-30
+50,Valeurs mobilières de placement,القيم المنقولة للتوظيف,Marketable securities,5,5,2,bilan,cadre obligatoire,,2026-12-30
+501,Part dans des entreprises liées,الحصص في المؤسسات المرتبطة,Shares in related companies,5,50,3,bilan,nomenclature proposée,,2026-12-30
+502,Actions propres,الأسهم الخاصة,Own shares,5,50,3,bilan,nomenclature proposée,,2026-12-30
+503,Autres actions ou titres conférant un droit de propriété,الأسهم الأخرى أو السندات المخولة حقا في الملكية,Other shares or securities conferring ownership rights,5,50,3,bilan,nomenclature proposée,,2026-12-30
+506,"Obligations, bons du Trésor et bons de caisse à court terme",السندات، قسائم الخزينة وقسائم الصندوق القصيرة الأجل,"Bonds, Treasury bills and short-term notes",5,50,3,bilan,nomenclature proposée,,2026-12-30
+508,Autres valeurs mobilières de placement et créances assimilées,قيم التوظيف المنقولة الأخرى والحسابات الدائنة المماثلة,Other marketable securities and similar receivables,5,50,3,bilan,nomenclature proposée,,2026-12-30
+509,Versements restant à effectuer sur valeurs mobilières de placement non libérées,التسديدات الباقي القيام بها عن قيم التوظيف المنقولة غير المسددة,Outstanding payments on marketable securities not fully paid,5,50,3,bilan,nomenclature proposée,,2026-12-30
+51,"Banque, établissements financiers et assimilés",البنوك والمؤسسات المالية، وما يماثلها,"Banks, financial institutions and similar",5,5,2,bilan,cadre obligatoire,,2026-12-30
+511,Valeurs à l’encaissement,قيم التحصيل,Items for collection,5,51,3,bilan,nomenclature proposée,,2026-12-30
+512,Banques comptes courants,بنوك الحسابات الجارية,"Banks, current accounts",5,51,3,bilan,nomenclature proposée,,2026-12-30
+515,Trésor public et établissements publics,الخزينة العمومية والمؤسسات العمومية,Public Treasury and public institutions,5,51,3,bilan,nomenclature proposée,,2026-12-30
+517,Autres organismes financiers,الهيئات المالية الأخرى,Other financial bodies,5,51,3,bilan,nomenclature proposée,,2026-12-30
+518,Intérêts courus,الفوائد المنتظرة,Accrued interest,5,51,3,bilan,nomenclature proposée,,2026-12-30
+519,Concours bancaires courants,المساهمات البنكية الجارية,Current bank overdrafts,5,51,3,bilan,nomenclature proposée,,2026-12-30
+52,Instruments financiers dérivés,الأدوات المالية المشتقة,Derivative financial instruments,5,5,2,bilan,cadre obligatoire,,2026-12-30
+53,Caisse,الصندوق,Cash on hand,5,5,2,bilan,cadre obligatoire,,2026-12-30
+54,Régies d’avances et accréditifs,وكالات التسبيقات والاعتمادات,Imprest accounts and letters of credit,5,5,2,bilan,cadre obligatoire,,2026-12-30
+541,Régies d’avances,وكالات التسبيقات,Imprest accounts,5,54,3,bilan,nomenclature proposée,,2026-12-30
+542,Accréditifs,الاعتمادات,Letters of credit,5,54,3,bilan,nomenclature proposée,,2026-12-30
+55,(disponible),(متاح),(Available),5,5,2,bilan,disponible,,2026-12-30
+56,(disponible),(متاح),(Available),5,5,2,bilan,disponible,,2026-12-30
+57,(disponible),(متاح),(Available),5,5,2,bilan,disponible,,2026-12-30
+58,Virements internes,التحويلات الداخلية,Internal transfers,5,5,2,bilan,cadre obligatoire,,2026-12-30
+581,Virements de fonds,تحويلات الأموال,Transfers of funds,5,58,3,bilan,nomenclature proposée,,2026-12-30
+588,Autres virements internes,تحويلات داخلية أخرى,Other internal transfers,5,58,3,bilan,nomenclature proposée,,2026-12-30
+59,Pertes de valeur sur actifs financiers courants,خسائر القيمة عن الأصول المالية الجارية,Impairment losses on current financial assets,5,5,2,bilan,cadre obligatoire,,2026-12-30
+591,Pertes de valeur sur valeurs en banque et établissements financiers,خسائر القيمة عن القيم المودعة في البنوك والمؤسسات المالية,Impairment losses on amounts held with banks and financial institutions,5,59,3,bilan,nomenclature proposée,,2026-12-30
+594,Pertes de valeur sur régies d’avances et accréditifs,خسائر القيمة عن الوكالات المالية للتسبيقات والاعتمادات,Impairment losses on imprest accounts and letters of credit,5,59,3,bilan,nomenclature proposée,,2026-12-30
+6,Comptes de charges,حسابات الأعباء,Expense accounts,6,,1,gestion,classe,,2026-12-30
+60,Achats consommés,المشتريات المستهلكة,Purchases consumed,6,6,2,gestion,cadre obligatoire,,2026-12-30
+600,Achats de marchandises vendues,مشتريات البضائع المبيعة,Purchases of goods sold,6,60,3,gestion,nomenclature proposée,,2026-12-30
+601,Matières premières,المواد الأولية,Raw materials,6,60,3,gestion,nomenclature proposée,,2026-12-30
+602,Autres approvisionnements,التموينات الأخرى,Other supplies,6,60,3,gestion,nomenclature proposée,,2026-12-30
+603,Variations des stocks,تغيرات المخزونات,Changes in inventories,6,60,3,gestion,nomenclature proposée,,2026-12-30
+604,Achats d’études et de prestations de services,مشتريات الدراسات والخدمات المؤداة,Purchases of studies and services,6,60,3,gestion,nomenclature proposée,,2026-12-30
+605,"Achats de matériels, équipements et travaux",مشتريات المعدات والتجهيزات والأشغال,"Purchases of materials, equipment and works",6,60,3,gestion,nomenclature proposée,,2026-12-30
+607,Achats non stockés de matières et fournitures,المشتريات غير المخزنة من المواد والتوريدات,Purchases of materials and supplies not held in inventory,6,60,3,gestion,nomenclature proposée,,2026-12-30
+608,Frais accessoires d’achat,مصاريف الشراء التابعة,Incidental purchase costs,6,60,3,gestion,nomenclature proposée,,2026-12-30
+609,"Rabais, remises, ristournes obtenus sur achats",التخفيضات، والتنزيلات، والمحسومات المتحصل عليها عن مشتريات,"Discounts, allowances and rebates obtained on purchases",6,60,3,gestion,nomenclature proposée,,2026-12-30
+61,Services extérieurs,الخدمات الخارجية,External services,6,6,2,gestion,cadre obligatoire,,2026-12-30
+611,Sous-traitance générale,التقاول العام,General subcontracting,6,61,3,gestion,nomenclature proposée,,2026-12-30
+613,Locations,الإيجارات,Rentals,6,61,3,gestion,nomenclature proposée,,2026-12-30
+614,Charges locatives et charges de copropriété,الأعباء الإيجارية وأعباء الملكية المشتركة,Rental charges and co-ownership charges,6,61,3,gestion,nomenclature proposée,,2026-12-30
+615,"Entretien, réparations et maintenance",الصيانة والتصليحات، والرعاية,"Upkeep, repairs and maintenance",6,61,3,gestion,nomenclature proposée,,2026-12-30
+616,Primes d’assurances,أقساط التأمينات,Insurance premiums,6,61,3,gestion,nomenclature proposée,,2026-12-30
+617,Études et recherches,الدراسات والأبحاث,Studies and research,6,61,3,gestion,nomenclature proposée,,2026-12-30
+618,Documentation et divers,التوثيق والمستجدات,Documentation and sundry,6,61,3,gestion,nomenclature proposée,,2026-12-30
+619,"Rabais, remises, ristournes obtenus sur services extérieurs",التنزيلات والتخفيضات والمحسومات المتحصل عليها عن خدمات خارجية,"Discounts, allowances and rebates obtained on external services",6,61,3,gestion,nomenclature proposée,,2026-12-30
+62,Autres services extérieurs,الخدمات الخارجية الأخرى,Other external services,6,6,2,gestion,cadre obligatoire,,2026-12-30
+621,Personnel extérieur à l’entreprise,العاملون الخارجيون عن المؤسسة,Personnel from outside the company,6,62,3,gestion,nomenclature proposée,,2026-12-30
+622,Rémunérations d’intermédiaires et honoraires,أجور الوسطاء والأتعاب,Agents’ remuneration and fees,6,62,3,gestion,nomenclature proposée,,2026-12-30
+623,"Publicité, publication, relations publiques",الإشهار والنشر والعلاقات العمومية,"Advertising, publishing, public relations",6,62,3,gestion,nomenclature proposée,,2026-12-30
+624,Transports de biens et transport collectif du personnel,نقل السلع والنقل الجماعي للمستخدمين,Transport of goods and collective transport of personnel,6,62,3,gestion,nomenclature proposée,,2026-12-30
+625,"Déplacements, missions et réceptions",التنقلات والمهمات والاستقبالات,"Travel, missions and receptions",6,62,3,gestion,nomenclature proposée,,2026-12-30
+626,Frais postaux et de télécommunications,مصاريف البريد والاتصالات السلكية واللاسلكية,Postal and telecommunications costs,6,62,3,gestion,nomenclature proposée,,2026-12-30
+627,Services bancaires et assimilés,الخدمات المصرفية وما شابهها,Banking and similar services,6,62,3,gestion,nomenclature proposée,,2026-12-30
+628,Cotisations et divers,الاشتراكات والمستجدات,Subscriptions and sundry,6,62,3,gestion,nomenclature proposée,,2026-12-30
+629,"Rabais, remises, ristournes obtenus sur autres services extérieurs",التخفيضات والتنزيلات والمحسومات المتحصل عليها عن الخدمات الخارجية الأخرى,"Discounts, allowances and rebates obtained on other external services",6,62,3,gestion,nomenclature proposée,,2026-12-30
+63,Charges de personnel,أعباء المستخدمين,Personnel expenses,6,6,2,gestion,cadre obligatoire,,2026-12-30
+631,Rémunérations du personnel,أجور المستخدمين,Personnel remuneration,6,63,3,gestion,nomenclature proposée,,2026-12-30
+634,Rémunérations de l’exploitant individuel,أجور المستغل الفردي,Remuneration of the sole trader,6,63,3,gestion,nomenclature proposée,,2026-12-30
+635,Cotisations aux organismes sociaux,الاشتراكات المدفوعة للهيئات الاجتماعية,Contributions to social bodies,6,63,3,gestion,nomenclature proposée,,2026-12-30
+636,Charges sociales de l’exploitant individuel,الأعباء الاجتماعية للمستغل الفردي,Social charges of the sole trader,6,63,3,gestion,nomenclature proposée,,2026-12-30
+637,Autres charges sociales,الأعباء الاجتماعية الأخرى,Other social charges,6,63,3,gestion,nomenclature proposée,,2026-12-30
+638,Autres charges de personnel,أعباء المستخدمين الأخرى,Other personnel expenses,6,63,3,gestion,nomenclature proposée,,2026-12-30
+64,"Impôts, taxes et versements assimilés",الضرائب والرسوم والمدفوعات المماثلة,"Taxes, duties and similar payments",6,6,2,gestion,cadre obligatoire,,2026-12-30
+641,"Impôts, taxes et versements assimilés sur rémunérations",الضرائب والرسوم والمدفوعات المماثلة عن الأجور,"Taxes, duties and similar payments on remuneration",6,64,3,gestion,nomenclature proposée,,2026-12-30
+642,Impôts et taxes non récupérables sur chiffre d’affaires,الضرائب والرسوم غير المسترجعة عن رقم الأعمال,Non-recoverable turnover taxes,6,64,3,gestion,nomenclature proposée,,2026-12-30
+645,Autres impôts et taxes (hors impôts sur les résultats),الضرائب والرسوم الأخرى (خارج الضرائب عن النتائج),Other taxes and duties (excluding income taxes),6,64,3,gestion,nomenclature proposée,,2026-12-30
+65,Autres charges opérationnelles,الأعباء العملياتية الأخرى,Other operating expenses,6,6,2,gestion,cadre obligatoire,,2026-12-30
+651,"Redevances pour concessions, brevets, licences, logiciels, droits et valeurs similaires",الأتاوى المترتبة على الامتيازات والبراءات والرخص وبرامج المعلوماتية والحقوق والقيم المماثلة,"Royalties for concessions, patents, licences, software, rights and similar assets",6,65,3,gestion,nomenclature proposée,,2026-12-30
+652,Moins-values sur sortie d’actifs immobilisés non financiers,نواقص القيم عن خروج أصول مثبتة غير مالية,Losses on disposal of non-financial fixed assets,6,65,3,gestion,nomenclature proposée,,2026-12-30
+653,Jetons de présence,أتعاب حضور,Attendance fees,6,65,3,gestion,nomenclature proposée,,2026-12-30
+654,Pertes sur créances irrécouvrables,خسائر عن حسابات دائنة غير قابلة للتحصيل,Losses on irrecoverable receivables,6,65,3,gestion,nomenclature proposée,,2026-12-30
+655,Quote-part de résultat sur opérations faites en commun,قسط النتائج عن العمليات المنجزة بصورة مشتركة,Share of result on joint operations,6,65,3,gestion,nomenclature proposée,,2026-12-30
+656,"Amendes et pénalités, subventions accordées, dons et libéralités",الغرامات والعقوبات والإعانات الممنوحة، والهبات والتبرعات,"Fines and penalties, grants given, gifts and donations",6,65,3,gestion,nomenclature proposée,,2026-12-30
+657,Charges exceptionnelles de gestion courante,الأعباء الاستثنائية للتسيير الجاري,Exceptional current management expenses,6,65,3,gestion,nomenclature proposée,,2026-12-30
+658,Autres charges de gestion courante,أعباء أخرى للتسيير الجاري,Other current management expenses,6,65,3,gestion,nomenclature proposée,,2026-12-30
+66,Charges financières,الأعباء المالية,Financial expenses,6,6,2,gestion,cadre obligatoire,,2026-12-30
+661,Charges d’intérêts,أعباء الفوائد,Interest expenses,6,66,3,gestion,nomenclature proposée,,2026-12-30
+664,Pertes sur créances liées à des participations,الخسائر عن الحسابات الدائنة المرتبطة بمساهمات,Losses on receivables related to equity interests,6,66,3,gestion,nomenclature proposée,,2026-12-30
+665,Écart d’évaluation sur actifs financiers - moins-values,فارق التقييم عن أصول مالية - نواقص القيمة,"Valuation difference on financial assets, losses",6,66,3,gestion,nomenclature proposée,,2026-12-30
+666,Pertes de change,خسائر الصرف,Foreign exchange losses,6,66,3,gestion,nomenclature proposée,,2026-12-30
+667,Pertes nettes sur cessions d’actifs financiers,الخسائر الصافية عن التنازل عن الأصول المالية,Net losses on disposals of financial assets,6,66,3,gestion,nomenclature proposée,,2026-12-30
+668,Autres charges financières,الأعباء المالية الأخرى,Other financial expenses,6,66,3,gestion,nomenclature proposée,,2026-12-30
+67,Éléments extraordinaires (charges),العناصر غير العادية - الأعباء,Extraordinary items (expenses),6,6,2,gestion,cadre obligatoire,,2026-12-30
+68,"Dotations aux amortissements, provisions et pertes de valeur",المخصصات للاهتلاكات والمؤونات وخسائر القيمة,"Depreciation, provisions and impairment charges",6,6,2,gestion,cadre obligatoire,,2026-12-30
+681,"Dotations aux amortissements, provisions et pertes de valeur, actifs non courants",المخصصات للاهتلاكات والمؤونات وخسائر القيمة والأصول غير الجارية,"Depreciation, provisions and impairment charges, non-current assets",6,68,3,gestion,nomenclature proposée,,2026-12-30
+682,"Dotations aux amortissements, provisions et pertes de valeur des biens mis en concession",المخصصات للاهتلاكات والمؤونات وخسائر قيمة السلع الموضوعة موضع الامتياز,"Depreciation, provisions and impairment charges on assets put under concession",6,68,3,gestion,nomenclature proposée,,2026-12-30
+685,"Dotations aux amortissements, provisions et pertes de valeur, actifs courants",المخصصات للاهتلاكات والمؤونات وخسائر القيمة - الأصول الجارية,"Depreciation, provisions and impairment charges, current assets",6,68,3,gestion,nomenclature proposée,,2026-12-30
+686,"Dotations aux amortissements, provisions et pertes de valeur, éléments financiers",المخصصات للاهتلاكات والمؤونات وخسائر القيمة - العناصر المالية,"Depreciation, provisions and impairment charges, financial items",6,68,3,gestion,nomenclature proposée,,2026-12-30
+69,Impôts sur les résultats et assimilés,الضرائب عن النتائج وما يماثلها,Income taxes and similar,6,6,2,gestion,cadre obligatoire,,2026-12-30
+692,Imposition différée actif,فرض الضريبة المؤجلة عن الأصول,"Deferred taxation, assets",6,69,3,gestion,nomenclature proposée,,2026-12-30
+693,Imposition différée passif,فرض الضريبة المؤجلة عن الخصوم,"Deferred taxation, liabilities",6,69,3,gestion,nomenclature proposée,,2026-12-30
+695,Impôts sur les bénéfices basés sur le résultat des activités ordinaires,الضرائب عن الأرباح المبنية على نتائج الأنشطة العادية,Income taxes based on the result of ordinary activities,6,69,3,gestion,nomenclature proposée,,2026-12-30
+698,Autres impôts sur les résultats,الضرائب الأخرى عن النتائج,Other income taxes,6,69,3,gestion,nomenclature proposée,,2026-12-30
+7,Comptes de produits,حسابات المنتوجات,Income accounts,7,,1,gestion,classe,,2026-12-30
+70,"Ventes de marchandises et de produits fabriqués, ventes de prestations de service et produits annexes",المبيعات من البضائع والمنتجات المصنعة، الخدمات المقدمة والمنتوجات الملحقة,"Sales of goods and manufactured products, services rendered and ancillary income",7,7,2,gestion,cadre obligatoire,,2026-12-30
+700,Ventes de marchandises,المبيعات من البضائع,Sales of goods for resale,7,70,3,gestion,nomenclature proposée,,2026-12-30
+701,Ventes de produits finis,المبيعات من المنتوجات التامة المصنعة,Sales of finished products,7,70,3,gestion,nomenclature proposée,,2026-12-30
+702,Ventes de produits intermédiaires,المبيعات من المنتوجات الوسيطة,Sales of intermediate products,7,70,3,gestion,nomenclature proposée,,2026-12-30
+703,Ventes de produits résiduels,المبيعات من المنتوجات المتبقية,Sales of residual products,7,70,3,gestion,nomenclature proposée,,2026-12-30
+704,Vente de travaux,مبيعات الأشغال,Sales of works,7,70,3,gestion,nomenclature proposée,,2026-12-30
+705,Vente d’études,مبيعات الدراسات,Sales of studies,7,70,3,gestion,nomenclature proposée,,2026-12-30
+706,Autres prestations de services,تقديم الخدمات الأخرى,Other services rendered,7,70,3,gestion,nomenclature proposée,,2026-12-30
+708,Produits des activités annexes,منتوجات الأنشطة الملحقة,Income from ancillary activities,7,70,3,gestion,nomenclature proposée,,2026-12-30
+709,"Rabais, remises et ristournes accordés",التخفيضات والتنزيلات والمحسومات الممنوحة,"Discounts, allowances and rebates granted",7,70,3,gestion,nomenclature proposée,,2026-12-30
+72,Production stockée ou déstockée,الإنتاج المخزن أو المنتقص من المخزون,Change in inventories of own production,7,7,2,gestion,cadre obligatoire,,2026-12-30
+723,Variation de stocks d’en-cours,تغير المخزونات الجارية,Change in inventories of work in progress,7,72,3,gestion,nomenclature proposée,,2026-12-30
+724,Variation de stocks de produits,تغير المخزونات من المنتجات,Change in inventories of products,7,72,3,gestion,nomenclature proposée,,2026-12-30
+73,Production immobilisée,الإنتاج المثبت,Capitalised production,7,7,2,gestion,cadre obligatoire,,2026-12-30
+731,Production immobilisée d’actifs incorporels,الإنتاج المثبت للأصول المعنوية,Capitalised production of intangible assets,7,73,3,gestion,nomenclature proposée,,2026-12-30
+732,Production immobilisée d’actifs corporels,الإنتاج المثبت للأصول العينية,Capitalised production of tangible assets,7,73,3,gestion,nomenclature proposée,,2026-12-30
+74,Subventions d’exploitation,إعانات الاستغلال,Operating grants,7,7,2,gestion,cadre obligatoire,,2026-12-30
+741,Subvention d’équilibre,إعانة التوازن,Balancing grant,7,74,3,gestion,nomenclature proposée,,2026-12-30
+748,Autres subventions d’exploitation,إعانات أخرى للاستغلال,Other operating grants,7,74,3,gestion,nomenclature proposée,,2026-12-30
+75,Autres produits opérationnels,المنتوجات العملياتية الأخرى,Other operating income,7,7,2,gestion,cadre obligatoire,,2026-12-30
+751,"Redevances pour concessions, brevets, licences, logiciels et valeurs similaires",الأتاوى عن الامتياز والبراءات والتراخيص وبرامج المعلوماتية والقيم المماثلة,"Royalties from concessions, patents, licences, software and similar assets",7,75,3,gestion,nomenclature proposée,,2026-12-30
+752,Plus-values sur sorties d’actifs immobilisés non financiers,فوائض القيمة عن خروج الأصول المثبتة غير المالية,Gains on disposal of non-financial fixed assets,7,75,3,gestion,nomenclature proposée,,2026-12-30
+753,Jetons de présence et rémunérations d’administrateurs ou de gérants,أتعاب الحضور وأتعاب الإداريين أو المسير,Attendance fees and remuneration of directors or managers,7,75,3,gestion,nomenclature proposée,,2026-12-30
+754,Quotes-parts de subventions d’investissement virées au résultat de l’exercice,أقساط إعانات الاستثمار المحولة لنتيجة السنة المالية,Share of investment grants transferred to the result of the year,7,75,3,gestion,nomenclature proposée,,2026-12-30
+755,Quote-part de résultat sur opérations faites en commun,قسط النتيجة عن العمليات التي تمت بصورة مشتركة,Share of result on joint operations,7,75,3,gestion,nomenclature proposée,,2026-12-30
+756,Rentrées sur créances amorties,المدخولات عن الحسابات الدائنة المهتلكة,Recoveries on receivables written off,7,75,3,gestion,nomenclature proposée,,2026-12-30
+757,Produits exceptionnels sur opérations de gestion,المنتوجات الاستثنائية عن عمليات التسيير,Exceptional income on management operations,7,75,3,gestion,nomenclature proposée,,2026-12-30
+758,Autres produits de gestion courante,المنتوجات الأخرى للتسيير الجاري,Other current management income,7,75,3,gestion,nomenclature proposée,,2026-12-30
+76,Produits financiers,المنتوجات المالية,Financial income,7,7,2,gestion,cadre obligatoire,,2026-12-30
+761,Produits des participations,منتوجات المساهمات,Income from equity interests,7,76,3,gestion,nomenclature proposée,,2026-12-30
+762,Revenus des actifs financiers,عائدات الأصول المالية,Income from financial assets,7,76,3,gestion,nomenclature proposée,,2026-12-30
+763,Revenus de créances,عائدات الحسابات الدائنة,Income from receivables,7,76,3,gestion,nomenclature proposée,,2026-12-30
+765,"Écart d’évaluation sur actifs financiers, plus-values",فارق التقييم عن الأصول المالية - فوائض القيمة,"Valuation difference on financial assets, gains",7,76,3,gestion,nomenclature proposée,,2026-12-30
+766,Gains de change,أرباح الصرف,Foreign exchange gains,7,76,3,gestion,nomenclature proposée,,2026-12-30
+767,Profits nets sur cessions d’actifs financiers,الأرباح الصافية عن عمليات التنازل عن أصول مالية,Net gains on disposals of financial assets,7,76,3,gestion,nomenclature proposée,,2026-12-30
+768,Autres produits financiers,المنتوجات المالية الأخرى,Other financial income,7,76,3,gestion,nomenclature proposée,,2026-12-30
+77,Éléments extraordinaires (produits),العناصر غير العادية - المنتجات,Extraordinary items (income),7,7,2,gestion,cadre obligatoire,,2026-12-30
+78,Reprises sur pertes de valeur et provisions,الاسترجاعات عن خسائر القيمة والمؤونات,Reversals of impairment losses and provisions,7,7,2,gestion,cadre obligatoire,,2026-12-30
+781,Reprises d’exploitation sur pertes de valeur et provisions - actifs non courants,استرجاعات الاستغلال عن خسائر القيمة والمؤونات - الأصول غير الجارية,"Operating reversals of impairment losses and provisions, non-current assets",7,78,3,gestion,nomenclature proposée,,2026-12-30
+785,Reprises d’exploitation sur pertes de valeur et provisions - actifs courants,استرجاعات الاستغلال عن خسائر القيمة والمؤونات - الأصول الجارية,"Operating reversals of impairment losses and provisions, current assets",7,78,3,gestion,nomenclature proposée,,2026-12-30
+786,Reprises financières sur pertes de valeur et provisions,الاسترجاعات المالية عن خسائر القيم والمؤونات,Financial reversals of impairment losses and provisions,7,78,3,gestion,nomenclature proposée,,2026-12-30
+79,(disponible),(متاح),(Available),7,7,2,gestion,disponible,,2026-12-30

@@ -1,0 +1,70 @@
+﻿code;nom_fr;nom_ar;chef_lieu_fr;chef_lieu_ar;communes;creee_en;wilaya_mere_code;wilaya_mere_fr
+01;Adrar;أدرار;Adrar;أدرار;16;1984;;
+02;Chlef;الشلف;Chlef;الشلف;35;1984;;
+03;Laghouat;الأغواط;Laghouat;الأغواط;12;1984;;
+04;Oum El Bouaghi;أم البواقي;Oum El Bouaghi;أم البواقي;29;1984;;
+05;Batna;باتنة;Batna;باتنة;53;1984;;
+06;Béjaïa;بجاية;Béjaïa;بجاية;52;1984;;
+07;Biskra;بسكرة;Biskra;بسكرة;22;1984;;
+08;Béchar;بشار;Béchar;بشار;11;1984;;
+09;Blida;البليدة;Blida;البليدة;25;1984;;
+10;Bouira;البويرة;Bouira;البويرة;45;1984;;
+11;Tamanghasset;تامنغست;Tamanghasset;تامنغست;5;1984;;
+12;Tébessa;تبسة;Tébessa;تبسة;24;1984;;
+13;Tlemcen;تلمسان;Tlemcen;تلمسان;49;1984;;
+14;Tiaret;تيارت;Tiaret;تيارت;36;1984;;
+15;Tizi Ouzou;تيزي وزو;Tizi Ouzou;تيزي وزو;67;1984;;
+16;Alger;الجزائر;Alger;الجزائر;57;1984;;
+17;Djelfa;الجلفة;Djelfa;الجلفة;18;1984;;
+18;Jijel;جيجل;Jijel;جيجل;28;1984;;
+19;Sétif;سطيف;Sétif;سطيف;60;1984;;
+20;Saïda;سعيدة;Saïda;سعيدة;16;1984;;
+21;Skikda;سكيكدة;Skikda;سكيكدة;38;1984;;
+22;Sidi Bel Abbès;سيدي بلعباس;Sidi Bel Abbès;سيدي بلعباس;52;1984;;
+23;Annaba;عنابة;Annaba;عنابة;12;1984;;
+24;Guelma;قالمة;Guelma;قالمة;34;1984;;
+25;Constantine;قسنطينة;Constantine;قسنطينة;12;1984;;
+26;Médéa;المدية;Médéa;المدية;43;1984;;
+27;Mostaganem;مستغانم;Mostaganem;مستغانم;32;1984;;
+28;M’Sila;المسيلة;M’Sila;المسيلة;24;1984;;
+29;Mascara;معسكر;Mascara;معسكر;47;1984;;
+30;Ouargla;ورقلة;Ouargla;ورقلة;8;1984;;
+31;Oran;وهران;Oran;وهران;26;1984;;
+32;El Bayadh;البيض;El Bayadh;البيض;15;1984;;
+33;Illizi;إيليزي;Illizi;إيليزي;4;1984;;
+34;Bordj Bou Arréridj;برج بوعريريج;Bordj Bou Arréridj;برج بوعريريج;34;1984;;
+35;Boumerdès;بومرداس;Boumerdès;بومرداس;32;1984;;
+36;El Tarf;الطارف;El Tarf;الطارف;24;1984;;
+37;Tindouf;تندوف;Tindouf;تندوف;2;1984;;
+38;Tissemsilt;تيسمسيلت;Tissemsilt;تيسمسيلت;22;1984;;
+39;El Oued;الوادي;El Oued;الوادي;22;1984;;
+40;Khenchela;خنشلة;Khenchela;خنشلة;21;1984;;
+41;Souk Ahras;سوق أهراس;Souk Ahras;سوق أهراس;26;1984;;
+42;Tipaza;تيبازة;Tipaza;تيبازة;28;1984;;
+43;Mila;ميلة;Mila;ميلة;32;1984;;
+44;Aïn Defla;عين الدفلى;Aïn Defla;عين الدفلى;36;1984;;
+45;Naâma;النعامة;Naâma;النعامة;12;1984;;
+46;Aïn Témouchent;عين تموشنت;Aïn Témouchent;عين تموشنت;28;1984;;
+47;Ghardaïa;غرداية;Ghardaïa;غرداية;10;1984;;
+48;Relizane;غليزان;Relizane;غليزان;38;1984;;
+49;Timimoun;تيميمون;Timimoun;تيميمون;10;2019;01;Adrar
+50;Bordj Badji Mokhtar;برج باجي مختار;Bordj Badji Mokhtar;برج باجي مختار;2;2019;01;Adrar
+51;Ouled Djellal;أولاد جلال;Ouled Djellal;أولاد جلال;6;2019;07;Biskra
+52;Béni Abbès;بني عباس;Béni Abbès;بني عباس;10;2019;08;Béchar
+53;In Salah;إن صالح;In Salah;إن صالح;3;2019;11;Tamanghasset
+54;In Guezzam;إن قزام;In Guezzam;إن قزام;2;2019;11;Tamanghasset
+55;Touggourt;توقرت;Touggourt;توقرت;13;2019;30;Ouargla
+56;Djanet;جانت;Djanet;جانت;2;2019;33;Illizi
+57;El M’Ghaier;المغير;El M’Ghaier;المغير;8;2019;39;El Oued
+58;El Meniaâ;المنيعة;El Meniaâ;المنيعة;3;2019;47;Ghardaïa
+59;Aflou;أفلو;Aflou;أفلو;12;2026;03;Laghouat
+60;Barika;بريكة;Barika;بريكة;8;2026;05;Batna
+61;El Kantara;القنطرة;El Kantara;القنطرة;5;2026;07;Biskra
+62;Bir El Ater;بئر العاتر;Bir El Ater;بئر العاتر;4;2026;12;Tébessa
+63;El Aricha;العريشة;El Aricha;العريشة;4;2026;13;Tlemcen
+64;Ksar Chellala;قصر الشلالة;Ksar Chellala;قصر الشلالة;6;2026;14;Tiaret
+65;Aïn Ouessara;عين وسارة;Aïn Ouessara;عين وسارة;10;2026;17;Djelfa
+66;Messaad;مسعد;Messaad;مسعد;8;2026;17;Djelfa
+67;Ksar El Boukhari;قصر البخاري;Ksar El Boukhari;قصر البخاري;21;2026;26;Médéa
+68;Bou Saâda;بوسعادة;Bou Saâda;بوسعادة;23;2026;28;M’Sila
+69;El Abiodh Sidi Cheikh;الأبيض سيدي الشيخ;El Abiodh Sidi Cheikh;الأبيض سيدي الشيخ;7;2026;32;El Bayadh

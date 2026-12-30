@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Symloop//Jours feries Algerie 2027//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jours fériés Algérie 2027
+BEGIN:VEVENT
+UID:nouvel-an-2027@symloop.com
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Premier janvier (jour de l’An grégorien)
+DESCRIPTION:Date fixe. أول جانفي (رأس السنة الميلا
+ دية)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:yennayer-2027@symloop.com
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Amenzu n Yennayer (jour de l’An amazigh)
+DESCRIPTION:Date fixe. أمنزو ن يناير (رأس السنة الأ
+ مازيغية)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:aid-el-fitr-2027@symloop.com
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:Aïd El Fitr (date estimée)
+DESCRIPTION:Date estimée. Le premier jour peut être le lendemain\, 10/0
+ 3/2027. La date officielle est annoncée en Algérie peu avant la fête.
+  عيد الفطر
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:travail-2027@symloop.com
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Premier mai (fête du Travail)
+DESCRIPTION:Date fixe. أول ماي (عيد العمال)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:aid-el-adha-2027@symloop.com
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270519
+SUMMARY:Aïd El Adha (date estimée)
+DESCRIPTION:Date estimée. Le premier jour peut être le lendemain\, 17/0
+ 5/2027. La date officielle est annoncée en Algérie peu avant la fête.
+  عيد الأضحى
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:awal-moharram-2027@symloop.com
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Awal Moharram (jour de l’An de l’Hégire) (date estimée)
+DESCRIPTION:Date estimée. Le premier jour peut être le lendemain\, 07/0
+ 6/2027. La date officielle est annoncée en Algérie peu avant la fête.
+  أول محرم (رأس السنة الهجرية)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:achoura-2027@symloop.com
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Achoura (date estimée)
+DESCRIPTION:Date estimée. Le premier jour peut être le lendemain\, 16/0
+ 6/2027. La date officielle est annoncée en Algérie peu avant la fête.
+  عاشوراء
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:independance-2027@symloop.com
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Cinq juillet (fête de l’Indépendance)
+DESCRIPTION:Date fixe. الخامس جويلية (عيد الاستقلا
+ ل)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:mawlid-2027@symloop.com
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:El Mawlid Ennabaoui Echarif (date estimée)
+DESCRIPTION:Date estimée. Le premier jour peut être le lendemain\, 15/0
+ 8/2027. La date officielle est annoncée en Algérie peu avant la fête.
+  المولد النبوي الشريف
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:revolution-2027@symloop.com
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Premier novembre (fête de la Révolution)
+DESCRIPTION:Date fixe. أول نوفمبر (عيد الثورة)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+﻿code_banque,sigle,nom_officiel,nom_arabe,swift,succursale,site
+002,BEA,Banque extérieure d’Algérie,بنك الجزائر الخارجي,BEXADZAL,non,https://www.bea.dz/
+001,BNA,Banque nationale d’Algérie,البنك الوطني الجزائري,BNALDZAL,non,https://www.bna.dz/
+004,CPA,Crédit populaire d’Algérie,القرض الشعبي الجزائري,CPALDZAL,non,https://www.cpa-bank.dz/
+005,BDL,Banque de développement local,بنك التنمية المحلية,BDLODZAL,non,https://www.bdl.dz/
+003,BADR,Banque de l’agriculture et du développement rural,بنك الفلاحة والتنمية الريفية,BADRDZAL,non,https://badrbank.dz/
+011,CNEP-Banque,Caisse nationale d’épargne et de prévoyance (Banque),الصندوق الوطني للتوفير والاحتياط (بنك),EPPRDZAL,non,https://www.cnepbanque.dz/
+006,Al Baraka,Banque Al Baraka d’Algérie,بنك البركة الجزائري,BRKADZAL,non,https://www.albaraka-bank.dz/
+012,Citibank,Citibank N.A. Algeria,سيتي بنك – الجزائر,CITIDZAL,oui,https://www.citigroup.com/global/about-us/global-presence/algeria
+014,Bank ABC,Arab Banking Corporation-Algeria,المؤسسة العربية المصرفية – الجزائر,ABCODZAL,non,https://www.bank-abc.com/En/CountrySites/Algeria
+020,Natixis,Natixis-Algérie,نتيكسيس – الجزائر,NATXDZAL,non,https://www.natixis.dz/
+021,SGA,Société Générale-Algérie,سوسيتي جينيرال – الجزائر,SOGEDZAL,non,https://societegenerale.dz/fr/
+026,Arab Bank,Arab Bank PLC-Algeria,البنك العربي – الجزائر,ARABDZAL,oui,https://www.arabbank.dz/
+027,BNP Paribas,BNP Paribas Al-Djazair,بي.ن.بي باريباس – الجزائر,BNPADZAL,non,https://www.bnpparibas.dz/
+029,Trust Bank,Trust Bank-Algeria,ترست بنك – الجزائر,TBALDZAL,non,
+031,Housing Bank,The Housing Bank For Trade And Finance-Algeria,بنك الإسكان للتجارة والتمويل – الجزائر,HBHODZAL,non,https://www.housingbankdz.com/
+032,AGB,Gulf Bank Algérie,بنك الخليج – الجزائر,AGUBDZAL,non,https://www.agb.dz/
+035,Fransabank,Fransabank Al-Djazair,فرنسا بنك – الجزائر,FSBKDZAL,non,https://www.fransabank.dz/
+037,HSBC,H.S.B.C-Algeria,إتش.إس.بي.سي – الجزائر,HSBCDZAL,oui,https://www.business.algeria.hsbc.com/
+038,Al Salam,Al Salam Bank-Algeria,مصرف السلام – الجزائر,SALGDZAL,non,https://www.alsalamalgeria.com/
+,BNH,Banque nationale de l’habitat,البنك الوطني للإسكان,,non,https://www.bnh.dz/
+,Ziraat,T.C Ziraat Bankasi-Algeria,ت-ج زراعات بنكسي – الجزائر,,oui,https://ziraatbank.dz/

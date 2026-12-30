@@ -1,0 +1,2479 @@
+{
+ "source": "https://symloop.com/fr/liste-69-wilayas-algerie-codes-excel-json/",
+ "verifie_le": "2026-12-29",
+ "total_wilayas": 69,
+ "total_communes": 1541,
+ "wilayas": [
+  {
+   "code": "01",
+   "nom": {
+    "fr": "Adrar",
+    "ar": "أدرار"
+   },
+   "chef_lieu": {
+    "fr": "Adrar",
+    "ar": "أدرار"
+   },
+   "communes": 16,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "02",
+   "nom": {
+    "fr": "Chlef",
+    "ar": "الشلف"
+   },
+   "chef_lieu": {
+    "fr": "Chlef",
+    "ar": "الشلف"
+   },
+   "communes": 35,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "03",
+   "nom": {
+    "fr": "Laghouat",
+    "ar": "الأغواط"
+   },
+   "chef_lieu": {
+    "fr": "Laghouat",
+    "ar": "الأغواط"
+   },
+   "communes": 12,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "04",
+   "nom": {
+    "fr": "Oum El Bouaghi",
+    "ar": "أم البواقي"
+   },
+   "chef_lieu": {
+    "fr": "Oum El Bouaghi",
+    "ar": "أم البواقي"
+   },
+   "communes": 29,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "05",
+   "nom": {
+    "fr": "Batna",
+    "ar": "باتنة"
+   },
+   "chef_lieu": {
+    "fr": "Batna",
+    "ar": "باتنة"
+   },
+   "communes": 53,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "06",
+   "nom": {
+    "fr": "Béjaïa",
+    "ar": "بجاية"
+   },
+   "chef_lieu": {
+    "fr": "Béjaïa",
+    "ar": "بجاية"
+   },
+   "communes": 52,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "07",
+   "nom": {
+    "fr": "Biskra",
+    "ar": "بسكرة"
+   },
+   "chef_lieu": {
+    "fr": "Biskra",
+    "ar": "بسكرة"
+   },
+   "communes": 22,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "08",
+   "nom": {
+    "fr": "Béchar",
+    "ar": "بشار"
+   },
+   "chef_lieu": {
+    "fr": "Béchar",
+    "ar": "بشار"
+   },
+   "communes": 11,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "09",
+   "nom": {
+    "fr": "Blida",
+    "ar": "البليدة"
+   },
+   "chef_lieu": {
+    "fr": "Blida",
+    "ar": "البليدة"
+   },
+   "communes": 25,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "10",
+   "nom": {
+    "fr": "Bouira",
+    "ar": "البويرة"
+   },
+   "chef_lieu": {
+    "fr": "Bouira",
+    "ar": "البويرة"
+   },
+   "communes": 45,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "11",
+   "nom": {
+    "fr": "Tamanghasset",
+    "ar": "تامنغست"
+   },
+   "chef_lieu": {
+    "fr": "Tamanghasset",
+    "ar": "تامنغست"
+   },
+   "communes": 5,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "12",
+   "nom": {
+    "fr": "Tébessa",
+    "ar": "تبسة"
+   },
+   "chef_lieu": {
+    "fr": "Tébessa",
+    "ar": "تبسة"
+   },
+   "communes": 24,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "13",
+   "nom": {
+    "fr": "Tlemcen",
+    "ar": "تلمسان"
+   },
+   "chef_lieu": {
+    "fr": "Tlemcen",
+    "ar": "تلمسان"
+   },
+   "communes": 49,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "14",
+   "nom": {
+    "fr": "Tiaret",
+    "ar": "تيارت"
+   },
+   "chef_lieu": {
+    "fr": "Tiaret",
+    "ar": "تيارت"
+   },
+   "communes": 36,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "15",
+   "nom": {
+    "fr": "Tizi Ouzou",
+    "ar": "تيزي وزو"
+   },
+   "chef_lieu": {
+    "fr": "Tizi Ouzou",
+    "ar": "تيزي وزو"
+   },
+   "communes": 67,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "16",
+   "nom": {
+    "fr": "Alger",
+    "ar": "الجزائر"
+   },
+   "chef_lieu": {
+    "fr": "Alger",
+    "ar": "الجزائر"
+   },
+   "communes": 57,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "17",
+   "nom": {
+    "fr": "Djelfa",
+    "ar": "الجلفة"
+   },
+   "chef_lieu": {
+    "fr": "Djelfa",
+    "ar": "الجلفة"
+   },
+   "communes": 18,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "18",
+   "nom": {
+    "fr": "Jijel",
+    "ar": "جيجل"
+   },
+   "chef_lieu": {
+    "fr": "Jijel",
+    "ar": "جيجل"
+   },
+   "communes": 28,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "19",
+   "nom": {
+    "fr": "Sétif",
+    "ar": "سطيف"
+   },
+   "chef_lieu": {
+    "fr": "Sétif",
+    "ar": "سطيف"
+   },
+   "communes": 60,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "20",
+   "nom": {
+    "fr": "Saïda",
+    "ar": "سعيدة"
+   },
+   "chef_lieu": {
+    "fr": "Saïda",
+    "ar": "سعيدة"
+   },
+   "communes": 16,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "21",
+   "nom": {
+    "fr": "Skikda",
+    "ar": "سكيكدة"
+   },
+   "chef_lieu": {
+    "fr": "Skikda",
+    "ar": "سكيكدة"
+   },
+   "communes": 38,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "22",
+   "nom": {
+    "fr": "Sidi Bel Abbès",
+    "ar": "سيدي بلعباس"
+   },
+   "chef_lieu": {
+    "fr": "Sidi Bel Abbès",
+    "ar": "سيدي بلعباس"
+   },
+   "communes": 52,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "23",
+   "nom": {
+    "fr": "Annaba",
+    "ar": "عنابة"
+   },
+   "chef_lieu": {
+    "fr": "Annaba",
+    "ar": "عنابة"
+   },
+   "communes": 12,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "24",
+   "nom": {
+    "fr": "Guelma",
+    "ar": "قالمة"
+   },
+   "chef_lieu": {
+    "fr": "Guelma",
+    "ar": "قالمة"
+   },
+   "communes": 34,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "25",
+   "nom": {
+    "fr": "Constantine",
+    "ar": "قسنطينة"
+   },
+   "chef_lieu": {
+    "fr": "Constantine",
+    "ar": "قسنطينة"
+   },
+   "communes": 12,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "26",
+   "nom": {
+    "fr": "Médéa",
+    "ar": "المدية"
+   },
+   "chef_lieu": {
+    "fr": "Médéa",
+    "ar": "المدية"
+   },
+   "communes": 43,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "27",
+   "nom": {
+    "fr": "Mostaganem",
+    "ar": "مستغانم"
+   },
+   "chef_lieu": {
+    "fr": "Mostaganem",
+    "ar": "مستغانم"
+   },
+   "communes": 32,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "28",
+   "nom": {
+    "fr": "M’Sila",
+    "ar": "المسيلة"
+   },
+   "chef_lieu": {
+    "fr": "M’Sila",
+    "ar": "المسيلة"
+   },
+   "communes": 24,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "29",
+   "nom": {
+    "fr": "Mascara",
+    "ar": "معسكر"
+   },
+   "chef_lieu": {
+    "fr": "Mascara",
+    "ar": "معسكر"
+   },
+   "communes": 47,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "30",
+   "nom": {
+    "fr": "Ouargla",
+    "ar": "ورقلة"
+   },
+   "chef_lieu": {
+    "fr": "Ouargla",
+    "ar": "ورقلة"
+   },
+   "communes": 8,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "31",
+   "nom": {
+    "fr": "Oran",
+    "ar": "وهران"
+   },
+   "chef_lieu": {
+    "fr": "Oran",
+    "ar": "وهران"
+   },
+   "communes": 26,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "32",
+   "nom": {
+    "fr": "El Bayadh",
+    "ar": "البيض"
+   },
+   "chef_lieu": {
+    "fr": "El Bayadh",
+    "ar": "البيض"
+   },
+   "communes": 15,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "33",
+   "nom": {
+    "fr": "Illizi",
+    "ar": "إيليزي"
+   },
+   "chef_lieu": {
+    "fr": "Illizi",
+    "ar": "إيليزي"
+   },
+   "communes": 4,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "34",
+   "nom": {
+    "fr": "Bordj Bou Arréridj",
+    "ar": "برج بوعريريج"
+   },
+   "chef_lieu": {
+    "fr": "Bordj Bou Arréridj",
+    "ar": "برج بوعريريج"
+   },
+   "communes": 34,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "35",
+   "nom": {
+    "fr": "Boumerdès",
+    "ar": "بومرداس"
+   },
+   "chef_lieu": {
+    "fr": "Boumerdès",
+    "ar": "بومرداس"
+   },
+   "communes": 32,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "36",
+   "nom": {
+    "fr": "El Tarf",
+    "ar": "الطارف"
+   },
+   "chef_lieu": {
+    "fr": "El Tarf",
+    "ar": "الطارف"
+   },
+   "communes": 24,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "37",
+   "nom": {
+    "fr": "Tindouf",
+    "ar": "تندوف"
+   },
+   "chef_lieu": {
+    "fr": "Tindouf",
+    "ar": "تندوف"
+   },
+   "communes": 2,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "38",
+   "nom": {
+    "fr": "Tissemsilt",
+    "ar": "تيسمسيلت"
+   },
+   "chef_lieu": {
+    "fr": "Tissemsilt",
+    "ar": "تيسمسيلت"
+   },
+   "communes": 22,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "39",
+   "nom": {
+    "fr": "El Oued",
+    "ar": "الوادي"
+   },
+   "chef_lieu": {
+    "fr": "El Oued",
+    "ar": "الوادي"
+   },
+   "communes": 22,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "40",
+   "nom": {
+    "fr": "Khenchela",
+    "ar": "خنشلة"
+   },
+   "chef_lieu": {
+    "fr": "Khenchela",
+    "ar": "خنشلة"
+   },
+   "communes": 21,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "41",
+   "nom": {
+    "fr": "Souk Ahras",
+    "ar": "سوق أهراس"
+   },
+   "chef_lieu": {
+    "fr": "Souk Ahras",
+    "ar": "سوق أهراس"
+   },
+   "communes": 26,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "42",
+   "nom": {
+    "fr": "Tipaza",
+    "ar": "تيبازة"
+   },
+   "chef_lieu": {
+    "fr": "Tipaza",
+    "ar": "تيبازة"
+   },
+   "communes": 28,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "43",
+   "nom": {
+    "fr": "Mila",
+    "ar": "ميلة"
+   },
+   "chef_lieu": {
+    "fr": "Mila",
+    "ar": "ميلة"
+   },
+   "communes": 32,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "44",
+   "nom": {
+    "fr": "Aïn Defla",
+    "ar": "عين الدفلى"
+   },
+   "chef_lieu": {
+    "fr": "Aïn Defla",
+    "ar": "عين الدفلى"
+   },
+   "communes": 36,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "45",
+   "nom": {
+    "fr": "Naâma",
+    "ar": "النعامة"
+   },
+   "chef_lieu": {
+    "fr": "Naâma",
+    "ar": "النعامة"
+   },
+   "communes": 12,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "46",
+   "nom": {
+    "fr": "Aïn Témouchent",
+    "ar": "عين تموشنت"
+   },
+   "chef_lieu": {
+    "fr": "Aïn Témouchent",
+    "ar": "عين تموشنت"
+   },
+   "communes": 28,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "47",
+   "nom": {
+    "fr": "Ghardaïa",
+    "ar": "غرداية"
+   },
+   "chef_lieu": {
+    "fr": "Ghardaïa",
+    "ar": "غرداية"
+   },
+   "communes": 10,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "48",
+   "nom": {
+    "fr": "Relizane",
+    "ar": "غليزان"
+   },
+   "chef_lieu": {
+    "fr": "Relizane",
+    "ar": "غليزان"
+   },
+   "communes": 38,
+   "creee_en": 1984,
+   "wilaya_mere": null
+  },
+  {
+   "code": "49",
+   "nom": {
+    "fr": "Timimoun",
+    "ar": "تيميمون"
+   },
+   "chef_lieu": {
+    "fr": "Timimoun",
+    "ar": "تيميمون"
+   },
+   "communes": 10,
+   "creee_en": 2019,
+   "wilaya_mere": "01"
+  },
+  {
+   "code": "50",
+   "nom": {
+    "fr": "Bordj Badji Mokhtar",
+    "ar": "برج باجي مختار"
+   },
+   "chef_lieu": {
+    "fr": "Bordj Badji Mokhtar",
+    "ar": "برج باجي مختار"
+   },
+   "communes": 2,
+   "creee_en": 2019,
+   "wilaya_mere": "01"
+  },
+  {
+   "code": "51",
+   "nom": {
+    "fr": "Ouled Djellal",
+    "ar": "أولاد جلال"
+   },
+   "chef_lieu": {
+    "fr": "Ouled Djellal",
+    "ar": "أولاد جلال"
+   },
+   "communes": 6,
+   "creee_en": 2019,
+   "wilaya_mere": "07"
+  },
+  {
+   "code": "52",
+   "nom": {
+    "fr": "Béni Abbès",
+    "ar": "بني عباس"
+   },
+   "chef_lieu": {
+    "fr": "Béni Abbès",
+    "ar": "بني عباس"
+   },
+   "communes": 10,
+   "creee_en": 2019,
+   "wilaya_mere": "08"
+  },
+  {
+   "code": "53",
+   "nom": {
+    "fr": "In Salah",
+    "ar": "إن صالح"
+   },
+   "chef_lieu": {
+    "fr": "In Salah",
+    "ar": "إن صالح"
+   },
+   "communes": 3,
+   "creee_en": 2019,
+   "wilaya_mere": "11"
+  },
+  {
+   "code": "54",
+   "nom": {
+    "fr": "In Guezzam",
+    "ar": "إن قزام"
+   },
+   "chef_lieu": {
+    "fr": "In Guezzam",
+    "ar": "إن قزام"
+   },
+   "communes": 2,
+   "creee_en": 2019,
+   "wilaya_mere": "11"
+  },
+  {
+   "code": "55",
+   "nom": {
+    "fr": "Touggourt",
+    "ar": "توقرت"
+   },
+   "chef_lieu": {
+    "fr": "Touggourt",
+    "ar": "توقرت"
+   },
+   "communes": 13,
+   "creee_en": 2019,
+   "wilaya_mere": "30"
+  },
+  {
+   "code": "56",
+   "nom": {
+    "fr": "Djanet",
+    "ar": "جانت"
+   },
+   "chef_lieu": {
+    "fr": "Djanet",
+    "ar": "جانت"
+   },
+   "communes": 2,
+   "creee_en": 2019,
+   "wilaya_mere": "33"
+  },
+  {
+   "code": "57",
+   "nom": {
+    "fr": "El M’Ghaier",
+    "ar": "المغير"
+   },
+   "chef_lieu": {
+    "fr": "El M’Ghaier",
+    "ar": "المغير"
+   },
+   "communes": 8,
+   "creee_en": 2019,
+   "wilaya_mere": "39"
+  },
+  {
+   "code": "58",
+   "nom": {
+    "fr": "El Meniaâ",
+    "ar": "المنيعة"
+   },
+   "chef_lieu": {
+    "fr": "El Meniaâ",
+    "ar": "المنيعة"
+   },
+   "communes": 3,
+   "creee_en": 2019,
+   "wilaya_mere": "47"
+  },
+  {
+   "code": "59",
+   "nom": {
+    "fr": "Aflou",
+    "ar": "أفلو"
+   },
+   "chef_lieu": {
+    "fr": "Aflou",
+    "ar": "أفلو"
+   },
+   "communes": 12,
+   "creee_en": 2026,
+   "wilaya_mere": "03"
+  },
+  {
+   "code": "60",
+   "nom": {
+    "fr": "Barika",
+    "ar": "بريكة"
+   },
+   "chef_lieu": {
+    "fr": "Barika",
+    "ar": "بريكة"
+   },
+   "communes": 8,
+   "creee_en": 2026,
+   "wilaya_mere": "05"
+  },
+  {
+   "code": "61",
+   "nom": {
+    "fr": "El Kantara",
+    "ar": "القنطرة"
+   },
+   "chef_lieu": {
+    "fr": "El Kantara",
+    "ar": "القنطرة"
+   },
+   "communes": 5,
+   "creee_en": 2026,
+   "wilaya_mere": "07"
+  },
+  {
+   "code": "62",
+   "nom": {
+    "fr": "Bir El Ater",
+    "ar": "بئر العاتر"
+   },
+   "chef_lieu": {
+    "fr": "Bir El Ater",
+    "ar": "بئر العاتر"
+   },
+   "communes": 4,
+   "creee_en": 2026,
+   "wilaya_mere": "12"
+  },
+  {
+   "code": "63",
+   "nom": {
+    "fr": "El Aricha",
+    "ar": "العريشة"
+   },
+   "chef_lieu": {
+    "fr": "El Aricha",
+    "ar": "العريشة"
+   },
+   "communes": 4,
+   "creee_en": 2026,
+   "wilaya_mere": "13"
+  },
+  {
+   "code": "64",
+   "nom": {
+    "fr": "Ksar Chellala",
+    "ar": "قصر الشلالة"
+   },
+   "chef_lieu": {
+    "fr": "Ksar Chellala",
+    "ar": "قصر الشلالة"
+   },
+   "communes": 6,
+   "creee_en": 2026,
+   "wilaya_mere": "14"
+  },
+  {
+   "code": "65",
+   "nom": {
+    "fr": "Aïn Ouessara",
+    "ar": "عين وسارة"
+   },
+   "chef_lieu": {
+    "fr": "Aïn Ouessara",
+    "ar": "عين وسارة"
+   },
+   "communes": 10,
+   "creee_en": 2026,
+   "wilaya_mere": "17"
+  },
+  {
+   "code": "66",
+   "nom": {
+    "fr": "Messaad",
+    "ar": "مسعد"
+   },
+   "chef_lieu": {
+    "fr": "Messaad",
+    "ar": "مسعد"
+   },
+   "communes": 8,
+   "creee_en": 2026,
+   "wilaya_mere": "17"
+  },
+  {
+   "code": "67",
+   "nom": {
+    "fr": "Ksar El Boukhari",
+    "ar": "قصر البخاري"
+   },
+   "chef_lieu": {
+    "fr": "Ksar El Boukhari",
+    "ar": "قصر البخاري"
+   },
+   "communes": 21,
+   "creee_en": 2026,
+   "wilaya_mere": "26"
+  },
+  {
+   "code": "68",
+   "nom": {
+    "fr": "Bou Saâda",
+    "ar": "بوسعادة"
+   },
+   "chef_lieu": {
+    "fr": "Bou Saâda",
+    "ar": "بوسعادة"
+   },
+   "communes": 23,
+   "creee_en": 2026,
+   "wilaya_mere": "28"
+  },
+  {
+   "code": "69",
+   "nom": {
+    "fr": "El Abiodh Sidi Cheikh",
+    "ar": "الأبيض سيدي الشيخ"
+   },
+   "chef_lieu": {
+    "fr": "El Abiodh Sidi Cheikh",
+    "ar": "الأبيض سيدي الشيخ"
+   },
+   "communes": 7,
+   "creee_en": 2026,
+   "wilaya_mere": "32"
+  }
+ ],
+ "communes_changees": [
+  {
+   "commune": {
+    "fr": "Timimoun",
+    "ar": "تيميمون"
+   },
+   "ancien_code": "01",
+   "nouveau_code": "49",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Ouled Saïd",
+    "ar": "أولاد سعيد"
+   },
+   "ancien_code": "01",
+   "nouveau_code": "49",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Aougrout",
+    "ar": "أوقروت"
+   },
+   "ancien_code": "01",
+   "nouveau_code": "49",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Deldoul",
+    "ar": "دلدول"
+   },
+   "ancien_code": "01",
+   "nouveau_code": "49",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Metarfa",
+    "ar": "المطارفة"
+   },
+   "ancien_code": "01",
+   "nouveau_code": "49",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Tinerkouk",
+    "ar": "تينركوك"
+   },
+   "ancien_code": "01",
+   "nouveau_code": "49",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Ksar Kaddour",
+    "ar": "قصر قدور"
+   },
+   "ancien_code": "01",
+   "nouveau_code": "49",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Charouine",
+    "ar": "شروين"
+   },
+   "ancien_code": "01",
+   "nouveau_code": "49",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Talmine",
+    "ar": "طالمين"
+   },
+   "ancien_code": "01",
+   "nouveau_code": "49",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Ouled Aïssa",
+    "ar": "أولاد عيسى"
+   },
+   "ancien_code": "01",
+   "nouveau_code": "49",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Bordj Badji Mokhtar",
+    "ar": "برج باجي مختار"
+   },
+   "ancien_code": "01",
+   "nouveau_code": "50",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Timiaouine",
+    "ar": "تيمياوين"
+   },
+   "ancien_code": "01",
+   "nouveau_code": "50",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Ouled Djellal",
+    "ar": "أولاد جلال"
+   },
+   "ancien_code": "07",
+   "nouveau_code": "51",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Sidi Khaled",
+    "ar": "سيدي خالد"
+   },
+   "ancien_code": "07",
+   "nouveau_code": "51",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Ras El Miaâd",
+    "ar": "راس الميعاد"
+   },
+   "ancien_code": "07",
+   "nouveau_code": "51",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Besbes",
+    "ar": "البسباس"
+   },
+   "ancien_code": "07",
+   "nouveau_code": "51",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Chaïba",
+    "ar": "الشعيبة"
+   },
+   "ancien_code": "07",
+   "nouveau_code": "51",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Doucen",
+    "ar": "الدوسن"
+   },
+   "ancien_code": "07",
+   "nouveau_code": "51",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Béni Abbès",
+    "ar": "بني عباس"
+   },
+   "ancien_code": "08",
+   "nouveau_code": "52",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Tamtert",
+    "ar": "تامترت"
+   },
+   "ancien_code": "08",
+   "nouveau_code": "52",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Kerzaz",
+    "ar": "كرزاز"
+   },
+   "ancien_code": "08",
+   "nouveau_code": "52",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Timoudi",
+    "ar": "تيمودي"
+   },
+   "ancien_code": "08",
+   "nouveau_code": "52",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Béni Ikhlef",
+    "ar": "بني يخلف"
+   },
+   "ancien_code": "08",
+   "nouveau_code": "52",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "El Ouata",
+    "ar": "الوطاء"
+   },
+   "ancien_code": "08",
+   "nouveau_code": "52",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Tabelbala",
+    "ar": "تبلبلة"
+   },
+   "ancien_code": "08",
+   "nouveau_code": "52",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Ouled Khodeir",
+    "ar": "أولاد خضير"
+   },
+   "ancien_code": "08",
+   "nouveau_code": "52",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Ksabi",
+    "ar": "قصابي"
+   },
+   "ancien_code": "08",
+   "nouveau_code": "52",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Igli",
+    "ar": "أقلي"
+   },
+   "ancien_code": "08",
+   "nouveau_code": "52",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "In Salah",
+    "ar": "إن صالح"
+   },
+   "ancien_code": "11",
+   "nouveau_code": "53",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Foggaret Ezzaouia",
+    "ar": "فقارت الزاوية"
+   },
+   "ancien_code": "11",
+   "nouveau_code": "53",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "In Ghar",
+    "ar": "إن غار"
+   },
+   "ancien_code": "11",
+   "nouveau_code": "53",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "In Guezzam",
+    "ar": "إن قزام"
+   },
+   "ancien_code": "11",
+   "nouveau_code": "54",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Tin Zaouatine",
+    "ar": "تين زاوتين"
+   },
+   "ancien_code": "11",
+   "nouveau_code": "54",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Touggourt",
+    "ar": "توقرت"
+   },
+   "ancien_code": "30",
+   "nouveau_code": "55",
+   "loi": "19-12 (2019), ordonnance 21-03 (2021)"
+  },
+  {
+   "commune": {
+    "fr": "Nezla",
+    "ar": "نزلة"
+   },
+   "ancien_code": "30",
+   "nouveau_code": "55",
+   "loi": "19-12 (2019), ordonnance 21-03 (2021)"
+  },
+  {
+   "commune": {
+    "fr": "Tebesbest",
+    "ar": "تيبسبست"
+   },
+   "ancien_code": "30",
+   "nouveau_code": "55",
+   "loi": "19-12 (2019), ordonnance 21-03 (2021)"
+  },
+  {
+   "commune": {
+    "fr": "Zaouia El Abidia",
+    "ar": "الزاوية العابدية"
+   },
+   "ancien_code": "30",
+   "nouveau_code": "55",
+   "loi": "19-12 (2019), ordonnance 21-03 (2021)"
+  },
+  {
+   "commune": {
+    "fr": "Tamacine",
+    "ar": "تماسين"
+   },
+   "ancien_code": "30",
+   "nouveau_code": "55",
+   "loi": "19-12 (2019), ordonnance 21-03 (2021)"
+  },
+  {
+   "commune": {
+    "fr": "Blidat Ameur",
+    "ar": "بليدة عامر"
+   },
+   "ancien_code": "30",
+   "nouveau_code": "55",
+   "loi": "19-12 (2019), ordonnance 21-03 (2021)"
+  },
+  {
+   "commune": {
+    "fr": "Megarine",
+    "ar": "المقارين"
+   },
+   "ancien_code": "30",
+   "nouveau_code": "55",
+   "loi": "19-12 (2019), ordonnance 21-03 (2021)"
+  },
+  {
+   "commune": {
+    "fr": "M’Naguar",
+    "ar": "المنقر"
+   },
+   "ancien_code": "30",
+   "nouveau_code": "55",
+   "loi": "19-12 (2019), ordonnance 21-03 (2021)"
+  },
+  {
+   "commune": {
+    "fr": "Taibet",
+    "ar": "الطيبات"
+   },
+   "ancien_code": "30",
+   "nouveau_code": "55",
+   "loi": "19-12 (2019), ordonnance 21-03 (2021)"
+  },
+  {
+   "commune": {
+    "fr": "Benaceur",
+    "ar": "بن ناصر"
+   },
+   "ancien_code": "30",
+   "nouveau_code": "55",
+   "loi": "19-12 (2019), ordonnance 21-03 (2021)"
+  },
+  {
+   "commune": {
+    "fr": "Sidi Slimane",
+    "ar": "سيدي سليمان"
+   },
+   "ancien_code": "30",
+   "nouveau_code": "55",
+   "loi": "19-12 (2019), ordonnance 21-03 (2021)"
+  },
+  {
+   "commune": {
+    "fr": "El Hadjira",
+    "ar": "الحجيرة"
+   },
+   "ancien_code": "30",
+   "nouveau_code": "55",
+   "loi": "19-12 (2019), ordonnance 21-03 (2021)"
+  },
+  {
+   "commune": {
+    "fr": "El Allia",
+    "ar": "العالية"
+   },
+   "ancien_code": "30",
+   "nouveau_code": "55",
+   "loi": "19-12 (2019), ordonnance 21-03 (2021)"
+  },
+  {
+   "commune": {
+    "fr": "Djanet",
+    "ar": "جانت"
+   },
+   "ancien_code": "33",
+   "nouveau_code": "56",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Bordj El Haouasse",
+    "ar": "برج الحواس"
+   },
+   "ancien_code": "33",
+   "nouveau_code": "56",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "El M’Ghaier",
+    "ar": "المغير"
+   },
+   "ancien_code": "39",
+   "nouveau_code": "57",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Oum Touyour",
+    "ar": "أم الطيور"
+   },
+   "ancien_code": "39",
+   "nouveau_code": "57",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Still",
+    "ar": "سطيل"
+   },
+   "ancien_code": "39",
+   "nouveau_code": "57",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Sidi Khelil",
+    "ar": "سيدي خليل"
+   },
+   "ancien_code": "39",
+   "nouveau_code": "57",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Djamaâ",
+    "ar": "جامعة"
+   },
+   "ancien_code": "39",
+   "nouveau_code": "57",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Sidi Amrane",
+    "ar": "سيدي عمران"
+   },
+   "ancien_code": "39",
+   "nouveau_code": "57",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Tendla",
+    "ar": "تندلة"
+   },
+   "ancien_code": "39",
+   "nouveau_code": "57",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "M’Rara",
+    "ar": "مرارة"
+   },
+   "ancien_code": "39",
+   "nouveau_code": "57",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "El Meniaâ",
+    "ar": "المنيعة"
+   },
+   "ancien_code": "47",
+   "nouveau_code": "58",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Hassi Gara",
+    "ar": "حاسي القارة"
+   },
+   "ancien_code": "47",
+   "nouveau_code": "58",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Hassi Fehal",
+    "ar": "حاسي الفحل"
+   },
+   "ancien_code": "47",
+   "nouveau_code": "58",
+   "loi": "19-12 (2019)"
+  },
+  {
+   "commune": {
+    "fr": "Aflou",
+    "ar": "آفلو"
+   },
+   "ancien_code": "03",
+   "nouveau_code": "59",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Gueltat Sidi Saad",
+    "ar": "قلتة سيدي سعد"
+   },
+   "ancien_code": "03",
+   "nouveau_code": "59",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Aïn Sidi Ali",
+    "ar": "عين سيدي علي"
+   },
+   "ancien_code": "03",
+   "nouveau_code": "59",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Beïdha",
+    "ar": "البيضاء"
+   },
+   "ancien_code": "03",
+   "nouveau_code": "59",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Brida",
+    "ar": "بريدة"
+   },
+   "ancien_code": "03",
+   "nouveau_code": "59",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Ghicha",
+    "ar": "الغيشة"
+   },
+   "ancien_code": "03",
+   "nouveau_code": "59",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Hadj Mechri",
+    "ar": "الحاج المشري"
+   },
+   "ancien_code": "03",
+   "nouveau_code": "59",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Sebgag",
+    "ar": "سبقاق"
+   },
+   "ancien_code": "03",
+   "nouveau_code": "59",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Taouiala",
+    "ar": "تاويالة"
+   },
+   "ancien_code": "03",
+   "nouveau_code": "59",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Oued Morra",
+    "ar": "وادي مرة"
+   },
+   "ancien_code": "03",
+   "nouveau_code": "59",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Oued M’Zi",
+    "ar": "وادي مزي"
+   },
+   "ancien_code": "03",
+   "nouveau_code": "59",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Sidi Bouzid",
+    "ar": "سيدي بوزيد"
+   },
+   "ancien_code": "03",
+   "nouveau_code": "59",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Barika",
+    "ar": "بريكة"
+   },
+   "ancien_code": "05",
+   "nouveau_code": "60",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Bitam",
+    "ar": "بيطام"
+   },
+   "ancien_code": "05",
+   "nouveau_code": "60",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Abdelkader Azil",
+    "ar": "عبد القادر عزيل"
+   },
+   "ancien_code": "05",
+   "nouveau_code": "60",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Tilatou",
+    "ar": "تيلاطو"
+   },
+   "ancien_code": "05",
+   "nouveau_code": "60",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Seggana",
+    "ar": "سقانة"
+   },
+   "ancien_code": "05",
+   "nouveau_code": "60",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Djezzar",
+    "ar": "الجزار"
+   },
+   "ancien_code": "05",
+   "nouveau_code": "60",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "M’Doukal",
+    "ar": "امدوكال"
+   },
+   "ancien_code": "05",
+   "nouveau_code": "60",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Ouled Ammar",
+    "ar": "أولاد عمار"
+   },
+   "ancien_code": "05",
+   "nouveau_code": "60",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Kantara",
+    "ar": "القنطرة"
+   },
+   "ancien_code": "07",
+   "nouveau_code": "61",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Aïn Zaatout",
+    "ar": "عين زعطوط"
+   },
+   "ancien_code": "07",
+   "nouveau_code": "61",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Branis",
+    "ar": "البرانيس"
+   },
+   "ancien_code": "07",
+   "nouveau_code": "61",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Outaya",
+    "ar": "الوطاية"
+   },
+   "ancien_code": "07",
+   "nouveau_code": "61",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Djemourah",
+    "ar": "جمورة"
+   },
+   "ancien_code": "07",
+   "nouveau_code": "61",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Bir El Ater",
+    "ar": "بئر العاتر"
+   },
+   "ancien_code": "12",
+   "nouveau_code": "62",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Negrine",
+    "ar": "نقرين"
+   },
+   "ancien_code": "12",
+   "nouveau_code": "62",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Ogla El Melha",
+    "ar": "العقلة المالحة"
+   },
+   "ancien_code": "12",
+   "nouveau_code": "62",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Ferkane",
+    "ar": "فركان"
+   },
+   "ancien_code": "12",
+   "nouveau_code": "62",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Aricha",
+    "ar": "العريشة"
+   },
+   "ancien_code": "13",
+   "nouveau_code": "63",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Gor",
+    "ar": "القور"
+   },
+   "ancien_code": "13",
+   "nouveau_code": "63",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Sidi Djillali",
+    "ar": "سيدي الجيلالي"
+   },
+   "ancien_code": "13",
+   "nouveau_code": "63",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Bouihi",
+    "ar": "البويهي"
+   },
+   "ancien_code": "13",
+   "nouveau_code": "63",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Ksar Chellala",
+    "ar": "قصر الشلالة"
+   },
+   "ancien_code": "14",
+   "nouveau_code": "64",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Zmalet El Emir Abdelkader",
+    "ar": "زمالة الأمير عبد القادر"
+   },
+   "ancien_code": "14",
+   "nouveau_code": "64",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Rechaiga",
+    "ar": "الرشايقة"
+   },
+   "ancien_code": "14",
+   "nouveau_code": "64",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Hamadia",
+    "ar": "حمادية"
+   },
+   "ancien_code": "14",
+   "nouveau_code": "64",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Serguine",
+    "ar": "سرقين"
+   },
+   "ancien_code": "14",
+   "nouveau_code": "64",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Bougara",
+    "ar": "بوقرة"
+   },
+   "ancien_code": "14",
+   "nouveau_code": "64",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Aïn Ouessara",
+    "ar": "عين وسارة"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "65",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Birine",
+    "ar": "البيرين"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "65",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Bouira Lahdab",
+    "ar": "بويرة الأحدب"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "65",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Khemis",
+    "ar": "الخميس"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "65",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Sidi Ladjel",
+    "ar": "سيدي لعجال"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "65",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Had Sahary",
+    "ar": "حد الصحاري"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "65",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Guernini",
+    "ar": "قرنيني"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "65",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Benhar",
+    "ar": "بنهار"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "65",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Hassi Fedoul",
+    "ar": "حاسي فدول"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "65",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Aïn Fekka",
+    "ar": "عين فقة"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "65",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Messaad",
+    "ar": "مسعد"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "66",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Sed Rahal",
+    "ar": "سد رحال"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "66",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Faïdh El Botma",
+    "ar": "فيض البطمة"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "66",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Guettara",
+    "ar": "قطارة"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "66",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Selmana",
+    "ar": "سلمانة"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "66",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Oum Laadham",
+    "ar": "أم العظام"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "66",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Deldoul",
+    "ar": "دلدول"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "66",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Amourah",
+    "ar": "عمورة"
+   },
+   "ancien_code": "17",
+   "nouveau_code": "66",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Ksar El Boukhari",
+    "ar": "قصر البخاري"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Ouled Maaref",
+    "ar": "أولاد معرف"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Aïn Boucif",
+    "ar": "عين بوسيف"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Derrag",
+    "ar": "دراق"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Bouaiche",
+    "ar": "البواعيش"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Kef Lakhdar",
+    "ar": "الكاف الأخضر"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Chelalet El Adhaoura",
+    "ar": "شلالة العذاورة"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Ouled Hellal",
+    "ar": "أولاد هلال"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Tafraout",
+    "ar": "تافراوت"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Boghar",
+    "ar": "بوغار"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Sidi Damed",
+    "ar": "سيدي دمد"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Aziz",
+    "ar": "عزيز"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Chahbounia",
+    "ar": "الشهبونية"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Cheniguel",
+    "ar": "شنيقل"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Aïn Ouksir",
+    "ar": "عين القصير"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Oum El Djallil",
+    "ar": "أم الجليل"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "M’Fatha",
+    "ar": "المفاتحة"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Boughezoul",
+    "ar": "بوغزول"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Ouinet",
+    "ar": "العوينات"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Ouled Antar",
+    "ar": "أولاد عنتر"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Saneg",
+    "ar": "السانق"
+   },
+   "ancien_code": "26",
+   "nouveau_code": "67",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Bou Saada",
+    "ar": "بوسعادة"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Khoubana",
+    "ar": "الخبانة"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "M’Cif",
+    "ar": "امسيف"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Ouled Sidi Brahim",
+    "ar": "أولاد سيدي إبراهيم"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Sidi Ameur",
+    "ar": "سيدي عامر"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Tamsa",
+    "ar": "تامسة"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Ben Srour",
+    "ar": "بن سرور"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Ouled Slimane",
+    "ar": "أولاد سليمان"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Houamed",
+    "ar": "الحوامد"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Hamel",
+    "ar": "الهامل"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Zarzour",
+    "ar": "الزرزور"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Mouhamed Boudiaf",
+    "ar": "محمد بوضياف"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Benzouh",
+    "ar": "بنزوه"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Bir Foda",
+    "ar": "بئر الفضة"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Aïn Farès",
+    "ar": "عين فارس"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Sidi M’Hamed",
+    "ar": "سيدي امحمد"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Menaâ",
+    "ar": "مناعة"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Aïn El Meleh",
+    "ar": "عين الملح"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Medjedel",
+    "ar": "امجدل"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Slim",
+    "ar": "سليم"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Aïn Errich",
+    "ar": "عين الريش"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Oultem",
+    "ar": "ولتام"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Djebel Messaad",
+    "ar": "جبل مساعد"
+   },
+   "ancien_code": "28",
+   "nouveau_code": "68",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Abiodh Sidi Cheikh",
+    "ar": "الأبيض سيدي الشيخ"
+   },
+   "ancien_code": "32",
+   "nouveau_code": "69",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Aïn El Orak",
+    "ar": "عين العراك"
+   },
+   "ancien_code": "32",
+   "nouveau_code": "69",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Arbaouat",
+    "ar": "أربوات"
+   },
+   "ancien_code": "32",
+   "nouveau_code": "69",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Boussemghoun",
+    "ar": "بوسمغون"
+   },
+   "ancien_code": "32",
+   "nouveau_code": "69",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "Chellala",
+    "ar": "الشلالة"
+   },
+   "ancien_code": "32",
+   "nouveau_code": "69",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Bnoud",
+    "ar": "البنود"
+   },
+   "ancien_code": "32",
+   "nouveau_code": "69",
+   "loi": "26-06 (2026)"
+  },
+  {
+   "commune": {
+    "fr": "El Meharra",
+    "ar": "المحرة"
+   },
+   "ancien_code": "32",
+   "nouveau_code": "69",
+   "loi": "26-06 (2026)"
+  }
+ ]
+}

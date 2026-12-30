@@ -1,0 +1,277 @@
+{
+ "verified_on": "2026-12-29",
+ "source": "https://symloop.com/fr/liste-banques-algerie-code-banque-rib-excel-json/",
+ "official_list": "Journal officiel n° 09, 29/01/2026, décision n° 26-01",
+ "codes_read_in": [
+  "Ria Money Transfer",
+  "dLocal"
+ ],
+ "rib": {
+  "length": 20,
+  "parts": {
+   "bank": 3,
+   "branch": 5,
+   "account": 10,
+   "key": 2
+  },
+  "key": "97 - ((branch+account as one number) * 100 mod 97)",
+  "note": "The bank code is not covered by the key."
+ },
+ "banks": [
+  {
+   "code": "002",
+   "short": "BEA",
+   "name_fr": "Banque extérieure d’Algérie",
+   "name_ar": "بنك الجزائر الخارجي",
+   "swift": "BEXADZAL",
+   "foreign_bank_branch": false,
+   "site": "https://www.bea.dz/"
+  },
+  {
+   "code": "001",
+   "short": "BNA",
+   "name_fr": "Banque nationale d’Algérie",
+   "name_ar": "البنك الوطني الجزائري",
+   "swift": "BNALDZAL",
+   "foreign_bank_branch": false,
+   "site": "https://www.bna.dz/"
+  },
+  {
+   "code": "004",
+   "short": "CPA",
+   "name_fr": "Crédit populaire d’Algérie",
+   "name_ar": "القرض الشعبي الجزائري",
+   "swift": "CPALDZAL",
+   "foreign_bank_branch": false,
+   "site": "https://www.cpa-bank.dz/"
+  },
+  {
+   "code": "005",
+   "short": "BDL",
+   "name_fr": "Banque de développement local",
+   "name_ar": "بنك التنمية المحلية",
+   "swift": "BDLODZAL",
+   "foreign_bank_branch": false,
+   "site": "https://www.bdl.dz/"
+  },
+  {
+   "code": "003",
+   "short": "BADR",
+   "name_fr": "Banque de l’agriculture et du développement rural",
+   "name_ar": "بنك الفلاحة والتنمية الريفية",
+   "swift": "BADRDZAL",
+   "foreign_bank_branch": false,
+   "site": "https://badrbank.dz/"
+  },
+  {
+   "code": "011",
+   "short": "CNEP-Banque",
+   "name_fr": "Caisse nationale d’épargne et de prévoyance (Banque)",
+   "name_ar": "الصندوق الوطني للتوفير والاحتياط (بنك)",
+   "swift": "EPPRDZAL",
+   "foreign_bank_branch": false,
+   "site": "https://www.cnepbanque.dz/"
+  },
+  {
+   "code": "006",
+   "short": "Al Baraka",
+   "name_fr": "Banque Al Baraka d’Algérie",
+   "name_ar": "بنك البركة الجزائري",
+   "swift": "BRKADZAL",
+   "foreign_bank_branch": false,
+   "site": "https://www.albaraka-bank.dz/"
+  },
+  {
+   "code": "012",
+   "short": "Citibank",
+   "name_fr": "Citibank N.A. Algeria",
+   "name_ar": "سيتي بنك – الجزائر",
+   "swift": "CITIDZAL",
+   "foreign_bank_branch": true,
+   "site": "https://www.citigroup.com/global/about-us/global-presence/algeria"
+  },
+  {
+   "code": "014",
+   "short": "Bank ABC",
+   "name_fr": "Arab Banking Corporation-Algeria",
+   "name_ar": "المؤسسة العربية المصرفية – الجزائر",
+   "swift": "ABCODZAL",
+   "foreign_bank_branch": false,
+   "site": "https://www.bank-abc.com/En/CountrySites/Algeria"
+  },
+  {
+   "code": "020",
+   "short": "Natixis",
+   "name_fr": "Natixis-Algérie",
+   "name_ar": "نتيكسيس – الجزائر",
+   "swift": "NATXDZAL",
+   "foreign_bank_branch": false,
+   "site": "https://www.natixis.dz/"
+  },
+  {
+   "code": "021",
+   "short": "SGA",
+   "name_fr": "Société Générale-Algérie",
+   "name_ar": "سوسيتي جينيرال – الجزائر",
+   "swift": "SOGEDZAL",
+   "foreign_bank_branch": false,
+   "site": "https://societegenerale.dz/fr/"
+  },
+  {
+   "code": "026",
+   "short": "Arab Bank",
+   "name_fr": "Arab Bank PLC-Algeria",
+   "name_ar": "البنك العربي – الجزائر",
+   "swift": "ARABDZAL",
+   "foreign_bank_branch": true,
+   "site": "https://www.arabbank.dz/"
+  },
+  {
+   "code": "027",
+   "short": "BNP Paribas",
+   "name_fr": "BNP Paribas Al-Djazair",
+   "name_ar": "بي.ن.بي باريباس – الجزائر",
+   "swift": "BNPADZAL",
+   "foreign_bank_branch": false,
+   "site": "https://www.bnpparibas.dz/"
+  },
+  {
+   "code": "029",
+   "short": "Trust Bank",
+   "name_fr": "Trust Bank-Algeria",
+   "name_ar": "ترست بنك – الجزائر",
+   "swift": "TBALDZAL",
+   "foreign_bank_branch": false,
+   "site": null
+  },
+  {
+   "code": "031",
+   "short": "Housing Bank",
+   "name_fr": "The Housing Bank For Trade And Finance-Algeria",
+   "name_ar": "بنك الإسكان للتجارة والتمويل – الجزائر",
+   "swift": "HBHODZAL",
+   "foreign_bank_branch": false,
+   "site": "https://www.housingbankdz.com/"
+  },
+  {
+   "code": "032",
+   "short": "AGB",
+   "name_fr": "Gulf Bank Algérie",
+   "name_ar": "بنك الخليج – الجزائر",
+   "swift": "AGUBDZAL",
+   "foreign_bank_branch": false,
+   "site": "https://www.agb.dz/"
+  },
+  {
+   "code": "035",
+   "short": "Fransabank",
+   "name_fr": "Fransabank Al-Djazair",
+   "name_ar": "فرنسا بنك – الجزائر",
+   "swift": "FSBKDZAL",
+   "foreign_bank_branch": false,
+   "site": "https://www.fransabank.dz/"
+  },
+  {
+   "code": "037",
+   "short": "HSBC",
+   "name_fr": "H.S.B.C-Algeria",
+   "name_ar": "إتش.إس.بي.سي – الجزائر",
+   "swift": "HSBCDZAL",
+   "foreign_bank_branch": true,
+   "site": "https://www.business.algeria.hsbc.com/"
+  },
+  {
+   "code": "038",
+   "short": "Al Salam",
+   "name_fr": "Al Salam Bank-Algeria",
+   "name_ar": "مصرف السلام – الجزائر",
+   "swift": "SALGDZAL",
+   "foreign_bank_branch": false,
+   "site": "https://www.alsalamalgeria.com/"
+  },
+  {
+   "code": null,
+   "short": "BNH",
+   "name_fr": "Banque nationale de l’habitat",
+   "name_ar": "البنك الوطني للإسكان",
+   "swift": null,
+   "foreign_bank_branch": false,
+   "site": "https://www.bnh.dz/"
+  },
+  {
+   "code": null,
+   "short": "Ziraat",
+   "name_fr": "T.C Ziraat Bankasi-Algeria",
+   "name_ar": "ت-ج زراعات بنكسي – الجزائر",
+   "swift": null,
+   "foreign_bank_branch": true,
+   "site": "https://ziraatbank.dz/"
+  }
+ ],
+ "other_codes": [
+  {
+   "code": "007",
+   "name_fr": "Algérie Poste (CCP)",
+   "name_en": "Algérie Poste (postal accounts, CCP)",
+   "name_ar": "بريد الجزائر (الحساب البريدي الجاري CCP)"
+  },
+  {
+   "code": "008",
+   "name_fr": "Trésor public",
+   "name_en": "Public Treasury",
+   "name_ar": "الخزينة العمومية"
+  },
+  {
+   "code": "010",
+   "name_fr": "Caisse nationale de mutualité agricole (CNMA)",
+   "name_en": "Caisse Nationale de Mutualité Agricole (CNMA)",
+   "name_ar": "الصندوق الوطني للتعاضدية الفلاحية (CNMA)"
+  },
+  {
+   "code": "036",
+   "name_fr": "Crédit Agricole CIB Algérie, ex-Calyon (absent de la liste officielle de 2026)",
+   "name_en": "Crédit Agricole CIB Algérie, formerly Calyon (not in the official 2026 list)",
+   "name_ar": "Crédit Agricole CIB الجزائر، Calyon سابقاً (غير واردة في القائمة الرسمية لسنة 2026)"
+  },
+  {
+   "code": "111",
+   "name_fr": "Banque d’Algérie",
+   "name_en": "Bank of Algeria",
+   "name_ar": "بنك الجزائر"
+  }
+ ],
+ "financial_institutions": [
+  {
+   "name_fr": "Société de refinancement hypothécaire",
+   "name_ar": "شركة إعادة التمويل الرهني"
+  },
+  {
+   "name_fr": "Société financière d’investissement, de participation et de placement (Sofinance-Spa)",
+   "name_ar": "الشركة المالية للاستثمار والمساهمة والتوظيف"
+  },
+  {
+   "name_fr": "Arab Leasing Corporation",
+   "name_ar": "الشركة العربية للإيجار المالي"
+  },
+  {
+   "name_fr": "Maghreb Leasing Algérie",
+   "name_ar": "المغاربية للإيجار المالي – الجزائر"
+  },
+  {
+   "name_fr": "Caisse nationale de mutualité agricole (établissement financier)",
+   "name_ar": "الصندوق الوطني للتعاضدية الفلاحية (مؤسسة مالية)"
+  },
+  {
+   "name_fr": "Société nationale de leasing-SPA",
+   "name_ar": "الشركة الوطنية للإيجار المالي – شركة أسهم"
+  },
+  {
+   "name_fr": "Ijar Leasing Algérie-SPA",
+   "name_ar": "إيجار ليزينغ الجزائر – شركة أسهم"
+  },
+  {
+   "name_fr": "El Djazair Ijar-SPA",
+   "name_ar": "الجزائر إيجار – شركة أسهم"
+  }
+ ]
+}

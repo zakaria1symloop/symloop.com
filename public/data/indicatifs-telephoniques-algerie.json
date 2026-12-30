@@ -1,0 +1,1277 @@
+{
+ "verified_on": "2026-12-29",
+ "source": "https://symloop.com/fr/indicatif-telephonique-algerie-wilaya-format-numero-excel-json/",
+ "country_code": "+213",
+ "national_prefix": "0",
+ "landline": {
+  "national_digits": 9,
+  "after_country_code": 8,
+  "starts_with": [
+   "02",
+   "03",
+   "04"
+  ]
+ },
+ "mobile": {
+  "national_digits": 10,
+  "after_country_code": 9,
+  "starts_with": [
+   "05",
+   "06",
+   "07"
+  ]
+ },
+ "note": "The area code does not prove the wilaya.",
+ "wilayas": [
+  {
+   "code": "01",
+   "name_fr": "Adrar",
+   "name_ar": "أدرار",
+   "usual_code": "049",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "02",
+   "name_fr": "Chlef",
+   "name_ar": "الشلف",
+   "usual_code": "027",
+   "other_codes_read": [
+    "044"
+   ],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {
+    "044": [
+     "BEA"
+    ]
+   }
+  },
+  {
+   "code": "03",
+   "name_fr": "Laghouat",
+   "name_ar": "الأغواط",
+   "usual_code": "029",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "04",
+   "name_fr": "Oum El Bouaghi",
+   "name_ar": "أم البواقي",
+   "usual_code": "032",
+   "other_codes_read": [
+    "044"
+   ],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {
+    "044": [
+     "Direction du tourisme de la wilaya"
+    ]
+   }
+  },
+  {
+   "code": "05",
+   "name_fr": "Batna",
+   "name_ar": "باتنة",
+   "usual_code": "033",
+   "other_codes_read": [
+    "030"
+   ],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {
+    "030": [
+     "Direction du tourisme de la wilaya"
+    ]
+   }
+  },
+  {
+   "code": "06",
+   "name_fr": "Béjaïa",
+   "name_ar": "بجاية",
+   "usual_code": "034",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "07",
+   "name_fr": "Biskra",
+   "name_ar": "بسكرة",
+   "usual_code": "033",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "08",
+   "name_fr": "Béchar",
+   "name_ar": "بشار",
+   "usual_code": "049",
+   "other_codes_read": [],
+   "read_in": [
+    "CNRC"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "09",
+   "name_fr": "Blida",
+   "name_ar": "البليدة",
+   "usual_code": "025",
+   "other_codes_read": [
+    "020"
+   ],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {
+    "020": [
+     "Direction du tourisme de la wilaya"
+    ]
+   }
+  },
+  {
+   "code": "10",
+   "name_fr": "Bouira",
+   "name_ar": "البويرة",
+   "usual_code": "026",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "11",
+   "name_fr": "Tamanghasset",
+   "name_ar": "تامنغست",
+   "usual_code": "029",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "12",
+   "name_fr": "Tébessa",
+   "name_ar": "تبسة",
+   "usual_code": "037",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "13",
+   "name_fr": "Tlemcen",
+   "name_ar": "تلمسان",
+   "usual_code": "043",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "14",
+   "name_fr": "Tiaret",
+   "name_ar": "تيارت",
+   "usual_code": "046",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "15",
+   "name_fr": "Tizi Ouzou",
+   "name_ar": "تيزي وزو",
+   "usual_code": "026",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "16",
+   "name_fr": "Alger",
+   "name_ar": "الجزائر",
+   "usual_code": "021",
+   "other_codes_read": [
+    "020",
+    "023",
+    "028",
+    "044"
+   ],
+   "read_in": [
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {
+    "020": [
+     "ANGEM",
+     "CPA",
+     "BEA"
+    ],
+    "023": [
+     "Ministère de la santé",
+     "CNRC",
+     "CPA",
+     "BEA"
+    ],
+    "028": [
+     "CNAC",
+     "BEA"
+    ],
+    "044": [
+     "CPA",
+     "Direction du tourisme de la wilaya"
+    ]
+   }
+  },
+  {
+   "code": "17",
+   "name_fr": "Djelfa",
+   "name_ar": "الجلفة",
+   "usual_code": "027",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "18",
+   "name_fr": "Jijel",
+   "name_ar": "جيجل",
+   "usual_code": "034",
+   "other_codes_read": [
+    "044"
+   ],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {
+    "044": [
+     "BEA"
+    ]
+   }
+  },
+  {
+   "code": "19",
+   "name_fr": "Sétif",
+   "name_ar": "سطيف",
+   "usual_code": "036",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "20",
+   "name_fr": "Saïda",
+   "name_ar": "سعيدة",
+   "usual_code": "048",
+   "other_codes_read": [
+    "044"
+   ],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {
+    "044": [
+     "Algérienne des eaux"
+    ]
+   }
+  },
+  {
+   "code": "21",
+   "name_fr": "Skikda",
+   "name_ar": "سكيكدة",
+   "usual_code": "038",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "22",
+   "name_fr": "Sidi Bel Abbès",
+   "name_ar": "سيدي بلعباس",
+   "usual_code": "048",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "23",
+   "name_fr": "Annaba",
+   "name_ar": "عنابة",
+   "usual_code": "038",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "24",
+   "name_fr": "Guelma",
+   "name_ar": "قالمة",
+   "usual_code": "037",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "25",
+   "name_fr": "Constantine",
+   "name_ar": "قسنطينة",
+   "usual_code": "031",
+   "other_codes_read": [
+    "044"
+   ],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {
+    "044": [
+     "CPA"
+    ]
+   }
+  },
+  {
+   "code": "26",
+   "name_fr": "Médéa",
+   "name_ar": "المدية",
+   "usual_code": "025",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "27",
+   "name_fr": "Mostaganem",
+   "name_ar": "مستغانم",
+   "usual_code": "045",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "28",
+   "name_fr": "M’Sila",
+   "name_ar": "المسيلة",
+   "usual_code": "035",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "29",
+   "name_fr": "Mascara",
+   "name_ar": "معسكر",
+   "usual_code": "045",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "30",
+   "name_fr": "Ouargla",
+   "name_ar": "ورقلة",
+   "usual_code": "029",
+   "other_codes_read": [
+    "044"
+   ],
+   "read_in": [
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {
+    "044": [
+     "Ministère de la santé"
+    ]
+   }
+  },
+  {
+   "code": "31",
+   "name_fr": "Oran",
+   "name_ar": "وهران",
+   "usual_code": "041",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "32",
+   "name_fr": "El Bayadh",
+   "name_ar": "البيض",
+   "usual_code": "049",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "33",
+   "name_fr": "Illizi",
+   "name_ar": "إيليزي",
+   "usual_code": "029",
+   "other_codes_read": [
+    "020"
+   ],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {
+    "020": [
+     "BEA"
+    ]
+   }
+  },
+  {
+   "code": "34",
+   "name_fr": "Bordj Bou Arréridj",
+   "name_ar": "برج بوعريريج",
+   "usual_code": "035",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "35",
+   "name_fr": "Boumerdès",
+   "name_ar": "بومرداس",
+   "usual_code": "024",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "36",
+   "name_fr": "El Tarf",
+   "name_ar": "الطارف",
+   "usual_code": "038",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "37",
+   "name_fr": "Tindouf",
+   "name_ar": "تندوف",
+   "usual_code": "049",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "38",
+   "name_fr": "Tissemsilt",
+   "name_ar": "تيسمسيلت",
+   "usual_code": "046",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "39",
+   "name_fr": "El Oued",
+   "name_ar": "الوادي",
+   "usual_code": "032",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "40",
+   "name_fr": "Khenchela",
+   "name_ar": "خنشلة",
+   "usual_code": "032",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "41",
+   "name_fr": "Souk Ahras",
+   "name_ar": "سوق أهراس",
+   "usual_code": "037",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "42",
+   "name_fr": "Tipaza",
+   "name_ar": "تيبازة",
+   "usual_code": "024",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "43",
+   "name_fr": "Mila",
+   "name_ar": "ميلة",
+   "usual_code": "031",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "44",
+   "name_fr": "Aïn Defla",
+   "name_ar": "عين الدفلى",
+   "usual_code": "027",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "45",
+   "name_fr": "Naâma",
+   "name_ar": "النعامة",
+   "usual_code": "049",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "46",
+   "name_fr": "Aïn Témouchent",
+   "name_ar": "عين تموشنت",
+   "usual_code": "043",
+   "other_codes_read": [
+    "040"
+   ],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {
+    "040": [
+     "BEA"
+    ]
+   }
+  },
+  {
+   "code": "47",
+   "name_fr": "Ghardaïa",
+   "name_ar": "غرداية",
+   "usual_code": "029",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "48",
+   "name_fr": "Relizane",
+   "name_ar": "غليزان",
+   "usual_code": "046",
+   "other_codes_read": [],
+   "read_in": [
+    "Ministère de la santé",
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "49",
+   "name_fr": "Timimoun",
+   "name_ar": "تيميمون",
+   "usual_code": "049",
+   "other_codes_read": [
+    "044"
+   ],
+   "read_in": [
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {
+    "044": [
+     "BEA"
+    ]
+   }
+  },
+  {
+   "code": "50",
+   "name_fr": "Bordj Badji Mokhtar",
+   "name_ar": "برج باجي مختار",
+   "usual_code": "049",
+   "other_codes_read": [],
+   "read_in": [
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "51",
+   "name_fr": "Ouled Djellal",
+   "name_ar": "أولاد جلال",
+   "usual_code": "033",
+   "other_codes_read": [],
+   "read_in": [
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "BEA"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "52",
+   "name_fr": "Béni Abbès",
+   "name_ar": "بني عباس",
+   "usual_code": "049",
+   "other_codes_read": [],
+   "read_in": [
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "53",
+   "name_fr": "In Salah",
+   "name_ar": "إن صالح",
+   "usual_code": "029",
+   "other_codes_read": [],
+   "read_in": [
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "Naftal"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "54",
+   "name_fr": "In Guezzam",
+   "name_ar": "إن قزام",
+   "usual_code": "029",
+   "other_codes_read": [],
+   "read_in": [
+    "CNRC",
+    "Direction du tourisme de la wilaya",
+    "CPA"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "55",
+   "name_fr": "Touggourt",
+   "name_ar": "توقرت",
+   "usual_code": "029",
+   "other_codes_read": [],
+   "read_in": [
+    "Direction du tourisme de la wilaya",
+    "BEA",
+    "Naftal"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "56",
+   "name_fr": "Djanet",
+   "name_ar": "جانت",
+   "usual_code": "029",
+   "other_codes_read": [],
+   "read_in": [
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "57",
+   "name_fr": "El M’Ghaier",
+   "name_ar": "المغير",
+   "usual_code": "032",
+   "other_codes_read": [],
+   "read_in": [
+    "CNRC"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "58",
+   "name_fr": "El Meniaâ",
+   "name_ar": "المنيعة",
+   "usual_code": "029",
+   "other_codes_read": [
+    "044"
+   ],
+   "read_in": [
+    "CNRC",
+    "Direction du tourisme de la wilaya"
+   ],
+   "other_codes_read_in": {
+    "044": [
+     "Direction du tourisme de la wilaya"
+    ]
+   }
+  },
+  {
+   "code": "59",
+   "name_fr": "Aflou",
+   "name_ar": "أفلو",
+   "usual_code": "029",
+   "other_codes_read": [],
+   "read_in": [
+    "Centre universitaire"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "60",
+   "name_fr": "Barika",
+   "name_ar": "بريكة",
+   "usual_code": "033",
+   "other_codes_read": [],
+   "read_in": [
+    "Centre universitaire"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "61",
+   "name_fr": "El Kantara",
+   "name_ar": "القنطرة",
+   "usual_code": "033",
+   "other_codes_read": [],
+   "read_in": [
+    "Wilaya (carte des communes)"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "62",
+   "name_fr": "Bir El Ater",
+   "name_ar": "بئر العاتر",
+   "usual_code": "037",
+   "other_codes_read": [],
+   "read_in": [
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "63",
+   "name_fr": "El Aricha",
+   "name_ar": "العريشة",
+   "usual_code": "043",
+   "other_codes_read": [],
+   "read_in": [
+    "Wilaya (carte des communes)"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "64",
+   "name_fr": "Ksar Chellala",
+   "name_ar": "قصر الشلالة",
+   "usual_code": "046",
+   "other_codes_read": [],
+   "read_in": [
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "65",
+   "name_fr": "Aïn Ouessara",
+   "name_ar": "عين وسارة",
+   "usual_code": "027",
+   "other_codes_read": [],
+   "read_in": [],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "66",
+   "name_fr": "Messaad",
+   "name_ar": "مسعد",
+   "usual_code": "027",
+   "other_codes_read": [],
+   "read_in": [
+    "Algérienne des eaux"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "67",
+   "name_fr": "Ksar El Boukhari",
+   "name_ar": "قصر البخاري",
+   "usual_code": "025",
+   "other_codes_read": [],
+   "read_in": [
+    "Algérienne des eaux",
+    "CPA"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "68",
+   "name_fr": "Bou Saâda",
+   "name_ar": "بوسعادة",
+   "usual_code": "035",
+   "other_codes_read": [],
+   "read_in": [
+    "CPA"
+   ],
+   "other_codes_read_in": {}
+  },
+  {
+   "code": "69",
+   "name_fr": "El Abiodh Sidi Cheikh",
+   "name_ar": "الأبيض سيدي الشيخ",
+   "usual_code": "049",
+   "other_codes_read": [],
+   "read_in": [],
+   "other_codes_read_in": {}
+  }
+ ],
+ "by_area_code": [
+  {
+   "code": "020",
+   "usual_in": [],
+   "also_read_in": [
+    "09",
+    "16",
+    "33"
+   ]
+  },
+  {
+   "code": "021",
+   "usual_in": [
+    "16"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "023",
+   "usual_in": [],
+   "also_read_in": [
+    "16"
+   ]
+  },
+  {
+   "code": "024",
+   "usual_in": [
+    "35",
+    "42"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "025",
+   "usual_in": [
+    "09",
+    "26",
+    "67"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "026",
+   "usual_in": [
+    "10",
+    "15"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "027",
+   "usual_in": [
+    "02",
+    "17",
+    "44",
+    "65",
+    "66"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "028",
+   "usual_in": [],
+   "also_read_in": [
+    "16"
+   ]
+  },
+  {
+   "code": "029",
+   "usual_in": [
+    "03",
+    "11",
+    "30",
+    "33",
+    "47",
+    "53",
+    "54",
+    "55",
+    "56",
+    "58",
+    "59"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "030",
+   "usual_in": [],
+   "also_read_in": [
+    "05"
+   ]
+  },
+  {
+   "code": "031",
+   "usual_in": [
+    "25",
+    "43"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "032",
+   "usual_in": [
+    "04",
+    "39",
+    "40",
+    "57"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "033",
+   "usual_in": [
+    "05",
+    "07",
+    "51",
+    "60",
+    "61"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "034",
+   "usual_in": [
+    "06",
+    "18"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "035",
+   "usual_in": [
+    "28",
+    "34",
+    "68"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "036",
+   "usual_in": [
+    "19"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "037",
+   "usual_in": [
+    "12",
+    "24",
+    "41",
+    "62"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "038",
+   "usual_in": [
+    "21",
+    "23",
+    "36"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "040",
+   "usual_in": [],
+   "also_read_in": [
+    "46"
+   ]
+  },
+  {
+   "code": "041",
+   "usual_in": [
+    "31"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "043",
+   "usual_in": [
+    "13",
+    "46",
+    "63"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "044",
+   "usual_in": [],
+   "also_read_in": [
+    "02",
+    "04",
+    "16",
+    "18",
+    "20",
+    "25",
+    "30",
+    "49",
+    "58"
+   ]
+  },
+  {
+   "code": "045",
+   "usual_in": [
+    "27",
+    "29"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "046",
+   "usual_in": [
+    "14",
+    "38",
+    "48",
+    "64"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "048",
+   "usual_in": [
+    "20",
+    "22"
+   ],
+   "also_read_in": []
+  },
+  {
+   "code": "049",
+   "usual_in": [
+    "01",
+    "08",
+    "32",
+    "37",
+    "45",
+    "49",
+    "50",
+    "52",
+    "69"
+   ],
+   "also_read_in": []
+  }
+ ],
+ "mobile_ranges": [
+  {
+   "operator": "Mobilis",
+   "company": "Algérie Télécom Mobile",
+   "ranges": [
+    "0655–0659",
+    "0660–0669",
+    "0670–0676",
+    "0696–0699"
+   ]
+  },
+  {
+   "operator": "Djezzy",
+   "company": "Optimum Télécom Algérie",
+   "ranges": [
+    "0770–0779",
+    "0780–0784",
+    "0790–0799"
+   ]
+  },
+  {
+   "operator": "Ooredoo",
+   "company": "Wataniya Télécom Algérie",
+   "ranges": [
+    "0540–0542",
+    "0549",
+    "0550–0559",
+    "0560–0562"
+   ]
+  }
+ ]
+}

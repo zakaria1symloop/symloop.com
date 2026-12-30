@@ -1,0 +1,77 @@
+{
+  "week": "power-01",
+  "posts": [
+    {
+      "day": 1,
+      "key": "idee-logiciel",
+      "approved": true,
+      "images": {
+        "fr": "01-idee-logiciel.jpg"
+      },
+      "facebook_fr": "Vous avez l’idée. Nous construisons le logiciel.\n\nSymloop est une société d’ingénieurs, à Alger et à Sétif. Nous écrivons trois choses :\n• des applications mobiles, pour iOS et Android ;\n• des plateformes web, du tableau de bord au paiement ;\n• de l’IA branchée sur les données de votre entreprise, pas sur des généralités.\n\nVous n’avez pas besoin de savoir comment cela se construit. Vous avez besoin de savoir ce que vous voulez que cela fasse.\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/"
+    },
+    {
+      "day": 2,
+      "key": "code-a-vous",
+      "approved": true,
+      "images": {
+        "fr": "02-code-a-vous.jpg"
+      },
+      "facebook_fr": "Le code est à vous.\n\nQuand vous faites construire un logiciel, posez une question avant de signer : où sera rangé le code, et qui en a la clé ?\n\nChez Symloop, le code est livré dans votre dépôt, celui de votre entreprise. Vous le voyez avancer, et il reste chez vous quoi qu’il arrive.\n\nC’est un détail technique qui décide d’une chose simple : ce que vous avez payé vous appartient.\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/"
+    },
+    {
+      "day": 3,
+      "key": "deux-semaines",
+      "approved": true,
+      "images": {
+        "fr": "03-deux-semaines.jpg"
+      },
+      "facebook_fr": "Toutes les deux semaines, vous voyez ce qui a été construit.\n\nLa peur de tout dirigeant qui commande un logiciel : payer, attendre six mois, et découvrir à la fin que ce n’est pas ce qu’il voulait.\n\nNous travaillons autrement. Tous les quinze jours, une démonstration : ce qui marche, à l’écran, devant vous. Vous dites ce qui va, ce qui ne va pas, et ce qui passe en premier pour la suite.\n\nUn logiciel se corrige facilement à la semaine 2. Beaucoup moins à la semaine 24.\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/"
+    },
+    {
+      "day": 4,
+      "key": "trois-logiciels",
+      "approved": true,
+      "images": {
+        "fr": "04-trois-logiciels.jpg"
+      },
+      "facebook_fr": "Une application, c’est trois logiciels.\n\nQuand on imagine une application, on pense à l’écran que le client tient dans la main. C’est la partie visible.\n\nDerrière, il en faut deux autres :\n• l’outil de votre équipe, où arrivent les commandes, le stock et les demandes ;\n• le tableau du dirigeant, qui dit en un coup d’œil où en est l’entreprise aujourd’hui.\n\nUne application sans ces deux-là est une belle vitrine devant un magasin vide. Nous construisons les trois, pour qu’ils se parlent.\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/"
+    },
+    {
+      "day": 5,
+      "key": "alger-setif",
+      "approved": true,
+      "images": {
+        "fr": "05-alger-setif.jpg"
+      },
+      "facebook_fr": "Deux équipes d’ingénieurs. Alger et Sétif.\n\nSymloop construit des applications mobiles, des plateformes web et de l’IA pour les entreprises, depuis l’Algérie.\n\nVous n’avez pas à remplir un formulaire de vingt questions. Vous décrivez votre problème avec vos mots, et c’est un ingénieur qui vous répond, pas un commercial.\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/"
+    },
+    {
+      "day": 6,
+      "key": "cinq-sur-cinq",
+      "approved": true,
+      "images": {
+        "fr": "06-cinq-sur-cinq.jpg"
+      },
+      "facebook_fr": "5,0 sur 5. Deux avis clients, vérifiés par Clutch.\n\nClutch est un site indépendant qui appelle les clients d’une société de logiciel pour vérifier leurs avis. Les nôtres sont peu nombreux, et ils sont vrais.\n\nCe que nous promettons à chaque projet :\n• un périmètre écrit avant de commencer ;\n• le code livré dans votre dépôt ;\n• une démonstration toutes les deux semaines.\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/"
+    },
+    {
+      "day": 7,
+      "key": "rh-papiers",
+      "approved": true,
+      "images": {
+        "fr": "07-rh-papiers.jpg"
+      },
+      "facebook_fr": "Vos RH passent leurs journées à chercher des papiers.\n\nUne demande de congé sur une feuille. Les présences dans un cahier. Les CV dans une boîte mail que personne n’ouvre. Le dossier d’un salarié dans une armoire, au troisième tiroir.\n\nCe n’est pas un problème de personnes, c’est un problème d’outil. Avec un logiciel écrit pour votre entreprise :\n• le salarié demande son congé depuis son téléphone, le responsable valide en un geste ;\n• les présences se voient en direct, site par site ;\n• les candidatures sont classées par poste ;\n• le dossier de chacun s’ouvre en un clic.\n\nVotre équipe RH retrouve du temps pour ce qui compte : les gens.\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/"
+    },
+    {
+      "day": 8,
+      "key": "chiffres-d-hier",
+      "approved": true,
+      "images": {
+        "fr": "08-chiffres-d-hier.jpg"
+      },
+      "facebook_fr": "Vous dirigez avec les chiffres d’hier.\n\nPour savoir combien l’entreprise a vendu cette semaine, vous attendez un fichier Excel. Il arrive vendredi. Il parle de la semaine dernière.\n\nUn dirigeant n’a pas besoin de cinquante indicateurs. Il en a besoin de trois ou quatre, vrais, à l’heure où il regarde : ce qui a été vendu aujourd’hui, ce qui va manquer en stock, ce qui est en retard.\n\nNous construisons ce tableau de bord à partir de ce que vos équipes saisissent déjà. Il se met à jour seul, et il tient dans votre téléphone.\n\nDécrivez-nous votre problème, un ingénieur vous répond :\nhttps://symloop.com/fr/contact/"
+    }
+  ]
+}

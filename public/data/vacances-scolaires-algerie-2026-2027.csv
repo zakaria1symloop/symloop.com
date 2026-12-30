@@ -1,0 +1,5 @@
+﻿type,nom_fr,name_en,name_ar,depart_soir,premier_jour_libre,dernier_jour_libre,reprise_matin,jours_libres_entiers
+vacances,Vacances d’automne,Autumn break,عطلة الخريف,2026-10-27,2026-10-28,2026-11-01,2026-11-02,5
+vacances,Vacances d’hiver,Winter break,عطلة الشتاء,2026-12-17,2026-12-18,2027-01-02,2027-01-03,16
+vacances,Vacances de printemps,Spring break,عطلة الربيع,2027-03-18,2027-03-19,2027-04-03,2027-04-04,16
+vacances,Vacances d’été,Summer break,العطلة الصيفية,,,,,
