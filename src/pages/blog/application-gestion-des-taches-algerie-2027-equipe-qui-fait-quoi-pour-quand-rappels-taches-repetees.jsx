@@ -407,6 +407,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre équipe, vos lieux, vos règles', title: 'Quelle demande s’est perdue cette semaine ?', body: 'Écrivez-nous avec trois demandes qui sont tombées de la corde : où elles ont été lancées, et quand vous l’avez découvert. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/agenda-partage-entreprise-algerie-2027-creneau-commun-salle-voiture-google-outlook-deux-fuseaux/', kind: '2027', name: 'Agenda partagé : la case vide, la salle, les deux heures' },
       { href: L.projets, kind: 'Projets', name: 'Plusieurs projets, les mêmes personnes' },
       { href: L.notifications, kind: 'Alertes', name: 'Quel canal pour quel message' },
       { href: L.transcription, kind: 'Réunions', name: 'Du compte rendu aux tâches' },
@@ -778,6 +779,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your team, your places, your rules', title: 'Which request got lost this week?', body: 'Write to us with three requests that fell off the line: where they were thrown out, and when you found out. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. Written scope before starting, a demo every two weeks, code and accounts in your name.' },
     related: { label: 'Also read', items: [
+      { href: '/blog/agenda-partage-entreprise-algerie-2027-creneau-commun-salle-voiture-google-outlook-deux-fuseaux/', kind: '2027', name: 'Shared calendar app: the empty box, the room, the two clocks' },
       { href: L.projets, kind: 'Projects', name: 'Several projects, the same people' },
       { href: L.notifications, kind: 'Alerts', name: 'Which channel for which message' },
       { href: L.transcription, kind: 'Meetings', name: 'From the minutes to the tasks' },
@@ -1149,6 +1151,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'فريقكم وأماكنكم وقواعدكم', title: 'أي طلب ضاع هذا الأسبوع؟', body: 'اكتبوا إلينا ومعكم ثلاثة طلبات سقطت من الحبل: أين أُلقيت، ومتى اكتشفتم ذلك. Symloop شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والشيفرة والحسابات باسمكم.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/agenda-partage-entreprise-algerie-2027-creneau-commun-salle-voiture-google-outlook-deux-fuseaux/', kind: '2027', name: 'برنامج تنظيم المواعيد: الخانة الفارغة والقاعة والساعتان' },
       { href: L.projets, kind: 'مشاريع', name: 'عدة مشاريع والأشخاص أنفسهم' },
       { href: L.notifications, kind: 'تنبيهات', name: 'أي قناة لأي رسالة' },
       { href: L.transcription, kind: 'اجتماعات', name: 'من المحضر إلى المهام' },

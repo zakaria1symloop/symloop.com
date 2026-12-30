@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "459",
+    slug: "agenda-partage-entreprise-algerie-2027-creneau-commun-salle-voiture-google-outlook-deux-fuseaux",
+    title: "Agenda partagé en entreprise en Algérie (2027) : la case est vide, la personne est-elle libre ?",
+    subtitle: "Une case vide veut dire « rien de noté », pas « libre ». Des exemples construits : quatre façons de chercher une heure pour cinq personnes, qui proposent 1, 15, 12 ou 6 créneaux dont 1, 10, 7 ou 1 par erreur ; cinq besoins à tenir ensemble, et 45 créneaux qui deviennent 2 ; quatre niveaux de partage, huit questions et six détails privés ; quatre liens entre deux agendas et douze changements. Et le calendrier réel de 2027 : une réunion du mardi à 10 h à Lyon tombe à 9 h à Alger 31 mardis sur 52. Puis un rendez-vous rempli, un modèle vide à copier, les salles, les trajets, les séries avec une date de fin, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "La case est vide, la personne est-elle libre ? Comment construire un agenda qui distingue « libre » de « rien de noté », réserve ensemble personnes, salle et voiture, et donne la bonne heure à Alger comme à Lyon.",
+    category: "Software", author: "Symloop Team", date: "2026-12-30", readTime: "40 min", featured: true,
+    tags: ["agenda partagé", "application agenda partagé", "agenda partagé entreprise", "calendrier partagé", "logiciel agenda", "planning partagé", "réservation de salle", "fuseau horaire Algérie France"],
+    metaTitle: "Agenda partagé en entreprise en Algérie : le construire (2027)",
+    metaDescription: "Agenda partagé en entreprise : créneau commun, salle et voiture réservées ensemble, heure juste à Alger et à Lyon, modèle de rendez-vous à copier.",
+    translations: {
+      en: { title: "Shared calendar app for business in Algeria (2027): the box is empty, but is the person free?", subtitle: "An empty box means “nothing noted”, not “free”. Constructed examples: four ways to find an hour for five people, which propose 1, 15, 12 or 6 slots, 1, 10, 7 or 1 of them by mistake; five needs to hold together, and 45 slots that become 2; four levels of sharing, eight questions and six private details; four links between two calendars and twelve changes. And the real calendar of 2027: a Tuesday meeting at 10:00 in Lyon falls at 09:00 in Algiers on 31 Tuesdays out of 52. Then an appointment filled in, an empty template to copy, rooms, journeys, series with an end date, twelve situations and twelve sentences for the specification", excerpt: "The box is empty, but is the person free? How to build a calendar app that tells “free” from “nothing noted”, books people, room and car together, and shows the right hour in Algiers and in Lyon." },
+      ar: { title: "برنامج تنظيم المواعيد للشركات في الجزائر (2027): الخانة فارغة، فهل الشخص متاح؟", subtitle: "الخانة الفارغة تعني «لا شيء مسجّل»، لا «متاح». أمثلة مركّبة: أربع طرق للبحث عن ساعة لخمسة أشخاص، تقترح فترة واحدة أو 15 أو 12 أو ست فترات، منها خطأً واحدة أو عشر أو سبع أو واحدة؛ وخمسة احتياجات تُحجز معاً، و45 فترة تصبح فترتين؛ وأربعة مستويات للمشاركة وثمانية أسئلة وست معلومات خاصة؛ وأربع طرق لربط تقويمين و12 تغييراً. ومعها التقويم الحقيقي لسنة 2027: اجتماع الثلاثاء على الساعة 10:00 في ليون يقع على الساعة 09:00 في الجزائر العاصمة في 31 يوم ثلاثاء من أصل 52. ثم موعد مملوء، ونموذج فارغ للنسخ، والقاعات، والتنقلات، والسلاسل ذات تاريخ النهاية، واثنتا عشرة حالة، واثنتا عشرة جملة لدفتر الشروط", excerpt: "الخانة فارغة، فهل الشخص متاح؟ كيف تبني تطبيق مواعيد يميّز بين «متاح» و«لا شيء مسجّل»، ويحجز الأشخاص والقاعة والسيارة معاً، ويعرض الساعة الصحيحة في الجزائر العاصمة وفي ليون." }
+    }
+  },
+  {
     id: "458",
     slug: "application-medicament-algerie-2027-rappel-de-prise-pilulier-boite-scannee-famille-prevenue",
     title: "Application médicament en Algérie (2027) : le rappel a sonné, le comprimé est-il pris ?",
