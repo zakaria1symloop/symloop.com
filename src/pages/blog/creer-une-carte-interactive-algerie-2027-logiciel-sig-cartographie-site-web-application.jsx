@@ -410,6 +410,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Vos lieux, vos objets, votre question', title: 'Quelle question votre carte doit-elle résoudre lundi ?', body: 'Écrivez-la en une phrase, joignez dix lignes de votre fichier sans données personnelles, et dites qui agira après avoir lu la réponse. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/application-gps-hors-ligne-algerie-2027-carte-sans-internet-sahara-montagne-trace-retour/', kind: '2027', name: 'Application GPS hors ligne : le point bleu, la carte, le départ' },
       { href: L.livrer, kind: 'Adresses', name: 'Livrer quand il n’y a pas d’adresse' },
       { href: L.camion, kind: 'Tournées', name: 'Le camion qui repasse deux fois' },
       { href: L.horsligne, kind: 'Hors ligne', name: 'Travailler quand le réseau tombe' },
@@ -778,6 +779,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your places, your objects, your question', title: 'Which question should your map settle on Monday?', body: 'Write it in one sentence, add ten lines of your file without personal data, and say who will act after reading the answer. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. A written scope before starting, a demonstration every two weeks, code and accounts in your name.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/application-gps-hors-ligne-algerie-2027-carte-sans-internet-sahara-montagne-trace-retour/', kind: '2027', name: 'Offline GPS app: the blue dot, the map, the departure' },
       { href: L.livrer, kind: 'Addresses', name: 'Delivering when there is no address' },
       { href: L.camion, kind: 'Rounds', name: 'The lorry that comes back twice' },
       { href: L.horsligne, kind: 'Offline', name: 'Working when the network drops' },
@@ -1146,6 +1148,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'أماكنكم، وأشياؤكم، وسؤالكم', title: 'أي سؤال يجب أن تحسمه خريطتكم يوم الاثنين؟', body: 'اكتبوه في جملة واحدة، وأرفقوا عشرة أسطر من ملفكم بلا بيانات شخصية، وقولوا من سيتحرك بعد قراءة الجواب. Symloop شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق مكتوب قبل البداية، وعرض كل أسبوعين، والشيفرة والحسابات باسمكم.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-gps-hors-ligne-algerie-2027-carte-sans-internet-sahara-montagne-trace-retour/', kind: '2027', name: 'تطبيق خرائط بدون إنترنت: النقطة الزرقاء والخريطة والانطلاق' },
       { href: L.livrer, kind: 'العناوين', name: 'التوصيل حين لا يوجد عنوان' },
       { href: L.camion, kind: 'الجولات', name: 'الشاحنة التي تعود مرتين' },
       { href: L.horsligne, kind: 'بلا اتصال', name: 'العمل حين تنقطع الشبكة' },

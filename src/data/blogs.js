@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "460",
+    slug: "application-gps-hors-ligne-algerie-2027-carte-sans-internet-sahara-montagne-trace-retour",
+    title: "Application GPS hors ligne en Algérie (2027) : le point bleu est là, la carte a disparu",
+    subtitle: "Le téléphone trouve sa position sans internet, la carte vient d'un serveur. Un calcul réel sur un rectangle construit de 60 km sur 40 km : 742 morceaux et 11,1 Mo jusqu'au niveau 14, 10734 morceaux et 161,0 Mo jusqu'au niveau 16. Des exemples construits : quatre formes à enregistrer pour un itinéraire de 48 km et un détour de 9 km ; un chemin de 12,0 km annoncé 14,0 ou 10,3 km selon le rythme des points ; quatre règles d'alerte, de 17 fausses alertes à aucune ; cinq choses dans le sac et dix questions. Puis à qui appartient la carte, un paquet de circuit rempli, un modèle vide à copier, un test en mode avion en sept étapes, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "Le point bleu est juste, la carte est grise. Comment construire une application qui prépare le départ : la bonne zone, le bon détail, le droit d'enregistrer la carte, et un test réseau coupé, la veille.",
+    category: "Software", author: "Symloop Team", date: "2026-12-30", readTime: "40 min", featured: true,
+    tags: ["application GPS hors ligne", "application carte hors ligne", "GPS sans internet", "application randonnée", "application GPS randonnée", "carte vectorielle", "OpenStreetMap", "tourisme saharien"],
+    metaTitle: "Application GPS hors ligne en Algérie : la construire (2027)",
+    metaDescription: "Application GPS hors ligne : quelle zone enregistrer, à qui appartient la carte, trace, alerte, retour, test en mode avion et modèle de paquet à copier.",
+    translations: {
+      en: { title: "Offline GPS app in Algeria (2027): the blue dot is there, the map is gone", subtitle: "The phone finds its location without internet; the map comes from a server. Real arithmetic on a constructed rectangle of 60 km by 40 km: 742 tiles and 11.1 MB down to level 14, 10734 tiles and 161.0 MB down to level 16. Constructed examples: four shapes to save for a 48 km route and a 9 km detour; a path of 12.0 km shown as 14.0 or 10.3 km depending on how often a point is taken; four alert rules, from 17 false alerts to none; five things in the bag and ten questions. Then who owns the map, a circuit pack filled in, an empty template to copy, an airplane mode test in seven steps, twelve situations and twelve sentences for the specification", excerpt: "The blue dot is right, the map is grey. How to build an app that prepares the departure: the right area, the right detail, the right to store the map, and a test with the network cut, the day before." },
+      ar: { title: "تطبيق خرائط بدون إنترنت في الجزائر (2027): النقطة الزرقاء ظاهرة والخريطة اختفت", subtitle: "يجد الهاتف موقعه بدون إنترنت، أما الخريطة فتأتي من خادم. حساب حقيقي على مستطيل من مثال مركّب، 60 كيلومتراً على 40: عدد المربعات 742 والحجم 11.1 ميغابايت حتى المستوى 14، و10734 مربعاً و161.0 ميغابايت حتى المستوى 16. أمثلة مركّبة: أربعة أشكال للحفظ لمسار من 48 كيلومتراً وطريق بديل من تسعة كيلومترات؛ ومسار طوله 12.0 كيلومتر يعرضه التطبيق 14.0 أو 10.3 كيلومتر حسب إيقاع النقاط؛ وأربع قواعد للتنبيه، من 17 تنبيهاً خاطئاً إلى لا شيء؛ وخمسة أشياء في الحقيبة وعشرة أسئلة. ثم لمن الخريطة، وحزمة جولة مملوءة، ونموذج فارغ للنسخ، واختبار وضع الطيران في سبع خطوات، واثنتا عشرة حالة، واثنتا عشرة جملة لدفتر الشروط", excerpt: "النقطة الزرقاء صحيحة والخريطة رمادية. كيف تبني تطبيقاً يحضّر الانطلاق: المنطقة الصحيحة، والتفاصيل المناسبة، والحق في حفظ الخريطة، واختبار في اليوم السابق والشبكة مقطوعة." }
+    }
+  },
+  {
     id: "459",
     slug: "agenda-partage-entreprise-algerie-2027-creneau-commun-salle-voiture-google-outlook-deux-fuseaux",
     title: "Agenda partagé en entreprise en Algérie (2027) : la case est vide, la personne est-elle libre ?",
