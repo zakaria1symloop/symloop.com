@@ -88,6 +88,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Dites-nous combien de médecins, combien de consultations par jour, et ce que vous utilisez aujourd'hui : nous commençons par une semaine de cadrage", title: "Dossiers papier introuvables, ordonnances recopiées, salle d'attente qui déborde, recettes sur un cahier, ou cabinet que vous préparez depuis la France", body: "Symloop construit le logiciel qui correspond à votre exercice : agenda, dossier du patient, ordonnance, recettes, accès, sauvegarde. Décrivez-nous vos types de visite, vos modèles et votre équipe." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/application-medicament-algerie-2027-rappel-de-prise-pilulier-boite-scannee-famille-prevenue/', kind: '2027', name: 'Application médicament : le rappel, et la réponse' },
       { href: L.reservation, kind: '2027', name: 'La réservation en ligne : créneaux, liste d’attente, rappels' },
       { href: L.file, kind: '2027', name: 'Système de gestion de file d’attente : tickets, appel, attente estimée' },
       { href: L.roles, kind: '2027', name: 'Rôles, droits et journal d’audit : qui voit quoi' },
@@ -165,6 +166,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Tell us how many doctors, how many consultations a day, and what you use today: we start with a week of scoping", title: "Paper files nobody can find, prescriptions copied out again, a waiting room that overflows, takings in a ledger, or a practice you are preparing from France", body: "Symloop builds the software that fits the way you practise: diary, patient file, prescription, takings, access, backup. Describe your types of visit to us, your templates and your team." },
     related: { label: 'Also read', items: [
+      { href: '/blog/application-medicament-algerie-2027-rappel-de-prise-pilulier-boite-scannee-famille-prevenue/', kind: '2027', name: 'Medication reminder app: the reminder, and the answer' },
       { href: L.reservation, kind: '2027', name: 'Online booking: slots, waiting list, reminders' },
       { href: L.file, kind: '2027', name: 'Queue management system: tickets, calling, estimated wait' },
       { href: L.roles, kind: '2027', name: 'Roles, rights and audit log: who sees what' },
@@ -242,6 +244,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "قولوا لنا كم طبيباً، كم فحصاً في اليوم، وما تستعملونه اليوم: نبدأ بأسبوع تأطير", title: "ملفات ورقية لا يُعثر عليها، وصفات منسوخة، قاعة انتظار تفيض، مداخيل في دفتر، أو عيادة تحضّرونها من فرنسا", body: "Symloop تبني البرنامج الذي يناسب ممارستكم: المواعيد، ملف المريض، الوصفة، المداخيل، الدخول، والنسخ الاحتياطي. صِفوا لنا أنواع الزيارة عندكم، نماذجكم، وفريقكم." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-medicament-algerie-2027-rappel-de-prise-pilulier-boite-scannee-famille-prevenue/', kind: '2027', name: 'تطبيق الأدوية: التذكير والجواب' },
       { href: L.reservation, kind: '2027', name: 'الحجز عبر الإنترنت: المواقيت، قائمة الانتظار، والتذكيرات' },
       { href: L.file, kind: '2027', name: 'نظام تسيير الطوابير: التذاكر، النداء، والانتظار المقدَّر' },
       { href: L.roles, kind: '2027', name: 'الأدوار، الحقوق، وسجل التدقيق: من يرى ماذا' },

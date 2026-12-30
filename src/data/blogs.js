@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "458",
+    slug: "application-medicament-algerie-2027-rappel-de-prise-pilulier-boite-scannee-famille-prevenue",
+    title: "Application médicament en Algérie (2027) : le rappel a sonné, le comprimé est-il pris ?",
+    subtitle: "Un rappel envoyé n'est pas une prise : le téléphone sait qu'il a sonné, il ne voit pas la cuisine. Des exemples construits : une semaine de 28 prises où quatre comprimés restent dans le pilulier, et quatre façons de confirmer qui affichent 4, 3, 2 ou 1 prise à tort ; huit nuits et quatre façons de construire le rappel, jusqu'à celle qui écrit à l'écran qu'elle ne sonnera pas ; 24 réponses tardives et un proche prévenu après 15 à 180 minutes ; cinq boîtes devant la caméra. Et un calcul réel : les 64 places de rappel d'un iPhone, partagées en jours. Puis un écran rempli, une fiche de traitement vide, la phrase du médecin gardée mot pour mot, la page pour le médecin sans note, qui voit quoi, douze situations et douze phrases pour le cahier des charges. Aucun conseil médical",
+    excerpt: "Le rappel a sonné, le comprimé est-il pris ? Comment construire une application qui sonne après une nuit en veille, reconnaît la boîte, prévient un proche choisi et sait dire « on ne sait pas ».",
+    category: "Software", author: "Symloop Team", date: "2026-12-30", readTime: "40 min", featured: true,
+    tags: ["application médicament", "application médicament algérie", "application rappel médicament", "rappel de prise", "application pilulier", "scanner une boîte de médicament", "prévenir la famille", "rappel médicament"],
+    metaTitle: "Application médicament en Algérie : la construire (2027)",
+    metaDescription: "Application médicament en Algérie : rappel qui sonne après une nuit en veille, trois réponses, boîte scannée, proche prévenu, fiche de traitement à copier.",
+    translations: {
+      en: { title: "Medication reminder app in Algeria (2027): the reminder rang, but was the tablet taken?", subtitle: "A reminder that was sent is not a dose that was taken: the phone knows that it rang, it does not see the kitchen. Constructed examples: a week of 28 doses in which four tablets stay in the pill box, and four ways to confirm that wrongly show 4, 3, 2 or 1 dose as taken; eight nights and four ways to build the reminder, up to the one that writes on the screen that it will not ring; 24 late answers and a relative told after 15 to 180 minutes; five boxes in front of the camera. And real arithmetic: the 64 reminder places of an iPhone, shared into days. Then a screen filled in, an empty treatment sheet, the doctor’s sentence kept word for word, the page for the doctor with no score, who sees what, twelve situations and twelve sentences for the specification. No medical advice", excerpt: "The reminder rang, but was the tablet taken? How to build an app that rings after a night in sleep mode, recognises the box, tells a chosen relative and can say “we do not know”." },
+      ar: { title: "تطبيق الأدوية في الجزائر (2027): رنّ التذكير، فهل أُخذ القرص؟", subtitle: "التذكير المُرسل ليس جرعة مأخوذة: يعرف الهاتف أنه رنّ، ولا يرى ما يحدث في المطبخ. أمثلة مركّبة: أسبوع من 28 جرعة تبقى فيه أربعة أقراص في منظّم الأدوية، وأربع طرق للتأكيد تعرض خطأً أربع جرعات أو ثلاثاً أو اثنتين أو واحدة على أنها أُخذت؛ وثماني ليالٍ وأربع طرق لبناء التذكير، آخرها تكتب على الشاشة أنها لن ترنّ؛ و24 جواباً متأخراً وقريب يُخبَر بعد 15 إلى 180 دقيقة؛ وخمس علب أمام الكاميرا. ومعها حساب حقيقي: أماكن التذكير في iPhone وعددها 64، مقسومة على الأيام. ثم شاشة مملوءة، وبطاقة علاج فارغة، وجملة الطبيب محفوظة كلمة بكلمة، وصفحة للطبيب بلا نقاط، ومن يرى ماذا، واثنتا عشرة حالة، واثنتا عشرة جملة لدفتر الشروط. بلا أي نصيحة طبية", excerpt: "رنّ التذكير، فهل أُخذ القرص؟ كيف تبني تطبيقاً يرنّ بعد ليلة في وضع السكون، ويتعرّف على العلبة، ويُخبر قريباً يختاره المريض، ويعرف كيف يقول «لا نعرف»." }
+    }
+  },
+  {
     id: "457",
     slug: "application-suivi-colis-algerie-2027-numero-de-suivi-plusieurs-transporteurs-alerte-colis-bloque",
     title: "Application suivi colis en Algérie (2027) : en cours de livraison depuis trois jours, et après ?",
