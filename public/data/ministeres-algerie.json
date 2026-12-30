@@ -1,0 +1,641 @@
+{
+ "verified_on": "2026-12-30",
+ "source": "https://symloop.com/fr/liste-ministeres-algerie-sites-officiels-noms-arabe-francais-anglais-excel-json/",
+ "read_from": [
+  "https://premier-ministre.gov.dz/fr/gouvernement/composition",
+  "https://premier-ministre.gov.dz/ar/gouvernement/composition"
+ ],
+ "notes": [
+  "34 ministries. Ministers, minister delegates and secretaries of state are not listed.",
+  "name_en is our translation.",
+  "Hydrocarbons and Mines share one address: a domain can return two rows.",
+  "present_form_since is null when we did not look for the date.",
+  "An e-mail that shows one of these domains is not proof of its sender."
+ ],
+ "ministries": [
+  {
+   "id": "affaires-etrangeres",
+   "name_fr": "Ministère des Affaires étrangères, de la Communauté nationale à l’étranger et des Affaires africaines",
+   "name_ar": "وزارة الشؤون الخارجية والجالية الوطنية بالخارج والشؤون الإفريقية",
+   "name_en": "Ministry of Foreign Affairs, the National Community Abroad and African Affairs",
+   "short_fr": "Affaires étrangères",
+   "short_ar": "الشؤون الخارجية",
+   "short_en": "Foreign Affairs",
+   "site": "https://www.mfa.gov.dz/",
+   "opened": true,
+   "domain": "mfa.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "defense",
+   "name_fr": "Ministère de la Défense nationale",
+   "name_ar": "وزارة الدفاع الوطني",
+   "name_en": "Ministry of National Defence",
+   "short_fr": "Défense nationale",
+   "short_ar": "الدفاع الوطني",
+   "short_en": "National Defence",
+   "site": "https://www.mdn.dz/",
+   "opened": true,
+   "domain": "mdn.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "hydrocarbures",
+   "name_fr": "Ministère des Hydrocarbures",
+   "name_ar": "وزارة المحروقات",
+   "name_en": "Ministry of Hydrocarbons",
+   "short_fr": "Hydrocarbures",
+   "short_ar": "المحروقات",
+   "short_en": "Hydrocarbons",
+   "site": "https://www.oilmines.gov.dz/",
+   "opened": true,
+   "domain": "oilmines.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "fr"
+   ],
+   "present_form_since": "2026-04-09"
+  },
+  {
+   "id": "interieur",
+   "name_fr": "Ministère de l’Intérieur et des Collectivités locales",
+   "name_ar": "وزارة الداخلية والجماعات المحلية",
+   "name_en": "Ministry of the Interior and Local Authorities",
+   "short_fr": "Intérieur",
+   "short_ar": "الداخلية",
+   "short_en": "Interior",
+   "site": "https://interieur.gov.dz/ar/",
+   "opened": true,
+   "domain": "interieur.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en",
+    "zgh"
+   ],
+   "present_form_since": "2026-10-13"
+  },
+  {
+   "id": "transports",
+   "name_fr": "Ministère des Transports",
+   "name_ar": "وزارة النقل",
+   "name_en": "Ministry of Transport",
+   "short_fr": "Transports",
+   "short_ar": "النقل",
+   "short_en": "Transport",
+   "site": "https://www.mt.gov.dz/",
+   "opened": true,
+   "domain": "mt.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": "2026-10-13"
+  },
+  {
+   "id": "justice",
+   "name_fr": "Ministère de la Justice",
+   "name_ar": "وزارة العدل",
+   "name_en": "Ministry of Justice",
+   "short_fr": "Justice",
+   "short_ar": "العدل",
+   "short_en": "Justice",
+   "site": "https://www.mjustice.gov.dz/ar/",
+   "opened": true,
+   "domain": "mjustice.gov.dz",
+   "other_domains": [
+    "mjustice.dz"
+   ],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "finances",
+   "name_fr": "Ministère des Finances",
+   "name_ar": "وزارة المالية",
+   "name_en": "Ministry of Finance",
+   "short_fr": "Finances",
+   "short_ar": "المالية",
+   "short_en": "Finance",
+   "site": "https://www.mf.gov.dz/",
+   "opened": false,
+   "domain": "mf.gov.dz",
+   "other_domains": [],
+   "languages": [],
+   "present_form_since": null
+  },
+  {
+   "id": "enseignement-superieur",
+   "name_fr": "Ministère de l’Enseignement supérieur et de la Recherche scientifique",
+   "name_ar": "وزارة التعليم العالي والبحث العلمي",
+   "name_en": "Ministry of Higher Education and Scientific Research",
+   "short_fr": "Enseignement supérieur",
+   "short_ar": "التعليم العالي",
+   "short_en": "Higher Education",
+   "site": "https://www.mesrs.dz/",
+   "opened": true,
+   "domain": "mesrs.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "education",
+   "name_fr": "Ministère de l’Éducation nationale",
+   "name_ar": "وزارة التربية الوطنية",
+   "name_en": "Ministry of National Education",
+   "short_fr": "Éducation nationale",
+   "short_ar": "التربية الوطنية",
+   "short_en": "National Education",
+   "site": "https://www.education.gov.dz/",
+   "opened": true,
+   "domain": "education.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "sante",
+   "name_fr": "Ministère de la Santé",
+   "name_ar": "وزارة الصحة",
+   "name_en": "Ministry of Health",
+   "short_fr": "Santé",
+   "short_ar": "الصحة",
+   "short_en": "Health",
+   "site": "https://sante.gov.dz/",
+   "opened": true,
+   "domain": "sante.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "moudjahidine",
+   "name_fr": "Ministère des Moudjahidine et des Ayants droit",
+   "name_ar": "وزارة المجاهدين وذوي الحقوق",
+   "name_en": "Ministry of Mujahideen (Veterans) and Rights Holders",
+   "short_fr": "Moudjahidine",
+   "short_ar": "المجاهدين",
+   "short_en": "Mujahideen (Veterans)",
+   "site": "https://m-moudjahidine.dz/",
+   "opened": false,
+   "domain": "m-moudjahidine.dz",
+   "other_domains": [],
+   "languages": [],
+   "present_form_since": null
+  },
+  {
+   "id": "industrie",
+   "name_fr": "Ministère de l’Industrie",
+   "name_ar": "وزارة الصناعة",
+   "name_en": "Ministry of Industry",
+   "short_fr": "Industrie",
+   "short_ar": "الصناعة",
+   "short_en": "Industry",
+   "site": "https://www.industrie.gov.dz/",
+   "opened": true,
+   "domain": "industrie.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "industrie-pharmaceutique",
+   "name_fr": "Ministère de l’Industrie pharmaceutique",
+   "name_ar": "وزارة الصناعة الصيدلانية",
+   "name_en": "Ministry of the Pharmaceutical Industry",
+   "short_fr": "Industrie pharmaceutique",
+   "short_ar": "الصناعة الصيدلانية",
+   "short_en": "Pharmaceutical Industry",
+   "site": "https://miph.gov.dz/",
+   "opened": true,
+   "domain": "miph.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "agriculture",
+   "name_fr": "Ministère de l’Agriculture, du Développement rural et de la Pêche",
+   "name_ar": "وزارة الفلاحة والتنمية الريفية والصيد البحري",
+   "name_en": "Ministry of Agriculture, Rural Development and Fisheries",
+   "short_fr": "Agriculture",
+   "short_ar": "الفلاحة",
+   "short_en": "Agriculture",
+   "site": "https://madr.gov.dz/",
+   "opened": true,
+   "domain": "madr.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "mines",
+   "name_fr": "Ministère des Mines et des Industries minières",
+   "name_ar": "وزارة المناجم والصناعات المنجمية",
+   "name_en": "Ministry of Mines and Mining Industries",
+   "short_fr": "Mines",
+   "short_ar": "المناجم",
+   "short_en": "Mining",
+   "site": "https://www.oilmines.gov.dz/",
+   "opened": true,
+   "domain": "oilmines.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "fr"
+   ],
+   "present_form_since": "2026-04-09"
+  },
+  {
+   "id": "energie",
+   "name_fr": "Ministère de l’Énergie et des Énergies renouvelables",
+   "name_ar": "وزارة الطاقة والطاقات المتجددة",
+   "name_en": "Ministry of Energy and Renewable Energies",
+   "short_fr": "Énergie",
+   "short_ar": "الطاقة",
+   "short_en": "Energy",
+   "site": "https://www.energy.gov.dz/ar",
+   "opened": true,
+   "domain": "energy.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "present_form_since": "2025-09-14"
+  },
+  {
+   "id": "commerce-exterieur",
+   "name_fr": "Ministère du Commerce extérieur et de la Promotion des exportations",
+   "name_ar": "وزارة التجارة الخارجية وترقية الصادرات",
+   "name_en": "Ministry of Foreign Trade and Export Promotion",
+   "short_fr": "Commerce extérieur",
+   "short_ar": "التجارة الخارجية",
+   "short_en": "Foreign Trade",
+   "site": "https://www.mcepe.gov.dz/",
+   "opened": true,
+   "domain": "mcepe.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "commerce-interieur",
+   "name_fr": "Ministère du Commerce intérieur et de la Régulation du marché national",
+   "name_ar": "وزارة التجارة الداخلية وضبط السوق الوطنية",
+   "name_en": "Ministry of Domestic Trade and National Market Regulation",
+   "short_fr": "Commerce intérieur",
+   "short_ar": "التجارة الداخلية",
+   "short_en": "Domestic Trade",
+   "site": "https://www.commerce.gov.dz/",
+   "opened": true,
+   "domain": "commerce.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "habitat",
+   "name_fr": "Ministère de l’Habitat, de l’Urbanisme, de la Ville et de l’Aménagement du territoire",
+   "name_ar": "وزارة السكن والعمران والمدينة والتهيئة العمرانية",
+   "name_en": "Ministry of Housing, Urban Planning, the City and Land Use Planning",
+   "short_fr": "Habitat",
+   "short_ar": "السكن",
+   "short_en": "Housing",
+   "site": "https://www.mhuv.gov.dz/",
+   "opened": true,
+   "domain": "mhuv.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "affaires-religieuses",
+   "name_fr": "Ministère des Affaires religieuses et des Wakfs",
+   "name_ar": "وزارة الشؤون الدينية والأوقاف",
+   "name_en": "Ministry of Religious Affairs and Endowments",
+   "short_fr": "Affaires religieuses",
+   "short_ar": "الشؤون الدينية",
+   "short_en": "Religious Affairs",
+   "site": "https://marw.gov.dz/",
+   "opened": true,
+   "domain": "marw.gov.dz",
+   "other_domains": [
+    "marw.dz"
+   ],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "culture",
+   "name_fr": "Ministère de la Culture et des Arts",
+   "name_ar": "وزارة الثقافة والفنون",
+   "name_en": "Ministry of Culture and the Arts",
+   "short_fr": "Culture",
+   "short_ar": "الثقافة",
+   "short_en": "Culture",
+   "site": "https://www.m-culture.gov.dz/index.php/ar/",
+   "opened": true,
+   "domain": "m-culture.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "jeunesse",
+   "name_fr": "Ministère de la Jeunesse",
+   "name_ar": "وزارة الشباب",
+   "name_en": "Ministry of Youth",
+   "short_fr": "Jeunesse",
+   "short_ar": "الشباب",
+   "short_en": "Youth",
+   "site": "https://mjeunesse.gov.dz/",
+   "opened": true,
+   "domain": "mjeunesse.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "poste-telecommunications",
+   "name_fr": "Ministère de la Poste et des Télécommunications",
+   "name_ar": "وزارة البريد والمواصلات السلكية واللاسلكية",
+   "name_en": "Ministry of Post and Telecommunications",
+   "short_fr": "Poste et télécommunications",
+   "short_ar": "البريد والمواصلات",
+   "short_en": "Post and Telecommunications",
+   "site": "https://www.mpt.gov.dz/",
+   "opened": true,
+   "domain": "mpt.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "economie-connaissance",
+   "name_fr": "Ministère de l’Économie de la connaissance, des Start-up et des Micro-entreprises",
+   "name_ar": "وزارة اقتصاد المعرفة والمؤسسات الناشئة والمؤسسات المصغرة",
+   "name_en": "Ministry of the Knowledge Economy, Start-ups and Micro-enterprises",
+   "short_fr": "Économie de la connaissance et start-up",
+   "short_ar": "اقتصاد المعرفة والمؤسسات الناشئة",
+   "short_en": "Knowledge Economy and Start-ups",
+   "site": "https://startup.dz/",
+   "opened": true,
+   "domain": "startup.dz",
+   "other_domains": [],
+   "languages": [
+    "fr"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "communication",
+   "name_fr": "Ministère de la Communication",
+   "name_ar": "وزارة الاتصال",
+   "name_en": "Ministry of Communication",
+   "short_fr": "Communication",
+   "short_ar": "الاتصال",
+   "short_en": "Communication",
+   "site": "https://mcomm.gov.dz/ar",
+   "opened": true,
+   "domain": "mcomm.gov.dz",
+   "other_domains": [
+    "ministerecommunication.gov.dz"
+   ],
+   "languages": [
+    "ar"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "formation-professionnelle",
+   "name_fr": "Ministère de la Formation et de l’Enseignement professionnels",
+   "name_ar": "وزارة التكوين والتعليم المهنيين",
+   "name_en": "Ministry of Vocational Training and Education",
+   "short_fr": "Formation professionnelle",
+   "short_ar": "التكوين المهني",
+   "short_en": "Vocational Training",
+   "site": "https://mvet.gov.dz/",
+   "opened": true,
+   "domain": "mvet.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "travaux-publics",
+   "name_fr": "Ministère des Travaux publics et des Infrastructures de base",
+   "name_ar": "وزارة الأشغال العمومية والمنشآت القاعدية",
+   "name_en": "Ministry of Public Works and Basic Infrastructure",
+   "short_fr": "Travaux publics",
+   "short_ar": "الأشغال العمومية",
+   "short_en": "Public Works",
+   "site": "https://www.mtpib.dz/",
+   "opened": true,
+   "domain": "mtpib.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "hydraulique",
+   "name_fr": "Ministère de l’Hydraulique",
+   "name_ar": "وزارة الري",
+   "name_en": "Ministry of Water Resources",
+   "short_fr": "Hydraulique",
+   "short_ar": "الري",
+   "short_en": "Water Resources",
+   "site": "https://www.mh.gov.dz/",
+   "opened": true,
+   "domain": "mh.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "travail",
+   "name_fr": "Ministère du Travail, de l’Emploi et de la Sécurité sociale",
+   "name_ar": "وزارة العمل والتشغيل والضمان الاجتماعي",
+   "name_en": "Ministry of Labour, Employment and Social Security",
+   "short_fr": "Travail",
+   "short_ar": "العمل",
+   "short_en": "Labour",
+   "site": "https://www.mtess.gov.dz/ar/",
+   "opened": true,
+   "domain": "mtess.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "tourisme",
+   "name_fr": "Ministère du Tourisme et de l’Artisanat",
+   "name_ar": "وزارة السياحة والصناعة التقليدية",
+   "name_en": "Ministry of Tourism and Handicrafts",
+   "short_fr": "Tourisme",
+   "short_ar": "السياحة",
+   "short_en": "Tourism",
+   "site": "https://www.mta.gov.dz/",
+   "opened": true,
+   "domain": "mta.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "solidarite",
+   "name_fr": "Ministère de la Solidarité nationale, de la Famille et de la Condition de la femme",
+   "name_ar": "وزارة التضامن الوطني والأسرة وقضايا المرأة",
+   "name_en": "Ministry of National Solidarity, the Family and the Status of Women",
+   "short_fr": "Solidarité nationale",
+   "short_ar": "التضامن الوطني",
+   "short_en": "National Solidarity",
+   "site": "https://www.msnfcf.gov.dz/",
+   "opened": true,
+   "domain": "msnfcf.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "environnement",
+   "name_fr": "Ministère de l’Environnement et de la Qualité de la vie",
+   "name_ar": "وزارة البيئة وجودة الحياة",
+   "name_en": "Ministry of the Environment and Quality of Life",
+   "short_fr": "Environnement",
+   "short_ar": "البيئة",
+   "short_en": "Environment",
+   "site": "https://www.me.gov.dz/",
+   "opened": true,
+   "domain": "me.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "sports",
+   "name_fr": "Ministère des Sports",
+   "name_ar": "وزارة الرياضة",
+   "name_en": "Ministry of Sports",
+   "short_fr": "Sports",
+   "short_ar": "الرياضة",
+   "short_en": "Sports",
+   "site": "https://msport.gov.dz/",
+   "opened": true,
+   "domain": "msport.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr"
+   ],
+   "present_form_since": null
+  },
+  {
+   "id": "relations-parlement",
+   "name_fr": "Ministère des Relations avec le Parlement",
+   "name_ar": "وزارة العلاقات مع البرلمان",
+   "name_en": "Ministry of Relations with Parliament",
+   "short_fr": "Relations avec le Parlement",
+   "short_ar": "العلاقات مع البرلمان",
+   "short_en": "Relations with Parliament",
+   "site": "https://www.mrp.gov.dz/",
+   "opened": true,
+   "domain": "mrp.gov.dz",
+   "other_domains": [],
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "present_form_since": null
+  }
+ ]
+}
