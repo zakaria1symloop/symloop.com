@@ -71,6 +71,7 @@ const CONTENT = {
       { href: '/blog/lancer-un-saas-en-algerie-2027-abonnement-paiement-calendrier/', kind: '2027', name: 'Lancer un SaaS en Algérie en 2027' },
       { href: '/blog/creer-une-application-mobile-en-algerie-2027-sept-decisions-avant-janvier/', kind: '2027', name: 'Une application mobile en Algérie en 2027 : sept décisions' },
       { href: '/blog/label-startup-algerie-2026-conditions-dossier-avantages/', kind: 'Guide', name: 'Le label startup : conditions, dossier, avantages' },
+      { href: '/consulats-algerie-france-liste-adresses-departements-horaires-excel-json/', kind: 'Liste', name: 'Consulats d’Algérie en France : le vôtre selon votre département' },
     ] },
   },
   en: {
@@ -136,6 +137,7 @@ const CONTENT = {
       { href: '/blog/lancer-un-saas-en-algerie-2027-abonnement-paiement-calendrier/', kind: '2027', name: 'Launching a SaaS in Algeria in 2027' },
       { href: '/blog/creer-une-application-mobile-en-algerie-2027-sept-decisions-avant-janvier/', kind: '2027', name: 'A mobile app in Algeria in 2027: seven decisions' },
       { href: '/blog/label-startup-algerie-2026-conditions-dossier-avantages/', kind: 'Guide', name: 'The startup label: conditions, file, benefits' },
+      { href: '/consulats-algerie-france-liste-adresses-departements-horaires-excel-json/', kind: 'List', name: 'Algerian consulates in France: yours by department' },
     ] },
   },
   ar: {
@@ -201,6 +203,7 @@ const CONTENT = {
       { href: '/blog/lancer-un-saas-en-algerie-2027-abonnement-paiement-calendrier/', kind: '2027', name: 'إطلاق SaaS في الجزائر سنة 2027' },
       { href: '/blog/creer-une-application-mobile-en-algerie-2027-sept-decisions-avant-janvier/', kind: '2027', name: 'تطبيق جوّال في الجزائر 2027: سبعة قرارات' },
       { href: '/blog/label-startup-algerie-2026-conditions-dossier-avantages/', kind: 'دليل', name: 'علامة ستارت-أب: الشروط، الملف، المزايا' },
+      { href: '/consulats-algerie-france-liste-adresses-departements-horaires-excel-json/', kind: 'قائمة', name: 'قنصليات الجزائر في فرنسا: قنصليتك حسب مقاطعتك' },
     ] },
   },
 };

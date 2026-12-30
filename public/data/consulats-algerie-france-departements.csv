@@ -1,0 +1,98 @@
+﻿code_departement,departement,consulat,adresse,code_postal_ville,telephone,site,lu_le
+01,Ain,Consulat général d’Algérie à Lyon,126 Rue Vauban,69006 Lyon,+33472838550,https://consulat-lyon-algerie.fr/,2026-12-30
+02,Aisne,Consulat général d’Algérie à Lille,120 Rue Solférino,59000 Lille,+33328380140,https://consulat-lille-algerie.fr/,2026-12-30
+03,Allier,Consulat d’Algérie à Saint-Étienne,6 Rue Richard,42100 Saint-Étienne,+33477593141,https://consulat-saint-etienne-algerie.fr/,2026-12-30
+04,Alpes-de-Haute-Provence,Consulat d’Algérie à Nice,20 bis Avenue Mont Rabeau,06200 Nice,+33493977100,https://consulat-nice-algerie.fr/,2026-12-30
+05,Hautes-Alpes,Consulat d’Algérie à Grenoble,7 Quai Stéphane Jay,38000 Grenoble,+33476543018,https://consulat-grenoble-algerie.fr/,2026-12-30
+06,Alpes-Maritimes,Consulat d’Algérie à Nice,20 bis Avenue Mont Rabeau,06200 Nice,+33493977100,https://consulat-nice-algerie.fr/,2026-12-30
+07,Ardêche,Consulat général d’Algérie à Lyon,126 Rue Vauban,69006 Lyon,+33472838550,https://consulat-lyon-algerie.fr/,2026-12-30
+08,Ardennes,Consulat d’Algérie à Metz,1 bis Avenue Leclerc de Hauteclocque,57000 Metz,+33387664161,https://consulat-metz-algerie.fr/,2026-12-30
+09,Ariège,Consulat d’Algérie à Toulouse,67 Boulevard de Strasbourg,31000 Toulouse,+33561629707,https://consulat-toulouse-algerie.fr/,2026-12-30
+10,Aube,Consulat d’Algérie à Metz,1 bis Avenue Leclerc de Hauteclocque,57000 Metz,+33387664161,https://consulat-metz-algerie.fr/,2026-12-30
+11,Aude,Consulat d’Algérie à Montpellier,"198 Rue Yves Montand, Parc 2000",34080 Montpellier,+33467545415,https://consulat-montpellier-algerie.fr/,2026-12-30
+12,Aveyron,Consulat d’Algérie à Montpellier,"198 Rue Yves Montand, Parc 2000",34080 Montpellier,+33467545415,https://consulat-montpellier-algerie.fr/,2026-12-30
+13,Bouches-du-Rhône,Consulat général d’Algérie à Marseille,363 Rue Paradis,13008 Marseille,+33491139950,https://consulat-marseille-algerie.fr/,2026-12-30
+14,Calvados,Consulat d’Algérie à Pontoise,25 Quai Eugène Turpin,95300 Pontoise,+33130732775,https://consulat-pontoise-algerie.fr/,2026-12-30
+15,Cantal,Consulat d’Algérie à Saint-Étienne,6 Rue Richard,42100 Saint-Étienne,+33477593141,https://consulat-saint-etienne-algerie.fr/,2026-12-30
+16,Charente,Consulat d’Algérie à Bordeaux,41 Rue Frantz Despagnet,33000 Bordeaux,+33556990336,https://consulat-bordeaux-algerie.fr/,2026-12-30
+17,Charente-Maritime,Consulat d’Algérie à Bordeaux,41 Rue Frantz Despagnet,33000 Bordeaux,+33556990336,https://consulat-bordeaux-algerie.fr/,2026-12-30
+18,Cher,Consulat général d’Algérie à Paris,1 Passage du Trône,75011 Paris,+33153720700,https://consulat-paris-algerie.fr/,2026-12-30
+19,Corrèze,Consulat d’Algérie à Bordeaux,41 Rue Frantz Despagnet,33000 Bordeaux,+33556990336,https://consulat-bordeaux-algerie.fr/,2026-12-30
+2A,Corse-du-Sud,Consulat d’Algérie à Nice,20 bis Avenue Mont Rabeau,06200 Nice,+33493977100,https://consulat-nice-algerie.fr/,2026-12-30
+2B,Haute-Corse,Consulat d’Algérie à Nice,20 bis Avenue Mont Rabeau,06200 Nice,+33493977100,https://consulat-nice-algerie.fr/,2026-12-30
+21,Côte-d’Or,Consulat d’Algérie à Besançon,1 Rue de l’Industrie,25000 Besançon,+33381803179,https://consulat-besancon-algerie.fr/,2026-12-30
+22,Côtes-d’Armor,Consulat d’Algérie à Nantes,57 Rue du Général Buat,44000 Nantes,+33240743819,https://consulat-nantes-algerie.fr/,2026-12-30
+23,Creuse,Consulat d’Algérie à Bordeaux,41 Rue Frantz Despagnet,33000 Bordeaux,+33556990336,https://consulat-bordeaux-algerie.fr/,2026-12-30
+24,Dordogne,Consulat d’Algérie à Bordeaux,41 Rue Frantz Despagnet,33000 Bordeaux,+33556990336,https://consulat-bordeaux-algerie.fr/,2026-12-30
+25,Doubs,Consulat d’Algérie à Besançon,1 Rue de l’Industrie,25000 Besançon,+33381803179,https://consulat-besancon-algerie.fr/,2026-12-30
+26,Drôme,Consulat général d’Algérie à Lyon,126 Rue Vauban,69006 Lyon,+33472838550,https://consulat-lyon-algerie.fr/,2026-12-30
+27,Eure,Consulat d’Algérie à Pontoise,25 Quai Eugène Turpin,95300 Pontoise,+33130732775,https://consulat-pontoise-algerie.fr/,2026-12-30
+28,Eure-et-Loir,Consulat d’Algérie à Nanterre,63 Avenue Georges Clemenceau,92000 Nanterre,+33147251271,https://consulat-nanterre-algerie.fr/,2026-12-30
+29,Finistère,Consulat d’Algérie à Nantes,57 Rue du Général Buat,44000 Nantes,+33240743819,https://consulat-nantes-algerie.fr/,2026-12-30
+30,Gard,Consulat d’Algérie à Montpellier,"198 Rue Yves Montand, Parc 2000",34080 Montpellier,+33467545415,https://consulat-montpellier-algerie.fr/,2026-12-30
+31,Haute-Garonne,Consulat d’Algérie à Toulouse,67 Boulevard de Strasbourg,31000 Toulouse,+33561629707,https://consulat-toulouse-algerie.fr/,2026-12-30
+32,Gers,Consulat d’Algérie à Toulouse,67 Boulevard de Strasbourg,31000 Toulouse,+33561629707,https://consulat-toulouse-algerie.fr/,2026-12-30
+33,Gironde,Consulat d’Algérie à Bordeaux,41 Rue Frantz Despagnet,33000 Bordeaux,+33556990336,https://consulat-bordeaux-algerie.fr/,2026-12-30
+34,Hérault,Consulat d’Algérie à Montpellier,"198 Rue Yves Montand, Parc 2000",34080 Montpellier,+33467545415,https://consulat-montpellier-algerie.fr/,2026-12-30
+35,Ille-et-Vilaine,Consulat d’Algérie à Nantes,57 Rue du Général Buat,44000 Nantes,+33240743819,https://consulat-nantes-algerie.fr/,2026-12-30
+36,Indre,Consulat général d’Algérie à Paris,1 Passage du Trône,75011 Paris,+33153720700,https://consulat-paris-algerie.fr/,2026-12-30
+37,Indre-et-Loire,Consulat général d’Algérie à Paris,1 Passage du Trône,75011 Paris,+33153720700,https://consulat-paris-algerie.fr/,2026-12-30
+38,Isère,Consulat d’Algérie à Grenoble,7 Quai Stéphane Jay,38000 Grenoble,+33476543018,https://consulat-grenoble-algerie.fr/,2026-12-30
+39,Jura,Consulat d’Algérie à Besançon,1 Rue de l’Industrie,25000 Besançon,+33381803179,https://consulat-besancon-algerie.fr/,2026-12-30
+40,Landes,Consulat d’Algérie à Bordeaux,41 Rue Frantz Despagnet,33000 Bordeaux,+33556990336,https://consulat-bordeaux-algerie.fr/,2026-12-30
+41,Loir-et-Cher,Consulat général d’Algérie à Paris,1 Passage du Trône,75011 Paris,+33153720700,https://consulat-paris-algerie.fr/,2026-12-30
+42,Loire,Consulat d’Algérie à Saint-Étienne,6 Rue Richard,42100 Saint-Étienne,+33477593141,https://consulat-saint-etienne-algerie.fr/,2026-12-30
+43,Haute-Loire,Consulat d’Algérie à Saint-Étienne,6 Rue Richard,42100 Saint-Étienne,+33477593141,https://consulat-saint-etienne-algerie.fr/,2026-12-30
+44,Loire-Atlantique,Consulat d’Algérie à Nantes,57 Rue du Général Buat,44000 Nantes,+33240743819,https://consulat-nantes-algerie.fr/,2026-12-30
+45,Loiret,Consulat général d’Algérie à Paris,1 Passage du Trône,75011 Paris,+33153720700,https://consulat-paris-algerie.fr/,2026-12-30
+46,Lot,Consulat d’Algérie à Toulouse,67 Boulevard de Strasbourg,31000 Toulouse,+33561629707,https://consulat-toulouse-algerie.fr/,2026-12-30
+47,Lot-et-Garonne,Consulat d’Algérie à Bordeaux,41 Rue Frantz Despagnet,33000 Bordeaux,+33556990336,https://consulat-bordeaux-algerie.fr/,2026-12-30
+48,Lozère,Consulat d’Algérie à Montpellier,"198 Rue Yves Montand, Parc 2000",34080 Montpellier,+33467545415,https://consulat-montpellier-algerie.fr/,2026-12-30
+49,Maine-et-Loire,Consulat d’Algérie à Nantes,57 Rue du Général Buat,44000 Nantes,+33240743819,https://consulat-nantes-algerie.fr/,2026-12-30
+50,Manche,Consulat d’Algérie à Pontoise,25 Quai Eugène Turpin,95300 Pontoise,+33130732775,https://consulat-pontoise-algerie.fr/,2026-12-30
+51,Marne,Consulat d’Algérie à Metz,1 bis Avenue Leclerc de Hauteclocque,57000 Metz,+33387664161,https://consulat-metz-algerie.fr/,2026-12-30
+52,Haute-Marne,Consulat d’Algérie à Metz,1 bis Avenue Leclerc de Hauteclocque,57000 Metz,+33387664161,https://consulat-metz-algerie.fr/,2026-12-30
+53,Mayenne,Consulat d’Algérie à Nantes,57 Rue du Général Buat,44000 Nantes,+33240743819,https://consulat-nantes-algerie.fr/,2026-12-30
+54,Meurthe-et-Moselle,Consulat d’Algérie à Metz,1 bis Avenue Leclerc de Hauteclocque,57000 Metz,+33387664161,https://consulat-metz-algerie.fr/,2026-12-30
+55,Meuse,Consulat d’Algérie à Metz,1 bis Avenue Leclerc de Hauteclocque,57000 Metz,+33387664161,https://consulat-metz-algerie.fr/,2026-12-30
+56,Morbihan,Consulat d’Algérie à Nantes,57 Rue du Général Buat,44000 Nantes,+33240743819,https://consulat-nantes-algerie.fr/,2026-12-30
+57,Moselle,Consulat d’Algérie à Metz,1 bis Avenue Leclerc de Hauteclocque,57000 Metz,+33387664161,https://consulat-metz-algerie.fr/,2026-12-30
+58,Nièvre,Consulat d’Algérie à Créteil,"9 Rue Olof Palme, Parc de la Brêche",94000 Créteil,+33146807800,https://consulat-creteil-algerie.fr/,2026-12-30
+59,Nord,Consulat général d’Algérie à Lille,120 Rue Solférino,59000 Lille,+33328380140,https://consulat-lille-algerie.fr/,2026-12-30
+60,Oise,Consulat d’Algérie à Pontoise,25 Quai Eugène Turpin,95300 Pontoise,+33130732775,https://consulat-pontoise-algerie.fr/,2026-12-30
+61,Orne,Consulat d’Algérie à Pontoise,25 Quai Eugène Turpin,95300 Pontoise,+33130732775,https://consulat-pontoise-algerie.fr/,2026-12-30
+62,Pas-de-Calais,Consulat général d’Algérie à Lille,120 Rue Solférino,59000 Lille,+33328380140,https://consulat-lille-algerie.fr/,2026-12-30
+63,Puy-de-Dôme,Consulat d’Algérie à Saint-Étienne,6 Rue Richard,42100 Saint-Étienne,+33477593141,https://consulat-saint-etienne-algerie.fr/,2026-12-30
+64,Pyrénées-Atlantiques,Consulat d’Algérie à Bordeaux,41 Rue Frantz Despagnet,33000 Bordeaux,+33556990336,https://consulat-bordeaux-algerie.fr/,2026-12-30
+65,Hautes-Pyrénées,Consulat d’Algérie à Toulouse,67 Boulevard de Strasbourg,31000 Toulouse,+33561629707,https://consulat-toulouse-algerie.fr/,2026-12-30
+66,Pyrénées-Orientales,Consulat d’Algérie à Montpellier,"198 Rue Yves Montand, Parc 2000",34080 Montpellier,+33467545415,https://consulat-montpellier-algerie.fr/,2026-12-30
+67,Bas-Rhin,Consulat général d’Algérie à Strasbourg,37 Allée de la Robertsau,67000 Strasbourg,+33388301751,https://consulat-strasbourg-algerie.fr/,2026-12-30
+68,Haut-Rhin,Consulat général d’Algérie à Strasbourg,37 Allée de la Robertsau,67000 Strasbourg,+33388301751,https://consulat-strasbourg-algerie.fr/,2026-12-30
+69,Rhône,Consulat général d’Algérie à Lyon,126 Rue Vauban,69006 Lyon,+33472838550,https://consulat-lyon-algerie.fr/,2026-12-30
+70,Haute-Saône,Consulat d’Algérie à Besançon,1 Rue de l’Industrie,25000 Besançon,+33381803179,https://consulat-besancon-algerie.fr/,2026-12-30
+71,Saône-et-Loire,Consulat général d’Algérie à Lyon,126 Rue Vauban,69006 Lyon,+33472838550,https://consulat-lyon-algerie.fr/,2026-12-30
+72,Sarthe,Consulat d’Algérie à Nantes,57 Rue du Général Buat,44000 Nantes,+33240743819,https://consulat-nantes-algerie.fr/,2026-12-30
+73,Savoie,Consulat d’Algérie à Grenoble,7 Quai Stéphane Jay,38000 Grenoble,+33476543018,https://consulat-grenoble-algerie.fr/,2026-12-30
+74,Haute-Savoie,Consulat d’Algérie à Grenoble,7 Quai Stéphane Jay,38000 Grenoble,+33476543018,https://consulat-grenoble-algerie.fr/,2026-12-30
+75,Paris,Consulat général d’Algérie à Paris,1 Passage du Trône,75011 Paris,+33153720700,https://consulat-paris-algerie.fr/,2026-12-30
+76,Seine-Maritime,Consulat d’Algérie à Pontoise,25 Quai Eugène Turpin,95300 Pontoise,+33130732775,https://consulat-pontoise-algerie.fr/,2026-12-30
+77,Seine-et-Marne,Consulat d’Algérie à Créteil,"9 Rue Olof Palme, Parc de la Brêche",94000 Créteil,+33146807800,https://consulat-creteil-algerie.fr/,2026-12-30
+78,Yvelines,Consulat d’Algérie à Nanterre,63 Avenue Georges Clemenceau,92000 Nanterre,+33147251271,https://consulat-nanterre-algerie.fr/,2026-12-30
+79,Deux-Sèvres,Consulat d’Algérie à Nantes,57 Rue du Général Buat,44000 Nantes,+33240743819,https://consulat-nantes-algerie.fr/,2026-12-30
+80,Somme,Consulat général d’Algérie à Lille,120 Rue Solférino,59000 Lille,+33328380140,https://consulat-lille-algerie.fr/,2026-12-30
+81,Tarn,Consulat d’Algérie à Toulouse,67 Boulevard de Strasbourg,31000 Toulouse,+33561629707,https://consulat-toulouse-algerie.fr/,2026-12-30
+82,Tarn-et-Garonne,Consulat d’Algérie à Toulouse,67 Boulevard de Strasbourg,31000 Toulouse,+33561629707,https://consulat-toulouse-algerie.fr/,2026-12-30
+83,Var,Consulat d’Algérie à Nice,20 bis Avenue Mont Rabeau,06200 Nice,+33493977100,https://consulat-nice-algerie.fr/,2026-12-30
+84,Vaucluse,Consulat général d’Algérie à Marseille,363 Rue Paradis,13008 Marseille,+33491139950,https://consulat-marseille-algerie.fr/,2026-12-30
+85,Vendée,Consulat d’Algérie à Nantes,57 Rue du Général Buat,44000 Nantes,+33240743819,https://consulat-nantes-algerie.fr/,2026-12-30
+86,Vienne,Consulat d’Algérie à Nantes,57 Rue du Général Buat,44000 Nantes,+33240743819,https://consulat-nantes-algerie.fr/,2026-12-30
+87,Haute-Vienne,Consulat d’Algérie à Bordeaux,41 Rue Frantz Despagnet,33000 Bordeaux,+33556990336,https://consulat-bordeaux-algerie.fr/,2026-12-30
+88,Vosges,Consulat général d’Algérie à Strasbourg,37 Allée de la Robertsau,67000 Strasbourg,+33388301751,https://consulat-strasbourg-algerie.fr/,2026-12-30
+89,Yonne,Consulat d’Algérie à Créteil,"9 Rue Olof Palme, Parc de la Brêche",94000 Créteil,+33146807800,https://consulat-creteil-algerie.fr/,2026-12-30
+90,Territoire de Belfort,Consulat d’Algérie à Besançon,1 Rue de l’Industrie,25000 Besançon,+33381803179,https://consulat-besancon-algerie.fr/,2026-12-30
+91,Essonne,Consulat d’Algérie à Créteil,"9 Rue Olof Palme, Parc de la Brêche",94000 Créteil,+33146807800,https://consulat-creteil-algerie.fr/,2026-12-30
+92,Hauts-de-Seine,Consulat d’Algérie à Nanterre,63 Avenue Georges Clemenceau,92000 Nanterre,+33147251271,https://consulat-nanterre-algerie.fr/,2026-12-30
+93,Seine-Saint-Denis,Consulat d’Algérie à Bobigny,17 Rue Hector Berlioz,93000 Bobigny,+33141505858,https://consulat-bobigny-algerie.fr/,2026-12-30
+94,Val-de-Marne,Consulat d’Algérie à Créteil,"9 Rue Olof Palme, Parc de la Brêche",94000 Créteil,+33146807800,https://consulat-creteil-algerie.fr/,2026-12-30
+95,Val-d’Oise,Consulat d’Algérie à Pontoise,25 Quai Eugène Turpin,95300 Pontoise,+33130732775,https://consulat-pontoise-algerie.fr/,2026-12-30
+outre-mer,Outre-mer,Consulat général d’Algérie à Paris,1 Passage du Trône,75011 Paris,+33153720700,https://consulat-paris-algerie.fr/,2026-12-30

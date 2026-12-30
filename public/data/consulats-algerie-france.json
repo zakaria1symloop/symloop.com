@@ -1,0 +1,1082 @@
+{
+ "verified_on": "2026-12-30",
+ "source": "https://symloop.com/fr/consulats-algerie-france-liste-adresses-departements-horaires-excel-json/",
+ "read_from": [
+  "https://amb-algerie.fr/",
+  "https://amb-algerie.fr/representations-algeriennes-en-france/",
+  "https://consulat-paris-algerie.fr/",
+  "https://consulat-bobigny-algerie.fr/",
+  "https://consulat-creteil-algerie.fr/",
+  "https://consulat-nanterre-algerie.fr/",
+  "https://consulat-pontoise-algerie.fr/",
+  "https://consulat-besancon-algerie.fr/",
+  "https://consulat-bordeaux-algerie.fr/",
+  "https://consulat-grenoble-algerie.fr/",
+  "https://consulat-lille-algerie.fr/",
+  "https://consulat-lyon-algerie.fr/",
+  "https://consulat-marseille-algerie.fr/",
+  "https://consulat-metz-algerie.fr/",
+  "https://consulat-montpellier-algerie.fr/",
+  "https://consulat-nantes-algerie.fr/",
+  "https://consulat-nice-algerie.fr/",
+  "https://consulat-saint-etienne-algerie.fr/",
+  "https://consulat-strasbourg-algerie.fr/",
+  "https://consulat-toulouse-algerie.fr/"
+ ],
+ "notes": [
+  "Departments come from the lookup tool of the embassy website.",
+  "hours are [[from, to], ...] in the time of mainland France; null when we did not find them.",
+  "Closed on Sundays and Mondays according to the embassy page (open Tuesday to Saturday). Extra closures are announced on each consulate website.",
+  "Overseas departments and territories are attached to Paris; their code here is \"outre-mer\"."
+ ],
+ "consulates": [
+  {
+   "id": "paris",
+   "name_fr": "Consulat général d’Algérie à Paris",
+   "name_ar": "القنصلية العامة للجزائر بباريس",
+   "general": true,
+   "street": "1 Passage du Trône",
+   "postcode_town": "75011 Paris",
+   "phone": "+33153720700",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "08:30",
+      "15:00"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:30",
+      "15:00"
+     ]
+    ]
+   },
+   "appointment": "https://www.consulat-algerie-rdv.fr/Paris/",
+   "site": "https://consulat-paris-algerie.fr/",
+   "departments": [
+    "18",
+    "36",
+    "37",
+    "41",
+    "45",
+    "75",
+    "outre-mer"
+   ]
+  },
+  {
+   "id": "bobigny",
+   "name_fr": "Consulat d’Algérie à Bobigny",
+   "name_ar": "قنصلية الجزائر ببوبيني",
+   "general": false,
+   "street": "17 Rue Hector Berlioz",
+   "postcode_town": "93000 Bobigny",
+   "phone": "+33141505858",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "08:30",
+      "15:30"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:30",
+      "15:30"
+     ]
+    ]
+   },
+   "appointment": "https://www.consulat-algerie-rdv.fr/Bobigny/",
+   "site": "https://consulat-bobigny-algerie.fr/",
+   "departments": [
+    "93"
+   ]
+  },
+  {
+   "id": "creteil",
+   "name_fr": "Consulat d’Algérie à Créteil",
+   "name_ar": "قنصلية الجزائر بكريتاي",
+   "general": false,
+   "street": "9 Rue Olof Palme, Parc de la Brêche",
+   "postcode_town": "94000 Créteil",
+   "phone": "+33146807800",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ]
+   },
+   "appointment": "https://consulat-creteil-algerie.fr/plateforme-des-rendez-vous/",
+   "site": "https://consulat-creteil-algerie.fr/",
+   "departments": [
+    "58",
+    "77",
+    "89",
+    "91",
+    "94"
+   ]
+  },
+  {
+   "id": "nanterre",
+   "name_fr": "Consulat d’Algérie à Nanterre",
+   "name_ar": "قنصلية الجزائر بنانتير",
+   "general": false,
+   "street": "63 Avenue Georges Clemenceau",
+   "postcode_town": "92000 Nanterre",
+   "phone": "+33147251271",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "saturday": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "appointment": "https://www.consulat-algerie-rdv.fr/Nanterre/",
+   "site": "https://consulat-nanterre-algerie.fr/",
+   "departments": [
+    "28",
+    "78",
+    "92"
+   ]
+  },
+  {
+   "id": "pontoise",
+   "name_fr": "Consulat d’Algérie à Pontoise",
+   "name_ar": "قنصلية الجزائر ببونتواز",
+   "general": false,
+   "street": "25 Quai Eugène Turpin",
+   "postcode_town": "95300 Pontoise",
+   "phone": "+33130732775",
+   "hours": null,
+   "appointment": "https://consulat-pontoise-algerie.fr/rdv/prendre-rendez-vous-visa/",
+   "site": "https://consulat-pontoise-algerie.fr/",
+   "departments": [
+    "14",
+    "27",
+    "50",
+    "60",
+    "61",
+    "76",
+    "95"
+   ]
+  },
+  {
+   "id": "besancon",
+   "name_fr": "Consulat d’Algérie à Besançon",
+   "name_ar": "قنصلية الجزائر ببيزانسون",
+   "general": false,
+   "street": "1 Rue de l’Industrie",
+   "postcode_town": "25000 Besançon",
+   "phone": "+33381803179",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "08:30",
+      "11:30"
+     ],
+     [
+      "13:00",
+      "15:30"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:30",
+      "13:00"
+     ]
+    ]
+   },
+   "appointment": "https://www.consulat-algerie-rdv.fr/Besancon/",
+   "site": "https://consulat-besancon-algerie.fr/",
+   "departments": [
+    "21",
+    "25",
+    "39",
+    "70",
+    "90"
+   ]
+  },
+  {
+   "id": "bordeaux",
+   "name_fr": "Consulat d’Algérie à Bordeaux",
+   "name_ar": "قنصلية الجزائر ببوردو",
+   "general": false,
+   "street": "41 Rue Frantz Despagnet",
+   "postcode_town": "33000 Bordeaux",
+   "phone": "+33556990336",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "09:00",
+      "15:30"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:30",
+      "14:30"
+     ]
+    ]
+   },
+   "appointment": "https://consulat-bordeaux-algerie.fr/rdv/",
+   "site": "https://consulat-bordeaux-algerie.fr/",
+   "departments": [
+    "16",
+    "17",
+    "19",
+    "23",
+    "24",
+    "33",
+    "40",
+    "47",
+    "64",
+    "87"
+   ]
+  },
+  {
+   "id": "grenoble",
+   "name_fr": "Consulat d’Algérie à Grenoble",
+   "name_ar": "قنصلية الجزائر بغرونوبل",
+   "general": false,
+   "street": "7 Quai Stéphane Jay",
+   "postcode_town": "38000 Grenoble",
+   "phone": "+33476543018",
+   "hours": null,
+   "appointment": "https://consulat-grenoble-algerie.fr/prise-de-rendez-vous-passeport/",
+   "site": "https://consulat-grenoble-algerie.fr/",
+   "departments": [
+    "05",
+    "38",
+    "73",
+    "74"
+   ]
+  },
+  {
+   "id": "lille",
+   "name_fr": "Consulat général d’Algérie à Lille",
+   "name_ar": "القنصلية العامة للجزائر بليل",
+   "general": true,
+   "street": "120 Rue Solférino",
+   "postcode_town": "59000 Lille",
+   "phone": "+33328380140",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ]
+   },
+   "appointment": "https://consulat-lille-algerie.fr/rdv/",
+   "site": "https://consulat-lille-algerie.fr/",
+   "departments": [
+    "02",
+    "59",
+    "62",
+    "80"
+   ]
+  },
+  {
+   "id": "lyon",
+   "name_fr": "Consulat général d’Algérie à Lyon",
+   "name_ar": "القنصلية العامة للجزائر بليون",
+   "general": true,
+   "street": "126 Rue Vauban",
+   "postcode_town": "69006 Lyon",
+   "phone": "+33472838550",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "08:30",
+      "15:30"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:30",
+      "15:30"
+     ]
+    ]
+   },
+   "appointment": "https://www.consulat-algerie-rdv.fr/Lyon/",
+   "site": "https://consulat-lyon-algerie.fr/",
+   "departments": [
+    "01",
+    "07",
+    "26",
+    "69",
+    "71"
+   ]
+  },
+  {
+   "id": "marseille",
+   "name_fr": "Consulat général d’Algérie à Marseille",
+   "name_ar": "القنصلية العامة للجزائر بمرسيليا",
+   "general": true,
+   "street": "363 Rue Paradis",
+   "postcode_town": "13008 Marseille",
+   "phone": "+33491139950",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "08:30",
+      "15:00"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:00",
+      "14:00"
+     ]
+    ]
+   },
+   "appointment": "https://www.consulat-algerie-rdv.fr/Marseille/",
+   "site": "https://consulat-marseille-algerie.fr/",
+   "departments": [
+    "13",
+    "84"
+   ]
+  },
+  {
+   "id": "metz",
+   "name_fr": "Consulat d’Algérie à Metz",
+   "name_ar": "قنصلية الجزائر بميتز",
+   "general": false,
+   "street": "1 bis Avenue Leclerc de Hauteclocque",
+   "postcode_town": "57000 Metz",
+   "phone": "+33387664161",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "09:00",
+      "14:30"
+     ]
+    ],
+    "saturday": [
+     [
+      "09:00",
+      "14:30"
+     ]
+    ]
+   },
+   "appointment": "https://consulat-metz-algerie.fr/rendez-vous-depot-passeport-cnia/",
+   "site": "https://consulat-metz-algerie.fr/",
+   "departments": [
+    "08",
+    "10",
+    "51",
+    "52",
+    "54",
+    "55",
+    "57"
+   ]
+  },
+  {
+   "id": "montpellier",
+   "name_fr": "Consulat d’Algérie à Montpellier",
+   "name_ar": "قنصلية الجزائر بمونبلييه",
+   "general": false,
+   "street": "198 Rue Yves Montand, Parc 2000",
+   "postcode_town": "34080 Montpellier",
+   "phone": "+33467545415",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "08:30",
+      "15:30"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ]
+   },
+   "appointment": "https://consulat-montpellier-algerie.fr/rdv/",
+   "site": "https://consulat-montpellier-algerie.fr/",
+   "departments": [
+    "11",
+    "12",
+    "30",
+    "34",
+    "48",
+    "66"
+   ]
+  },
+  {
+   "id": "nantes",
+   "name_fr": "Consulat d’Algérie à Nantes",
+   "name_ar": "قنصلية الجزائر بنانت",
+   "general": false,
+   "street": "57 Rue du Général Buat",
+   "postcode_town": "44000 Nantes",
+   "phone": "+33240743819",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:30",
+      "16:00"
+     ]
+    ]
+   },
+   "appointment": "https://consulat-nantes-algerie.fr/3228/rdvp/",
+   "site": "https://consulat-nantes-algerie.fr/",
+   "departments": [
+    "22",
+    "29",
+    "35",
+    "44",
+    "49",
+    "53",
+    "56",
+    "72",
+    "79",
+    "85",
+    "86"
+   ]
+  },
+  {
+   "id": "nice",
+   "name_fr": "Consulat d’Algérie à Nice",
+   "name_ar": "قنصلية الجزائر بنيس",
+   "general": false,
+   "street": "20 bis Avenue Mont Rabeau",
+   "postcode_town": "06200 Nice",
+   "phone": "+33493977100",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "08:30",
+      "15:30"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:30",
+      "15:30"
+     ]
+    ]
+   },
+   "appointment": "https://consulat-nice-algerie.fr/plateforme-des-rendez-vous/",
+   "site": "https://consulat-nice-algerie.fr/",
+   "departments": [
+    "04",
+    "06",
+    "2A",
+    "2B",
+    "83"
+   ]
+  },
+  {
+   "id": "saint-etienne",
+   "name_fr": "Consulat d’Algérie à Saint-Étienne",
+   "name_ar": "قنصلية الجزائر بسانت إتيان",
+   "general": false,
+   "street": "6 Rue Richard",
+   "postcode_town": "42100 Saint-Étienne",
+   "phone": "+33477593141",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "08:30",
+      "15:00"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:30",
+      "15:00"
+     ]
+    ]
+   },
+   "appointment": "https://consulat-saint-etienne-algerie.fr/prendre-un-rendez-vous-prealable-%d8%ad%d8%ac%d8%b2-%d9%85%d9%88%d8%a7%d8%b9%d9%8a%d8%af-%d9%85%d8%b3%d8%a8%d9%82%d8%a9/",
+   "site": "https://consulat-saint-etienne-algerie.fr/",
+   "departments": [
+    "03",
+    "15",
+    "42",
+    "43",
+    "63"
+   ]
+  },
+  {
+   "id": "strasbourg",
+   "name_fr": "Consulat général d’Algérie à Strasbourg",
+   "name_ar": "القنصلية العامة للجزائر بستراسبورغ",
+   "general": true,
+   "street": "37 Allée de la Robertsau",
+   "postcode_town": "67000 Strasbourg",
+   "phone": "+33388301751",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "09:00",
+      "15:30"
+     ]
+    ],
+    "saturday": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "appointment": "https://www.smartagenda.fr/pro/cgs/rendez-vous/",
+   "site": "https://consulat-strasbourg-algerie.fr/",
+   "departments": [
+    "67",
+    "68",
+    "88"
+   ]
+  },
+  {
+   "id": "toulouse",
+   "name_fr": "Consulat d’Algérie à Toulouse",
+   "name_ar": "قنصلية الجزائر بتولوز",
+   "general": false,
+   "street": "67 Boulevard de Strasbourg",
+   "postcode_town": "31000 Toulouse",
+   "phone": "+33561629707",
+   "hours": {
+    "tuesday_to_friday": [
+     [
+      "08:30",
+      "15:00"
+     ]
+    ],
+    "saturday": [
+     [
+      "08:00",
+      "14:30"
+     ]
+    ]
+   },
+   "appointment": "https://www.consulat-algerie-rdv.fr/Toulouse/",
+   "site": "https://consulat-toulouse-algerie.fr/",
+   "departments": [
+    "09",
+    "31",
+    "32",
+    "46",
+    "65",
+    "81",
+    "82"
+   ]
+  }
+ ],
+ "departments": [
+  {
+   "code": "01",
+   "name": "Ain",
+   "consulate": "lyon"
+  },
+  {
+   "code": "02",
+   "name": "Aisne",
+   "consulate": "lille"
+  },
+  {
+   "code": "03",
+   "name": "Allier",
+   "consulate": "saint-etienne"
+  },
+  {
+   "code": "04",
+   "name": "Alpes-de-Haute-Provence",
+   "consulate": "nice"
+  },
+  {
+   "code": "05",
+   "name": "Hautes-Alpes",
+   "consulate": "grenoble"
+  },
+  {
+   "code": "06",
+   "name": "Alpes-Maritimes",
+   "consulate": "nice"
+  },
+  {
+   "code": "07",
+   "name": "Ardêche",
+   "consulate": "lyon"
+  },
+  {
+   "code": "08",
+   "name": "Ardennes",
+   "consulate": "metz"
+  },
+  {
+   "code": "09",
+   "name": "Ariège",
+   "consulate": "toulouse"
+  },
+  {
+   "code": "10",
+   "name": "Aube",
+   "consulate": "metz"
+  },
+  {
+   "code": "11",
+   "name": "Aude",
+   "consulate": "montpellier"
+  },
+  {
+   "code": "12",
+   "name": "Aveyron",
+   "consulate": "montpellier"
+  },
+  {
+   "code": "13",
+   "name": "Bouches-du-Rhône",
+   "consulate": "marseille"
+  },
+  {
+   "code": "14",
+   "name": "Calvados",
+   "consulate": "pontoise"
+  },
+  {
+   "code": "15",
+   "name": "Cantal",
+   "consulate": "saint-etienne"
+  },
+  {
+   "code": "16",
+   "name": "Charente",
+   "consulate": "bordeaux"
+  },
+  {
+   "code": "17",
+   "name": "Charente-Maritime",
+   "consulate": "bordeaux"
+  },
+  {
+   "code": "18",
+   "name": "Cher",
+   "consulate": "paris"
+  },
+  {
+   "code": "19",
+   "name": "Corrèze",
+   "consulate": "bordeaux"
+  },
+  {
+   "code": "2A",
+   "name": "Corse-du-Sud",
+   "consulate": "nice"
+  },
+  {
+   "code": "2B",
+   "name": "Haute-Corse",
+   "consulate": "nice"
+  },
+  {
+   "code": "21",
+   "name": "Côte-d’Or",
+   "consulate": "besancon"
+  },
+  {
+   "code": "22",
+   "name": "Côtes-d’Armor",
+   "consulate": "nantes"
+  },
+  {
+   "code": "23",
+   "name": "Creuse",
+   "consulate": "bordeaux"
+  },
+  {
+   "code": "24",
+   "name": "Dordogne",
+   "consulate": "bordeaux"
+  },
+  {
+   "code": "25",
+   "name": "Doubs",
+   "consulate": "besancon"
+  },
+  {
+   "code": "26",
+   "name": "Drôme",
+   "consulate": "lyon"
+  },
+  {
+   "code": "27",
+   "name": "Eure",
+   "consulate": "pontoise"
+  },
+  {
+   "code": "28",
+   "name": "Eure-et-Loir",
+   "consulate": "nanterre"
+  },
+  {
+   "code": "29",
+   "name": "Finistère",
+   "consulate": "nantes"
+  },
+  {
+   "code": "30",
+   "name": "Gard",
+   "consulate": "montpellier"
+  },
+  {
+   "code": "31",
+   "name": "Haute-Garonne",
+   "consulate": "toulouse"
+  },
+  {
+   "code": "32",
+   "name": "Gers",
+   "consulate": "toulouse"
+  },
+  {
+   "code": "33",
+   "name": "Gironde",
+   "consulate": "bordeaux"
+  },
+  {
+   "code": "34",
+   "name": "Hérault",
+   "consulate": "montpellier"
+  },
+  {
+   "code": "35",
+   "name": "Ille-et-Vilaine",
+   "consulate": "nantes"
+  },
+  {
+   "code": "36",
+   "name": "Indre",
+   "consulate": "paris"
+  },
+  {
+   "code": "37",
+   "name": "Indre-et-Loire",
+   "consulate": "paris"
+  },
+  {
+   "code": "38",
+   "name": "Isère",
+   "consulate": "grenoble"
+  },
+  {
+   "code": "39",
+   "name": "Jura",
+   "consulate": "besancon"
+  },
+  {
+   "code": "40",
+   "name": "Landes",
+   "consulate": "bordeaux"
+  },
+  {
+   "code": "41",
+   "name": "Loir-et-Cher",
+   "consulate": "paris"
+  },
+  {
+   "code": "42",
+   "name": "Loire",
+   "consulate": "saint-etienne"
+  },
+  {
+   "code": "43",
+   "name": "Haute-Loire",
+   "consulate": "saint-etienne"
+  },
+  {
+   "code": "44",
+   "name": "Loire-Atlantique",
+   "consulate": "nantes"
+  },
+  {
+   "code": "45",
+   "name": "Loiret",
+   "consulate": "paris"
+  },
+  {
+   "code": "46",
+   "name": "Lot",
+   "consulate": "toulouse"
+  },
+  {
+   "code": "47",
+   "name": "Lot-et-Garonne",
+   "consulate": "bordeaux"
+  },
+  {
+   "code": "48",
+   "name": "Lozère",
+   "consulate": "montpellier"
+  },
+  {
+   "code": "49",
+   "name": "Maine-et-Loire",
+   "consulate": "nantes"
+  },
+  {
+   "code": "50",
+   "name": "Manche",
+   "consulate": "pontoise"
+  },
+  {
+   "code": "51",
+   "name": "Marne",
+   "consulate": "metz"
+  },
+  {
+   "code": "52",
+   "name": "Haute-Marne",
+   "consulate": "metz"
+  },
+  {
+   "code": "53",
+   "name": "Mayenne",
+   "consulate": "nantes"
+  },
+  {
+   "code": "54",
+   "name": "Meurthe-et-Moselle",
+   "consulate": "metz"
+  },
+  {
+   "code": "55",
+   "name": "Meuse",
+   "consulate": "metz"
+  },
+  {
+   "code": "56",
+   "name": "Morbihan",
+   "consulate": "nantes"
+  },
+  {
+   "code": "57",
+   "name": "Moselle",
+   "consulate": "metz"
+  },
+  {
+   "code": "58",
+   "name": "Nièvre",
+   "consulate": "creteil"
+  },
+  {
+   "code": "59",
+   "name": "Nord",
+   "consulate": "lille"
+  },
+  {
+   "code": "60",
+   "name": "Oise",
+   "consulate": "pontoise"
+  },
+  {
+   "code": "61",
+   "name": "Orne",
+   "consulate": "pontoise"
+  },
+  {
+   "code": "62",
+   "name": "Pas-de-Calais",
+   "consulate": "lille"
+  },
+  {
+   "code": "63",
+   "name": "Puy-de-Dôme",
+   "consulate": "saint-etienne"
+  },
+  {
+   "code": "64",
+   "name": "Pyrénées-Atlantiques",
+   "consulate": "bordeaux"
+  },
+  {
+   "code": "65",
+   "name": "Hautes-Pyrénées",
+   "consulate": "toulouse"
+  },
+  {
+   "code": "66",
+   "name": "Pyrénées-Orientales",
+   "consulate": "montpellier"
+  },
+  {
+   "code": "67",
+   "name": "Bas-Rhin",
+   "consulate": "strasbourg"
+  },
+  {
+   "code": "68",
+   "name": "Haut-Rhin",
+   "consulate": "strasbourg"
+  },
+  {
+   "code": "69",
+   "name": "Rhône",
+   "consulate": "lyon"
+  },
+  {
+   "code": "70",
+   "name": "Haute-Saône",
+   "consulate": "besancon"
+  },
+  {
+   "code": "71",
+   "name": "Saône-et-Loire",
+   "consulate": "lyon"
+  },
+  {
+   "code": "72",
+   "name": "Sarthe",
+   "consulate": "nantes"
+  },
+  {
+   "code": "73",
+   "name": "Savoie",
+   "consulate": "grenoble"
+  },
+  {
+   "code": "74",
+   "name": "Haute-Savoie",
+   "consulate": "grenoble"
+  },
+  {
+   "code": "75",
+   "name": "Paris",
+   "consulate": "paris"
+  },
+  {
+   "code": "76",
+   "name": "Seine-Maritime",
+   "consulate": "pontoise"
+  },
+  {
+   "code": "77",
+   "name": "Seine-et-Marne",
+   "consulate": "creteil"
+  },
+  {
+   "code": "78",
+   "name": "Yvelines",
+   "consulate": "nanterre"
+  },
+  {
+   "code": "79",
+   "name": "Deux-Sèvres",
+   "consulate": "nantes"
+  },
+  {
+   "code": "80",
+   "name": "Somme",
+   "consulate": "lille"
+  },
+  {
+   "code": "81",
+   "name": "Tarn",
+   "consulate": "toulouse"
+  },
+  {
+   "code": "82",
+   "name": "Tarn-et-Garonne",
+   "consulate": "toulouse"
+  },
+  {
+   "code": "83",
+   "name": "Var",
+   "consulate": "nice"
+  },
+  {
+   "code": "84",
+   "name": "Vaucluse",
+   "consulate": "marseille"
+  },
+  {
+   "code": "85",
+   "name": "Vendée",
+   "consulate": "nantes"
+  },
+  {
+   "code": "86",
+   "name": "Vienne",
+   "consulate": "nantes"
+  },
+  {
+   "code": "87",
+   "name": "Haute-Vienne",
+   "consulate": "bordeaux"
+  },
+  {
+   "code": "88",
+   "name": "Vosges",
+   "consulate": "strasbourg"
+  },
+  {
+   "code": "89",
+   "name": "Yonne",
+   "consulate": "creteil"
+  },
+  {
+   "code": "90",
+   "name": "Territoire de Belfort",
+   "consulate": "besancon"
+  },
+  {
+   "code": "91",
+   "name": "Essonne",
+   "consulate": "creteil"
+  },
+  {
+   "code": "92",
+   "name": "Hauts-de-Seine",
+   "consulate": "nanterre"
+  },
+  {
+   "code": "93",
+   "name": "Seine-Saint-Denis",
+   "consulate": "bobigny"
+  },
+  {
+   "code": "94",
+   "name": "Val-de-Marne",
+   "consulate": "creteil"
+  },
+  {
+   "code": "95",
+   "name": "Val-d’Oise",
+   "consulate": "pontoise"
+  },
+  {
+   "code": "outre-mer",
+   "name": "Outre-mer",
+   "consulate": "paris"
+  }
+ ]
+}
