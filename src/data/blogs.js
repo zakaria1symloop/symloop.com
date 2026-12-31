@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "462",
+    slug: "application-scanner-document-algerie-2027-pdf-telephone-recto-verso-controle-dossier-client",
+    title: "Application scanner document en Algérie (2027) : le PDF est parti, il manque le verso",
+    subtitle: "Un téléphone fait un PDF propre ; il ne sait pas si l'envoi est complet. Un calcul réel : une page A4 dans une photo de 12 mégapixels donne 345 points par pouce quand elle remplit le cadre, 138 à 40 %. Des exemples construits : 40 pages et quatre applications, de 26 refus au bureau à 2 ; un envoi de 12 pages et 9 marques, de 10,8 Mo à 0,7 Mo avec 3 marques visibles ; 600 scans et 12 questions, d'aucune réponse immédiate à 11 ; 24 envois avec un défaut et cinq contrôles, de 5 défauts arrêtés à la table à 21. Puis le verso, les pièces attendues, l'envoi sans réseau, une fiche de prise remplie, un modèle vide à copier, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "Le PDF est parfait, il s'appelle « Scan 14 », et il manque le dos d'une feuille. Comment construire une application qui vérifie l'envoi pendant que la feuille est encore sur la table : prise guidée, contrôles, verso, poids et rangement dans le bon dossier.",
+    category: "Software", author: "Symloop Team", date: "2026-12-31", readTime: "40 min", featured: true,
+    tags: ["application scanner document", "application pour scanner des documents", "application scanner pdf", "scanner un document avec son téléphone", "application numérisation documents", "recto verso", "contrôle des scans", "dossier client"],
+    metaTitle: "Application scanner document en Algérie (2027)",
+    metaDescription: "Application scanner document : cadrage, contrôle à la table, verso, couleur ou gris, rangement dans le bon dossier, et une fiche de prise à copier.",
+    translations: {
+      en: { title: "Document scanner app in Algeria (2027): the PDF has gone, the back of the sheet is missing", subtitle: "A phone makes a clean PDF; it does not know whether the file is complete. Real arithmetic: an A4 page in a 12-megapixel photo gives 345 dots per inch when it fills the frame, 138 at 40%. Constructed examples: 40 pages and four apps, from 26 refusals at the office down to 2; a file of 12 pages and 9 marks, from 10.8 MB to 0.7 MB with 3 marks visible; 600 scans and 12 questions, from no immediate answer to 11; 24 files with a defect and five checks, from 5 defects stopped at the table to 21. Then the back of the sheet, the expected documents, offline work, a capture sheet filled in, an empty template to copy, twelve situations and twelve sentences for the specification", excerpt: "The PDF is perfect, it is called “Scan 14”, and the back of a sheet is missing. How to build an app that checks the file while the sheet is still on the table: guided capture, checks, the back, weight and filing in the right case." },
+      ar: { title: "تطبيق سكانير الوثائق في الجزائر (2027): وصل ملف PDF وظهر الورقة ناقص", subtitle: "الهاتف يصنع ملف PDF نظيفاً، لكنه لا يعرف هل الوثائق كاملة. حساب حقيقي: صفحة A4 في صورة من 12 ميغابكسل تعطي 345 نقطة في البوصة حين تملأ الإطار، و138 نقطة عند 40%. أمثلة مركّبة: 40 صفحة وأربعة تطبيقات، من 26 صفحة مرفوضة في المكتب إلى صفحتين؛ وملف PDF من 12 صفحة وتسع علامات، من 10.8 ميغابايت إلى 0.7 ميغابايت مع ثلاث علامات ظاهرة؛ و600 وثيقة مصوّرة و12 سؤالاً، من لا جواب فوري إلى 11 جواباً؛ و24 عيباً وخمسة فحوص، من خمسة عيوب تُوقف على طاولة الزبون إلى 21 عيباً. ثم ظهر الورقة، والوثائق المنتظرة، والإرسال بلا شبكة، وبطاقة تصوير مملوءة، ونموذج فارغ للنسخ، واثنتا عشرة حالة، واثنتا عشرة جملة لدفتر الشروط", excerpt: "ملف PDF بلا عيب ظاهر، اسمه «Scan 14»، وظهر ورقة ناقص. كيف تبني تطبيقاً يفحص الوثائق والورقة ما زالت على الطاولة: تصوير موجَّه، وفحوص، وظهر الورقة، والحجم، والترتيب في ملف الزبون الصحيح." }
+    }
+  },
+  {
     id: "461",
     slug: "application-reconnaissance-plante-algerie-2027-photo-nom-maladie-des-feuilles-ia",
     title: "Application reconnaissance plante en Algérie (2027) : elle donne un nom, même quand elle ne sait pas",
