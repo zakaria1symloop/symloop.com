@@ -115,6 +115,7 @@ const CONTENT = {
       { href: L.integrer, kind: '2027', name: 'Intégrer un logiciel existant : API, webhooks, exports' },
       { href: L.devis, kind: '2027', name: 'Du devis à la facture : moteur de prix' },
       { href: L.stock, kind: '2027', name: 'Stock faux dans l’application : journal de mouvements' },
+      { href: '/tarif-douanier-algerie-code-douanier-sections-chapitres-positions-excel-json/', kind: 'Liste', name: 'Tarif douanier en Algérie : code SH par produit, en Excel' },
     ] },
   },
   en: {
@@ -205,6 +206,7 @@ const CONTENT = {
       { href: L.integrer, kind: '2027', name: 'Integrating existing software: API, webhooks, exports' },
       { href: L.devis, kind: '2027', name: 'From quote to invoice: pricing engine' },
       { href: L.stock, kind: '2027', name: 'Wrong stock in the application: movement ledger' },
+      { href: '/tarif-douanier-algerie-code-douanier-sections-chapitres-positions-excel-json/', kind: 'List', name: 'Algeria customs tariff: HS code by product, in Excel' },
     ] },
   },
   ar: {
@@ -295,6 +297,7 @@ const CONTENT = {
       { href: L.integrer, kind: '2027', name: 'دمج برنامج موجود: API، webhooks، تصديرات' },
       { href: L.devis, kind: '2027', name: 'من عرض السعر إلى الفاتورة: محرك الأسعار' },
       { href: L.stock, kind: '2027', name: 'مخزون خاطئ في التطبيق: سجل الحركات' },
+      { href: '/tarif-douanier-algerie-code-douanier-sections-chapitres-positions-excel-json/', kind: 'قائمة', name: 'التعريفة الجمركية الجزائرية: رمز كل منتج في ملف Excel' },
     ] },
   },
 };
