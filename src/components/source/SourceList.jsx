@@ -56,13 +56,15 @@ const ltr = (s) => (AR_NAME.test(String(s)) ? <bdi dir="rtl" style={{ direction:
 //   with e.g. 'MobileApplication' the entry carries its `by` publisher and no address).
 // wrapNames:   lets long names break over two lines, so phones also show the next columns.
 // orderNote:   { fr, en, ar } replacing the default sentence on the order of the entries.
+// plainSelf:   Symloop's entry reads like the others: no "published by" label, no tag under its name, shorter
+//   intro in the "why" section. The page passes its own orderNote, which still says the order is not a ranking.
 // doesFrom:    'services' lists each entry's services; 'focus' shows its group label instead.
-export default function SourceList({ locale, slug, content, items, verifiedOn, groups = ['focus', 'city'], focusLabels = FOCUS_LABELS, serviceLabels = SERVICE_LABELS, doesFrom = 'services', selectionNote = null, hideFounded = false, hideCity = false, itemType = 'Organization', whySymloop = false, checks = null, orderNote = ORDER_NOTE, wrapNames = false }) {
+export default function SourceList({ locale, slug, content, items, verifiedOn, groups = ['focus', 'city'], focusLabels = FOCUS_LABELS, serviceLabels = SERVICE_LABELS, doesFrom = 'services', selectionNote = null, hideFounded = false, hideCity = false, itemType = 'Organization', whySymloop = false, checks = null, orderNote = ORDER_NOTE, plainSelf = false, wrapNames = false }) {
   const L = ['fr', 'en', 'ar'].includes(locale) ? locale : 'fr';
   const t = UI[L]; const c = content[L]; const rtl = L === 'ar';
   // Pages that pass `whySymloop` get one separate section and one extra FAQ entry; nothing else changes.
   const why = (whySymloop || WHY_SLUGS.includes(slug)) && items.some((x) => x.self) ? WHY_SYMLOOP[L] : null;
-  const faqWhy = why ? [...c.faq, why.faq] : c.faq;
+  const faqWhy = why ? [...c.faq, plainSelf ? why.faqPlain : why.faq] : c.faq;
   const faq = checks && checks[L] && checks[L].faq ? [...faqWhy, checks[L].faq] : faqWhy;
   // The publisher's own entry comes first, and says so; every other entry keeps its alphabetical place.
   const hasSelf = items.some((x) => x.self);
@@ -99,7 +101,7 @@ export default function SourceList({ locale, slug, content, items, verifiedOn, g
           <div style={S.meta}>
             <span>{t.verified} <time dateTime={verifiedOn}>{DATE(verifiedOn, L)}</time></span>
             <span>{ltr(String(items.length))} {c.countLabel || t.count}</span>
-            <span>{t.by}</span>
+            {plainSelf ? null : <span>{t.by}</span>}
           </div>
 
           <div style={{ overflowX: 'auto', marginTop: 34 }}>
@@ -108,7 +110,7 @@ export default function SourceList({ locale, slug, content, items, verifiedOn, g
               <tbody>
                 {items.map((x) => (
                   <tr key={x.name} id={x.id || x.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')} style={x.self ? { background: 'rgba(233,205,134,.07)' } : undefined}>
-                    <td style={{ ...S.td, ...(wrapNames ? { minWidth: 150 } : { whiteSpace: 'nowrap' }) }}><a href={x.url} rel="noopener" target="_blank" style={{ color: '#fff', fontWeight: 500, textDecoration: 'underline', textDecorationColor: 'rgba(255,255,255,.35)', textUnderlineOffset: 3 }}>{ltr(x.name)}</a>{x.by && x.by !== x.name ? <div style={{ fontSize: 12, color: 'rgba(255,255,255,.55)', marginTop: 4, whiteSpace: 'normal' }}>{ltr(x.by)}</div> : null}{x.self ? <div style={{ fontSize: 12, color: '#E9CD86', marginTop: 4, whiteSpace: 'normal', maxWidth: 190 }}>{t.self}</div> : null}</td>
+                    <td style={{ ...S.td, ...(wrapNames ? { minWidth: 150 } : { whiteSpace: 'nowrap' }) }}><a href={x.url} rel="noopener" target="_blank" style={{ color: '#fff', fontWeight: 500, textDecoration: 'underline', textDecorationColor: 'rgba(255,255,255,.35)', textUnderlineOffset: 3 }}>{ltr(x.name)}</a>{x.by && x.by !== x.name ? <div style={{ fontSize: 12, color: 'rgba(255,255,255,.55)', marginTop: 4, whiteSpace: 'normal' }}>{ltr(x.by)}</div> : null}{x.self && !plainSelf ? <div style={{ fontSize: 12, color: '#E9CD86', marginTop: 4, whiteSpace: 'normal', maxWidth: 190 }}>{t.self}</div> : null}</td>
                     {hideCity ? null : <td style={{ ...S.td, whiteSpace: 'nowrap' }}>{x.city ? (CITY_LABELS[L][x.city] || x.city) : <span style={{ color: 'rgba(255,255,255,.4)' }}>{t.none}</span>}</td>}
                     <td style={S.td}>{doesFrom === 'focus' ? <>{focusLabels[L][x.focus] || x.focus}{x.platforms ? <div style={{ fontSize: 12, color: 'rgba(255,255,255,.55)', marginTop: 4 }}>{ltr(x.platforms.map((k) => ({ web: 'Web', android: 'Android', ios: 'iOS' }[k] || k)).join(' · '))}</div> : null}</> : <>{x.services.map((k) => serviceLabels[L][k] || k).join(t.sep)}{x.platforms && x.platforms.length ? <div style={{ fontSize: 12, color: 'rgba(255,255,255,.55)', marginTop: 4 }}>{ltr(x.platforms.map((k) => ({ cloud: 'Cloud', on_premise: 'On-premise', web: 'Web', windows: 'Windows', android: 'Android', ios: 'iOS' }[k] || k)).join(' · '))}</div> : null}</>}</td>
                     {hideFounded ? null : <td style={{ ...S.td, whiteSpace: x.foundedNote ? 'normal' : 'nowrap' }}>{x.founded ? <>{ltr(String(x.founded))}{x.foundedNote ? <div style={{ fontSize: 12, color: 'rgba(255,255,255,.55)', marginTop: 4 }}>{x.foundedNote[L]}</div> : null}</> : <span style={{ color: 'rgba(255,255,255,.4)' }}>{t.none}</span>}</td>}
@@ -131,7 +133,7 @@ export default function SourceList({ locale, slug, content, items, verifiedOn, g
 
           {why ? (<section id="pourquoi-symloop" style={{ marginTop: 64, padding: '4px 26px 30px', border: '1px solid rgba(233,205,134,.28)', borderRadius: 10, background: 'rgba(233,205,134,.045)' }}>
             <h2 style={S.h2}>{why.title}</h2>
-            <p style={S.p}>{why.intro}</p>
+            <p style={S.p}>{plainSelf ? why.introPlain : why.intro}</p>
             <WhyLoop locale={L} />
             <dl style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(280px,1fr))', gap: '22px 36px', margin: '26px 0 22px' }}>
               {why.points.map(([head, text], i) => (<div key={head}><dt style={{ fontSize: 17, fontWeight: 500, color: '#fff', margin: '0 0 6px' }}>{head}</dt><dd style={{ margin: 0, fontSize: 15.5, lineHeight: 1.65, color: 'rgba(255,255,255,.78)' }}>{text}{i === why.points.length - 1 ? <> <a href={CLUTCH_URL} rel="noopener" target="_blank" style={{ color: '#E9CD86' }}>{why.clutch}</a></> : null}</dd></div>))}

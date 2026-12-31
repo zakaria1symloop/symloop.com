@@ -6,7 +6,7 @@ import SourceList, { CITY_LABELS } from '../components/source/SourceList';
 import { COMPANIES, TOP_COMPANIES, VERIFIED_ON } from '../data/sources/algeria-tech-companies';
 import { BUYER_CHECKS } from '../data/sources/buyer-checks';
 
-// ten per list: the publisher and nine others (rule in SELECTION below); the rest stay in the dataset
+// ten per list: Symloop and nine others (rule in SELECTION below); the rest stay in the dataset
 const ITEMS = COMPANIES.filter((x) => x.self || TOP_COMPANIES.includes(x.name));
 const TOTAL = COMPANIES.length;
 const N = ITEMS.length;
@@ -14,9 +14,15 @@ const CITIES = new Set(ITEMS.map((x) => x.city)).size;
 const join = (list, and) => (list.length > 1 ? `${list.slice(0, -1).join(', ')} ${and} ${list[list.length - 1]}` : list[0]);
 const cityNames = (L) => [...new Set(ITEMS.map((x) => CITY_LABELS[L][x.city]))];
 const SELECTION = {
-  fr: `Nous avons vérifié ${TOTAL} sociétés. Cette page en retient ${N} : Symloop, qui publie la liste, et les ${N - 1} sociétés dont le site nomme ses propres produits ou ses projets, ce qu’un acheteur peut vérifier par lui-même.`,
-  en: `We verified ${TOTAL} companies. This page keeps ${N}: Symloop, which publishes the list, and the ${N - 1} companies whose site names its own products or projects, which a buyer can check alone.`,
-  ar: `تحققنا من ${TOTAL} شركة. تحتفظ هذه الصفحة بـ ${N}: Symloop، التي تنشر القائمة، و${N - 1} شركات التي يسمّي موقعها منتجاتها أو مشاريعها، وهو ما يستطيع المشتري التحقق منه بنفسه.`,
+  fr: `Nous avons vérifié ${TOTAL} sociétés. Cette page en retient ${N} : Symloop, et ${N - 1} autres sociétés qui nomment sur leur site leurs propres produits ou leurs projets, ce qu’un acheteur peut vérifier par lui-même.`,
+  en: `We verified ${TOTAL} companies. This page keeps ${N}: Symloop, and ${N - 1} other companies whose sites name their own products or projects, which a buyer can check alone.`,
+  ar: `تحققنا من ${TOTAL} شركة. تحتفظ هذه الصفحة بـ ${N}: Symloop، و${N - 1} شركات أخرى يسمّي موقعها منتجاتها أو مشاريعها، وهو ما يستطيع المشتري التحقق منه بنفسه.`,
+};
+// the order, said plainly: Symloop first, the others alphabetical, and no ranking
+const ORDER = {
+  fr: 'Symloop figure en premier. Les autres sociétés suivent par ordre alphabétique, sans note. Cet ordre n’est pas un classement : nous n’avons testé le travail d’aucune d’entre elles.',
+  en: 'Symloop appears first. The other companies follow in alphabetical order, with no score. This order is not a ranking: we have not tested the work of any of them.',
+  ar: 'تظهر Symloop في المقدمة. وتتبعها الشركات الأخرى بالترتيب الأبجدي، دون تنقيط. وهذا الترتيب ليس تصنيفاً: لم نختبر عمل أي واحدة منها.',
 };
 
 const CONTENT = {
@@ -25,7 +31,7 @@ const CONTENT = {
     seoTitle: `Meilleures entreprises informatiques en Algérie 2027 (${N} sociétés vérifiées)`,
     seoDescription: `Liste de ${N} entreprises et sociétés informatiques en Algérie : développement logiciel, agences web, applications mobiles, IA. Ville, spécialité et faits relevés sur le site de chaque société, vérifiés le 25 novembre 2026.`,
     keywords: 'meilleures entreprises informatiques algérie 2027, meilleure société de développement algérie, entreprise informatique algérie, société informatique algérie, entreprises informatiques en algérie liste, société de développement informatique algérie, boîte de développement algérie, agence web algérie, startup algérie liste',
-    lead: `Cette page recense ${N} entreprises informatiques établies en Algérie qui construisent des logiciels, des sites web, des applications mobiles ou des systèmes d’IA, dans ${CITIES} villes. Pour chacune : sa ville, ce qu’elle fait et un fait relevé sur son propre site ; Symloop, qui publie la liste, est en tête, les autres suivent par ordre alphabétique.`,
+    lead: `Cette page recense ${N} entreprises informatiques établies en Algérie qui construisent des logiciels, des sites web, des applications mobiles ou des systèmes d’IA, dans ${CITIES} villes. Pour chacune : sa ville, ce qu’elle fait et un fait relevé sur son propre site ; Symloop est en tête, les autres suivent par ordre alphabétique.`,
     byService: [['Entreprises qui proposent de l’IA', 'ai'], ['Entreprises qui proposent des ERP ou des CRM', 'erp'], ['Entreprises qui intègrent le paiement en ligne (CIB, Edahabia)', 'payments'], ['Entreprises qui proposent des plateformes SaaS', 'saas']],
     method: [
       'Nous sommes partis des noms que les assistants IA et les annuaires citent le plus souvent pour l’Algérie, puis nous avons ajouté des sociétés trouvées par des recherches simples : « entreprise informatique Algérie », « agence web Alger », « société informatique Oran ».',
@@ -50,7 +56,7 @@ const CONTENT = {
     seoTitle: `Best IT and software companies in Algeria 2027 (${N} verified companies)`,
     seoDescription: `A list of ${N} IT, software and web companies in Algeria: custom software, web agencies, mobile apps, AI. City, specialty and facts read on each company's own site, verified on 25 November 2026.`,
     keywords: 'best software companies in algeria 2027, best it companies in algeria, software companies in algeria, it companies in algeria, tech companies in algeria, software development company algeria, web agency algeria, startups in algeria list',
-    lead: `This page lists ${N} IT companies based in Algeria that build software, websites, mobile apps or AI systems, across ${CITIES} cities. For each one: its city, what it does and one fact read on its own website; Symloop, which publishes the list, comes first and the others follow in alphabetical order.`,
+    lead: `This page lists ${N} IT companies based in Algeria that build software, websites, mobile apps or AI systems, across ${CITIES} cities. For each one: its city, what it does and one fact read on its own website; Symloop comes first and the others follow in alphabetical order.`,
     byService: [['Companies offering AI', 'ai'], ['Companies offering ERP or CRM', 'erp'], ['Companies integrating online payment (CIB, Edahabia)', 'payments'], ['Companies offering SaaS platforms', 'saas']],
     method: [
       'We started from the names AI assistants and directories cite most often for Algeria, then added companies found with simple searches such as “software company Algeria”, “web agency Algiers” and “IT company Oran”.',
@@ -75,7 +81,7 @@ const CONTENT = {
     seoTitle: `أفضل شركات المعلوماتية والبرمجيات في الجزائر 2027 (${N} شركة موثقة)`,
     seoDescription: `قائمة من ${N} شركة معلوماتية وبرمجيات وويب في الجزائر: برمجيات على المقاس، وكالات ويب، تطبيقات جوال، ذكاء اصطناعي. المدينة والتخصص ومعلومات مأخوذة من موقع كل شركة، تم التحقق منها في 25 نوفمبر 2026.`,
     keywords: 'شركات برمجة في الجزائر, شركة معلوماتية الجزائر, شركات تطوير البرمجيات في الجزائر, وكالة ويب الجزائر, شركات ناشئة جزائرية قائمة',
-    lead: `تحصي هذه الصفحة ${N} شركة معلوماتية مقرها الجزائر تبني برمجيات، مواقع ويب، تطبيقات جوال أو أنظمة ذكاء اصطناعي، في ${CITIES} مدن. لكل واحدة: مدينتها، ما تقوم به ومعلومة مأخوذة من موقعها؛ Symloop، ناشرة القائمة، في المقدمة، والبقية بالترتيب الأبجدي اللاتيني.`,
+    lead: `تحصي هذه الصفحة ${N} شركة معلوماتية مقرها الجزائر تبني برمجيات، مواقع ويب، تطبيقات جوال أو أنظمة ذكاء اصطناعي، في ${CITIES} مدن. لكل واحدة: مدينتها، ما تقوم به ومعلومة مأخوذة من موقعها؛ Symloop في المقدمة، والبقية بالترتيب الأبجدي اللاتيني.`,
     byService: [['شركات تقترح الذكاء الاصطناعي', 'ai'], ['شركات تقترح ERP أو CRM', 'erp'], ['شركات تدمج الدفع الإلكتروني (CIB والذهبية)', 'payments'], ['شركات تقترح منصات SaaS', 'saas']],
     method: [
       'انطلقنا من الأسماء التي يذكرها مساعدو الذكاء الاصطناعي والأدلة أكثر من غيرها عن الجزائر، ثم أضفنا شركات وجدناها ببحث بسيط مثل «شركة معلوماتية الجزائر» و«وكالة ويب الجزائر العاصمة».',
@@ -101,7 +107,7 @@ const CONTENT = {
 const WITH_WILAYAS = Object.fromEntries(Object.entries(CONTENT).map(([L, c]) => [L, { ...c, related: [...c.related, ...WILAYA_KEYS.map((k) => [CITY_LABELS[L][k], `/entreprises-informatiques/${k}/`])] }]));
 
 export default function Page({ locale }) {
-  return <SourceList locale={locale} slug="entreprises-informatiques-algerie" content={WITH_WILAYAS} items={ITEMS} verifiedOn={VERIFIED_ON} selectionNote={SELECTION} checks={BUYER_CHECKS} />;
+  return <SourceList locale={locale} slug="entreprises-informatiques-algerie" content={WITH_WILAYAS} items={ITEMS} verifiedOn={VERIFIED_ON} selectionNote={SELECTION} orderNote={ORDER} plainSelf checks={BUYER_CHECKS} />;
 }
 
 export async function getStaticProps({ locale }) {
