@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "463",
+    slug: "application-prise-de-notes-algerie-2027-note-client-partagee-equipe-dictee-hors-ligne-recherche",
+    title: "Application prise de notes en Algérie (2027) : la note était juste, sur le mauvais téléphone",
+    subtitle: "Écrire une note ne pose plus de problème ; il faut qu'elle arrive à la personne qui doit agir, au bon moment. Des exemples construits : 40 visites et zéro à six champs obligatoires, avec 26 notes utiles pour deux champs et 6 pour six ; deux corrections de la même note sans réseau, de 3 corrections perdues à aucune ; 30 notes et quatre endroits, de 4 lues à temps à 28 ; 60 notes qui vieillissent, de 1 à 22 notes périmées selon le délai ; 24 notes et cinq groupes de lecteurs, où aucune des 32 combinaisons ne convient. Puis la dictée, l'écriture au doigt, la recherche en arabe et en français, l'IA, une fiche de note remplie, un modèle vide à copier, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "Trois phrases exactes, écrites le lundi, et un camion qui repart chargé le jeudi : la note était dans le mauvais téléphone. Comment construire une application où la note suit le client, choisit ses lecteurs et revient avant la visite.",
+    category: "Software", author: "Symloop Team", date: "2026-12-31", readTime: "40 min", featured: true,
+    tags: ["application prise de notes", "application bloc note", "logiciel prise de notes", "application de prise de note IA", "notes vocales", "notes partagées", "notes hors ligne", "fiche client"],
+    metaTitle: "Application prise de notes en Algérie (2027)",
+    metaDescription: "Application prise de notes : une note attachée au client, lue avant la visite, partagée avec les bonnes personnes, même hors ligne. Fiche vide à copier.",
+    translations: {
+      en: { title: "Note taking app in Algeria (2027): the note was right, on the wrong phone", subtitle: "Writing a note is no longer the problem; it must reach the person who has to act, at the right time. Constructed examples: 40 visits and zero to six compulsory fields, with 26 useful notes for two fields and 6 for six; two corrections of the same note made offline, from 3 corrections lost to none; 30 notes and four places, from 4 read in time to 28; 60 notes that grow old, from 1 to 22 out-of-date notes depending on the delay; 24 notes and five groups of readers, where none of the 32 combinations works. Then dictation, handwriting, search in Arabic and French, AI, a note sheet filled in, an empty template to copy, twelve situations and twelve sentences for the specification", excerpt: "Three accurate sentences written on Monday, and a truck that leaves still loaded on Thursday: the note was on the wrong phone. How to build an application where the note follows the customer, chooses its readers and comes back before the visit." },
+      ar: { title: "تطبيق ملاحظات في الجزائر (2027): الملاحظة صحيحة، لكنها في الهاتف الخطأ", subtitle: "لم تعد كتابة الملاحظة مشكلة؛ يجب أن تصل إلى من يتصرف، في الوقت المناسب. أمثلة مركّبة: 40 زيارة ومن صفر إلى ستة حقول إلزامية، مع 26 ملاحظة مفيدة لحقلين وست ملاحظات لستة حقول؛ وتصحيحان للملاحظة نفسها بلا شبكة، من ثلاثة تصحيحات ضائعة إلى لا شيء؛ و30 ملاحظة وأربعة أماكن، من أربع ملاحظات قُرئت في وقتها إلى 28 ملاحظة؛ و60 ملاحظة تتقادم، من ملاحظة واحدة فات أوانها إلى 22 ملاحظة حسب الفترة؛ و24 ملاحظة وخمس مجموعات من القرّاء، ولا تناسبها أي تركيبة من 32 تركيبة. ثم الإملاء، والكتابة بالإصبع، والبحث بالعربية والفرنسية، والذكاء الاصطناعي، وورقة ملاحظة مملوءة، ونموذج فارغ للنسخ، واثنتا عشرة حالة، واثنتا عشرة جملة لدفتر الشروط", excerpt: "ثلاث جمل دقيقة كُتبت يوم الاثنين، وشاحنة تعود بحمولتها يوم الخميس: كانت الملاحظة في الهاتف الخطأ. كيف تبني تطبيقاً تتبع فيه الملاحظة الزبون، وتختار قرّاءها، وتعود قبل الزيارة." }
+    }
+  },
+  {
     id: "462",
     slug: "application-scanner-document-algerie-2027-pdf-telephone-recto-verso-controle-dossier-client",
     title: "Application scanner document en Algérie (2027) : le PDF est parti, il manque le verso",
