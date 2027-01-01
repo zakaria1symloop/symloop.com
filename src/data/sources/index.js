@@ -124,6 +124,7 @@ export const SOURCE_PAGES = [
   { slug: 'chambres-de-commerce-algerie-liste-caci-wilayas-adresses-telephones-excel-json', verifiedOn: '2027-01-01', group: 'software', title: { fr: 'Chambres de commerce en Algérie : la CACI et les 58 chambres de wilaya', en: 'Chambers of commerce in Algeria: CACI and the 58 wilaya chambers', ar: 'غرف التجارة والصناعة في الجزائر: الغرفة الوطنية و58 غرفة ولائية' } },
   { slug: 'tribunaux-algerie-liste-cours-communes-competence-territoriale-adresses-excel-json', verifiedOn: '2027-01-01', group: 'software', title: { fr: 'Tribunaux en Algérie : le tribunal et la cour de chaque commune', en: 'Courts in Algeria: the tribunal and court for every commune', ar: 'المحاكم في الجزائر: المحكمة والمجلس القضائي لكل بلدية' } },
   { slug: 'ports-algerie-liste-codes-navires-en-rade-a-quai-adresses-telephones-excel-json', verifiedOn: '2027-01-01', group: 'software', title: { fr: 'Ports d’Algérie : codes, contacts et navires en rade', en: 'Ports in Algeria: codes, contacts and ships at anchor', ar: 'موانئ الجزائر: الرموز والعناوين والسفن الراسية' } },
+  { slug: 'distance-entre-wilayas-algerie-tableau-km-route-vol-d-oiseau-excel-pdf-json', verifiedOn: '2027-01-01', group: 'software', title: { fr: 'Distance entre les wilayas d’Algérie : tableau en km', en: 'Distances between cities in Algeria: km table', ar: 'المسافة بين ولايات الجزائر: جدول بالكيلومتر' } },
   // one page per wilaya with verified companies
   ...WILAYA_KEYS.map((k) => ({ slug: `entreprises-informatiques/${k}`, verifiedOn: verifiedOn(k), wilaya: k })),
 ];
