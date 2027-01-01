@@ -90,6 +90,7 @@ const CONTENT = {
     cta: { eyebrow: "Dites-nous combien de fiches compte votre annuaire, sous quelle forme il existe, et de quand date sa dernière vérification : nous commençons par cent appels", title: "Annuaire en PDF, fiches fausses, doublons, entreprises fermées qui restent, recherche impossible, introuvable sur Google, ou annuaire d'un métier que vous voulez lancer en Algérie depuis la France", body: "Symloop construit la plateforme d'annuaire qui correspond à votre organisation : une page par entreprise, import et dédoublonnage, revendication par code, vérification datée, recherche par activité et par wilaya, revue annuelle. Décrivez-nous vos listes, votre équipe et ce que vous attendez de l'annuaire." },
     related: { label: 'À lire aussi', items: [
       { href: L.annonces, kind: '2027', name: 'Créer un site d’annonces : dépôt, modération, fausses annonces' },
+      { href: '/chambres-de-commerce-algerie-liste-caci-wilayas-adresses-telephones-excel-json/', kind: 'Liste', name: 'Chambres de commerce en Algérie : adresses et téléphones' },
       { href: L.relation, kind: '2027', name: 'Plateforme de mise en relation : densité, vérification, paiement' },
       { href: L.recherche, kind: '2027', name: 'Recherche dans une application : arabe, français, fautes, zéro résultat' },
       { href: L.reprise, kind: '2027', name: 'Reprendre ses données : migration, nettoyage, doublons' },
@@ -164,6 +165,7 @@ const CONTENT = {
     cta: { eyebrow: "Tell us how many entries your directory has, in what form it exists, and when it was last verified: we start with one hundred calls", title: "A directory in PDF, wrong entries, duplicates, closed companies that stay, no search, nowhere on Google, or the directory of a trade you want to launch in Algeria from France", body: "Symloop builds the directory platform that fits your organisation: one page per company, import and deduplication, claiming by code, dated verification, search by activity and by wilaya, yearly review. Describe your lists, your team and what you expect from the directory." },
     related: { label: 'Also read', items: [
       { href: L.annonces, kind: '2027', name: 'Creating a classifieds site: posting, moderation, fake listings' },
+      { href: '/chambres-de-commerce-algerie-liste-caci-wilayas-adresses-telephones-excel-json/', kind: 'List', name: 'Chambers of commerce in Algeria: addresses and phones' },
       { href: L.relation, kind: '2027', name: 'Matching platform: density, verification, payment' },
       { href: L.recherche, kind: '2027', name: 'Search in an application: Arabic, French, typos, zero results' },
       { href: L.reprise, kind: '2027', name: 'Taking over your data: migration, cleaning, duplicates' },
@@ -238,6 +240,7 @@ const CONTENT = {
     cta: { eyebrow: "قولوا لنا كم بطاقة في دليلكم، في أي شكل يوجد، ومتى كان آخر تحقق منه: نبدأ بمئة اتصال", title: "دليل في ملف، بطاقات خاطئة، تكرارات، مؤسسات مغلقة تبقى، بحث مستحيل، غياب عن محركات البحث، أو دليل مهنة تريدون إطلاقه في الجزائر من فرنسا", body: "Symloop تبني منصة الدليل التي تناسب هيئتكم: صفحة لكل مؤسسة، استيراد وإزالة تكرار، مطالبة برمز، تحقق مؤرَّخ، بحث حسب النشاط والولاية، ومراجعة سنوية. صِفوا لنا قوائمكم، فريقكم، وما تنتظرونه من الدليل." },
     related: { label: 'اقرأ أيضاً', items: [
       { href: L.annonces, kind: '2027', name: 'إنشاء موقع إعلانات: الإيداع، المراقبة، والإعلانات الزائفة' },
+      { href: '/chambres-de-commerce-algerie-liste-caci-wilayas-adresses-telephones-excel-json/', kind: 'قائمة', name: 'غرف التجارة والصناعة في الجزائر: العناوين وأرقام الهاتف' },
       { href: L.relation, kind: '2027', name: 'منصة الربط: الكثافة، التحقق، والدفع' },
       { href: L.recherche, kind: '2027', name: 'البحث في تطبيق: العربية، الفرنسية، الأخطاء، وانعدام النتائج' },
       { href: L.reprise, kind: '2027', name: 'استرجاع البيانات: الترحيل، التنظيف، والتكرارات' },

@@ -1,0 +1,1754 @@
+{
+ "verified_on": "2027-01-01",
+ "source": "https://symloop.com/fr/chambres-de-commerce-algerie-liste-caci-wilayas-adresses-telephones-excel-json/",
+ "read_from": [
+  "https://www.joradp.dz/FTP/JO-FRANCAIS/2022/F2022052.pdf",
+  "https://www.caci.dz/chambre_de_commerces",
+  "https://www.commerce.gov.dz/fr/annuaires-des-chambres-de-commerce-et-d-industrie",
+  "https://bc.caci.dz/",
+  "https://www.cciaf.org/",
+  "https://algerien.ahk.de/de/kontakt",
+  "https://us-algeria.org/about-us/",
+  "https://abbc.org.uk/contact/",
+  "https://ccfranco-arabe.org/contact/",
+  "https://ghorfa.de/de/kontakt/",
+  "https://www.abcc.org.uk/contact-us/",
+  "https://www.ablcc.org/contactus",
+  "https://casci.ch/",
+  "https://cciap.pt/"
+ ],
+ "notes": [
+  "type: national, wilaya, bilateral, arab.",
+  "ministry_directory: what commerce.gov.dz gives when it differs; the page is not dated.",
+  "website_state: open, down or error on 1 January 2027.",
+  "wilayas_without_chamber: created in 2026; former_wilaya is the wilaya whose communes they took.",
+  "Private page, not an official document."
+ ],
+ "chambers": [
+  {
+   "type": "national",
+   "wilaya_code": "16",
+   "wilaya": "Alger",
+   "name_fr": "Chambre Algérienne de Commerce et d’Industrie (CACI)",
+   "name_ar": "الغرفة الجزائرية للتجارة والصناعة",
+   "country": "Algeria",
+   "address": "Palais consulaire, 6 boulevard Amilcar Cabral, place des Martyrs, BP 100, 1er Novembre, Alger 16003",
+   "phones": [
+    "+21328129596"
+   ],
+   "fax": "+21320052960",
+   "email": "infos-caci@caci.dz",
+   "website": "www.caci.dz",
+   "website_state": "open",
+   "page": "https://www.caci.dz/",
+   "ministry_directory": null
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "01",
+   "wilaya": "Adrar",
+   "name_fr": "Chambre de wilaya du Touat",
+   "name_ar": "الغرفة الولائية للتوات",
+   "country": "Algeria",
+   "address": "Cité Ouest, 50 villas, n° 48, Adrar",
+   "phones": [
+    "+21349351616"
+   ],
+   "fax": "+21349351616",
+   "email": "ccitouat@gmail.com",
+   "website": "ccitouat.com",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/5/",
+   "ministry_directory": {
+    "address": "Cité CNEP, 50 logements, villa n° 48",
+    "phones": [
+     "+21349965252"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "02",
+   "wilaya": "Chlef",
+   "name_fr": "Chambre de wilaya du Cheliff",
+   "name_ar": "الغرفة الولائية للشلف",
+   "country": "Algeria",
+   "address": "11 rue de la Résistance, Chlef",
+   "phones": [
+    "+21344358205",
+    "+21344358287"
+   ],
+   "fax": "+21344358205",
+   "email": "cci-chelif@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/6/",
+   "ministry_directory": {
+    "address": "21 rue de la Résistance",
+    "phones": [
+     "+21327775422"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "03",
+   "wilaya": "Laghouat",
+   "name_fr": "Chambre de wilaya du M’Zi",
+   "name_ar": "الغرفة الولائية لمزي",
+   "country": "Algeria",
+   "address": "Cité 38 logements, bloc A, n° 1, route nationale 1, Laghouat",
+   "phones": [
+    "+21329112623"
+   ],
+   "fax": "+21329112074",
+   "email": "cci-laghouat@hotmail.fr",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/7/",
+   "ministry_directory": {
+    "address": "Cité 38 logements, route nationale 1, BP 3309",
+    "phones": [
+     "+21329932190",
+     "+21329903248"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "04",
+   "wilaya": "Oum El Bouaghi",
+   "name_fr": "Chambre de wilaya de Sidi R’Ghiss",
+   "name_ar": "الغرفة الولائية لسيدي رغيس",
+   "country": "Algeria",
+   "address": "Cité Ennasr, Oum El Bouaghi",
+   "phones": [],
+   "fax": null,
+   "email": "cci-sidirghis@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/8/",
+   "ministry_directory": {
+    "address": "Cité Ennasr",
+    "phones": [
+     "+21332421752",
+     "+21332422226"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "05",
+   "wilaya": "Batna",
+   "name_fr": "Chambre de wilaya des Aurès",
+   "name_ar": "الغرفة الولائية للأوراس",
+   "country": "Algeria",
+   "address": "Cité 1000 logements AADL, Bouzorane, Batna",
+   "phones": [
+    "+21333281616"
+   ],
+   "fax": "+21333281650",
+   "email": "cc-aures@caci.dz",
+   "website": "www.cci-aures.dz",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/9/",
+   "ministry_directory": {
+    "address": "Rue Mohamed Sabah Benabbes",
+    "phones": [
+     "+21333804537"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "06",
+   "wilaya": "Béjaïa",
+   "name_fr": "Chambre de wilaya de la Soummam",
+   "name_ar": "الغرفة الولائية للصومام",
+   "country": "Algeria",
+   "address": "Bloc administratif Hocine Aït Ahmed, rue de la Liberté, Béjaïa",
+   "phones": [
+    "+21334129801"
+   ],
+   "fax": "+21334129800",
+   "email": "ccisoummam06@gmail.com",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/10/",
+   "ministry_directory": {
+    "address": "Bloc administratif",
+    "phones": [
+     "+21334211405"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "07",
+   "wilaya": "Biskra",
+   "name_fr": "Chambre de wilaya des Zibans",
+   "name_ar": "الغرفة الولائية للزيبان",
+   "country": "Algeria",
+   "address": "2 rue Khamela Ibrahim, BP 1647 RP, Biskra",
+   "phones": [
+    "+21333520742"
+   ],
+   "fax": "+21333520742",
+   "email": "cci-zibans@caci.dz",
+   "website": "www.ccideszibans.dz",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/11/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21333741742"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "08",
+   "wilaya": "Béchar",
+   "name_fr": "Chambre de wilaya de la Saoura",
+   "name_ar": "الغرفة الولائية للساورة",
+   "country": "Algeria",
+   "address": "Rue Colonel Lotfi, 68 logements, n° 16, Béchar",
+   "phones": [
+    "+21349235480"
+   ],
+   "fax": "+21349235481",
+   "email": "cci-saoura@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/12/",
+   "ministry_directory": {
+    "address": "68 logements, n° 20, rue Colonel Lotfi, BP 58",
+    "phones": [
+     "+21340801720"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "09",
+   "wilaya": "Blida",
+   "name_fr": "Chambre de wilaya de la Mitidja",
+   "name_ar": "الغرفة الولائية للمتيجة",
+   "country": "Algeria",
+   "address": "Boulevard Colonel Lotfi, Blida",
+   "phones": [
+    "+21325215518"
+   ],
+   "fax": "+21325215528",
+   "email": "cci-mitidja@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/13/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21325414959"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "10",
+   "wilaya": "Bouira",
+   "name_fr": "Chambre de wilaya de Tikjda",
+   "name_ar": "الغرفة الولائية لتيكجدة",
+   "country": "Algeria",
+   "address": "Cité 130 logements, bâtiment 7, n° 2, Bouira",
+   "phones": [
+    "+21326739130",
+    "+21326739140",
+    "+21326739191"
+   ],
+   "fax": "+21326739130",
+   "email": "cci-tikjda@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/14/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21326938181",
+     "+21326934439"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "11",
+   "wilaya": "Tamanghasset",
+   "name_fr": "Chambre de wilaya du Hoggar",
+   "name_ar": "الغرفة الولائية للهقار",
+   "country": "Algeria",
+   "address": "Centre commercial de la wilaya, avenue du 1er Novembre, Ksar El Fougani, Tamanghasset",
+   "phones": [
+    "+21329311390",
+    "+21329311392"
+   ],
+   "fax": "+21329311390",
+   "email": "cci-hoggar@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/15/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21329342710"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "12",
+   "wilaya": "Tébessa",
+   "name_fr": "Chambre de wilaya des Némemchas",
+   "name_ar": "الغرفة الولائية للنمامشة",
+   "country": "Algeria",
+   "address": "Cité de la commune, ex-daïra, route de la wilaya, Tébessa",
+   "phones": [
+    "+21337562362"
+   ],
+   "fax": "+21337562362",
+   "email": "cci-nememchas@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/16/",
+   "ministry_directory": {
+    "address": "Route de Constantine",
+    "phones": [
+     "+21337493967"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "13",
+   "wilaya": "Tlemcen",
+   "name_fr": "Chambre de wilaya de la Tafna",
+   "name_ar": "الغرفة الولائية للتافنة",
+   "country": "Algeria",
+   "address": "1 avenue El Yebdri Mansour, Tlemcen",
+   "phones": [
+    "+21343411206"
+   ],
+   "fax": "+21343411207",
+   "email": "cci-tafna@caci.dz",
+   "website": "www.ccitafna.dz",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/4/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21343208118"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "14",
+   "wilaya": "Tiaret",
+   "name_fr": "Chambre de wilaya du Sersou",
+   "name_ar": "الغرفة الولائية لسرسو",
+   "country": "Algeria",
+   "address": null,
+   "phones": [],
+   "fax": null,
+   "email": null,
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/17/",
+   "ministry_directory": {
+    "address": "2 rue Bouabdelli Bouabdellah, BP 442, Tiaret",
+    "phones": [
+     "+21346417254"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "15",
+   "wilaya": "Tizi Ouzou",
+   "name_fr": "Chambre de wilaya du Djurdjura",
+   "name_ar": "الغرفة الولائية لجرجرة",
+   "country": "Algeria",
+   "address": "Rue Haddadou Mohammed Arezki, côté marché couvert, centre-ville, Tizi Ouzou",
+   "phones": [
+    "+21326197526"
+   ],
+   "fax": "+21326197525",
+   "email": "cci-djurdjura@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/18/",
+   "ministry_directory": {
+    "address": "16 rue des Frères Atmene, BP 450",
+    "phones": [
+     "+21326201837",
+     "+21326227363"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "16",
+   "wilaya": "Alger",
+   "name_fr": "Chambre de wilaya de Mezghena",
+   "name_ar": "الغرفة الولائية لمزغنى",
+   "country": "Algeria",
+   "address": "32 rue Capitaine Menani, ex-Meissonier, Alger",
+   "phones": [],
+   "fax": null,
+   "email": "contact@cci-mezghena.dz",
+   "website": "www.cci-mezghena.dz",
+   "website_state": "open",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/2/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21321665895"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "17",
+   "wilaya": "Djelfa",
+   "name_fr": "Chambre de wilaya de Ouled Nail",
+   "name_ar": "الغرفة الولائية لأولاد نايل",
+   "country": "Algeria",
+   "address": "Cité Mohamed Boudiaf, bâtiment 04/41, Djelfa",
+   "phones": [
+    "+21327923426"
+   ],
+   "fax": "+21327923426",
+   "email": "cciondjelfa@yahoo.fr",
+   "website": "cciondjelfa.com",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/19/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21327876832"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "18",
+   "wilaya": "Jijel",
+   "name_fr": "Chambre de wilaya d’Igilgili",
+   "name_ar": "الغرفة الولائية لإيجيلجلي",
+   "country": "Algeria",
+   "address": "Avenue Emir Abdelkader, BP 39, Jijel",
+   "phones": [
+    "+21334475145"
+   ],
+   "fax": "+21334475145",
+   "email": "cci.jijel@gmail.com",
+   "website": "www.ccijijel.com",
+   "website_state": "open",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/20/",
+   "ministry_directory": null
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "19",
+   "wilaya": "Sétif",
+   "name_fr": "Chambre de wilaya d’El Hidhab",
+   "name_ar": "الغرفة الولائية للهضاب",
+   "country": "Algeria",
+   "address": "Cité 1er Novembre 1954, Sétif 19000",
+   "phones": [
+    "+21336452289"
+   ],
+   "fax": "+21336452290",
+   "email": "cci-elhidhab@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/21/",
+   "ministry_directory": {
+    "address": "15 avenue du 8 Mai 1945",
+    "phones": [
+     "+21336915202"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "20",
+   "wilaya": "Saïda",
+   "name_fr": "Chambre de wilaya d’El-Ogbane",
+   "name_ar": "الغرفة الولائية للعقبان",
+   "country": "Algeria",
+   "address": "Rue des Frères Fatmi, BP 188, Saïda",
+   "phones": [
+    "+21348411415"
+   ],
+   "fax": "+21348412923",
+   "email": "cci.saida@gmail.com",
+   "website": "www.cci-elogbane.dz",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/22/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21348515415",
+     "+21348515858"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "21",
+   "wilaya": "Skikda",
+   "name_fr": "Chambre de wilaya du Saf-Saf",
+   "name_ar": "الغرفة الولائية للصفصاف",
+   "country": "Algeria",
+   "address": "12 rue Mahmoud Nafir, Skikda",
+   "phones": [
+    "+21338764725"
+   ],
+   "fax": "+21338752426",
+   "email": "skikda.ccisafsaf@hotmail.com",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/23/",
+   "ministry_directory": {
+    "address": "12 rue Mohamed Hafir",
+    "phones": [
+     "+21338752426"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "22",
+   "wilaya": "Sidi Bel Abbès",
+   "name_fr": "Chambre de wilaya de la Mekerra",
+   "name_ar": "الغرفة الولائية للمكرة",
+   "country": "Algeria",
+   "address": "4 boulevard Colonel Amirouche, Sidi Bel Abbès",
+   "phones": [
+    "+21348742077"
+   ],
+   "fax": "+21348742076",
+   "email": "ccimekerra@gmail.com",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/24/",
+   "ministry_directory": {
+    "address": "12 boulevard Colonel Amirouche",
+    "phones": [
+     "+21348544643"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "23",
+   "wilaya": "Annaba",
+   "name_fr": "Chambre de wilaya de la Seybousse",
+   "name_ar": "الغرفة الولائية لسيبوس",
+   "country": "Algeria",
+   "address": "Palais consulaire, place Mohamed Belouizdad, BP 244, Annaba",
+   "phones": [
+    "+21338454200"
+   ],
+   "fax": "+21338454200",
+   "email": "cci-seybouse@caci.dz",
+   "website": "www.cci-seybouse.com",
+   "website_state": "error",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/25/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21338862723"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "24",
+   "wilaya": "Guelma",
+   "name_fr": "Chambre de wilaya de Mermoura",
+   "name_ar": "الغرفة الولائية لمرمورة",
+   "country": "Algeria",
+   "address": "Faubourg Mebarki Saïd, Guelma",
+   "phones": [
+    "+21337145414"
+   ],
+   "fax": "+21337145414",
+   "email": "cci-mermora@caci.dz",
+   "website": "cci-mermoura.dz",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/26/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21337261394"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "25",
+   "wilaya": "Constantine",
+   "name_fr": "Chambre de wilaya du Rhummel",
+   "name_ar": "الغرفة الولائية للرمال",
+   "country": "Algeria",
+   "address": "6 rue du 26 Novembre 1974, BP 394, Constantine",
+   "phones": [
+    "+21339387670",
+    "+21339387671"
+   ],
+   "fax": "+21339387672",
+   "email": "cci-rhumel@caci.dz",
+   "website": "www.cci-rhummel.dz",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/27/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21331935923",
+     "+21331931965"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "26",
+   "wilaya": "Médéa",
+   "name_fr": "Chambre de wilaya du Titteri",
+   "name_ar": "الغرفة الولائية للتيتري",
+   "country": "Algeria",
+   "address": "2 rue des Frères Benterkia, BP 711, Médéa",
+   "phones": [
+    "+21325743114",
+    "+21325743109"
+   ],
+   "fax": "+21325743112",
+   "email": "cci-titteri@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/28/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21325585328"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "27",
+   "wilaya": "Mostaganem",
+   "name_fr": "Chambre de wilaya du Dahra",
+   "name_ar": "الغرفة الولائية للظهرة",
+   "country": "Algeria",
+   "address": "Palais consulaire, 1 avenue Benyahia Belkacem, Mostaganem",
+   "phones": [
+    "+21345413041"
+   ],
+   "fax": "+21345413040",
+   "email": "cci-dahra@caci.dz",
+   "website": "ccidahra.com",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/29/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21345216709"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "28",
+   "wilaya": "M’Sila",
+   "name_fr": "Chambre de wilaya d’El Hodna",
+   "name_ar": "الغرفة الولائية للحضنة",
+   "country": "Algeria",
+   "address": "Centre commercial, BP 461, M’Sila 28000",
+   "phones": [
+    "+21330641019"
+   ],
+   "fax": "+21330641019",
+   "email": "ccihodna@gmail.com",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/30/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21335555354"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "29",
+   "wilaya": "Mascara",
+   "name_fr": "Chambre de wilaya des Béni Chougrane",
+   "name_ar": "الغرفة الولائية لبني شقران",
+   "country": "Algeria",
+   "address": "Rue du 1er Novembre 1954, Mascara 29000",
+   "phones": [
+    "+21345722851"
+   ],
+   "fax": "+21345722852",
+   "email": "ccibenichougrane@gmail.com",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/31/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21345816263"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "30",
+   "wilaya": "Ouargla",
+   "name_fr": "Chambre de wilaya des Oasis",
+   "name_ar": "الغرفة الولائية للواحات",
+   "country": "Algeria",
+   "address": "Centre commercial, Ouargla",
+   "phones": [
+    "+21329703017"
+   ],
+   "fax": "+21329701522",
+   "email": "cci.oasis@caci.dz",
+   "website": "www.ccioasis-dz.com",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/32/",
+   "ministry_directory": {
+    "address": "Rue Larbi Moulay, ex-centre artisanal, BP 448",
+    "phones": [
+     "+21320908495",
+     "+21329761185",
+     "+21320923636"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "31",
+   "wilaya": "Oran",
+   "name_fr": "Chambre de wilaya de l’Oranie",
+   "name_ar": "الغرفة الولائية لناحية وهران",
+   "country": "Algeria",
+   "address": "8 boulevard de la Soummam, Oran",
+   "phones": [],
+   "fax": "+21341361063",
+   "email": "cci-oranie@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/33/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21341290118",
+     "+21341293742",
+     "+21341295433"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "32",
+   "wilaya": "El Bayadh",
+   "name_fr": "Chambre de wilaya de Ksal",
+   "name_ar": "الغرفة الولائية للكسال",
+   "country": "Algeria",
+   "address": "1 rue Bouafia Brahim, Ras El Aïn, El Bayadh",
+   "phones": [
+    "+21349612947"
+   ],
+   "fax": "+21349612949",
+   "email": "cci-ksal@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/34/",
+   "ministry_directory": {
+    "address": "Cité administrative",
+    "phones": [
+     "+21349813364"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "33",
+   "wilaya": "Illizi",
+   "name_fr": "Chambre de wilaya du Tassili",
+   "name_ar": "الغرفة الولائية للطاسيلي",
+   "country": "Algeria",
+   "address": null,
+   "phones": [],
+   "fax": null,
+   "email": null,
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/35/",
+   "ministry_directory": {
+    "address": "Direction du commerce de la wilaya, Illizi",
+    "phones": [
+     "+21329422037",
+     "+21329421317"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "34",
+   "wilaya": "Bordj Bou Arréridj",
+   "name_fr": "Chambre de wilaya des Bibans",
+   "name_ar": "الغرفة الولائية للبيبان",
+   "country": "Algeria",
+   "address": "Ancien siège de la wilaya, Bordj Bou Arréridj",
+   "phones": [
+    "+21335748305"
+   ],
+   "fax": "+21335748306",
+   "email": "cci-bibans@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/36/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21335687586"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "35",
+   "wilaya": "Boumerdès",
+   "name_fr": "Chambre de wilaya du Sahel",
+   "name_ar": "الغرفة الولائية للساحل",
+   "country": "Algeria",
+   "address": "Cité 392 logements, bâtiment 18, BP 33M, Boumerdès",
+   "phones": [
+    "+21324797270",
+    "+21324797269"
+   ],
+   "fax": "+21324797270",
+   "email": "cci-sahel@caci.dz",
+   "website": "www.cci-sahel.dz",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/3/",
+   "ministry_directory": null
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "36",
+   "wilaya": "El Tarf",
+   "name_fr": "Chambre de wilaya d’El-Mardjane",
+   "name_ar": "الغرفة الولائية للمرجان",
+   "country": "Algeria",
+   "address": "Cité Laabidi Ramdane, ex-166 logements, El Tarf",
+   "phones": [
+    "+21338302925",
+    "+21338302926"
+   ],
+   "fax": "+21338302925",
+   "email": "cci-elmordjane@caci.dz",
+   "website": "www.cci-eltarf.dz",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/37/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21338602926"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "37",
+   "wilaya": "Tindouf",
+   "name_fr": "Chambre de wilaya de Tafagoumt",
+   "name_ar": "الغرفة الولائية لتفاقومت",
+   "country": "Algeria",
+   "address": null,
+   "phones": [],
+   "fax": null,
+   "email": "ccitindouf37@gmail.com",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/38/",
+   "ministry_directory": {
+    "address": "Bloc administratif, 50 bureaux, Tindouf",
+    "phones": [
+     "+21349938009"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "38",
+   "wilaya": "Tissemsilt",
+   "name_fr": "Chambre de wilaya du Ouarsenis",
+   "name_ar": "الغرفة الولائية للونشريس",
+   "country": "Algeria",
+   "address": null,
+   "phones": [],
+   "fax": null,
+   "email": null,
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/39/",
+   "ministry_directory": {
+    "address": "Direction du commerce de la wilaya, Tissemsilt",
+    "phones": [
+     "+21346479342"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "39",
+   "wilaya": "El Oued",
+   "name_fr": "Chambre de wilaya du Souf",
+   "name_ar": "الغرفة الولائية للسوف",
+   "country": "Algeria",
+   "address": "Cité du 8 Mai 1945, El Oued",
+   "phones": [
+    "+21332123560"
+   ],
+   "fax": "+21332123561",
+   "email": "cci-souf@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/40/",
+   "ministry_directory": {
+    "address": "Cité 400 logements, BP 555",
+    "phones": [
+     "+21332246854"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "40",
+   "wilaya": "Khenchela",
+   "name_fr": "Chambre de wilaya de Chelia",
+   "name_ar": "الغرفة الولائية للشيلية",
+   "country": "Algeria",
+   "address": null,
+   "phones": [],
+   "fax": null,
+   "email": null,
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/41/",
+   "ministry_directory": {
+    "address": "Rue Abdelhamid Ben Badis, Khenchela",
+    "phones": [
+     "+21332324712"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "41",
+   "wilaya": "Souk Ahras",
+   "name_fr": "Chambre de wilaya de la Medjarda",
+   "name_ar": "الغرفة الولائية لمجاردة",
+   "country": "Algeria",
+   "address": "Cité Kouicem Abdelhak, n° 2, Souk Ahras",
+   "phones": [
+    "+21337732626"
+   ],
+   "fax": "+21337732525",
+   "email": "ccimdz@gmail.com",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/42/",
+   "ministry_directory": {
+    "address": "Cité du 26 Avril 1958 (Chaabani), bâtiment 17, bloc 1",
+    "phones": [
+     "+21337352403"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "42",
+   "wilaya": "Tipaza",
+   "name_fr": "Chambre de wilaya du Chenoua",
+   "name_ar": "الغرفة الولائية للشنوة",
+   "country": "Algeria",
+   "address": "Cité 60 logements participatifs, Tipaza",
+   "phones": [
+    "+21324370100"
+   ],
+   "fax": "+21324370100",
+   "email": "contact.ccichenoua42@gmail.com",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/43/",
+   "ministry_directory": {
+    "address": "Direction du commerce de la wilaya",
+    "phones": [
+     "+21324478123"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "43",
+   "wilaya": "Mila",
+   "name_fr": "Chambre de wilaya de Béni Haroun",
+   "name_ar": "الغرفة الولائية لبني هارون",
+   "country": "Algeria",
+   "address": "Cité Boutout, Mila",
+   "phones": [
+    "+21331473356"
+   ],
+   "fax": "+21331473357",
+   "email": "ccommila@yahoo.fr",
+   "website": "www.cci-beniharoun.com",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/44/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21331576844",
+     "+21331576846"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "44",
+   "wilaya": "Aïn Defla",
+   "name_fr": "Chambre de wilaya du Zaccar",
+   "name_ar": "الغرفة الولائية للزكار",
+   "country": "Algeria",
+   "address": "Cité administrative, boulevard du 19 Mars, Aïn Defla",
+   "phones": [
+    "+21327504578"
+   ],
+   "fax": "+21327504578",
+   "email": "ccizaccar44@yahoo.fr",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/45/",
+   "ministry_directory": {
+    "address": "Cité 142 logements",
+    "phones": [
+     "+21327602125"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "45",
+   "wilaya": "Naâma",
+   "name_fr": "Chambre de wilaya d’Essouhoub",
+   "name_ar": "الغرفة الولائية للسهوب",
+   "country": "Algeria",
+   "address": "Rue Derbal Lairedj, Naâma",
+   "phones": [
+    "+21349590174"
+   ],
+   "fax": "+21349590174",
+   "email": "cciessouhoub45@gmail.com",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/46/",
+   "ministry_directory": {
+    "address": "Rue Benmostefa Tahar, centre-ville, Mecheria",
+    "phones": [
+     "+21349774328"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "46",
+   "wilaya": "Aïn Témouchent",
+   "name_fr": "Chambre de wilaya de la Sufat",
+   "name_ar": "الغرفة الولائية للسوفات",
+   "country": "Algeria",
+   "address": "Rue Mohamed Khemisti, BP 130, Aïn Témouchent",
+   "phones": [
+    "+21343787797"
+   ],
+   "fax": "+21343787798",
+   "email": "cci-sufat@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/47/",
+   "ministry_directory": {
+    "address": "Cité administrative des 1000 logements, BP 130",
+    "phones": [
+     "+21343603175"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "47",
+   "wilaya": "Ghardaïa",
+   "name_fr": "Chambre de wilaya du M’Zab",
+   "name_ar": "الغرفة الولائية لميزاب",
+   "country": "Algeria",
+   "address": "25 avenue du 1er Novembre, BP 5180, Ghardaïa",
+   "phones": [],
+   "fax": null,
+   "email": "cci-mzab@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/48/",
+   "ministry_directory": {
+    "address": null,
+    "phones": [
+     "+21329837745"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "48",
+   "wilaya": "Relizane",
+   "name_fr": "Chambre de wilaya de la Mina",
+   "name_ar": "الغرفة الولائية لمينة",
+   "country": "Algeria",
+   "address": "Rue Mohamed Khemisti, ancien siège de la wilaya, Relizane",
+   "phones": [
+    "+21346715347"
+   ],
+   "fax": "+21346715347",
+   "email": "cci-mina@caci.dz",
+   "website": "www.cci-mina.dz",
+   "website_state": "down",
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/49/",
+   "ministry_directory": {
+    "address": "Cité Intissar, 34 logements, bâtiment B, n° 4",
+    "phones": [
+     "+21346923115"
+    ]
+   }
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "49",
+   "wilaya": "Timimoun",
+   "name_fr": "Chambre de wilaya du Gourara",
+   "name_ar": "الغرفة الولائية لقورارة",
+   "country": "Algeria",
+   "address": null,
+   "phones": [],
+   "fax": null,
+   "email": null,
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/54/",
+   "ministry_directory": null
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "50",
+   "wilaya": "Bordj Badji Mokhtar",
+   "name_fr": "Chambre de wilaya de Tanezrouft",
+   "name_ar": "الغرفة الولائية لتنزروفت",
+   "country": "Algeria",
+   "address": null,
+   "phones": [],
+   "fax": null,
+   "email": null,
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/59/",
+   "ministry_directory": null
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "51",
+   "wilaya": "Ouled Djellal",
+   "name_fr": "Chambre de wilaya de Ouled Djellal",
+   "name_ar": "الغرفة الولائية لأولاد جلال",
+   "country": "Algeria",
+   "address": null,
+   "phones": [],
+   "fax": null,
+   "email": null,
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/52/",
+   "ministry_directory": null
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "52",
+   "wilaya": "Béni Abbès",
+   "name_fr": "Chambre de wilaya de Djaouharat Saoura",
+   "name_ar": "الغرفة الولائية لجوهرة الساورة",
+   "country": "Algeria",
+   "address": null,
+   "phones": [],
+   "fax": null,
+   "email": null,
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/53/",
+   "ministry_directory": null
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "53",
+   "wilaya": "In Salah",
+   "name_fr": "Chambre de wilaya de Tidikelt",
+   "name_ar": "الغرفة الولائية لتيديكلت",
+   "country": "Algeria",
+   "address": "Centre-ville, In Salah",
+   "phones": [
+    "+21329366800"
+   ],
+   "fax": "+21329366800",
+   "email": "ccitinsalah@gmail.com",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/57/",
+   "ministry_directory": null
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "54",
+   "wilaya": "In Guezzam",
+   "name_fr": "Chambre de wilaya du Tamesna",
+   "name_ar": "الغرفة الولائية لتامسنا",
+   "country": "Algeria",
+   "address": "Abaleq, In Guezzam",
+   "phones": [],
+   "fax": null,
+   "email": "cci-tamesna@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/58/",
+   "ministry_directory": null
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "55",
+   "wilaya": "Touggourt",
+   "name_fr": "Chambre de wilaya de Oued Righ",
+   "name_ar": "الغرفة الولائية لوادي ريغ",
+   "country": "Algeria",
+   "address": "Rue du 8 Mai 1945, centre-ville, Touggourt",
+   "phones": [
+    "+21329662064"
+   ],
+   "fax": "+21329662064",
+   "email": "cci-ouedrigh@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/55/",
+   "ministry_directory": null
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "56",
+   "wilaya": "Djanet",
+   "name_fr": "Chambre de wilaya de Djanet Tassili N’Ajjer",
+   "name_ar": "الغرفة الولائية لجانت تاسيلي ن ازجر",
+   "country": "Algeria",
+   "address": null,
+   "phones": [],
+   "fax": null,
+   "email": null,
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/56/",
+   "ministry_directory": null
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "57",
+   "wilaya": "El M’Ghaier",
+   "name_fr": "Chambre de wilaya de Wahat Righ",
+   "name_ar": "الغرفة الولائية لواحات ريغ",
+   "country": "Algeria",
+   "address": "Cité du 5 Juillet, El M’Ghaier 57000",
+   "phones": [],
+   "fax": null,
+   "email": "cci-oasisrigh@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/50/",
+   "ministry_directory": null
+  },
+  {
+   "type": "wilaya",
+   "wilaya_code": "58",
+   "wilaya": "El Meniaâ",
+   "name_fr": "Chambre de wilaya Wouroud",
+   "name_ar": "الغرفة الولائية للورود",
+   "country": "Algeria",
+   "address": "Djanane El Bailike Belaïd, El Meniaâ",
+   "phones": [],
+   "fax": null,
+   "email": "cci-alworoud@caci.dz",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.caci.dz/fr/chambre_de_commerce/51/",
+   "ministry_directory": null
+  },
+  {
+   "type": "bilateral",
+   "wilaya_code": null,
+   "wilaya": null,
+   "name_fr": "Chambre de Commerce et d’Industrie Algéro-Française (CCIAF)",
+   "name_ar": null,
+   "country": "France",
+   "address": "Villa Malglaive, 1 rue du Professeur Vincent, Telemly, Alger",
+   "phones": [
+    "+21323985000"
+   ],
+   "fax": null,
+   "email": "cciaf@cciaf.org",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.cciaf.org/",
+   "ministry_directory": null
+  },
+  {
+   "type": "bilateral",
+   "wilaya_code": null,
+   "wilaya": null,
+   "name_fr": "Deutsch-Algerische Industrie- und Handelskammer (AHK Algerien)",
+   "name_ar": null,
+   "country": "Germany",
+   "address": "4 Chemin Al Bakri, Dar Nour Sadek, Ben Aknoun, 16028 Alger",
+   "phones": [
+    "+213561680145"
+   ],
+   "fax": null,
+   "email": "info@ahk-algerie.org",
+   "website": null,
+   "website_state": null,
+   "page": "https://algerien.ahk.de/de/kontakt",
+   "ministry_directory": null
+  },
+  {
+   "type": "bilateral",
+   "wilaya_code": null,
+   "wilaya": null,
+   "name_fr": "US-Algeria Business Council (USABC)",
+   "name_ar": null,
+   "country": "United States",
+   "address": "3 Chemin Mohamed Drareni, Hydra, Alger",
+   "phones": [
+    "+21321592010"
+   ],
+   "fax": null,
+   "email": "info@us-algeria.org",
+   "website": null,
+   "website_state": null,
+   "page": "https://us-algeria.org/about-us/",
+   "ministry_directory": null
+  },
+  {
+   "type": "bilateral",
+   "wilaya_code": null,
+   "wilaya": null,
+   "name_fr": "Algeria British Business Council (ABBC)",
+   "name_ar": null,
+   "country": "United Kingdom",
+   "address": "3 Chemin Mohamed Drareni, Hydra, Alger",
+   "phones": [],
+   "fax": null,
+   "email": "office@abbc.org.uk",
+   "website": null,
+   "website_state": null,
+   "page": "https://abbc.org.uk/contact/",
+   "ministry_directory": null
+  },
+  {
+   "type": "arab",
+   "wilaya_code": null,
+   "wilaya": null,
+   "name_fr": "Chambre de Commerce Franco-Arabe (CCFA)",
+   "name_ar": null,
+   "country": "France",
+   "address": "250 bis boulevard Saint-Germain, 75007 Paris",
+   "phones": [
+    "+33145532012"
+   ],
+   "fax": null,
+   "email": "info@ccfranco-arabe.org",
+   "website": null,
+   "website_state": null,
+   "page": "https://ccfranco-arabe.org/contact/",
+   "ministry_directory": null
+  },
+  {
+   "type": "arab",
+   "wilaya_code": null,
+   "wilaya": null,
+   "name_fr": "Ghorfa Arab-German Chamber of Commerce and Industry",
+   "name_ar": null,
+   "country": "Germany",
+   "address": "Epiphanienweg 6, 14059 Berlin",
+   "phones": [
+    "+493027890711"
+   ],
+   "fax": null,
+   "email": "ghorfa@ghorfa.de",
+   "website": null,
+   "website_state": null,
+   "page": "https://ghorfa.de/de/kontakt/",
+   "ministry_directory": null
+  },
+  {
+   "type": "arab",
+   "wilaya_code": null,
+   "wilaya": null,
+   "name_fr": "Arab British Chamber of Commerce (ABCC)",
+   "name_ar": null,
+   "country": "United Kingdom",
+   "address": "3rd Floor, Landmark, 2 Portman Street, London W1H 6DU",
+   "phones": [
+    "+442072354363"
+   ],
+   "fax": null,
+   "email": "info@abcc.org.uk",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.abcc.org.uk/contact-us/",
+   "ministry_directory": null
+  },
+  {
+   "type": "arab",
+   "wilaya_code": null,
+   "wilaya": null,
+   "name_fr": "Arab-Belgian-Luxembourg Chamber of Commerce (ABLCC)",
+   "name_ar": null,
+   "country": "Belgium and Luxembourg",
+   "address": "Rue Mignot Delstanche 60, 1050 Ixelles",
+   "phones": [
+    "+3223448204"
+   ],
+   "fax": null,
+   "email": "info@ablcc.org",
+   "website": null,
+   "website_state": null,
+   "page": "https://www.ablcc.org/contactus",
+   "ministry_directory": null
+  },
+  {
+   "type": "arab",
+   "wilaya_code": null,
+   "wilaya": null,
+   "name_fr": "The Arab-Swiss Chamber of Commerce and Industry (CASCI)",
+   "name_ar": null,
+   "country": "Switzerland",
+   "address": "Chemin des Mines 2, 1202 Geneva",
+   "phones": [
+    "+41767861013"
+   ],
+   "fax": null,
+   "email": "arabswisscham@casci.ch",
+   "website": null,
+   "website_state": null,
+   "page": "https://casci.ch/",
+   "ministry_directory": null
+  },
+  {
+   "type": "arab",
+   "wilaya_code": null,
+   "wilaya": null,
+   "name_fr": "Câmara de Comércio e Indústria Árabe-Portuguesa (CCIAP)",
+   "name_ar": null,
+   "country": "Portugal",
+   "address": "Avenida Fontes Pereira de Melo 19, 8º Dto., 1050-116 Lisboa",
+   "phones": [
+    "+351213138100"
+   ],
+   "fax": null,
+   "email": "info@cciap.pt",
+   "website": null,
+   "website_state": null,
+   "page": "https://cciap.pt/",
+   "ministry_directory": null
+  }
+ ],
+ "business_councils": [
+  {
+   "country": "Romania",
+   "country_fr": "Roumanie",
+   "page": "https://bc.caci.dz/business2/5/conseil-daffaires-algero-roumain"
+  },
+  {
+   "country": "Belgium",
+   "country_fr": "Belgique",
+   "page": "https://bc.caci.dz/business2/9/conseil-daffaires-algero-belge"
+  },
+  {
+   "country": "Portugal",
+   "country_fr": "Portugal",
+   "page": "https://bc.caci.dz/business2/11/conseil-daffaires-algero-portugais"
+  },
+  {
+   "country": "Italy",
+   "country_fr": "Italie",
+   "page": "https://bc.caci.dz/business2/12/conseil-daffaires-algero-italien"
+  },
+  {
+   "country": "Russia",
+   "country_fr": "Russie",
+   "page": "https://bc.caci.dz/business2/13/conseil-daffaires-algero-russe"
+  },
+  {
+   "country": "Greece",
+   "country_fr": "Grèce",
+   "page": "https://bc.caci.dz/business2/17/conseil-daffaires-algero-hellenique"
+  },
+  {
+   "country": "Hungary",
+   "country_fr": "Hongrie",
+   "page": "https://bc.caci.dz/business2/21/conseil-daffaires-algero-hongrois"
+  },
+  {
+   "country": "Poland",
+   "country_fr": "Pologne",
+   "page": "https://bc.caci.dz/business2/22/conseil-daffaires-algero-polonais"
+  },
+  {
+   "country": "Ukraine",
+   "country_fr": "Ukraine",
+   "page": "https://bc.caci.dz/business2/26/conseil-daffaires-algero-ukrainien"
+  },
+  {
+   "country": "Croatia",
+   "country_fr": "Croatie",
+   "page": "https://bc.caci.dz/business2/30/conseil-daffaires-algero-croate"
+  },
+  {
+   "country": "Brazil",
+   "country_fr": "Brésil",
+   "page": "https://bc.caci.dz/business2/8/conseil-daffaires-algero-bresilien"
+  },
+  {
+   "country": "Cuba",
+   "country_fr": "Cuba",
+   "page": "https://bc.caci.dz/business2/23/conseil-daffaires-algero-cubain"
+  },
+  {
+   "country": "South Korea",
+   "country_fr": "Corée du Sud",
+   "page": "https://bc.caci.dz/business2/1/conseil-des-affaires-algero-sud-coreen"
+  },
+  {
+   "country": "Jordan",
+   "country_fr": "Jordanie",
+   "page": "https://bc.caci.dz/business2/2/conseil-des-affaires-algero-jordanien"
+  },
+  {
+   "country": "India",
+   "country_fr": "Inde",
+   "page": "https://bc.caci.dz/business2/3/conseil-daffaires-algero-indien"
+  },
+  {
+   "country": "Saudi Arabia",
+   "country_fr": "Arabie saoudite",
+   "page": "https://bc.caci.dz/business2/4/conseil-daffaires-algero-saoudien"
+  },
+  {
+   "country": "Indonesia",
+   "country_fr": "Indonésie",
+   "page": "https://bc.caci.dz/business2/6/conseil-daffaires-algero-indonesien"
+  },
+  {
+   "country": "Lebanon",
+   "country_fr": "Liban",
+   "page": "https://bc.caci.dz/business2/7/conseil-daffaires-algero-libanais"
+  },
+  {
+   "country": "Oman",
+   "country_fr": "Oman",
+   "page": "https://bc.caci.dz/business2/14/conseil-daffaires-algero-omanais"
+  },
+  {
+   "country": "Syria",
+   "country_fr": "Syrie",
+   "page": "https://bc.caci.dz/business2/15/conseil-daffaires-algero-syrien"
+  },
+  {
+   "country": "United Arab Emirates",
+   "country_fr": "Émirats arabes unis",
+   "page": "https://bc.caci.dz/business2/16/conseil-daffaires-algero-emirati"
+  },
+  {
+   "country": "Pakistan",
+   "country_fr": "Pakistan",
+   "page": "https://bc.caci.dz/business2/32/conseil-daffaires-algero-pakistanais"
+  },
+  {
+   "country": "Qatar",
+   "country_fr": "Qatar",
+   "page": "https://bc.caci.dz/business2/39/conseil-daffaires-algero-qatari"
+  },
+  {
+   "country": "Iran",
+   "country_fr": "Iran",
+   "page": "https://bc.caci.dz/business2/40/conseil-daffaires-algero-iranien"
+  },
+  {
+   "country": "Mauritania",
+   "country_fr": "Mauritanie",
+   "page": "https://bc.caci.dz/business2/10/conseil-daffaires-algero-mauritanien"
+  },
+  {
+   "country": "Sudan",
+   "country_fr": "Soudan",
+   "page": "https://bc.caci.dz/business2/18/conseil-daffaires-algero-soudanais"
+  },
+  {
+   "country": "Senegal",
+   "country_fr": "Sénégal",
+   "page": "https://bc.caci.dz/business2/19/conseil-daffaires-algero-senegalais"
+  },
+  {
+   "country": "Niger",
+   "country_fr": "Niger",
+   "page": "https://bc.caci.dz/business2/20/conseil-daffaires-algero-nigerien"
+  },
+  {
+   "country": "Gabon",
+   "country_fr": "Gabon",
+   "page": "https://bc.caci.dz/business2/24/conseil-daffaires-algero-gabonais"
+  },
+  {
+   "country": "Kenya",
+   "country_fr": "Kenya",
+   "page": "https://bc.caci.dz/business2/25/conseil-daffaires-algero-kenyan"
+  },
+  {
+   "country": "Mozambique",
+   "country_fr": "Mozambique",
+   "page": "https://bc.caci.dz/business2/27/conseil-daffaires-algero-mozambicain"
+  },
+  {
+   "country": "Benin",
+   "country_fr": "Bénin",
+   "page": "https://bc.caci.dz/business2/28/conseil-daffaires-algero-beninois"
+  },
+  {
+   "country": "Ethiopia",
+   "country_fr": "Éthiopie",
+   "page": "https://bc.caci.dz/business2/29/conseil-daffaires-algero-ethiopien"
+  },
+  {
+   "country": "Nigeria",
+   "country_fr": "Nigeria",
+   "page": "https://bc.caci.dz/business2/31/conseil-daffaires-algero-nigerian"
+  },
+  {
+   "country": "Chad",
+   "country_fr": "Tchad",
+   "page": "https://bc.caci.dz/business2/33/conseil-daffaires-algero-tchadien"
+  },
+  {
+   "country": "Cameroon",
+   "country_fr": "Cameroun",
+   "page": "https://bc.caci.dz/business2/34/conseil-daffaires-algero-camerounais"
+  },
+  {
+   "country": "Tanzania",
+   "country_fr": "Tanzanie",
+   "page": "https://bc.caci.dz/business2/35/conseil-daffaires-algero-tanzanien"
+  },
+  {
+   "country": "South Africa",
+   "country_fr": "Afrique du Sud",
+   "page": "https://bc.caci.dz/business2/36/conseil-daffaires-algero-sud-africain"
+  },
+  {
+   "country": "Uganda",
+   "country_fr": "Ouganda",
+   "page": "https://bc.caci.dz/business2/37/conseil-daffaires-algero-ougandais"
+  },
+  {
+   "country": "Rwanda",
+   "country_fr": "Rwanda",
+   "page": "https://bc.caci.dz/business2/38/conseil-daffaires-algero-rwandais"
+  },
+  {
+   "country": "Mali",
+   "country_fr": "Mali",
+   "page": "https://bc.caci.dz/business2/41/conseil-daffaires-algero-malien"
+  },
+  {
+   "country": "Egypt",
+   "country_fr": "Égypte",
+   "page": "https://bc.caci.dz/business2/42/conseil-daffaires-algero-egyptien"
+  }
+ ],
+ "wilayas_without_chamber": [
+  {
+   "code": "59",
+   "name": "Aflou",
+   "former_wilaya": "03"
+  },
+  {
+   "code": "60",
+   "name": "Barika",
+   "former_wilaya": "05"
+  },
+  {
+   "code": "61",
+   "name": "El Kantara",
+   "former_wilaya": "07"
+  },
+  {
+   "code": "62",
+   "name": "Bir El Ater",
+   "former_wilaya": "12"
+  },
+  {
+   "code": "63",
+   "name": "El Aricha",
+   "former_wilaya": "13"
+  },
+  {
+   "code": "64",
+   "name": "Ksar Chellala",
+   "former_wilaya": "14"
+  },
+  {
+   "code": "65",
+   "name": "Aïn Ouessara",
+   "former_wilaya": "17"
+  },
+  {
+   "code": "66",
+   "name": "Messaad",
+   "former_wilaya": "17"
+  },
+  {
+   "code": "67",
+   "name": "Ksar El Boukhari",
+   "former_wilaya": "26"
+  },
+  {
+   "code": "68",
+   "name": "Bou Saâda",
+   "former_wilaya": "28"
+  },
+  {
+   "code": "69",
+   "name": "El Abiodh Sidi Cheikh",
+   "former_wilaya": "32"
+  }
+ ]
+}
