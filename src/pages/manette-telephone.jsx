@@ -47,9 +47,9 @@ export default function ManettePage({ locale, wilayas }) {
   const film = useRef(null); const buy = useRef(null); const [mute, setMute] = useState(true); const [bar, setBar] = useState(false);
   useEffect(() => { const io = new IntersectionObserver(([e]) => setBar(!e.isIntersecting), { threshold: 0.05 }); io.observe(buy.current); return () => io.disconnect(); }, []); // the order bar leaves when the form is on screen
   const sound = () => { const v = film.current; v.muted = false; v.currentTime = 0; v.play().catch(() => {}); setMute(false); track('manette_film_sound', { locale: L }); };
-  useEffect(() => { // the film starts, silent, only when it is on screen
+  useEffect(() => { // the film is the first thing on the page: it starts at once, silent, and stops when it leaves the screen
     const v = film.current; if (!v || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
-    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }, { threshold: 0.4 }); io.observe(v); return () => io.disconnect();
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { if (!v.controls) v.muted = true; v.play().catch(() => {}); } else v.pause(); }, { threshold: 0.25 }); io.observe(v); return () => io.disconnect();
   }, []);
   const put = (k) => (e) => { const v = e.target.value; setF((p) => ({ ...p, [k]: v })); setBad((b) => b.filter((x) => x !== k)); };
   const send = async (e) => {
@@ -68,14 +68,14 @@ export default function ManettePage({ locale, wilayas }) {
       <Head><title>{t.title}</title><meta name="description" content={t.lead} key="description" /><meta name="robots" content="noindex, nofollow" key="robots" /></Head>
       <div className="shop" dir={L === 'ar' ? 'rtl' : 'ltr'}>
         <div className="cols">
+          <div className="head"><h1>{t.h}</h1><p className="lead">{t.lead}</p></div>
           <section className="show">
-            <h1>{t.h}</h1><p className="lead">{t.lead}</p>
             <div className="stage"><PadScene labels={t} /></div>
             <p className="try">{t.try}</p>
           </section>
           <section className="film">
             {PRODUCT.image ? <img src={PRODUCT.image} alt={t.title} /> : null}
-            {PRODUCT.video ? <div className="vid"><video ref={film} src={PRODUCT.video} poster={PRODUCT.poster || undefined} muted loop playsInline controls={!mute} preload="none" aria-label={t.film} />{mute ? <button type="button" onClick={sound}>{t.snd}</button> : null}</div> : null}
+            {PRODUCT.video ? <div className="vid"><video ref={film} src={PRODUCT.video} poster={PRODUCT.poster || undefined} muted loop playsInline controls={!mute} preload="auto" aria-label={t.film} />{mute ? <button type="button" onClick={sound}>{t.snd}</button> : null}</div> : null}
             <div><ul>{t.feat.map(([q, w]) => (<li key={q}><strong>{q}</strong>{w}</li>))}</ul>{PRODUCT.image ? null : <small>{t.draw}</small>}</div>
           </section>
           <section className="buy" id="commander" ref={buy}>
@@ -99,9 +99,9 @@ export default function ManettePage({ locale, wilayas }) {
       <style jsx global>{`
         header,footer,.wa-fab,[class*="lg:hidden"][class*="fixed"][class*="bottom-0"]{display:none!important}
         .shop{background:#E9CD86;color:#111;min-height:100vh;padding:48px 24px 64px}
-        .shop .cols{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.35fr 1fr;grid-template-areas:'show buy' 'film buy';gap:44px 48px;align-items:start} .shop .show{grid-area:show} .shop .film{grid-area:film;display:grid;grid-template-columns:270px 1fr;gap:34px;align-items:center}
-        .shop h1{font-size:clamp(32px,4.6vw,54px);font-weight:700;line-height:1.14;margin:0 0 10px}
-        .shop .lead{font-size:19px;line-height:1.55;margin:0 0 24px}
+        .shop .cols{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.35fr 1fr;grid-template-areas:'head buy' 'film buy' 'show buy';grid-template-rows:auto auto 1fr;gap:26px 48px;align-items:start} .shop .head{grid-area:head} .shop .show{grid-area:show;margin-top:18px} .shop .film{grid-area:film;display:grid;grid-template-columns:300px 1fr;gap:34px;align-items:center}
+        .shop h1{font-size:clamp(30px,3.4vw,42px);font-weight:700;line-height:1.14;margin:0 0 10px}
+        .shop .lead{font-size:19px;line-height:1.55;margin:0}
         .shop .film img{width:100%;border-radius:16px;display:block;grid-column:1/-1} .shop .vid{position:relative} .shop video{width:100%;aspect-ratio:9/16;border-radius:16px;display:block;background:#111} .shop .vid button{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:#fff;color:#111;border:0;border-radius:99px;padding:12px 22px;font-size:17px;font-weight:700;white-space:nowrap;cursor:pointer}
         .shop ul{list-style:none;padding:0;margin:0} .shop li{padding:16px 0;border-top:1.5px solid rgba(0,0,0,.35);font-size:16px;line-height:1.5} .shop li strong{display:block;font-size:19px} .shop .film small{font-size:14px;color:#4a3c12}
         .shop .price{font-size:46px;font-weight:800;line-height:1.2;margin:4px 0 0} .shop .obar{display:none}
@@ -121,7 +121,7 @@ export default function ManettePage({ locale, wilayas }) {
         .shop .faq{max-width:1120px;margin:44px auto 0} .shop details{border-top:1.5px solid rgba(0,0,0,.35);padding:16px 0} .shop summary{font-size:18px;font-weight:600;cursor:pointer} .shop details p{font-size:16px;line-height:1.6;margin:8px 0 0;max-width:720px}
         .shop input:focus-visible,.shop select:focus-visible,.shop button:focus-visible,.shop summary:focus-visible{outline:3px solid #1b5fd1;outline-offset:2px}
         html{scroll-behavior:smooth}
-        @media (max-width:860px){.shop{padding:22px 14px 110px}.shop .cols{grid-template-columns:1fr;grid-template-areas:'show' 'film' 'buy';gap:30px}.shop h1{font-size:33px}.shop .lead{margin-bottom:14px;font-size:17px}.shop .film{grid-template-columns:1fr;gap:16px}.shop .vid{max-width:310px;margin:0 auto;width:100%}.shop .buy{padding:22px 16px}.shop .try{margin-top:8px;font-size:16px}
+        @media (max-width:860px){.shop{padding:22px 14px 110px}.shop .cols{grid-template-columns:1fr;grid-template-areas:'head' 'film' 'buy' 'show';grid-template-rows:none;gap:16px}.shop h1{font-size:28px;margin-bottom:6px}.shop .lead{font-size:16px}.shop .buy{margin-top:8px}.shop .film{grid-template-columns:1fr;gap:16px}.shop .vid{max-width:310px;margin:0 auto;width:100%}.shop .buy{padding:22px 16px}.shop .try{margin-top:8px;font-size:16px}
           .shop .obar{position:fixed;z-index:60;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#111;color:#fff;padding:12px 14px calc(12px + env(safe-area-inset-bottom));text-decoration:none}.shop .obar span{font-size:14px;line-height:1.3}.shop .obar b{display:block;font-size:22px}.shop .obar strong{background:#E9CD86;color:#111;font-size:18px;padding:13px 22px;border-radius:10px;white-space:nowrap}}
         @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
       `}</style>

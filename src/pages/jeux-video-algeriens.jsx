@@ -5,6 +5,7 @@
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import SourceList from '../components/source/SourceList';
 import PadAd from '../components/shop/PadAd';
+import PadFilm from '../components/shop/PadFilm';
 import { GAMES, STUDIOS, VERIFIED_ON } from '../data/sources/algeria-video-games';
 
 const CREATE = '/blog/creer-un-jeu-mobile-algerie-2027-prototype-moteur-niveaux-scores-triche-tests-lancement-stores/';
@@ -176,7 +177,7 @@ const CONTENT = {
 };
 
 export default function Page({ locale }) {
-  return <SourceList locale={locale} slug="jeux-video-algeriens" content={CONTENT} items={GAMES} verifiedOn={VERIFIED_ON} groups={['focus']} focusLabels={GENRES} serviceLabels={LABELS} hideFounded hideCity itemType="VideoGame" selectionNote={SELECTION} orderNote={ORDER} checks={BUILD} promo={<PadAd locale={locale} />} />;
+  return <SourceList locale={locale} slug="jeux-video-algeriens" content={CONTENT} items={GAMES} verifiedOn={VERIFIED_ON} groups={['focus']} focusLabels={GENRES} serviceLabels={LABELS} hideFounded hideCity itemType="VideoGame" selectionNote={SELECTION} orderNote={ORDER} checks={BUILD} promo={<><PadAd locale={locale} /><PadFilm locale={locale} /></>} />;
 }
 
 export async function getStaticProps({ locale }) {
