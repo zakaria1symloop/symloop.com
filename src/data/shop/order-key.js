@@ -1,0 +1,15 @@
+// Public half of the order key: it can only lock an order. The private half stays on the owner's computer, never here.
+export const ORDER_KEY = `-----BEGIN PUBLIC KEY-----
+MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAwaKVETIMM1weFECKFxyw
+OdY0Xb57caTU0v5y5JiigjKL7YKsd138lsYLs5ZcX3fL0KmlLhUT8cjUtqslvEzE
+eqW3NVfvlYYfc3zAR9/TR4mpxMbDyJyEmNvV5NpsK4TvaqOxiC/8la1ncOg0HGov
+9sK70YHaN5owfyfMWPNVmGCoRwflnwMMgU6FfYe9B3bb5hO1rpFOI3JiJ0o5Emnl
+o7dIOS1OyuGtckup+hUghrQSlc69xeP4vkYY/oJObZDvB8hre3eowW8T1KEMN5Az
+97v8gmt005Mq79wqaXY/e1b70smIYR9GnmhsxQQM3aK4ih8NIL0DAqHohWWDzjGh
+ia1+U1kTi5io2qDiZdnyrQBWAsL9UbCBEa6EPl2HpkEsa8YHEOXYM2MWVvnCPa+M
+F7tTjjsuDGx1veEH96qBH5uZC8laKr7+7NPYDx+6p3v6DVOa0vf2juQKB3FX1vE3
+TNbotSE1nDfkq6/q75K2fCz07MkpZKP44Ac7lx1dpV5aUyEW3Y5WnnoJ9tGyle0s
+DQecR1y7eQflmTG7SgX9Hy+AcYyYMjetlsLIe+ncYOd7L0qFyq75rhXXPKtArBX4
+cdC7e7ZwYW7xJVdPtFYaLS1K4/ONb829G7mAXBazZNj/DuODx07NRweZBpq8u1ER
+aT60yhczeJoaDj5BZ67eQIcCAwEAAQ==
+-----END PUBLIC KEY-----`;

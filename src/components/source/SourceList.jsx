@@ -58,8 +58,9 @@ const ltr = (s) => (AR_NAME.test(String(s)) ? <bdi dir="rtl" style={{ direction:
 // orderNote:   { fr, en, ar } replacing the default sentence on the order of the entries.
 // plainSelf:   Symloop's entry reads like the others: no "published by" label, no tag under its name, shorter
 //   intro in the "why" section. The page passes its own orderNote, which still says the order is not a ranking.
+// promo:       one labelled ad shown above the table (the page passes the element).
 // doesFrom:    'services' lists each entry's services; 'focus' shows its group label instead.
-export default function SourceList({ locale, slug, content, items, verifiedOn, groups = ['focus', 'city'], focusLabels = FOCUS_LABELS, serviceLabels = SERVICE_LABELS, doesFrom = 'services', selectionNote = null, hideFounded = false, hideCity = false, itemType = 'Organization', whySymloop = false, checks = null, orderNote = ORDER_NOTE, plainSelf = false, wrapNames = false }) {
+export default function SourceList({ locale, slug, content, items, verifiedOn, groups = ['focus', 'city'], focusLabels = FOCUS_LABELS, serviceLabels = SERVICE_LABELS, doesFrom = 'services', selectionNote = null, hideFounded = false, hideCity = false, itemType = 'Organization', whySymloop = false, checks = null, orderNote = ORDER_NOTE, plainSelf = false, wrapNames = false, promo = null }) {
   const L = ['fr', 'en', 'ar'].includes(locale) ? locale : 'fr';
   const t = UI[L]; const c = content[L]; const rtl = L === 'ar';
   // Pages that pass `whySymloop` get one separate section and one extra FAQ entry; nothing else changes.
@@ -104,6 +105,7 @@ export default function SourceList({ locale, slug, content, items, verifiedOn, g
             {plainSelf ? null : <span>{t.by}</span>}
           </div>
 
+          {promo}
           <div style={{ overflowX: 'auto', marginTop: 34 }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', minWidth: 760 }}>
               <thead><tr><th style={S.th}>{c.colCompany || t.company}</th>{hideCity ? null : <th style={S.th}>{t.city}</th>}<th style={S.th}>{c.colDoes || t.does}</th>{hideFounded ? null : <th style={S.th}>{t.founded}</th>}<th style={S.th}>{c.colFact || t.fact}</th></tr></thead>
