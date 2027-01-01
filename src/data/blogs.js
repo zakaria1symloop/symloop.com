@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "464",
+    slug: "application-meteo-algerie-2027-alerte-pluie-vent-chantier-agriculture-heure-par-heure-decision",
+    title: "Application météo en Algérie (2027) : l'icône disait soleil, il a plu une heure sur le toit ouvert",
+    subtitle: "La prévision s'obtient auprès d'un service existant ; ce qu'une entreprise construit, c'est la décision : on part, on attend ou on déplace, et qui est prévenu. Des exemples construits : un même mercredi sur quatre écrans, de 0 à 2 heures à risque nommées ; 60 jours de travail et un seuil de 10 à 80 %, de 34 jours déplacés pour rien à 17 jours surpris ; 20 arrêts, annoncés avec 160 messages ou avec 54 ; 24 travaux et l'heure de l'alerte, de 2 alertes utiles à 14 ; 50 téléphones et 12 sites, de 1200 demandes par jour à 48. Puis les limites par travail, le vent de sable, l'avertissement officiel, l'IA, une fiche remplie, une fiche vide à copier, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "Cinq personnes ont vu le même soleil mardi soir ; mercredi, il a plu une heure sur un toit ouvert. Comment construire une application qui regarde le lieu, les heures et la limite du travail, prévient à temps et garde la décision.",
+    category: "Software", author: "Symloop Team", date: "2027-01-01", readTime: "40 min", featured: true,
+    tags: ["application météo", "application météo Algérie", "logiciel météo", "application météo agricole", "alerte météo", "prévision heure par heure", "météo de chantier", "API météo"],
+    metaTitle: "Application météo en Algérie (2027) : pluie, vent, décision",
+    metaDescription: "Application météo pour entreprise : le lieu, les heures et la limite de chaque travail, une alerte à temps, une personne qui décide. Fiche vide à copier.",
+    translations: {
+      en: { title: "Weather app in Algeria (2027): the icon said sun, and it rained for one hour on the open roof", subtitle: "The forecast can be obtained from an existing service; what a company builds is the decision: go, wait or move the job, and who is told. Constructed examples: the same Wednesday on four screens, from 0 to 2 hours at risk named; 60 job days and a threshold from 10 to 80%, from 34 days moved for nothing to 17 days caught by rain; 20 stoppages, announced with 160 messages or with 54; 24 jobs and the time of the alert, from 2 useful alerts to 14; 50 phones and 12 sites, from 1200 requests a day to 48. Then limits for each job, desert dust, the official warning, AI, a job sheet filled in, an empty sheet to copy, twelve situations and twelve sentences for the specification", excerpt: "Five people saw the same sun on Tuesday evening; on Wednesday it rained for one hour on an open roof. How to build an application that looks at the place, the hours and the limit of the job, alerts in time and keeps the decision." },
+      ar: { title: "تطبيق الطقس في الجزائر (2027): أظهرت الأيقونة شمساً، ونزل المطر ساعة واحدة على السطح المفتوح", subtitle: "تُؤخذ التوقعات من خدمة موجودة؛ وما تبنيه الشركة هو القرار: ننطلق أم ننتظر أم نؤجل، ومن يُبلَّغ. أمثلة مركّبة: يوم أربعاء واحد على أربع شاشات، من لا شيء إلى ساعتي خطر مذكورتين؛ و60 يوم عمل وعتبة من 10% إلى 80%، من 34 يوماً أُجّلت بلا سبب إلى 17 يوماً فاجأها المطر؛ و20 توقّفاً تُعلن بـ160 رسالة أو بـ54 رسالة؛ و24 عملاً وساعة التنبيه، من تنبيهين مفيدين إلى 14 تنبيهاً؛ و50 هاتفاً و12 موقعاً، من 1200 طلب في اليوم إلى 48 طلباً. ثم حدود كل عمل، ورياح الغبار، والتحذير الرسمي، والذكاء الاصطناعي، وبطاقة مملوءة، وبطاقة فارغة للنسخ، واثنتا عشرة حالة، واثنتا عشرة جملة لدفتر الشروط", excerpt: "رأى خمسة أشخاص الشمس نفسها مساء الثلاثاء، ويوم الأربعاء نزل المطر ساعة على سطح مفتوح. كيف تبني تطبيقاً ينظر إلى مكان العمل وساعاته وحدّه، وينبّه في الوقت المناسب، ويحفظ القرار." }
+    }
+  },
+  {
     id: "463",
     slug: "application-prise-de-notes-algerie-2027-note-client-partagee-equipe-dictee-hors-ligne-recherche",
     title: "Application prise de notes en Algérie (2027) : la note était juste, sur le mauvais téléphone",

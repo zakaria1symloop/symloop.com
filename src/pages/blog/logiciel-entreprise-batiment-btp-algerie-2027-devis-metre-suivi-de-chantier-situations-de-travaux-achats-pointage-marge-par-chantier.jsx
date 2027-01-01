@@ -88,6 +88,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Prenez un chantier en cours : notez ce qu'il a dépensé et la part des travaux réalisés, ou dites-nous simplement combien de chantiers vous menez : nous revenons avec la marge projetée de ce chantier et ce qu'il faut pour la lire chaque semaine", title: "Entreprise de bâtiment ou de travaux publics qui mène plusieurs chantiers sur des tableurs, ou fondateur en France qui dirige des chantiers en Algérie sans les voir : nous construisons votre bibliothèque d'ouvrages, vos budgets, vos achats, votre pointage et vos situations, et le tableau qui montre la marge de chaque chantier", body: "Une bibliothèque d'ouvrages, un budget par chantier, la saisie sur téléphone, une première situation sortie du logiciel en quatre semaines dans l'exemple. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/application-meteo-algerie-2027-alerte-pluie-vent-chantier-agriculture-heure-par-heure-decision/', kind: '2027', name: 'Application météo : le chantier, les heures, la décision' },
       { href: L.gescom, kind: '2027', name: 'Logiciel de gestion commerciale : une seule chaîne du devis au règlement' },
       { href: L.devis, kind: '2027', name: 'Du devis à la facture sans ressaisie : prix, remises, approbation' },
       { href: L.presence, kind: '2027', name: 'Pointeuse et relevé d’heures : pointage mobile, par site' },
@@ -163,6 +164,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "Take a site in progress: note what it has spent and the share of the work done, or simply tell us how many sites you run: we come back with that site's projected margin and what it takes to read it every week", title: "A building or public-works company running several sites in spreadsheets, or a founder in France who runs sites in Algeria without seeing them: we build your library of items, your budgets, your purchases, your timekeeping and your claims, and the board that shows the margin of every site", body: "A library of items, a budget per site, entry on the phone, a first claim produced by the software in four weeks in the example. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
+      { href: '/blog/application-meteo-algerie-2027-alerte-pluie-vent-chantier-agriculture-heure-par-heure-decision/', kind: '2027', name: 'Weather app: the site, the hours, the decision' },
       { href: L.gescom, kind: '2027', name: 'Sales management software: one chain from quotation to payment' },
       { href: L.devis, kind: '2027', name: 'From quotation to invoice with no retyping: prices, discounts, approval' },
       { href: L.presence, kind: '2027', name: 'Time clock and timesheets: mobile clock-in, per site' },
@@ -238,6 +240,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: "خذوا ورشة جارية: دوّنوا ما صرفته وحصة الأشغال المنجَزة، أو قولوا لنا فقط كم ورشة تسيّرون: نعود إليكم بالهامش المتوقَّع لهذه الورشة وما يلزم لقراءته كل أسبوع", title: "مؤسسة بناء أو أشغال عمومية تسيّر عدة ورشات في جداول، أو مؤسس في فرنسا يدير ورشات في الجزائر دون أن يراها: نبني مكتبة أعمالكم، ميزانياتكم، مشترياتكم، حضوركم ووضعياتكم، واللوحة التي تُظهر هامش كل ورشة", body: "مكتبة أعمال، ميزانية لكل ورشة، الإدخال على الهاتف، وأول وضعية تخرج من البرنامج في أربعة أسابيع في المثال. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-meteo-algerie-2027-alerte-pluie-vent-chantier-agriculture-heure-par-heure-decision/', kind: '2027', name: 'تطبيق الطقس: الورشة والساعات والقرار' },
       { href: L.gescom, kind: '2027', name: 'برنامج التسيير التجاري: سلسلة واحدة من عرض السعر إلى التسديد' },
       { href: L.devis, kind: '2027', name: 'من عرض السعر إلى الفاتورة دون إعادة إدخال: الأسعار، التخفيضات، المصادقة' },
       { href: L.presence, kind: '2027', name: 'آلة الحضور وكشف الساعات: التسجيل بالهاتف، حسب الموقع' },
