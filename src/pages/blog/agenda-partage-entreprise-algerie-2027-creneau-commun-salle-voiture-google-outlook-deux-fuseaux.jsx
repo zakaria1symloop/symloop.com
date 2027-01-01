@@ -487,6 +487,7 @@ const CONTENT = {
     cta: { eyebrow: 'Vos salles, vos règles, vos deux pays', title: 'Que veut dire une case vide chez vous ?', body: 'Envoyez-nous trois rendez-vous remplis avec le modèle de cette page, et la liste de vos salles et de vos voitures. Symloop est une société de logiciel à Alger et à Sétif, avec plus de 100 projets livrés. Périmètre écrit avant de commencer, démonstration toutes les deux semaines, code et comptes à votre nom.' },
     related: { label: 'À lire aussi', items: [
       { href: L.creneau, kind: 'Réservation', name: 'Le même créneau réservé deux fois' },
+      { href: '/ambassades-algerie-dans-le-monde-adresses-telephones-consulats-decalage-horaire-excel-json/', kind: 'Liste', name: 'Ambassades d’Algérie dans 98 pays, avec l’heure sur place' },
       { href: L.taches, kind: 'Équipe', name: 'Gestion des tâches : qui fait quoi, pour quand' },
       { href: L.rh, kind: 'Absences', name: 'Application RH : la demande de congé' },
       { href: L.feries, kind: 'Calendrier', name: 'Jours fériés 2027 : fichiers Excel et ICS' },
@@ -940,6 +941,7 @@ const CONTENT = {
     cta: { eyebrow: 'Your rooms, your rules, your two countries', title: 'What does an empty box mean in your company?', body: 'Send us three appointments filled in with the template on this page, and the list of your rooms and cars. Symloop is a software company in Algiers and Sétif, with more than 100 projects delivered. Written scope before starting, a demonstration every two weeks, code and accounts in your name.' },
     related: { label: 'Read also', items: [
       { href: L.creneau, kind: 'Booking', name: 'The same slot booked twice' },
+      { href: '/ambassades-algerie-dans-le-monde-adresses-telephones-consulats-decalage-horaire-excel-json/', kind: 'List', name: 'Embassies of Algeria in 98 countries, with the local time' },
       { href: L.taches, kind: 'Team', name: 'Task management: who does what, and by when' },
       { href: L.rh, kind: 'Absences', name: 'HR app: the leave request' },
       { href: L.feries, kind: 'Calendar', name: 'Public holidays 2027: Excel and ICS files' },
@@ -1393,6 +1395,7 @@ const CONTENT = {
     cta: { eyebrow: 'قاعاتك وقواعدك وبلداك', title: 'ماذا تعني الخانة الفارغة عندكم؟', body: 'أرسل إلينا ثلاثة مواعيد مملوءة بنموذج هذه الصفحة، وقائمة قاعاتك وسياراتك. Symloop شركة برمجيات في الجزائر العاصمة وسطيف، سلّمت أكثر من 100 مشروع. نطاق عمل مكتوب قبل البدء، وعرض للتقدم كل أسبوعين، والشيفرة والحسابات باسمك.' },
     related: { label: 'اقرأ أيضاً', items: [
       { href: L.creneau, kind: 'الحجز', name: 'الموعد نفسه حُجز مرتين' },
+      { href: '/ambassades-algerie-dans-le-monde-adresses-telephones-consulats-decalage-horaire-excel-json/', kind: 'قائمة', name: 'سفارات الجزائر في 98 بلداً مع التوقيت المحلي' },
       { href: L.taches, kind: 'الفريق', name: 'إدارة المهام: من يفعل ماذا ومتى' },
       { href: L.rh, kind: 'الغياب', name: 'تطبيق الموارد البشرية: طلب العطلة' },
       { href: L.feries, kind: 'التقويم', name: 'أيام العطل 2027: ملفات Excel وICS' },

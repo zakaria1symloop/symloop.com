@@ -1,0 +1,3672 @@
+{
+ "verified_on": "2027-01-01",
+ "source": "https://symloop.com/fr/ambassades-algerie-dans-le-monde-adresses-telephones-consulats-decalage-horaire-excel-json/",
+ "read_from": [
+  "https://www.mfa.gov.dz/fr/embassys-locations-list",
+  "https://embpretoria.mfa.gov.dz/",
+  "https://embluanda.mfa.gov.dz/",
+  "https://embgaborone.mfa.gov.dz/",
+  "https://embouagadougou.mfa.gov.dz/",
+  "https://embbujumbura.mfa.gov.dz/",
+  "https://embyaounde.mfa.gov.dz/",
+  "https://embbrazzaville.mfa.gov.dz/",
+  "https://embabidjan.mfa.gov.dz/",
+  "https://embdjibouti.mfa.gov.dz/",
+  "https://embcairo.mfa.gov.dz/",
+  "https://embaddisababa.mfa.gov.dz/",
+  "https://emblibreville.mfa.gov.dz/",
+  "https://embaccra.mfa.gov.dz/",
+  "https://embconakry.mfa.gov.dz/",
+  "https://embnairobi.mfa.gov.dz/",
+  "https://embtripoli.mfa.gov.dz/",
+  "https://cgtripoli.mfa.gov.dz/",
+  "https://embantananarivo.mfa.gov.dz/",
+  "https://embbamako.mfa.gov.dz/",
+  "https://embnouakchott.mfa.gov.dz/",
+  "https://cnouadhibou.mfa.gov.dz/",
+  "https://embmaputo.mfa.gov.dz/",
+  "https://embwindhoek.mfa.gov.dz/",
+  "https://embniamey.mfa.gov.dz/",
+  "https://cagadez.mfa.gov.dz/",
+  "https://embabuja.mfa.gov.dz/",
+  "https://embkampala.mfa.gov.dz/",
+  "https://embkinshasa.mfa.gov.dz/",
+  "https://embkigali.mfa.gov.dz/",
+  "https://embdakar.mfa.gov.dz/",
+  "https://embkhartoum.mfa.gov.dz/",
+  "https://embdaressalaam.mfa.gov.dz/",
+  "https://embndjamena.mfa.gov.dz/",
+  "https://embtunis.mfa.gov.dz/",
+  "https://cgtunis.mfa.gov.dz/",
+  "https://cgafsa.mfa.gov.dz/",
+  "https://ckef.mfa.gov.dz/",
+  "https://emblusaka.mfa.gov.dz/",
+  "https://embharare.mfa.gov.dz/",
+  "https://embberlin.mfa.gov.dz/",
+  "https://cgfrankfurt.mfa.gov.dz/",
+  "https://embvienna.mfa.gov.dz/",
+  "https://embbrussels.mfa.gov.dz/",
+  "https://cgbrussels.mfa.gov.dz/",
+  "https://embsarajevo.mfa.gov.dz/",
+  "https://embsofia.mfa.gov.dz/",
+  "https://embzagreb.mfa.gov.dz/",
+  "https://embcopenhagen.mfa.gov.dz/",
+  "https://embmadrid.mfa.gov.dz/",
+  "https://cgbarcelona.mfa.gov.dz/",
+  "https://calicante.mfa.gov.dz/",
+  "https://embhelsinki.mfa.gov.dz/",
+  "https://embparis.mfa.gov.dz/",
+  "https://embathens.mfa.gov.dz/",
+  "https://embbudapest.mfa.gov.dz/",
+  "https://embdublin.mfa.gov.dz/",
+  "https://embrome.mfa.gov.dz/",
+  "https://cgmilan.mfa.gov.dz/",
+  "https://cgnaples.mfa.gov.dz/",
+  "https://emboslo.mfa.gov.dz/",
+  "https://embthehague.mfa.gov.dz/",
+  "https://embwarsaw.mfa.gov.dz/",
+  "https://emblisbon.mfa.gov.dz/",
+  "https://embbucharest.mfa.gov.dz/",
+  "https://emblondon.mfa.gov.dz/",
+  "https://cglondon.mfa.gov.dz/",
+  "https://embmoscow.mfa.gov.dz/",
+  "https://embbelgrade.mfa.gov.dz/",
+  "https://embbratislava.mfa.gov.dz/",
+  "https://embljubljana.mfa.gov.dz/",
+  "https://embstockholm.mfa.gov.dz/",
+  "https://embbern.mfa.gov.dz/",
+  "https://cggeneva.mfa.gov.dz/",
+  "https://embprague.mfa.gov.dz/",
+  "https://embkiev.mfa.gov.dz/",
+  "https://embriyadh.mfa.gov.dz/",
+  "https://cgjeddah.mfa.gov.dz/",
+  "https://embbaku.mfa.gov.dz/",
+  "https://embmanama.mfa.gov.dz/",
+  "https://embdhaka.mfa.gov.dz/",
+  "https://embbeijing.mfa.gov.dz/",
+  "https://embseoul.mfa.gov.dz/",
+  "https://cgdubai.mfa.gov.dz/",
+  "https://embnewdelhi.mfa.gov.dz/",
+  "https://embjakarta.mfa.gov.dz/",
+  "https://embbaghdad.mfa.gov.dz/",
+  "https://embtehran.mfa.gov.dz/",
+  "https://embtokyo.mfa.gov.dz/",
+  "https://embamman.mfa.gov.dz/",
+  "https://embastana.mfa.gov.dz/",
+  "https://embkuwait.mfa.gov.dz/",
+  "https://embbeirut.mfa.gov.dz/",
+  "https://embkualalumpur.mfa.gov.dz/",
+  "https://embmuscat.mfa.gov.dz/",
+  "https://embtashkent.mfa.gov.dz/",
+  "https://embislamabad.mfa.gov.dz/",
+  "https://embdoha.mfa.gov.dz/",
+  "https://embdamascus.mfa.gov.dz/",
+  "https://embankara.mfa.gov.dz/",
+  "https://cgistanbul.mfa.gov.dz/",
+  "https://embhanoi.mfa.gov.dz/",
+  "https://embbuenosaires.mfa.gov.dz/",
+  "https://embbrasilia.mfa.gov.dz/",
+  "https://embottawa.mfa.gov.dz/",
+  "https://cgmontreal.mfa.gov.dz/",
+  "https://embsantiago.mfa.gov.dz/",
+  "https://embbogota.mfa.gov.dz/",
+  "https://embhavana.mfa.gov.dz/",
+  "https://embwashington.mfa.gov.dz/",
+  "https://cgnewyork.mfa.gov.dz/",
+  "https://cgsanfrancisco.mfa.gov.dz/",
+  "https://embmexico.mfa.gov.dz/",
+  "https://emblima.mfa.gov.dz/",
+  "https://embcanberra.mfa.gov.dz/"
+ ],
+ "notes": [
+  "type: embassy, consulate_general, consulate, consular_office, permanent_mission.",
+  "Consulates in France are in https://symloop.com/data/consulats-algerie-france.json",
+  "hours_vs_algiers: hours to add to Algiers time on 15 January and 15 July 2027.",
+  "contact_source: post_website, ministry_list or null when no contact is given.",
+  "Private page, not an official document."
+ ],
+ "posts": [
+  {
+   "id": "pretoria",
+   "type": "embassy",
+   "country": "ZA",
+   "country_name": {
+    "fr": "Afrique du Sud",
+    "en": "South Africa",
+    "ar": "جنوب أفريقيا"
+   },
+   "city": {
+    "fr": "Pretoria",
+    "en": "Pretoria",
+    "ar": "بريتوريا"
+   },
+   "address": "950 Arcadia Street, Arcadia, 0083 Pretoria",
+   "phones": [
+    "+27123425074",
+    "+27123425075",
+    "+27123425077"
+   ],
+   "email": "algemb.pretoria@gmail.com",
+   "website": "https://embpretoria.mfa.gov.dz/",
+   "time_zone": "Africa/Johannesburg",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "luanda",
+   "type": "embassy",
+   "country": "AO",
+   "country_name": {
+    "fr": "Angola",
+    "en": "Angola",
+    "ar": "أنغولا"
+   },
+   "city": {
+    "fr": "Luanda",
+    "en": "Luanda",
+    "ar": "لواندا"
+   },
+   "address": "Rua Houari Boumediene N-118, Miramar, Luanda",
+   "phones": [
+    "+244226470031"
+   ],
+   "email": "ambalg.lda@gmail.com",
+   "website": "https://embluanda.mfa.gov.dz/",
+   "time_zone": "Africa/Luanda",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "gaborone",
+   "type": "embassy",
+   "country": "BW",
+   "country_name": {
+    "fr": "Botswana",
+    "en": "Botswana",
+    "ar": "بوتسوانا"
+   },
+   "city": {
+    "fr": "Gaborone",
+    "en": "Gaborone",
+    "ar": "غابورون"
+   },
+   "address": null,
+   "phones": [],
+   "email": null,
+   "website": "https://embgaborone.mfa.gov.dz/",
+   "time_zone": "Africa/Gaborone",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 1
+   },
+   "contact_source": null,
+   "note_fr": null
+  },
+  {
+   "id": "ouagadougou",
+   "type": "embassy",
+   "country": "BF",
+   "country_name": {
+    "fr": "Burkina Faso",
+    "en": "Burkina Faso",
+    "ar": "بوركينا فاسو"
+   },
+   "city": {
+    "fr": "Ouagadougou",
+    "en": "Ouagadougou",
+    "ar": "واغادوغو"
+   },
+   "address": "295 Avenue Babanguida, Secteur 13, Zone du Bois, 01 BP 3893, Ouagadougou",
+   "phones": [
+    "+22625368181"
+   ],
+   "email": "ambassade@ambalgbf.net",
+   "website": "https://embouagadougou.mfa.gov.dz/",
+   "time_zone": "Africa/Ouagadougou",
+   "hours_vs_algiers": {
+    "january": -1,
+    "july": -1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "bujumbura",
+   "type": "embassy",
+   "country": "BI",
+   "country_name": {
+    "fr": "Burundi",
+    "en": "Burundi",
+    "ar": "بوروندي"
+   },
+   "city": {
+    "fr": "Bujumbura",
+    "en": "Bujumbura",
+    "ar": "بوجمبورا"
+   },
+   "address": null,
+   "phones": [],
+   "email": null,
+   "website": "https://embbujumbura.mfa.gov.dz/",
+   "time_zone": "Africa/Bujumbura",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 1
+   },
+   "contact_source": null,
+   "note_fr": null
+  },
+  {
+   "id": "yaounde",
+   "type": "embassy",
+   "country": "CM",
+   "country_name": {
+    "fr": "Cameroun",
+    "en": "Cameroon",
+    "ar": "الكاميرون"
+   },
+   "city": {
+    "fr": "Yaoundé",
+    "en": "Yaoundé",
+    "ar": "ياوندي"
+   },
+   "address": "Rue 1828, N° 433, Quartier Bastos, BP 1619, Yaoundé",
+   "phones": [
+    "+237222215351"
+   ],
+   "email": "ambalgcmr@gmail.com",
+   "website": "https://embyaounde.mfa.gov.dz/",
+   "time_zone": "Africa/Douala",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "brazzaville",
+   "type": "embassy",
+   "country": "CG",
+   "country_name": {
+    "fr": "Congo",
+    "en": "Republic of the Congo",
+    "ar": "الكونغو"
+   },
+   "city": {
+    "fr": "Brazzaville",
+    "en": "Brazzaville",
+    "ar": "برازافيل"
+   },
+   "address": "Avenue Colonel Brisset, BP 2100, Brazzaville",
+   "phones": [
+    "+242066511737",
+    "+242050707073"
+   ],
+   "email": "ambalg.bzv@gmail.com",
+   "website": "https://embbrazzaville.mfa.gov.dz/",
+   "time_zone": "Africa/Brazzaville",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "abidjan",
+   "type": "embassy",
+   "country": "CI",
+   "country_name": {
+    "fr": "Côte d’Ivoire",
+    "en": "Côte d’Ivoire",
+    "ar": "كوت ديفوار"
+   },
+   "city": {
+    "fr": "Abidjan",
+    "en": "Abidjan",
+    "ar": "أبيدجان"
+   },
+   "address": "595 Avenue Jeanne Gervais, 01 BP 1015 Abidjan 01",
+   "phones": [
+    "+2252720214854",
+    "+2252720212340"
+   ],
+   "email": "ambalgci2020@gmail.com",
+   "website": "https://embabidjan.mfa.gov.dz/",
+   "time_zone": "Africa/Abidjan",
+   "hours_vs_algiers": {
+    "january": -1,
+    "july": -1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "djibouti",
+   "type": "embassy",
+   "country": "DJ",
+   "country_name": {
+    "fr": "Djibouti",
+    "en": "Djibouti",
+    "ar": "جيبوتي"
+   },
+   "city": {
+    "fr": "Djibouti",
+    "en": "Djibouti",
+    "ar": "جيبوتي"
+   },
+   "address": null,
+   "phones": [
+    "+25377316692"
+   ],
+   "email": null,
+   "website": "https://embdjibouti.mfa.gov.dz/",
+   "time_zone": "Africa/Djibouti",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "cairo",
+   "type": "embassy",
+   "country": "EG",
+   "country_name": {
+    "fr": "Égypte",
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "city": {
+    "fr": "Le Caire",
+    "en": "Cairo",
+    "ar": "القاهرة"
+   },
+   "address": "14 Brazil Street, El Zamalek, Cairo",
+   "phones": [
+    "+20227380363"
+   ],
+   "email": "amb-caire@mae.dz",
+   "website": "https://embcairo.mfa.gov.dz/",
+   "time_zone": "Africa/Cairo",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "addis",
+   "type": "embassy",
+   "country": "ET",
+   "country_name": {
+    "fr": "Éthiopie",
+    "en": "Ethiopia",
+    "ar": "إثيوبيا"
+   },
+   "city": {
+    "fr": "Addis-Abeba",
+    "en": "Addis Ababa",
+    "ar": "أديس أبابا"
+   },
+   "address": "Lideta Sub-City, Woreda 8, House N° 1348, Lesotho Avenue, Addis Ababa",
+   "phones": [
+    "+251113719666",
+    "+251113205757"
+   ],
+   "email": "algemb.addis@gmail.com",
+   "website": "https://embaddisababa.mfa.gov.dz/",
+   "time_zone": "Africa/Addis_Ababa",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "libreville",
+   "type": "embassy",
+   "country": "GA",
+   "country_name": {
+    "fr": "Gabon",
+    "en": "Gabon",
+    "ar": "الغابون"
+   },
+   "city": {
+    "fr": "Libreville",
+    "en": "Libreville",
+    "ar": "ليبرفيل"
+   },
+   "address": "BP 4008, Libreville",
+   "phones": [
+    "+24111443802",
+    "+24111443480"
+   ],
+   "email": "contact@ambalglibreville.com",
+   "website": "https://emblibreville.mfa.gov.dz/",
+   "time_zone": "Africa/Libreville",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "accra",
+   "type": "embassy",
+   "country": "GH",
+   "country_name": {
+    "fr": "Ghana",
+    "en": "Ghana",
+    "ar": "غانا"
+   },
+   "city": {
+    "fr": "Accra",
+    "en": "Accra",
+    "ar": "أكرا"
+   },
+   "address": "22 Josif Broz Tito Avenue, Accra",
+   "phones": [
+    "+233302776719"
+   ],
+   "email": "ambacc.secretariat@gmail.com",
+   "website": "https://embaccra.mfa.gov.dz/",
+   "time_zone": "Africa/Accra",
+   "hours_vs_algiers": {
+    "january": -1,
+    "july": -1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "conakry",
+   "type": "embassy",
+   "country": "GN",
+   "country_name": {
+    "fr": "Guinée",
+    "en": "Guinea",
+    "ar": "غينيا"
+   },
+   "city": {
+    "fr": "Conakry",
+    "en": "Conakry",
+    "ar": "كوناكري"
+   },
+   "address": "Cité des Nations, Kaloum, BP 1004, Conakry",
+   "phones": [
+    "+224662055555"
+   ],
+   "email": "ambalg-cky@yahoo.fr",
+   "website": "https://embconakry.mfa.gov.dz/",
+   "time_zone": "Africa/Conakry",
+   "hours_vs_algiers": {
+    "january": -1,
+    "july": -1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "nairobi",
+   "type": "embassy",
+   "country": "KE",
+   "country_name": {
+    "fr": "Kenya",
+    "en": "Kenya",
+    "ar": "كينيا"
+   },
+   "city": {
+    "fr": "Nairobi",
+    "en": "Nairobi",
+    "ar": "نيروبي"
+   },
+   "address": "37 Muthaiga Road, Nairobi",
+   "phones": [
+    "+254202680728",
+    "+254204055559"
+   ],
+   "email": "algeria@algerianembassy.co.ke",
+   "website": "https://embnairobi.mfa.gov.dz/",
+   "time_zone": "Africa/Nairobi",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "tripoli",
+   "type": "embassy",
+   "country": "LY",
+   "country_name": {
+    "fr": "Libye",
+    "en": "Libya",
+    "ar": "ليبيا"
+   },
+   "city": {
+    "fr": "Tripoli",
+    "en": "Tripoli",
+    "ar": "طرابلس"
+   },
+   "address": "12 Rue Kairaouane, Tripoli",
+   "phones": [
+    "+218214440025",
+    "+218214447042",
+    "+218214447043"
+   ],
+   "email": "ambtrip@yahoo.fr",
+   "website": "https://embtripoli.mfa.gov.dz/",
+   "time_zone": "Africa/Tripoli",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "tripoli-c",
+   "type": "consulate_general",
+   "country": "LY",
+   "country_name": {
+    "fr": "Libye",
+    "en": "Libya",
+    "ar": "ليبيا"
+   },
+   "city": {
+    "fr": "Tripoli",
+    "en": "Tripoli",
+    "ar": "طرابلس"
+   },
+   "address": null,
+   "phones": [],
+   "email": null,
+   "website": "https://cgtripoli.mfa.gov.dz/",
+   "time_zone": "Africa/Tripoli",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 1
+   },
+   "contact_source": null,
+   "note_fr": null
+  },
+  {
+   "id": "sebha",
+   "type": "consulate",
+   "country": "LY",
+   "country_name": {
+    "fr": "Libye",
+    "en": "Libya",
+    "ar": "ليبيا"
+   },
+   "city": {
+    "fr": "Sebha",
+    "en": "Sabha",
+    "ar": "سبها"
+   },
+   "address": null,
+   "phones": [],
+   "email": null,
+   "website": null,
+   "time_zone": "Africa/Tripoli",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 1
+   },
+   "contact_source": null,
+   "note_fr": null
+  },
+  {
+   "id": "antananarivo",
+   "type": "embassy",
+   "country": "MG",
+   "country_name": {
+    "fr": "Madagascar",
+    "en": "Madagascar",
+    "ar": "مدغشقر"
+   },
+   "city": {
+    "fr": "Antananarivo",
+    "en": "Antananarivo",
+    "ar": "أنتناناريفو"
+   },
+   "address": "05 Rue Révérend Père Callet, Behoririka, Antananarivo",
+   "phones": [
+    "+261202222864",
+    "+261202222155"
+   ],
+   "email": "amb-antananarivo@mae.dz",
+   "website": "https://embantananarivo.mfa.gov.dz/",
+   "time_zone": "Indian/Antananarivo",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "bamako",
+   "type": "embassy",
+   "country": "ML",
+   "country_name": {
+    "fr": "Mali",
+    "en": "Mali",
+    "ar": "مالي"
+   },
+   "city": {
+    "fr": "Bamako",
+    "en": "Bamako",
+    "ar": "باماكو"
+   },
+   "address": "Daoudabougou, BP 02, Bamako",
+   "phones": [
+    "+22320201883",
+    "+22320204572",
+    "+22320205176"
+   ],
+   "email": "bamakoalger@gmail.com",
+   "website": "https://embbamako.mfa.gov.dz/",
+   "time_zone": "Africa/Bamako",
+   "hours_vs_algiers": {
+    "january": -1,
+    "july": -1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "gao",
+   "type": "consulate",
+   "country": "ML",
+   "country_name": {
+    "fr": "Mali",
+    "en": "Mali",
+    "ar": "مالي"
+   },
+   "city": {
+    "fr": "Gao",
+    "en": "Gao",
+    "ar": "غاو"
+   },
+   "address": null,
+   "phones": [],
+   "email": null,
+   "website": null,
+   "time_zone": "Africa/Bamako",
+   "hours_vs_algiers": {
+    "january": -1,
+    "july": -1
+   },
+   "contact_source": null,
+   "note_fr": null
+  },
+  {
+   "id": "rabat",
+   "type": "embassy",
+   "country": "MA",
+   "country_name": {
+    "fr": "Maroc",
+    "en": "Morocco",
+    "ar": "المغرب"
+   },
+   "city": {
+    "fr": "Rabat",
+    "en": "Rabat",
+    "ar": "الرباط"
+   },
+   "address": null,
+   "phones": [],
+   "email": null,
+   "website": null,
+   "time_zone": "Africa/Casablanca",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": null,
+   "note_fr": "Relations diplomatiques rompues le 24 août 2021 : aucun contact affiché"
+  },
+  {
+   "id": "casablanca",
+   "type": "consulate_general",
+   "country": "MA",
+   "country_name": {
+    "fr": "Maroc",
+    "en": "Morocco",
+    "ar": "المغرب"
+   },
+   "city": {
+    "fr": "Casablanca",
+    "en": "Casablanca",
+    "ar": "الدار البيضاء"
+   },
+   "address": "701 Boulevard Modibo Keita, Casablanca",
+   "phones": [
+    "+212522282156",
+    "+212522282175"
+   ],
+   "email": "clgl.algerie.casa@gmail.com",
+   "website": null,
+   "time_zone": "Africa/Casablanca",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "ministry_list",
+   "note_fr": null
+  },
+  {
+   "id": "oujda",
+   "type": "consulate",
+   "country": "MA",
+   "country_name": {
+    "fr": "Maroc",
+    "en": "Morocco",
+    "ar": "المغرب"
+   },
+   "city": {
+    "fr": "Oujda",
+    "en": "Oujda",
+    "ar": "وجدة"
+   },
+   "address": "11 Boulevard Bir Anzarane, BP 444, 60000 Oujda",
+   "phones": [
+    "+212536710452"
+   ],
+   "email": "consalg_oujda@yahoo.fr",
+   "website": null,
+   "time_zone": "Africa/Casablanca",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "ministry_list",
+   "note_fr": null
+  },
+  {
+   "id": "rabat-c",
+   "type": "consular_office",
+   "country": "MA",
+   "country_name": {
+    "fr": "Maroc",
+    "en": "Morocco",
+    "ar": "المغرب"
+   },
+   "city": {
+    "fr": "Rabat",
+    "en": "Rabat",
+    "ar": "الرباط"
+   },
+   "address": "46-48 Avenue Tarek Ibn Ziad, BP 448, Rabat",
+   "phones": [
+    "+212537767668"
+   ],
+   "email": "consulaire@ambalg.ma",
+   "website": null,
+   "time_zone": "Africa/Casablanca",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "ministry_list",
+   "note_fr": null
+  },
+  {
+   "id": "nouakchott",
+   "type": "embassy",
+   "country": "MR",
+   "country_name": {
+    "fr": "Mauritanie",
+    "en": "Mauritania",
+    "ar": "موريتانيا"
+   },
+   "city": {
+    "fr": "Nouakchott",
+    "en": "Nouakchott",
+    "ar": "نواكشوط"
+   },
+   "address": "Îlot A, Tevragh Zeina, BP 625, Nouakchott",
+   "phones": [
+    "+22245253569",
+    "+22245254007"
+   ],
+   "email": null,
+   "website": "https://embnouakchott.mfa.gov.dz/",
+   "time_zone": "Africa/Nouakchott",
+   "hours_vs_algiers": {
+    "january": -1,
+    "july": -1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "nouadhibou",
+   "type": "consulate",
+   "country": "MR",
+   "country_name": {
+    "fr": "Mauritanie",
+    "en": "Mauritania",
+    "ar": "موريتانيا"
+   },
+   "city": {
+    "fr": "Nouadhibou",
+    "en": "Nouadhibou",
+    "ar": "نواديبو"
+   },
+   "address": "N° 45, Rue 30, Ras-Liman, BP 262, Nouadhibou",
+   "phones": [
+    "+22245746086"
+   ],
+   "email": null,
+   "website": "https://cnouadhibou.mfa.gov.dz/",
+   "time_zone": "Africa/Nouakchott",
+   "hours_vs_algiers": {
+    "january": -1,
+    "july": -1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "maputo",
+   "type": "embassy",
+   "country": "MZ",
+   "country_name": {
+    "fr": "Mozambique",
+    "en": "Mozambique",
+    "ar": "موزمبيق"
+   },
+   "city": {
+    "fr": "Maputo",
+    "en": "Maputo",
+    "ar": "مابوتو"
+   },
+   "address": "Rua de Mukumbura 121/125, CP 1709, Maputo",
+   "phones": [
+    "+25821492070",
+    "+25821492203"
+   ],
+   "email": "ambalgmaputo@tvcabo.co.mz",
+   "website": "https://embmaputo.mfa.gov.dz/",
+   "time_zone": "Africa/Maputo",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "windhoek",
+   "type": "embassy",
+   "country": "NA",
+   "country_name": {
+    "fr": "Namibie",
+    "en": "Namibia",
+    "ar": "ناميبيا"
+   },
+   "city": {
+    "fr": "Windhoek",
+    "en": "Windhoek",
+    "ar": "ويندهوك"
+   },
+   "address": "96 Joseph Mukwayu Ithana Street, Ludwigsdorf, Windhoek",
+   "phones": [
+    "+26461221507"
+   ],
+   "email": "algeriaembassy.windhoek@gmail.com",
+   "website": "https://embwindhoek.mfa.gov.dz/",
+   "time_zone": "Africa/Windhoek",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "niamey",
+   "type": "embassy",
+   "country": "NE",
+   "country_name": {
+    "fr": "Niger",
+    "en": "Niger",
+    "ar": "النيجر"
+   },
+   "city": {
+    "fr": "Niamey",
+    "en": "Niamey",
+    "ar": "نيامي"
+   },
+   "address": "Rue des Ambassades, BP 142, Niamey",
+   "phones": [
+    "+22720723583",
+    "+22720724247"
+   ],
+   "email": null,
+   "website": "https://embniamey.mfa.gov.dz/",
+   "time_zone": "Africa/Niamey",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "agadez",
+   "type": "consulate",
+   "country": "NE",
+   "country_name": {
+    "fr": "Niger",
+    "en": "Niger",
+    "ar": "النيجر"
+   },
+   "city": {
+    "fr": "Agadez",
+    "en": "Agadez",
+    "ar": "أغاديس"
+   },
+   "address": "BP 175, Agadez",
+   "phones": [
+    "+22720440117",
+    "+22720440483"
+   ],
+   "email": "agadez.consulat2019@gmail.com",
+   "website": "https://cagadez.mfa.gov.dz/",
+   "time_zone": "Africa/Niamey",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "abuja",
+   "type": "embassy",
+   "country": "NG",
+   "country_name": {
+    "fr": "Nigeria",
+    "en": "Nigeria",
+    "ar": "نيجيريا"
+   },
+   "city": {
+    "fr": "Abuja",
+    "en": "Abuja",
+    "ar": "أبوجا"
+   },
+   "address": "1398 Justice Mamman Nasir Street, Asokoro District, Abuja",
+   "phones": [
+    "+2347034045321"
+   ],
+   "email": "Ambalg-Abuja@mae.dz",
+   "website": "https://embabuja.mfa.gov.dz/",
+   "time_zone": "Africa/Lagos",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "kampala",
+   "type": "embassy",
+   "country": "UG",
+   "country_name": {
+    "fr": "Ouganda",
+    "en": "Uganda",
+    "ar": "أوغندا"
+   },
+   "city": {
+    "fr": "Kampala",
+    "en": "Kampala",
+    "ar": "كامبالا"
+   },
+   "address": "Plot 14, John Babiiha Avenue, Kololo, Kampala",
+   "phones": [
+    "+256414343886",
+    "+256414343890"
+   ],
+   "email": "Amb-Kampala@mae.dz",
+   "website": "https://embkampala.mfa.gov.dz/",
+   "time_zone": "Africa/Kampala",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "kinshasa",
+   "type": "embassy",
+   "country": "CD",
+   "country_name": {
+    "fr": "RD Congo",
+    "en": "DR Congo",
+    "ar": "الكونغو الديمقراطية"
+   },
+   "city": {
+    "fr": "Kinshasa",
+    "en": "Kinshasa",
+    "ar": "كينشاسا"
+   },
+   "address": "50-52 Avenue Colonel Ebeya, Gombe, Kinshasa",
+   "phones": [
+    "+243818803717"
+   ],
+   "email": "kinambalg@gmail.com",
+   "website": "https://embkinshasa.mfa.gov.dz/",
+   "time_zone": "Africa/Kinshasa",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "kigali",
+   "type": "embassy",
+   "country": "RW",
+   "country_name": {
+    "fr": "Rwanda",
+    "en": "Rwanda",
+    "ar": "رواندا"
+   },
+   "city": {
+    "fr": "Kigali",
+    "en": "Kigali",
+    "ar": "كيغالي"
+   },
+   "address": "KG 624 St, N° 29, Kimihurura, Kigali",
+   "phones": [
+    "+250252582927"
+   ],
+   "email": "missiondialgki@gmail.com",
+   "website": "https://embkigali.mfa.gov.dz/",
+   "time_zone": "Africa/Kigali",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "dakar",
+   "type": "embassy",
+   "country": "SN",
+   "country_name": {
+    "fr": "Sénégal",
+    "en": "Senegal",
+    "ar": "السنغال"
+   },
+   "city": {
+    "fr": "Dakar",
+    "en": "Dakar",
+    "ar": "داكار"
+   },
+   "address": "05 Rue Jean Mermoz, Dakar",
+   "phones": [
+    "+221338495700"
+   ],
+   "email": null,
+   "website": "https://embdakar.mfa.gov.dz/",
+   "time_zone": "Africa/Dakar",
+   "hours_vs_algiers": {
+    "january": -1,
+    "july": -1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "khartoum",
+   "type": "embassy",
+   "country": "SD",
+   "country_name": {
+    "fr": "Soudan",
+    "en": "Sudan",
+    "ar": "السودان"
+   },
+   "city": {
+    "fr": "Khartoum",
+    "en": "Khartoum",
+    "ar": "الخرطوم"
+   },
+   "address": "Sixteen Street, Block 84, House N° 12, Ryadh, Khartoum",
+   "phones": [
+    "+249183233212"
+   ],
+   "email": "ambalgkhartoum@yahoo.com",
+   "website": "https://embkhartoum.mfa.gov.dz/",
+   "time_zone": "Africa/Khartoum",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "dar",
+   "type": "embassy",
+   "country": "TZ",
+   "country_name": {
+    "fr": "Tanzanie",
+    "en": "Tanzania",
+    "ar": "تنزانيا"
+   },
+   "city": {
+    "fr": "Dar es Salam",
+    "en": "Dar es Salaam",
+    "ar": "دار السلام"
+   },
+   "address": "30 Ali Hassan Mwinyi Road, PO Box 2963, Dar es Salaam",
+   "phones": [
+    "+255222117619"
+   ],
+   "email": "algembdar@yahoo.com",
+   "website": "https://embdaressalaam.mfa.gov.dz/",
+   "time_zone": "Africa/Dar_es_Salaam",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "ndjamena",
+   "type": "embassy",
+   "country": "TD",
+   "country_name": {
+    "fr": "Tchad",
+    "en": "Chad",
+    "ar": "تشاد"
+   },
+   "city": {
+    "fr": "N’Djamena",
+    "en": "N’Djamena",
+    "ar": "نجامينا"
+   },
+   "address": "Rue de Paris, BP 178, N’Djamena",
+   "phones": [
+    "+23568980284"
+   ],
+   "email": "amb.dz.td@gmail.com",
+   "website": "https://embndjamena.mfa.gov.dz/",
+   "time_zone": "Africa/Ndjamena",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "tunis",
+   "type": "embassy",
+   "country": "TN",
+   "country_name": {
+    "fr": "Tunisie",
+    "en": "Tunisia",
+    "ar": "تونس"
+   },
+   "city": {
+    "fr": "Tunis",
+    "en": "Tunis",
+    "ar": "تونس العاصمة"
+   },
+   "address": "Rue du Lac d’Annecy, Les Berges du Lac, 1053 Tunis",
+   "phones": [
+    "+21671962028"
+   ],
+   "email": "ambdztn@gmail.com",
+   "website": "https://embtunis.mfa.gov.dz/",
+   "time_zone": "Africa/Tunis",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "tunis-c",
+   "type": "consulate_general",
+   "country": "TN",
+   "country_name": {
+    "fr": "Tunisie",
+    "en": "Tunisia",
+    "ar": "تونس"
+   },
+   "city": {
+    "fr": "Tunis",
+    "en": "Tunis",
+    "ar": "تونس العاصمة"
+   },
+   "address": "18 Rue du Niger, 1002 Tunis",
+   "phones": [
+    "+21671908588"
+   ],
+   "email": "consalg@gnet.tn",
+   "website": "https://cgtunis.mfa.gov.dz/",
+   "time_zone": "Africa/Tunis",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "gafsa",
+   "type": "consulate",
+   "country": "TN",
+   "country_name": {
+    "fr": "Tunisie",
+    "en": "Tunisia",
+    "ar": "تونس"
+   },
+   "city": {
+    "fr": "Gafsa",
+    "en": "Gafsa",
+    "ar": "قفصة"
+   },
+   "address": "Rue d’Irak, 2100 Gafsa",
+   "phones": [
+    "+21676221366"
+   ],
+   "email": "consalgafsa@tunet.tn",
+   "website": "https://cgafsa.mfa.gov.dz/",
+   "time_zone": "Africa/Tunis",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "kef",
+   "type": "consulate",
+   "country": "TN",
+   "country_name": {
+    "fr": "Tunisie",
+    "en": "Tunisia",
+    "ar": "تونس"
+   },
+   "city": {
+    "fr": "Le Kef",
+    "en": "El Kef",
+    "ar": "الكاف"
+   },
+   "address": "3 Rue Hédi Chaker, 7100 Le Kef",
+   "phones": [
+    "+21678200169",
+    "+21678202186",
+    "+21678203880"
+   ],
+   "email": "consalgkef@gmail.com",
+   "website": "https://ckef.mfa.gov.dz/",
+   "time_zone": "Africa/Tunis",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "lusaka",
+   "type": "embassy",
+   "country": "ZM",
+   "country_name": {
+    "fr": "Zambie",
+    "en": "Zambia",
+    "ar": "زامبيا"
+   },
+   "city": {
+    "fr": "Lusaka",
+    "en": "Lusaka",
+    "ar": "لوساكا"
+   },
+   "address": "18G Cheetah Road, Kabulonga, 10101 Lusaka",
+   "phones": [
+    "+260211269104"
+   ],
+   "email": "algeriaembassy.zambia@yahoo.com",
+   "website": "https://emblusaka.mfa.gov.dz/",
+   "time_zone": "Africa/Lusaka",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "harare",
+   "type": "embassy",
+   "country": "ZW",
+   "country_name": {
+    "fr": "Zimbabwe",
+    "en": "Zimbabwe",
+    "ar": "زيمبابوي"
+   },
+   "city": {
+    "fr": "Harare",
+    "en": "Harare",
+    "ar": "هراري"
+   },
+   "address": "8 Pascoe Avenue, Harare",
+   "phones": [
+    "+263242791791",
+    "+263242791773",
+    "+263242791278"
+   ],
+   "email": "algerianembassy86@gmail.com",
+   "website": "https://embharare.mfa.gov.dz/",
+   "time_zone": "Africa/Harare",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "berlin",
+   "type": "embassy",
+   "country": "DE",
+   "country_name": {
+    "fr": "Allemagne",
+    "en": "Germany",
+    "ar": "ألمانيا"
+   },
+   "city": {
+    "fr": "Berlin",
+    "en": "Berlin",
+    "ar": "برلين"
+   },
+   "address": "Görschstr. 45, 13187 Berlin",
+   "phones": [
+    "+493043737171"
+   ],
+   "email": "konsular@algerische-botschaft.de",
+   "website": "https://embberlin.mfa.gov.dz/",
+   "time_zone": "Europe/Berlin",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "frankfurt",
+   "type": "consulate_general",
+   "country": "DE",
+   "country_name": {
+    "fr": "Allemagne",
+    "en": "Germany",
+    "ar": "ألمانيا"
+   },
+   "city": {
+    "fr": "Francfort",
+    "en": "Frankfurt",
+    "ar": "فرانكفورت"
+   },
+   "address": "Friedrich-Ebert-Anlage 32, 60325 Frankfurt",
+   "phones": [
+    "+49697060950"
+   ],
+   "email": "sekretariat@konsulat-algerien.de",
+   "website": "https://cgfrankfurt.mfa.gov.dz/",
+   "time_zone": "Europe/Berlin",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "vienna",
+   "type": "embassy",
+   "country": "AT",
+   "country_name": {
+    "fr": "Autriche",
+    "en": "Austria",
+    "ar": "النمسا"
+   },
+   "city": {
+    "fr": "Vienne",
+    "en": "Vienna",
+    "ar": "فيينا"
+   },
+   "address": "Rudolfinergasse 18, 1190 Wien",
+   "phones": [
+    "+4313698853"
+   ],
+   "email": "office@algerian-embassy.at",
+   "website": "https://embvienna.mfa.gov.dz/",
+   "time_zone": "Europe/Vienna",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "brussels",
+   "type": "embassy",
+   "country": "BE",
+   "country_name": {
+    "fr": "Belgique",
+    "en": "Belgium",
+    "ar": "بلجيكا"
+   },
+   "city": {
+    "fr": "Bruxelles",
+    "en": "Brussels",
+    "ar": "بروكسل"
+   },
+   "address": "Avenue Molière 207, 1050 Bruxelles",
+   "phones": [
+    "+3223435078"
+   ],
+   "email": "info@algerian-embassy.be",
+   "website": "https://embbrussels.mfa.gov.dz/",
+   "time_zone": "Europe/Brussels",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "brussels-c",
+   "type": "consulate_general",
+   "country": "BE",
+   "country_name": {
+    "fr": "Belgique",
+    "en": "Belgium",
+    "ar": "بلجيكا"
+   },
+   "city": {
+    "fr": "Bruxelles",
+    "en": "Brussels",
+    "ar": "بروكسل"
+   },
+   "address": "Rue d’Édimbourg 28, 1050 Ixelles",
+   "phones": [
+    "+3225378241",
+    "+3225378133"
+   ],
+   "email": "secretariat@consulatalgerie.be",
+   "website": "https://cgbrussels.mfa.gov.dz/",
+   "time_zone": "Europe/Brussels",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "sarajevo",
+   "type": "embassy",
+   "country": "BA",
+   "country_name": {
+    "fr": "Bosnie-Herzégovine",
+    "en": "Bosnia and Herzegovina",
+    "ar": "البوسنة والهرسك"
+   },
+   "city": {
+    "fr": "Sarajevo",
+    "en": "Sarajevo",
+    "ar": "سراييفو"
+   },
+   "address": "Safvet-bega Bašagića 61, 71000 Sarajevo",
+   "phones": [
+    "+38733520555",
+    "+38733520556"
+   ],
+   "email": "ambalg.sarajevo@outlook.com",
+   "website": "https://embsarajevo.mfa.gov.dz/",
+   "time_zone": "Europe/Sarajevo",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "sofia",
+   "type": "embassy",
+   "country": "BG",
+   "country_name": {
+    "fr": "Bulgarie",
+    "en": "Bulgaria",
+    "ar": "بلغاريا"
+   },
+   "city": {
+    "fr": "Sofia",
+    "en": "Sofia",
+    "ar": "صوفيا"
+   },
+   "address": "16 Slavyanska Street, 1000 Sofia",
+   "phones": [
+    "+35929802250",
+    "+35928902080",
+    "+35928902090"
+   ],
+   "email": "ambalgsf@abv.bg",
+   "website": "https://embsofia.mfa.gov.dz/",
+   "time_zone": "Europe/Sofia",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "zagreb",
+   "type": "embassy",
+   "country": "HR",
+   "country_name": {
+    "fr": "Croatie",
+    "en": "Croatia",
+    "ar": "كرواتيا"
+   },
+   "city": {
+    "fr": "Zagreb",
+    "en": "Zagreb",
+    "ar": "زغرب"
+   },
+   "address": "Babonićeva ul. 94, 10000 Zagreb",
+   "phones": [
+    "+38513780333"
+   ],
+   "email": "info@ambalgzagreb.com",
+   "website": "https://embzagreb.mfa.gov.dz/",
+   "time_zone": "Europe/Zagreb",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "copenhagen",
+   "type": "embassy",
+   "country": "DK",
+   "country_name": {
+    "fr": "Danemark",
+    "en": "Denmark",
+    "ar": "الدنمارك"
+   },
+   "city": {
+    "fr": "Copenhague",
+    "en": "Copenhagen",
+    "ar": "كوبنهاغن"
+   },
+   "address": "Hellerupvej 66, 2900 Hellerup",
+   "phones": [
+    "+4533119440",
+    "+4533119640"
+   ],
+   "email": "mail@algerianembassy.dk",
+   "website": "https://embcopenhagen.mfa.gov.dz/",
+   "time_zone": "Europe/Copenhagen",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "madrid",
+   "type": "embassy",
+   "country": "ES",
+   "country_name": {
+    "fr": "Espagne",
+    "en": "Spain",
+    "ar": "إسبانيا"
+   },
+   "city": {
+    "fr": "Madrid",
+    "en": "Madrid",
+    "ar": "مدريد"
+   },
+   "address": "Calle General Oráa 12, 28006 Madrid",
+   "phones": [
+    "+34915629705"
+   ],
+   "email": "secretaria@emb-argelia.es",
+   "website": "https://embmadrid.mfa.gov.dz/",
+   "time_zone": "Europe/Madrid",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "barcelona",
+   "type": "consulate_general",
+   "country": "ES",
+   "country_name": {
+    "fr": "Espagne",
+    "en": "Spain",
+    "ar": "إسبانيا"
+   },
+   "city": {
+    "fr": "Barcelone",
+    "en": "Barcelona",
+    "ar": "برشلونة"
+   },
+   "address": "Avinguda del Tibidabo 6, 08022 Barcelona",
+   "phones": [
+    "+34934188121"
+   ],
+   "email": "courrier@consulatdz-bcn.org",
+   "website": "https://cgbarcelona.mfa.gov.dz/",
+   "time_zone": "Europe/Madrid",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "alicante",
+   "type": "consulate",
+   "country": "ES",
+   "country_name": {
+    "fr": "Espagne",
+    "en": "Spain",
+    "ar": "إسبانيا"
+   },
+   "city": {
+    "fr": "Alicante",
+    "en": "Alicante",
+    "ar": "أليكانت"
+   },
+   "address": "Carrer Pintor Velázquez 32, 03004 Alicante",
+   "phones": [
+    "+34966591540"
+   ],
+   "email": null,
+   "website": "https://calicante.mfa.gov.dz/",
+   "time_zone": "Europe/Madrid",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "helsinki",
+   "type": "embassy",
+   "country": "FI",
+   "country_name": {
+    "fr": "Finlande",
+    "en": "Finland",
+    "ar": "فنلندا"
+   },
+   "city": {
+    "fr": "Helsinki",
+    "en": "Helsinki",
+    "ar": "هلسنكي"
+   },
+   "address": "Pohjoinen Makasiinikatu 6 A 6, 00130 Helsinki",
+   "phones": [
+    "+358927092080",
+    "+358469224317"
+   ],
+   "email": "helsinki@algerianembassy.fi",
+   "website": "https://embhelsinki.mfa.gov.dz/",
+   "time_zone": "Europe/Helsinki",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "paris",
+   "type": "embassy",
+   "country": "FR",
+   "country_name": {
+    "fr": "France",
+    "en": "France",
+    "ar": "فرنسا"
+   },
+   "city": {
+    "fr": "Paris",
+    "en": "Paris",
+    "ar": "باريس"
+   },
+   "address": "50 Rue de Lisbonne, 75008 Paris",
+   "phones": [
+    "+33153932020"
+   ],
+   "email": "chancellerie@amb-algerie.fr",
+   "website": "https://embparis.mfa.gov.dz/",
+   "time_zone": "Europe/Paris",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "athens",
+   "type": "embassy",
+   "country": "GR",
+   "country_name": {
+    "fr": "Grèce",
+    "en": "Greece",
+    "ar": "اليونان"
+   },
+   "city": {
+    "fr": "Athènes",
+    "en": "Athens",
+    "ar": "أثينا"
+   },
+   "address": "14 Vassileos Konstantinou Avenue, 116 35 Athens",
+   "phones": [
+    "+302107564191",
+    "+302107564192"
+   ],
+   "email": "embalg@otenet.gr",
+   "website": "https://embathens.mfa.gov.dz/",
+   "time_zone": "Europe/Athens",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "budapest",
+   "type": "embassy",
+   "country": "HU",
+   "country_name": {
+    "fr": "Hongrie",
+    "en": "Hungary",
+    "ar": "المجر"
+   },
+   "city": {
+    "fr": "Budapest",
+    "en": "Budapest",
+    "ar": "بودابست"
+   },
+   "address": "Zugligeti út 27, 1121 Budapest",
+   "phones": [
+    "+3613920510"
+   ],
+   "email": "consular@algerianembassy.hu",
+   "website": "https://embbudapest.mfa.gov.dz/",
+   "time_zone": "Europe/Budapest",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "dublin",
+   "type": "embassy",
+   "country": "IE",
+   "country_name": {
+    "fr": "Irlande",
+    "en": "Ireland",
+    "ar": "أيرلندا"
+   },
+   "city": {
+    "fr": "Dublin",
+    "en": "Dublin",
+    "ar": "دبلن"
+   },
+   "address": "14 Clyde Road, Dublin 4, D04 KP74",
+   "phones": [
+    "+35316689202"
+   ],
+   "email": "contact@embassyofalgeria.ie",
+   "website": "https://embdublin.mfa.gov.dz/",
+   "time_zone": "Europe/Dublin",
+   "hours_vs_algiers": {
+    "january": -1,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "rome",
+   "type": "embassy",
+   "country": "IT",
+   "country_name": {
+    "fr": "Italie",
+    "en": "Italy",
+    "ar": "إيطاليا"
+   },
+   "city": {
+    "fr": "Rome",
+    "en": "Rome",
+    "ar": "روما"
+   },
+   "address": "Via Bartolomeo Eustachio 12, 00161 Roma",
+   "phones": [
+    "+390644202533",
+    "+390644236843"
+   ],
+   "email": "embassy@algerianembassy.it",
+   "website": "https://embrome.mfa.gov.dz/",
+   "time_zone": "Europe/Rome",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "milan",
+   "type": "consulate_general",
+   "country": "IT",
+   "country_name": {
+    "fr": "Italie",
+    "en": "Italy",
+    "ar": "إيطاليا"
+   },
+   "city": {
+    "fr": "Milan",
+    "en": "Milan",
+    "ar": "ميلانو"
+   },
+   "address": "Via Rovello 7/11, 20121 Milano",
+   "phones": [
+    "+390272080595",
+    "+390272003266"
+   ],
+   "email": "contact@consulatgeneralalgeriemilan.it",
+   "website": "https://cgmilan.mfa.gov.dz/",
+   "time_zone": "Europe/Rome",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "naples",
+   "type": "consulate_general",
+   "country": "IT",
+   "country_name": {
+    "fr": "Italie",
+    "en": "Italy",
+    "ar": "إيطاليا"
+   },
+   "city": {
+    "fr": "Naples",
+    "en": "Naples",
+    "ar": "نابولي"
+   },
+   "address": "Centro Direzionale, Via Giovanni Porzio 4, Isola F10, 80143 Napoli",
+   "phones": [
+    "+3908118285080"
+   ],
+   "email": "contact@consolatogeneralealgerinonapoli.com",
+   "website": "https://cgnaples.mfa.gov.dz/",
+   "time_zone": "Europe/Rome",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "oslo",
+   "type": "embassy",
+   "country": "NO",
+   "country_name": {
+    "fr": "Norvège",
+    "en": "Norway",
+    "ar": "النرويج"
+   },
+   "city": {
+    "fr": "Oslo",
+    "en": "Oslo",
+    "ar": "أوسلو"
+   },
+   "address": "Sigurd Syrs gate 2, 0273 Oslo",
+   "phones": [
+    "+4721608830"
+   ],
+   "email": "mail@algerianembassy.no",
+   "website": "https://emboslo.mfa.gov.dz/",
+   "time_zone": "Europe/Oslo",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "thehague",
+   "type": "embassy",
+   "country": "NL",
+   "country_name": {
+    "fr": "Pays-Bas",
+    "en": "Netherlands",
+    "ar": "هولندا"
+   },
+   "city": {
+    "fr": "La Haye",
+    "en": "The Hague",
+    "ar": "لاهاي"
+   },
+   "address": "Van Stolklaan 3, 2585 JS Den Haag",
+   "phones": [
+    "+31703522954"
+   ],
+   "email": "communaute.dz@embalg.nl",
+   "website": "https://embthehague.mfa.gov.dz/",
+   "time_zone": "Europe/Amsterdam",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "warsaw",
+   "type": "embassy",
+   "country": "PL",
+   "country_name": {
+    "fr": "Pologne",
+    "en": "Poland",
+    "ar": "بولندا"
+   },
+   "city": {
+    "fr": "Varsovie",
+    "en": "Warsaw",
+    "ar": "وارسو"
+   },
+   "address": "ul. Ignacego Krasickiego 10, 02-628 Warszawa",
+   "phones": [
+    "+48226175855",
+    "+48226175931"
+   ],
+   "email": "warsaw@algerianembassy.pl",
+   "website": "https://embwarsaw.mfa.gov.dz/",
+   "time_zone": "Europe/Warsaw",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "lisbon",
+   "type": "embassy",
+   "country": "PT",
+   "country_name": {
+    "fr": "Portugal",
+    "en": "Portugal",
+    "ar": "البرتغال"
+   },
+   "city": {
+    "fr": "Lisbonne",
+    "en": "Lisbon",
+    "ar": "لشبونة"
+   },
+   "address": "Rua Duarte Pacheco Pereira 58, 1400-140 Lisboa",
+   "phones": [
+    "+351213041520"
+   ],
+   "email": "geral@emb-argelia.pt",
+   "website": "https://emblisbon.mfa.gov.dz/",
+   "time_zone": "Europe/Lisbon",
+   "hours_vs_algiers": {
+    "january": -1,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "bucharest",
+   "type": "embassy",
+   "country": "RO",
+   "country_name": {
+    "fr": "Roumanie",
+    "en": "Romania",
+    "ar": "رومانيا"
+   },
+   "city": {
+    "fr": "Bucarest",
+    "en": "Bucharest",
+    "ar": "بوخارست"
+   },
+   "address": "Strada Theodor Aman 4, 010778 București",
+   "phones": [
+    "+40212115150"
+   ],
+   "email": "ambalgeria@ambasada-algeriei.ro",
+   "website": "https://embbucharest.mfa.gov.dz/",
+   "time_zone": "Europe/Bucharest",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "london",
+   "type": "embassy",
+   "country": "GB",
+   "country_name": {
+    "fr": "Royaume-Uni",
+    "en": "United Kingdom",
+    "ar": "المملكة المتحدة"
+   },
+   "city": {
+    "fr": "Londres",
+    "en": "London",
+    "ar": "لندن"
+   },
+   "address": "1-3 Riding House Street, London W1W 7DR",
+   "phones": [
+    "+442072997077"
+   ],
+   "email": "info@algerianembassy.org.uk",
+   "website": "https://emblondon.mfa.gov.dz/",
+   "time_zone": "Europe/London",
+   "hours_vs_algiers": {
+    "january": -1,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "london-c",
+   "type": "consulate_general",
+   "country": "GB",
+   "country_name": {
+    "fr": "Royaume-Uni",
+    "en": "United Kingdom",
+    "ar": "المملكة المتحدة"
+   },
+   "city": {
+    "fr": "Londres",
+    "en": "London",
+    "ar": "لندن"
+   },
+   "address": "5 Portal Way, London W3 6RT",
+   "phones": [
+    "+442087521177"
+   ],
+   "email": "cg.info@algerian-consulate.org.uk",
+   "website": "https://cglondon.mfa.gov.dz/",
+   "time_zone": "Europe/London",
+   "hours_vs_algiers": {
+    "january": -1,
+    "july": 0
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "moscow",
+   "type": "embassy",
+   "country": "RU",
+   "country_name": {
+    "fr": "Russie",
+    "en": "Russia",
+    "ar": "روسيا"
+   },
+   "city": {
+    "fr": "Moscou",
+    "en": "Moscow",
+    "ar": "موسكو"
+   },
+   "address": "Krapivinsky per. 1a, Moscow",
+   "phones": [
+    "+74959374600"
+   ],
+   "email": "ambalg.moscou@mae.dz",
+   "website": "https://embmoscow.mfa.gov.dz/",
+   "time_zone": "Europe/Moscow",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "belgrade",
+   "type": "embassy",
+   "country": "RS",
+   "country_name": {
+    "fr": "Serbie",
+    "en": "Serbia",
+    "ar": "صربيا"
+   },
+   "city": {
+    "fr": "Belgrade",
+    "en": "Belgrade",
+    "ar": "بلغراد"
+   },
+   "address": "Maglajska 26 B, 11000 Belgrade",
+   "phones": [
+    "+381113671211",
+    "+381113671213"
+   ],
+   "email": "ambalgerie-serbie@eunet.rs",
+   "website": "https://embbelgrade.mfa.gov.dz/",
+   "time_zone": "Europe/Belgrade",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "bratislava",
+   "type": "embassy",
+   "country": "SK",
+   "country_name": {
+    "fr": "Slovaquie",
+    "en": "Slovakia",
+    "ar": "سلوفاكيا"
+   },
+   "city": {
+    "fr": "Bratislava",
+    "en": "Bratislava",
+    "ar": "براتيسلافا"
+   },
+   "address": "Radvanská 6800/15, 811 01 Bratislava, Staré Mesto",
+   "phones": [
+    "+421243330430"
+   ],
+   "email": "SECAMB.BRATISLAVA@mae.dz",
+   "website": "https://embbratislava.mfa.gov.dz/",
+   "time_zone": "Europe/Bratislava",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": "Absente de la liste du ministère, lue sur son propre site"
+  },
+  {
+   "id": "ljubljana",
+   "type": "embassy",
+   "country": "SI",
+   "country_name": {
+    "fr": "Slovénie",
+    "en": "Slovenia",
+    "ar": "سلوفينيا"
+   },
+   "city": {
+    "fr": "Ljubljana",
+    "en": "Ljubljana",
+    "ar": "ليوبليانا"
+   },
+   "address": "Opekarska cesta 35, 1000 Ljubljana",
+   "phones": [
+    "+38683831700"
+   ],
+   "email": "algeria.slovenia2024@gmail.com",
+   "website": "https://embljubljana.mfa.gov.dz/",
+   "time_zone": "Europe/Ljubljana",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": "Absente de la liste du ministère, lue sur son propre site"
+  },
+  {
+   "id": "stockholm",
+   "type": "embassy",
+   "country": "SE",
+   "country_name": {
+    "fr": "Suède",
+    "en": "Sweden",
+    "ar": "السويد"
+   },
+   "city": {
+    "fr": "Stockholm",
+    "en": "Stockholm",
+    "ar": "ستوكهولم"
+   },
+   "address": "Danderydsgatan 3-5, 100 41 Stockholm",
+   "phones": [
+    "+4686799130"
+   ],
+   "email": "info@embalgeria.se",
+   "website": "https://embstockholm.mfa.gov.dz/",
+   "time_zone": "Europe/Stockholm",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "bern",
+   "type": "embassy",
+   "country": "CH",
+   "country_name": {
+    "fr": "Suisse",
+    "en": "Switzerland",
+    "ar": "سويسرا"
+   },
+   "city": {
+    "fr": "Berne",
+    "en": "Bern",
+    "ar": "برن"
+   },
+   "address": "Willadingweg 74, 3006 Bern",
+   "phones": [
+    "+41313501050"
+   ],
+   "email": "info@ambassade-algerie.ch",
+   "website": "https://embbern.mfa.gov.dz/",
+   "time_zone": "Europe/Zurich",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "geneva",
+   "type": "consulate_general",
+   "country": "CH",
+   "country_name": {
+    "fr": "Suisse",
+    "en": "Switzerland",
+    "ar": "سويسرا"
+   },
+   "city": {
+    "fr": "Genève",
+    "en": "Geneva",
+    "ar": "جنيف"
+   },
+   "address": "Route de Lausanne 308 bis, 1293 Bellevue",
+   "phones": [
+    "+41227741919"
+   ],
+   "email": "consulat-algerie@consulat-algerie.ch",
+   "website": "https://cggeneva.mfa.gov.dz/",
+   "time_zone": "Europe/Zurich",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "geneva-m",
+   "type": "permanent_mission",
+   "country": "CH",
+   "country_name": {
+    "fr": "Suisse",
+    "en": "Switzerland",
+    "ar": "سويسرا"
+   },
+   "city": {
+    "fr": "Genève",
+    "en": "Geneva",
+    "ar": "جنيف"
+   },
+   "address": "Route de Lausanne 308, 1293 Bellevue",
+   "phones": [
+    "+41229598484"
+   ],
+   "email": "contact@mission-algeria.ch",
+   "website": null,
+   "time_zone": "Europe/Zurich",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "ministry_list",
+   "note_fr": null
+  },
+  {
+   "id": "prague",
+   "type": "embassy",
+   "country": "CZ",
+   "country_name": {
+    "fr": "Tchéquie",
+    "en": "Czechia",
+    "ar": "التشيك"
+   },
+   "city": {
+    "fr": "Prague",
+    "en": "Prague",
+    "ar": "براغ"
+   },
+   "address": "V Tišině 483/10, 160 01 Praha 6",
+   "phones": [
+    "+420233101770"
+   ],
+   "email": "consulaire@algerie.cz",
+   "website": "https://embprague.mfa.gov.dz/",
+   "time_zone": "Europe/Prague",
+   "hours_vs_algiers": {
+    "january": 0,
+    "july": 1
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "kyiv",
+   "type": "embassy",
+   "country": "UA",
+   "country_name": {
+    "fr": "Ukraine",
+    "en": "Ukraine",
+    "ar": "أوكرانيا"
+   },
+   "city": {
+    "fr": "Kiev",
+    "en": "Kyiv",
+    "ar": "كييف"
+   },
+   "address": "76 Zvirynetska Street, Kyiv",
+   "phones": [
+    "+380442867688"
+   ],
+   "email": "ambalgkiev.cons@gmail.com",
+   "website": "https://embkiev.mfa.gov.dz/",
+   "time_zone": "Europe/Kyiv",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "riyadh",
+   "type": "embassy",
+   "country": "SA",
+   "country_name": {
+    "fr": "Arabie saoudite",
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "city": {
+    "fr": "Riyad",
+    "en": "Riyadh",
+    "ar": "الرياض"
+   },
+   "address": "Diplomatic Quarter, PO Box 94388, Riyadh 11693",
+   "phones": [
+    "+966114887171"
+   ],
+   "email": "mail@algerianembassy-saudi.com",
+   "website": "https://embriyadh.mfa.gov.dz/",
+   "time_zone": "Asia/Riyadh",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "jeddah",
+   "type": "consulate_general",
+   "country": "SA",
+   "country_name": {
+    "fr": "Arabie saoudite",
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "city": {
+    "fr": "Djeddah",
+    "en": "Jeddah",
+    "ar": "جدة"
+   },
+   "address": "PO Box 8132, Jeddah 21482",
+   "phones": [
+    "+966126985034",
+    "+966126985035"
+   ],
+   "email": "cg.algeria@consalg-jeddah.org",
+   "website": "https://cgjeddah.mfa.gov.dz/",
+   "time_zone": "Asia/Riyadh",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "baku",
+   "type": "embassy",
+   "country": "AZ",
+   "country_name": {
+    "fr": "Azerbaïdjan",
+    "en": "Azerbaijan",
+    "ar": "أذربيجان"
+   },
+   "city": {
+    "fr": "Bakou",
+    "en": "Baku",
+    "ar": "باكو"
+   },
+   "address": "24 Fatulla Rustambayov, Narimanov District, Baku",
+   "phones": [
+    "+994125059463"
+   ],
+   "email": "ambalg.baku.2015@gmail.com",
+   "website": "https://embbaku.mfa.gov.dz/",
+   "time_zone": "Asia/Baku",
+   "hours_vs_algiers": {
+    "january": 3,
+    "july": 3
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "manama",
+   "type": "embassy",
+   "country": "BH",
+   "country_name": {
+    "fr": "Bahreïn",
+    "en": "Bahrain",
+    "ar": "البحرين"
+   },
+   "city": {
+    "fr": "Manama",
+    "en": "Manama",
+    "ar": "المنامة"
+   },
+   "address": "Villa 435, Road 3308, Um Al Hassam 333, Manama",
+   "phones": [
+    "+97317740659",
+    "+97317740784"
+   ],
+   "email": "algerian@batelco.com.bh",
+   "website": "https://embmanama.mfa.gov.dz/",
+   "time_zone": "Asia/Bahrain",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "dhaka",
+   "type": "embassy",
+   "country": "BD",
+   "country_name": {
+    "fr": "Bangladesh",
+    "en": "Bangladesh",
+    "ar": "بنغلاديش"
+   },
+   "city": {
+    "fr": "Dhaka",
+    "en": "Dhaka",
+    "ar": "دكا"
+   },
+   "address": "House 06, Road 13, Baridhara, Dhaka 1212",
+   "phones": [
+    "+880248811801"
+   ],
+   "email": "embalgdhaka@yahoo.com",
+   "website": "https://embdhaka.mfa.gov.dz/",
+   "time_zone": "Asia/Dhaka",
+   "hours_vs_algiers": {
+    "january": 5,
+    "july": 5
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "beijing",
+   "type": "embassy",
+   "country": "CN",
+   "country_name": {
+    "fr": "Chine",
+    "en": "China",
+    "ar": "الصين"
+   },
+   "city": {
+    "fr": "Pékin",
+    "en": "Beijing",
+    "ar": "بكين"
+   },
+   "address": "7 San Li Tun Lu, Chaoyang District, 100600 Beijing",
+   "phones": [
+    "+861065321231",
+    "+861065323773"
+   ],
+   "email": "algpek@ymail.com",
+   "website": "https://embbeijing.mfa.gov.dz/",
+   "time_zone": "Asia/Shanghai",
+   "hours_vs_algiers": {
+    "january": 7,
+    "july": 7
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "seoul",
+   "type": "embassy",
+   "country": "KR",
+   "country_name": {
+    "fr": "Corée du Sud",
+    "en": "South Korea",
+    "ar": "كوريا الجنوبية"
+   },
+   "city": {
+    "fr": "Séoul",
+    "en": "Seoul",
+    "ar": "سيول"
+   },
+   "address": "81 Heonamu ro, Yongsan-gu, Seoul 04344",
+   "phones": [
+    "+8227945034",
+    "+8227945035"
+   ],
+   "email": "dzemb@algerianemb.or.kr",
+   "website": "https://embseoul.mfa.gov.dz/",
+   "time_zone": "Asia/Seoul",
+   "hours_vs_algiers": {
+    "january": 8,
+    "july": 8
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "abudhabi",
+   "type": "embassy",
+   "country": "AE",
+   "country_name": {
+    "fr": "Émirats arabes unis",
+    "en": "United Arab Emirates",
+    "ar": "الإمارات"
+   },
+   "city": {
+    "fr": "Abou Dhabi",
+    "en": "Abu Dhabi",
+    "ar": "أبو ظبي"
+   },
+   "address": null,
+   "phones": [],
+   "email": null,
+   "website": null,
+   "time_zone": "Asia/Dubai",
+   "hours_vs_algiers": {
+    "january": 3,
+    "july": 3
+   },
+   "contact_source": null,
+   "note_fr": "Relations diplomatiques rompues le 10 septembre 2026 : aucun contact affiché"
+  },
+  {
+   "id": "dubai",
+   "type": "consulate_general",
+   "country": "AE",
+   "country_name": {
+    "fr": "Émirats arabes unis",
+    "en": "United Arab Emirates",
+    "ar": "الإمارات"
+   },
+   "city": {
+    "fr": "Dubaï",
+    "en": "Dubai",
+    "ar": "دبي"
+   },
+   "address": "Villa 45, Street 24B, Al Wasl Road, Jumeirah 2, PO Box 72508, Dubai",
+   "phones": [
+    "+97143444377"
+   ],
+   "email": "cgalg.consulaire@gmail.com",
+   "website": "https://cgdubai.mfa.gov.dz/",
+   "time_zone": "Asia/Dubai",
+   "hours_vs_algiers": {
+    "january": 3,
+    "july": 3
+   },
+   "contact_source": "post_website",
+   "note_fr": "Relations diplomatiques rompues le 10 septembre 2026 : appeler avant de se déplacer"
+  },
+  {
+   "id": "newdelhi",
+   "type": "embassy",
+   "country": "IN",
+   "country_name": {
+    "fr": "Inde",
+    "en": "India",
+    "ar": "الهند"
+   },
+   "city": {
+    "fr": "New Delhi",
+    "en": "New Delhi",
+    "ar": "نيودلهي"
+   },
+   "address": "B-6 Anand Niketan, New Delhi 110021",
+   "phones": [
+    "+911124117585",
+    "+911124117586",
+    "+911124117588",
+    "+911124117589"
+   ],
+   "email": "contact@algerianembassy.co.in",
+   "website": "https://embnewdelhi.mfa.gov.dz/",
+   "time_zone": "Asia/Kolkata",
+   "hours_vs_algiers": {
+    "january": 4.5,
+    "july": 4.5
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "jakarta",
+   "type": "embassy",
+   "country": "ID",
+   "country_name": {
+    "fr": "Indonésie",
+    "en": "Indonesia",
+    "ar": "إندونيسيا"
+   },
+   "city": {
+    "fr": "Jakarta",
+    "en": "Jakarta",
+    "ar": "جاكرتا"
+   },
+   "address": "1 Jalan HR Rasuna Said, Jakarta",
+   "phones": [
+    "+62215254719",
+    "+62215254809"
+   ],
+   "email": "ambaljak@cbn.net.id",
+   "website": "https://embjakarta.mfa.gov.dz/",
+   "time_zone": "Asia/Jakarta",
+   "hours_vs_algiers": {
+    "january": 6,
+    "july": 6
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "baghdad",
+   "type": "embassy",
+   "country": "IQ",
+   "country_name": {
+    "fr": "Irak",
+    "en": "Iraq",
+    "ar": "العراق"
+   },
+   "city": {
+    "fr": "Bagdad",
+    "en": "Baghdad",
+    "ar": "بغداد"
+   },
+   "address": "Al Daoudi, Zone 613, Street 14, House 13, Baghdad",
+   "phones": [
+    "+9647704717127"
+   ],
+   "email": "ambalgbaghdad2022@gmail.com",
+   "website": "https://embbaghdad.mfa.gov.dz/",
+   "time_zone": "Asia/Baghdad",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "tehran",
+   "type": "embassy",
+   "country": "IR",
+   "country_name": {
+    "fr": "Iran",
+    "en": "Iran",
+    "ar": "إيران"
+   },
+   "city": {
+    "fr": "Téhéran",
+    "en": "Tehran",
+    "ar": "طهران"
+   },
+   "address": "20, 11th Street, Mahestan Street, Shahrak-e Gharb, Tehran",
+   "phones": [
+    "+982188561882"
+   ],
+   "email": "alg.teh@yahoo.com",
+   "website": "https://embtehran.mfa.gov.dz/",
+   "time_zone": "Asia/Tehran",
+   "hours_vs_algiers": {
+    "january": 2.5,
+    "july": 2.5
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "tokyo",
+   "type": "embassy",
+   "country": "JP",
+   "country_name": {
+    "fr": "Japon",
+    "en": "Japan",
+    "ar": "اليابان"
+   },
+   "city": {
+    "fr": "Tokyo",
+    "en": "Tokyo",
+    "ar": "طوكيو"
+   },
+   "address": "2-10-67 Mita, Meguro-ku, Tokyo 153-0062",
+   "phones": [
+    "+81337112661"
+   ],
+   "email": "secretary@algerianembassy-japan.jp",
+   "website": "https://embtokyo.mfa.gov.dz/",
+   "time_zone": "Asia/Tokyo",
+   "hours_vs_algiers": {
+    "january": 8,
+    "july": 8
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "amman",
+   "type": "embassy",
+   "country": "JO",
+   "country_name": {
+    "fr": "Jordanie",
+    "en": "Jordan",
+    "ar": "الأردن"
+   },
+   "city": {
+    "fr": "Amman",
+    "en": "Amman",
+    "ar": "عمّان"
+   },
+   "address": "6 Sultan Al Atrash Avenue, Jabal Amman, Amman",
+   "phones": [
+    "+96264641271",
+    "+96264641272"
+   ],
+   "email": "ambalg-amman@mae.dz",
+   "website": "https://embamman.mfa.gov.dz/",
+   "time_zone": "Asia/Amman",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "astana",
+   "type": "embassy",
+   "country": "KZ",
+   "country_name": {
+    "fr": "Kazakhstan",
+    "en": "Kazakhstan",
+    "ar": "كازاخستان"
+   },
+   "city": {
+    "fr": "Astana",
+    "en": "Astana",
+    "ar": "أستانا"
+   },
+   "address": "Karaotkel-2, 111, Astana",
+   "phones": [
+    "+77172573813"
+   ],
+   "email": "algerianemb.kz@mail.ru",
+   "website": "https://embastana.mfa.gov.dz/",
+   "time_zone": "Asia/Almaty",
+   "hours_vs_algiers": {
+    "january": 4,
+    "july": 4
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "kuwait",
+   "type": "embassy",
+   "country": "KW",
+   "country_name": {
+    "fr": "Koweït",
+    "en": "Kuwait",
+    "ar": "الكويت"
+   },
+   "city": {
+    "fr": "Koweït",
+    "en": "Kuwait City",
+    "ar": "الكويت"
+   },
+   "address": "Embassies Area, Block 5, Yemen Street, Daiya",
+   "phones": [
+    "+96522519984",
+    "+96522519987"
+   ],
+   "email": "ambalg.kw@gmail.com",
+   "website": "https://embkuwait.mfa.gov.dz/",
+   "time_zone": "Asia/Kuwait",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "beirut",
+   "type": "embassy",
+   "country": "LB",
+   "country_name": {
+    "fr": "Liban",
+    "en": "Lebanon",
+    "ar": "لبنان"
+   },
+   "city": {
+    "fr": "Beyrouth",
+    "en": "Beirut",
+    "ar": "بيروت"
+   },
+   "address": "Rue Adnane Hakim, Secteur 8, Djnah, Beirut",
+   "phones": [
+    "+9611826712"
+   ],
+   "email": "safarabeyrouth@yahoo.fr",
+   "website": "https://embbeirut.mfa.gov.dz/",
+   "time_zone": "Asia/Beirut",
+   "hours_vs_algiers": {
+    "january": 1,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "kualalumpur",
+   "type": "embassy",
+   "country": "MY",
+   "country_name": {
+    "fr": "Malaisie",
+    "en": "Malaysia",
+    "ar": "ماليزيا"
+   },
+   "city": {
+    "fr": "Kuala Lumpur",
+    "en": "Kuala Lumpur",
+    "ar": "كوالالمبور"
+   },
+   "address": "5 Jalan Mesra, off Jalan Damai, 55000 Kuala Lumpur",
+   "phones": [
+    "+60321459604",
+    "+60321488159"
+   ],
+   "email": "dz@algerianembassy.org.my",
+   "website": "https://embkualalumpur.mfa.gov.dz/",
+   "time_zone": "Asia/Kuala_Lumpur",
+   "hours_vs_algiers": {
+    "january": 7,
+    "july": 7
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "muscat",
+   "type": "embassy",
+   "country": "OM",
+   "country_name": {
+    "fr": "Oman",
+    "en": "Oman",
+    "ar": "عمان"
+   },
+   "city": {
+    "fr": "Mascate",
+    "en": "Muscat",
+    "ar": "مسقط"
+   },
+   "address": "Arab League Street, PO Box 216, PC 115, Muscat",
+   "phones": [
+    "+96824605593",
+    "+96824694945"
+   ],
+   "email": "algeria1@omantel.net.om",
+   "website": "https://embmuscat.mfa.gov.dz/",
+   "time_zone": "Asia/Muscat",
+   "hours_vs_algiers": {
+    "january": 3,
+    "july": 3
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "tashkent",
+   "type": "embassy",
+   "country": "UZ",
+   "country_name": {
+    "fr": "Ouzbékistan",
+    "en": "Uzbekistan",
+    "ar": "أوزبكستان"
+   },
+   "city": {
+    "fr": "Tachkent",
+    "en": "Tashkent",
+    "ar": "طشقند"
+   },
+   "address": "41 Tafakkur Street, 1st passage, 100070 Tashkent",
+   "phones": [
+    "+998712815054",
+    "+998712815565"
+   ],
+   "email": "ambassade@algerie.uz",
+   "website": "https://embtashkent.mfa.gov.dz/",
+   "time_zone": "Asia/Tashkent",
+   "hours_vs_algiers": {
+    "january": 4,
+    "july": 4
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "islamabad",
+   "type": "embassy",
+   "country": "PK",
+   "country_name": {
+    "fr": "Pakistan",
+    "en": "Pakistan",
+    "ar": "باكستان"
+   },
+   "city": {
+    "fr": "Islamabad",
+    "en": "Islamabad",
+    "ar": "إسلام أباد"
+   },
+   "address": "House 107, Street 9, E-7, Islamabad",
+   "phones": [
+    "+92512653795"
+   ],
+   "email": "algembpk@yahoo.com",
+   "website": "https://embislamabad.mfa.gov.dz/",
+   "time_zone": "Asia/Karachi",
+   "hours_vs_algiers": {
+    "january": 4,
+    "july": 4
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "doha",
+   "type": "embassy",
+   "country": "QA",
+   "country_name": {
+    "fr": "Qatar",
+    "en": "Qatar",
+    "ar": "قطر"
+   },
+   "city": {
+    "fr": "Doha",
+    "en": "Doha",
+    "ar": "الدوحة"
+   },
+   "address": "Building 211, Street 905, Zone 66, PO Box 2494, Doha",
+   "phones": [
+    "+97444838729",
+    "+97444835880"
+   ],
+   "email": "emb.algeria@yahoo.fr",
+   "website": "https://embdoha.mfa.gov.dz/",
+   "time_zone": "Asia/Qatar",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "damascus",
+   "type": "embassy",
+   "country": "SY",
+   "country_name": {
+    "fr": "Syrie",
+    "en": "Syria",
+    "ar": "سوريا"
+   },
+   "city": {
+    "fr": "Damas",
+    "en": "Damascus",
+    "ar": "دمشق"
+   },
+   "address": "Abou Roumana, El-Noss Building, Damascus",
+   "phones": [
+    "+963113334548"
+   ],
+   "email": "ambalgdamas@gmail.com",
+   "website": "https://embdamascus.mfa.gov.dz/",
+   "time_zone": "Asia/Damascus",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "ankara",
+   "type": "embassy",
+   "country": "TR",
+   "country_name": {
+    "fr": "Turquie",
+    "en": "Turkey",
+    "ar": "تركيا"
+   },
+   "city": {
+    "fr": "Ankara",
+    "en": "Ankara",
+    "ar": "أنقرة"
+   },
+   "address": "Şehit Ersan Cad. No: 42, 06680 Çankaya, Ankara",
+   "phones": [
+    "+903124687719",
+    "+903124288037"
+   ],
+   "email": "secambalgankara@mae.dz",
+   "website": "https://embankara.mfa.gov.dz/",
+   "time_zone": "Europe/Istanbul",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "istanbul",
+   "type": "consulate_general",
+   "country": "TR",
+   "country_name": {
+    "fr": "Turquie",
+    "en": "Turkey",
+    "ar": "تركيا"
+   },
+   "city": {
+    "fr": "Istanbul",
+    "en": "Istanbul",
+    "ar": "إسطنبول"
+   },
+   "address": "Gazeteciler, 23 Temmuz Sokak No. 7, Esentepe, Şişli, Istanbul",
+   "phones": [
+    "+902123569516"
+   ],
+   "email": "cgalgerie.istanbul@mae.dz",
+   "website": "https://cgistanbul.mfa.gov.dz/",
+   "time_zone": "Europe/Istanbul",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "hanoi",
+   "type": "embassy",
+   "country": "VN",
+   "country_name": {
+    "fr": "Vietnam",
+    "en": "Vietnam",
+    "ar": "فيتنام"
+   },
+   "city": {
+    "fr": "Hanoï",
+    "en": "Hanoi",
+    "ar": "هانوي"
+   },
+   "address": "13 Phan Chu Trinh, Hoan Kiem, Hanoi",
+   "phones": [
+    "+842439332151"
+   ],
+   "email": "ambassade@amb-algerie.vn",
+   "website": "https://embhanoi.mfa.gov.dz/",
+   "time_zone": "Asia/Ho_Chi_Minh",
+   "hours_vs_algiers": {
+    "january": 6,
+    "july": 6
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "sanaa",
+   "type": "embassy",
+   "country": "YE",
+   "country_name": {
+    "fr": "Yémen",
+    "en": "Yemen",
+    "ar": "اليمن"
+   },
+   "city": {
+    "fr": "Sanaa",
+    "en": "Sanaa",
+    "ar": "صنعاء"
+   },
+   "address": "67 Rue Amman, Sanaa",
+   "phones": [
+    "+9671206350",
+    "+9671209689"
+   ],
+   "email": "ambalg-sa-ye@y.net.ye",
+   "website": null,
+   "time_zone": "Asia/Aden",
+   "hours_vs_algiers": {
+    "january": 2,
+    "july": 2
+   },
+   "contact_source": "ministry_list",
+   "note_fr": null
+  },
+  {
+   "id": "buenosaires",
+   "type": "embassy",
+   "country": "AR",
+   "country_name": {
+    "fr": "Argentine",
+    "en": "Argentina",
+    "ar": "الأرجنتين"
+   },
+   "city": {
+    "fr": "Buenos Aires",
+    "en": "Buenos Aires",
+    "ar": "بوينس آيرس"
+   },
+   "address": "Montevideo 1889, C1021 Buenos Aires",
+   "phones": [
+    "+541148151271",
+    "+541148155969"
+   ],
+   "email": "embajadaargelia02@gmail.com",
+   "website": "https://embbuenosaires.mfa.gov.dz/",
+   "time_zone": "America/Argentina/Buenos_Aires",
+   "hours_vs_algiers": {
+    "january": -4,
+    "july": -4
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "brasilia",
+   "type": "embassy",
+   "country": "BR",
+   "country_name": {
+    "fr": "Brésil",
+    "en": "Brazil",
+    "ar": "البرازيل"
+   },
+   "city": {
+    "fr": "Brasilia",
+    "en": "Brasília",
+    "ar": "برازيليا"
+   },
+   "address": "SHIS QI 09, Conjunto 13, Casa 01, 71625-130 Brasília, DF",
+   "phones": [
+    "+556132484039",
+    "+556132481949"
+   ],
+   "email": "argelia.bsb@gmail.com",
+   "website": "https://embbrasilia.mfa.gov.dz/",
+   "time_zone": "America/Sao_Paulo",
+   "hours_vs_algiers": {
+    "january": -4,
+    "july": -4
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "ottawa",
+   "type": "embassy",
+   "country": "CA",
+   "country_name": {
+    "fr": "Canada",
+    "en": "Canada",
+    "ar": "كندا"
+   },
+   "city": {
+    "fr": "Ottawa",
+    "en": "Ottawa",
+    "ar": "أوتاوا"
+   },
+   "address": "500 Wilbrod Street, Ottawa, Ontario K1N 6N2",
+   "phones": [
+    "+16137898505",
+    "+16137890282"
+   ],
+   "email": "info@embassyalgeria.ca",
+   "website": "https://embottawa.mfa.gov.dz/",
+   "time_zone": "America/Toronto",
+   "hours_vs_algiers": {
+    "january": -6,
+    "july": -5
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "montreal",
+   "type": "consulate_general",
+   "country": "CA",
+   "country_name": {
+    "fr": "Canada",
+    "en": "Canada",
+    "ar": "كندا"
+   },
+   "city": {
+    "fr": "Montréal",
+    "en": "Montreal",
+    "ar": "مونتريال"
+   },
+   "address": "3415 Rue Saint-Urbain, Montréal, Québec H2X 2N2",
+   "phones": [
+    "+15148460442"
+   ],
+   "email": "consalgmtl@consulatdz.ca",
+   "website": "https://cgmontreal.mfa.gov.dz/",
+   "time_zone": "America/Toronto",
+   "hours_vs_algiers": {
+    "january": -6,
+    "july": -5
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "santiago",
+   "type": "embassy",
+   "country": "CL",
+   "country_name": {
+    "fr": "Chili",
+    "en": "Chile",
+    "ar": "تشيلي"
+   },
+   "city": {
+    "fr": "Santiago",
+    "en": "Santiago",
+    "ar": "سانتياغو"
+   },
+   "address": "Málaga 370, Las Condes, Santiago",
+   "phones": [
+    "+56222281661",
+    "+56222281662"
+   ],
+   "email": "embajadargelia.cl@gmail.com",
+   "website": "https://embsantiago.mfa.gov.dz/",
+   "time_zone": "America/Santiago",
+   "hours_vs_algiers": {
+    "january": -4,
+    "july": -5
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "bogota",
+   "type": "embassy",
+   "country": "CO",
+   "country_name": {
+    "fr": "Colombie",
+    "en": "Colombia",
+    "ar": "كولومبيا"
+   },
+   "city": {
+    "fr": "Bogota",
+    "en": "Bogotá",
+    "ar": "بوغوتا"
+   },
+   "address": "Carrera 11 N° 93-53, Of. 301-303, Bogotá 110221",
+   "phones": [
+    "+576016350520",
+    "+576016350474"
+   ],
+   "email": "admin@embajada-argelia.co",
+   "website": "https://embbogota.mfa.gov.dz/",
+   "time_zone": "America/Bogota",
+   "hours_vs_algiers": {
+    "january": -6,
+    "july": -6
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "havana",
+   "type": "embassy",
+   "country": "CU",
+   "country_name": {
+    "fr": "Cuba",
+    "en": "Cuba",
+    "ar": "كوبا"
+   },
+   "city": {
+    "fr": "La Havane",
+    "en": "Havana",
+    "ar": "هافانا"
+   },
+   "address": "5ta Avenida 2802, Miramar, La Habana",
+   "phones": [
+    "+5372042835",
+    "+5372042538",
+    "+5372040933"
+   ],
+   "email": null,
+   "website": "https://embhavana.mfa.gov.dz/",
+   "time_zone": "America/Havana",
+   "hours_vs_algiers": {
+    "january": -6,
+    "july": -5
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "washington",
+   "type": "embassy",
+   "country": "US",
+   "country_name": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "city": {
+    "fr": "Washington",
+    "en": "Washington",
+    "ar": "واشنطن"
+   },
+   "address": "2118 Kalorama Road NW, Washington, DC 20008",
+   "phones": [
+    "+12022652800"
+   ],
+   "email": "mail@algerianembassy.org",
+   "website": "https://embwashington.mfa.gov.dz/",
+   "time_zone": "America/New_York",
+   "hours_vs_algiers": {
+    "january": -6,
+    "july": -5
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "newyork",
+   "type": "consulate_general",
+   "country": "US",
+   "country_name": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "city": {
+    "fr": "New York",
+    "en": "New York",
+    "ar": "نيويورك"
+   },
+   "address": "15 East 47th Street, New York, NY 10017",
+   "phones": [
+    "+12124866930"
+   ],
+   "email": "emergency@algeria-cgny.org",
+   "website": "https://cgnewyork.mfa.gov.dz/",
+   "time_zone": "America/New_York",
+   "hours_vs_algiers": {
+    "january": -6,
+    "july": -5
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "sanfrancisco",
+   "type": "consulate_general",
+   "country": "US",
+   "country_name": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "city": {
+    "fr": "San Francisco",
+    "en": "San Francisco",
+    "ar": "سان فرانسيسكو"
+   },
+   "address": "465 California St, Suite 900, San Francisco, CA 94104",
+   "phones": [],
+   "email": "secretariat@cgalgeriasf.org",
+   "website": "https://cgsanfrancisco.mfa.gov.dz/",
+   "time_zone": "America/Los_Angeles",
+   "hours_vs_algiers": {
+    "january": -9,
+    "july": -8
+   },
+   "contact_source": "post_website",
+   "note_fr": "Absent de la liste du ministère, lu sur son propre site"
+  },
+  {
+   "id": "newyork-m",
+   "type": "permanent_mission",
+   "country": "US",
+   "country_name": {
+    "fr": "États-Unis",
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "city": {
+    "fr": "New York",
+    "en": "New York",
+    "ar": "نيويورك"
+   },
+   "address": "326 East 48th Street, New York, NY 10017",
+   "phones": [
+    "+12127501955"
+   ],
+   "email": null,
+   "website": null,
+   "time_zone": "America/New_York",
+   "hours_vs_algiers": {
+    "january": -6,
+    "july": -5
+   },
+   "contact_source": "ministry_list",
+   "note_fr": null
+  },
+  {
+   "id": "mexico",
+   "type": "embassy",
+   "country": "MX",
+   "country_name": {
+    "fr": "Mexique",
+    "en": "Mexico",
+    "ar": "المكسيك"
+   },
+   "city": {
+    "fr": "Mexico",
+    "en": "Mexico City",
+    "ar": "مكسيكو"
+   },
+   "address": "Sierra Madre 540, Lomas de Chapultepec, 11000 México",
+   "phones": [
+    "+525555206950",
+    "+525555208656"
+   ],
+   "email": "embajadadeargelia@yahoo.com.mx",
+   "website": "https://embmexico.mfa.gov.dz/",
+   "time_zone": "America/Mexico_City",
+   "hours_vs_algiers": {
+    "january": -7,
+    "july": -7
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "lima",
+   "type": "embassy",
+   "country": "PE",
+   "country_name": {
+    "fr": "Pérou",
+    "en": "Peru",
+    "ar": "بيرو"
+   },
+   "city": {
+    "fr": "Lima",
+    "en": "Lima",
+    "ar": "ليما"
+   },
+   "address": "Avenida El Rosario 380, San Isidro, Lima",
+   "phones": [
+    "+5114217582"
+   ],
+   "email": "embarg@embajadadeargelia.com",
+   "website": "https://emblima.mfa.gov.dz/",
+   "time_zone": "America/Lima",
+   "hours_vs_algiers": {
+    "january": -6,
+    "july": -6
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  },
+  {
+   "id": "caracas",
+   "type": "embassy",
+   "country": "VE",
+   "country_name": {
+    "fr": "Venezuela",
+    "en": "Venezuela",
+    "ar": "فنزويلا"
+   },
+   "city": {
+    "fr": "Caracas",
+    "en": "Caracas",
+    "ar": "كاراكاس"
+   },
+   "address": "8va Transversal con 3ra Avenida, Quinta Azahar, Altamira, Caracas 1060",
+   "phones": [
+    "+582122639771",
+    "+582122632092"
+   ],
+   "email": "ambargeliacaracas@gmail.com",
+   "website": null,
+   "time_zone": "America/Caracas",
+   "hours_vs_algiers": {
+    "january": -5,
+    "july": -5
+   },
+   "contact_source": "ministry_list",
+   "note_fr": null
+  },
+  {
+   "id": "canberra",
+   "type": "embassy",
+   "country": "AU",
+   "country_name": {
+    "fr": "Australie",
+    "en": "Australia",
+    "ar": "أستراليا"
+   },
+   "city": {
+    "fr": "Canberra",
+    "en": "Canberra",
+    "ar": "كانبيرا"
+   },
+   "address": "7 Culgoa Circuit, O’Malley, ACT 2606",
+   "phones": [
+    "+61262867355"
+   ],
+   "email": "info@algeriaemb.org.au",
+   "website": "https://embcanberra.mfa.gov.dz/",
+   "time_zone": "Australia/Sydney",
+   "hours_vs_algiers": {
+    "january": 10,
+    "july": 9
+   },
+   "contact_source": "post_website",
+   "note_fr": null
+  }
+ ]
+}
