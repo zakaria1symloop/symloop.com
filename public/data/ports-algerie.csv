@@ -1,0 +1,37 @@
+﻿port,الميناء,type,code_wilaya,wilaya,entreprise_portuaire,sigle,un_locode,adresse,telephone,fax,courriel,site,pages_des_navires,etat_de_ces_pages,passagers,latitude,longitude,lu_le
+Ghazaouet,الغزوات,commerce,13,Tlemcen,Entreprise portuaire de Ghazaouet,EPG,DZGHZ,"Route du Phare, BP 217, 13400 Ghazaouet",+213 43 46 97 38,,contact@portdeghazaouet.com,https://www.portdeghazaouet.com/,https://www.portdeghazaouet.com/page/navires?situation=2 ; https://www.portdeghazaouet.com/page/navires?situation=3 ; https://www.portdeghazaouet.com/page/navires?situation=1,liste de navires affichée,programme de car-ferries sur le site du port,35.1,-1.86667,2027-01-01
+Oran,وهران,commerce,31,Oran,Entreprise portuaire d’Oran,EPO,DZORN,"1, rue du 20 Août, Oran",+213 41 33 24 41,,dg.secretariat@epo.dz,https://www.epo.dz/,,aucune page trouvée,"oui, selon le site du port",35.7167,-0.65,2027-01-01
+Arzew,أرزيو,commerce,31,Oran,Entreprise portuaire d’Arzew,EPA,DZAZW,"7, rue Larbi Tebessi, BP 46, 31004 Arzew",+213 41 79 12 03,+213 41 79 24 00,direction.generale@arzewports.dz,https://www.arzewports.dz/,https://www.arzewports.dz/SituationNavire,liste de navires affichée,rien trouvé sur le site du port,35.85,-0.3,2027-01-01
+Bethioua,بطيوة,pétrolier,31,Oran,Entreprise portuaire d’Arzew,EPA,DZBHA,"7, rue Larbi Tebessi, BP 46, 31004 Arzew",+213 41 79 12 03,+213 41 79 24 00,direction.generale@arzewports.dz,https://www.arzewports.dz/,https://www.arzewports.dz/SituationNavire,liste de navires affichée,rien trouvé sur le site du port,,,2027-01-01
+Mostaganem,مستغانم,commerce,27,Mostaganem,Entreprise portuaire de Mostaganem,EPM,DZMOS,"Avenue principale de la Salamandre, BP 131, 27000 Mostaganem",+213 40 31 60 88 ; +213 40 31 60 92,+213 40 31 62 33,epm@port-mostaganem.com.dz,https://port-mostaganem.com.dz/,https://port-mostaganem.com.dz/navires-enrade.php ; https://port-mostaganem.com.dz/navires-aquai.php ; https://port-mostaganem.com.dz/navires-attendus.php,"page ouverte, tableau vide",rien trouvé sur le site du port,35.93886,0.08182,2027-01-01
+Ténès,تنس,commerce,02,Chlef,Entreprise portuaire de Ténès,EPT,DZTEN,"BP 18, port de Ténès, 02006 Ténès",+213 27 76 72 76,,contact@portdetenes.dz,https://www.portdetenes.dz/,https://www.portdetenes.dz/,compteurs sans liste,rien trouvé sur le site du port,36.53333,1.31667,2027-01-01
+Alger,الجزائر,commerce,16,Alger,Entreprise portuaire d’Alger,EPAL,DZALG,"4, rue Djawaharlal Nehru, BP 259, Alger Centre",+213 21 42 36 16,,epal@portalger.com.dz,https://www.portalger.dz/,https://www.portalger.dz/,liste de navires affichée,"oui, selon le site du port",36.76667,3.06667,2027-01-01
+Béjaïa,بجاية,commerce,06,Béjaïa,Entreprise portuaire de Béjaïa,EPB,DZBJA,"13, avenue des frères Amrani, 06000 Béjaïa",+213 34 16 76 31 ; +213 34 16 75 73,+213 34 16 75 71,portbj@portdebejaia.dz,https://portdebejaia.dz/,https://portdebejaia.dz/situation-des-navires/,liste de navires affichée,"oui, selon le site du port",36.75111,5.08556,2027-01-01
+Djen Djen,جن جن,commerce,18,Jijel,Entreprise portuaire de Djen Djen,EPJ,DZDJE,"El Achouat, Taher, BP 87, wilaya de Jijel",+213 34 54 21 64,+213 34 54 21 60,contact@djendjen-port.dz,https://djendjen-port.dz/,https://djendjen-port.dz/navires-en-rade/ ; https://djendjen-port.dz/navires-a-quai/ ; https://djendjen-port.dz/navires-attendus/,"page ouverte, sans liste",rien trouvé sur le site du port,36.81806,5.88806,2027-01-01
+Skikda,سكيكدة,commerce,21,Skikda,Entreprise portuaire de Skikda,EPS,DZSKI,"Petite zone industrielle, près de l’embouchure de l’oued Saf Saf, BP 65, 21000 Skikda",+213 39 39 74 53 ; +213 39 39 76 30,+213 39 39 54 74,contact@skikda-port.com,https://skikda-port.com/,https://skikda-port.com/,bloc sans chiffre dans la page reçue,"oui, selon le site du port",36.88333,6.91667,2027-01-01
+Skikda El Djedida,سكيكدة الجديدة,pétrolier,21,Skikda,Entreprise portuaire de Skikda,EPS,,"Petite zone industrielle, près de l’embouchure de l’oued Saf Saf, BP 65, 21000 Skikda",+213 39 39 76 30,+213 39 39 54 74,contact@skikda-port.com,https://skikda-port.com/,https://skikda-port.com/,bloc sans chiffre dans la page reçue,rien trouvé sur le site du port,,,2027-01-01
+Annaba,عنابة,commerce,23,Annaba,Entreprise portuaire d’Annaba,EPAN,DZAAE,"Môle Cigogne, quai Nord, BP 1232, 23000 Annaba",+213 38 45 47 37 ; +213 38 45 47 38,+213 38 45 47 49,epan@annaba-port.com,https://annaba-port.com/,https://annaba-port.com/fr/situation-des-navires/rade ; https://annaba-port.com/fr/situation-des-navires/quai ; https://annaba-port.com/fr/situation-des-navires/attendu,liste de navires affichée,"oui, selon le site du port",36.91667,7.76667,2027-01-01
+Marsat Ben M’Hidi,مرسى بن مهيدي,"autre port civil (liste de 1999, abrogée)",13,Tlemcen,,,,,,,,,,,,35.08686,-2.19727,2027-01-01
+Honaine,حنين,"autre port civil (liste de 1999, abrogée)",13,Tlemcen,,,,,,,,,,,,,,2027-01-01
+Béni-Saf,بني صاف,"autre port civil (liste de 1999, abrogée)",46,Aïn Témouchent,,,DZBSF,,,,,,,,,35.3,-1.38333,2027-01-01
+Bouzedjar,بوزجار,"autre port civil (liste de 1999, abrogée)",46,Aïn Témouchent,,,,,,,,,,,,,,2027-01-01
+Béni-Haoua,بني حواء,"autre port civil (liste de 1999, abrogée)",02,Chlef,,,,,,,,,,,,36.53557,1.58384,2027-01-01
+Gouraya,قورايا,"autre port civil (liste de 1999, abrogée)",42,Tipaza,,,,,,,,,,,,,,2027-01-01
+Cherchell,شرشال,"autre port civil (liste de 1999, abrogée)",42,Tipaza,,,DZCHE,,,,,,,,,,,2027-01-01
+Tipaza,تيبازة,"autre port civil (liste de 1999, abrogée)",42,Tipaza,,,,,,,,,,,,,,2027-01-01
+Khemisti,خميستي,"autre port civil (liste de 1999, abrogée)",42,Tipaza,,,,,,,,,,,,,,2027-01-01
+Bou-Haroun,بوهارون,"autre port civil (liste de 1999, abrogée)",42,Tipaza,,,,,,,,,,,,,,2027-01-01
+Sidi-Fredj,سيدي فرج,"autre port civil (liste de 1999, abrogée)",16,Alger,,,,,,,,,,,,36.764,2.84683,2027-01-01
+El-Djamila,الجميلة,"autre port civil (liste de 1999, abrogée)",16,Alger,,,,,,,,,,,,36.8002,2.90142,2027-01-01
+Tamentfoust,تامنتفوست,"autre port civil (liste de 1999, abrogée)",16,Alger,,,,,,,,,,,,36.80589,3.23048,2027-01-01
+Zemmouri El-Bahri,زموري البحري,"autre port civil (liste de 1999, abrogée)",35,Boumerdès,,,,,,,,,,,,36.80336,3.56109,2027-01-01
+Dellys,دلس,"autre port civil (liste de 1999, abrogée)",35,Boumerdès,,,DZDEL,,,,,,,,,36.91526,3.91691,2027-01-01
+Tigzirt,تيقزيرت,"autre port civil (liste de 1999, abrogée)",15,Tizi Ouzou,,,,,,,,,,,,36.89467,4.12158,2027-01-01
+Azzefoun,أزفون,"autre port civil (liste de 1999, abrogée)",15,Tizi Ouzou,,,,,,,,,,,,36.90366,4.42255,2027-01-01
+Ziama Mansouriah,زيامة منصورية,"autre port civil (liste de 1999, abrogée)",18,Jijel,,,,,,,,,,,,,,2027-01-01
+Collo,القل,"autre port civil (liste de 1999, abrogée)",21,Skikda,,,DZCOL,,,,,,,,,37.0039,6.57187,2027-01-01
+Stora,ستورا,"autre port civil (liste de 1999, abrogée)",21,Skikda,,,,,,,,,,,,,,2027-01-01
+La Marsa,المرسى,"autre port civil (liste de 1999, abrogée)",21,Skikda,,,,,,,,,,,,,,2027-01-01
+Chetaïbi,شطايبي,"autre port civil (liste de 1999, abrogée)",23,Annaba,,,,,,,,,,,,,,2027-01-01
+Aïn Barbar,عين بربار,"autre port civil (liste de 1999, abrogée)",23,Annaba,,,,,,,,,,,,36.9922,7.5592,2027-01-01
+El-Kala,القالة,"autre port civil (liste de 1999, abrogée)",36,El Tarf,,,,,,,,,,,,,,2027-01-01

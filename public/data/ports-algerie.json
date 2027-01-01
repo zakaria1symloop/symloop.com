@@ -1,0 +1,552 @@
+{
+ "verified_on": "2027-01-01",
+ "source": "https://symloop.com/fr/ports-algerie-liste-codes-navires-en-rade-a-quai-adresses-telephones-excel-json/",
+ "notes": [
+  "UN/LOCODE codes come from the UNECE pre-release copied in github.com/datasets/un-locode, read on 2027-01-01. They belong to UNECE: read its terms before you copy the whole list.",
+  "other_ports: names of the decrees of 18 August 1999, repealed on 2 December 2026. They do not say which port is for fishing and which for leisure. Town and wilaya were matched by us.",
+  "ship_pages_state: what we received on 2027-01-01 without running the scripts of the page.",
+  "Coordinates: Wikidata, rounded. Not for navigation."
+ ],
+ "ports": [
+  {
+   "id": "ghazaouet",
+   "name_fr": "Ghazaouet",
+   "name_ar": "الغزوات",
+   "type": "commercial",
+   "wilaya": "13",
+   "company": "Entreprise portuaire de Ghazaouet",
+   "acronym": "EPG",
+   "locode": "DZGHZ",
+   "address": "Route du Phare, BP 217, 13400 Ghazaouet",
+   "phones": [
+    "+21343469738"
+   ],
+   "fax": null,
+   "email": "contact@portdeghazaouet.com",
+   "website": "https://www.portdeghazaouet.com/",
+   "ship_pages": [
+    "https://www.portdeghazaouet.com/page/navires?situation=2",
+    "https://www.portdeghazaouet.com/page/navires?situation=3",
+    "https://www.portdeghazaouet.com/page/navires?situation=1"
+   ],
+   "ship_pages_state": "list",
+   "passengers": true,
+   "lat": 35.1,
+   "lon": -1.86667
+  },
+  {
+   "id": "oran",
+   "name_fr": "Oran",
+   "name_ar": "وهران",
+   "type": "commercial",
+   "wilaya": "31",
+   "company": "Entreprise portuaire d’Oran",
+   "acronym": "EPO",
+   "locode": "DZORN",
+   "address": "1, rue du 20 Août, Oran",
+   "phones": [
+    "+21341332441"
+   ],
+   "fax": null,
+   "email": "dg.secretariat@epo.dz",
+   "website": "https://www.epo.dz/",
+   "ship_pages": [],
+   "ship_pages_state": "none",
+   "passengers": true,
+   "lat": 35.7167,
+   "lon": -0.65
+  },
+  {
+   "id": "arzew",
+   "name_fr": "Arzew",
+   "name_ar": "أرزيو",
+   "type": "commercial",
+   "wilaya": "31",
+   "company": "Entreprise portuaire d’Arzew",
+   "acronym": "EPA",
+   "locode": "DZAZW",
+   "address": "7, rue Larbi Tebessi, BP 46, 31004 Arzew",
+   "phones": [
+    "+21341791203"
+   ],
+   "fax": "+21341792400",
+   "email": "direction.generale@arzewports.dz",
+   "website": "https://www.arzewports.dz/",
+   "ship_pages": [
+    "https://www.arzewports.dz/SituationNavire"
+   ],
+   "ship_pages_state": "list",
+   "passengers": null,
+   "lat": 35.85,
+   "lon": -0.3
+  },
+  {
+   "id": "bethioua",
+   "name_fr": "Bethioua",
+   "name_ar": "بطيوة",
+   "type": "oil",
+   "wilaya": "31",
+   "company": "Entreprise portuaire d’Arzew",
+   "acronym": "EPA",
+   "locode": "DZBHA",
+   "address": "7, rue Larbi Tebessi, BP 46, 31004 Arzew",
+   "phones": [
+    "+21341791203"
+   ],
+   "fax": "+21341792400",
+   "email": "direction.generale@arzewports.dz",
+   "website": "https://www.arzewports.dz/",
+   "ship_pages": [
+    "https://www.arzewports.dz/SituationNavire"
+   ],
+   "ship_pages_state": "list",
+   "passengers": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "mostaganem",
+   "name_fr": "Mostaganem",
+   "name_ar": "مستغانم",
+   "type": "commercial",
+   "wilaya": "27",
+   "company": "Entreprise portuaire de Mostaganem",
+   "acronym": "EPM",
+   "locode": "DZMOS",
+   "address": "Avenue principale de la Salamandre, BP 131, 27000 Mostaganem",
+   "phones": [
+    "+21340316088",
+    "+21340316092"
+   ],
+   "fax": "+21340316233",
+   "email": "epm@port-mostaganem.com.dz",
+   "website": "https://port-mostaganem.com.dz/",
+   "ship_pages": [
+    "https://port-mostaganem.com.dz/navires-enrade.php",
+    "https://port-mostaganem.com.dz/navires-aquai.php",
+    "https://port-mostaganem.com.dz/navires-attendus.php"
+   ],
+   "ship_pages_state": "empty",
+   "passengers": null,
+   "lat": 35.93886,
+   "lon": 0.08182
+  },
+  {
+   "id": "tenes",
+   "name_fr": "Ténès",
+   "name_ar": "تنس",
+   "type": "commercial",
+   "wilaya": "02",
+   "company": "Entreprise portuaire de Ténès",
+   "acronym": "EPT",
+   "locode": "DZTEN",
+   "address": "BP 18, port de Ténès, 02006 Ténès",
+   "phones": [
+    "+21327767276"
+   ],
+   "fax": null,
+   "email": "contact@portdetenes.dz",
+   "website": "https://www.portdetenes.dz/",
+   "ship_pages": [
+    "https://www.portdetenes.dz/"
+   ],
+   "ship_pages_state": "count",
+   "passengers": null,
+   "lat": 36.53333,
+   "lon": 1.31667
+  },
+  {
+   "id": "alger",
+   "name_fr": "Alger",
+   "name_ar": "الجزائر",
+   "type": "commercial",
+   "wilaya": "16",
+   "company": "Entreprise portuaire d’Alger",
+   "acronym": "EPAL",
+   "locode": "DZALG",
+   "address": "4, rue Djawaharlal Nehru, BP 259, Alger Centre",
+   "phones": [
+    "+21321423616"
+   ],
+   "fax": null,
+   "email": "epal@portalger.com.dz",
+   "website": "https://www.portalger.dz/",
+   "ship_pages": [
+    "https://www.portalger.dz/"
+   ],
+   "ship_pages_state": "list",
+   "passengers": true,
+   "lat": 36.76667,
+   "lon": 3.06667
+  },
+  {
+   "id": "bejaia",
+   "name_fr": "Béjaïa",
+   "name_ar": "بجاية",
+   "type": "commercial",
+   "wilaya": "06",
+   "company": "Entreprise portuaire de Béjaïa",
+   "acronym": "EPB",
+   "locode": "DZBJA",
+   "address": "13, avenue des frères Amrani, 06000 Béjaïa",
+   "phones": [
+    "+21334167631",
+    "+21334167573"
+   ],
+   "fax": "+21334167571",
+   "email": "portbj@portdebejaia.dz",
+   "website": "https://portdebejaia.dz/",
+   "ship_pages": [
+    "https://portdebejaia.dz/situation-des-navires/"
+   ],
+   "ship_pages_state": "list",
+   "passengers": true,
+   "lat": 36.75111,
+   "lon": 5.08556
+  },
+  {
+   "id": "djen-djen",
+   "name_fr": "Djen Djen",
+   "name_ar": "جن جن",
+   "type": "commercial",
+   "wilaya": "18",
+   "company": "Entreprise portuaire de Djen Djen",
+   "acronym": "EPJ",
+   "locode": "DZDJE",
+   "address": "El Achouat, Taher, BP 87, wilaya de Jijel",
+   "phones": [
+    "+21334542164"
+   ],
+   "fax": "+21334542160",
+   "email": "contact@djendjen-port.dz",
+   "website": "https://djendjen-port.dz/",
+   "ship_pages": [
+    "https://djendjen-port.dz/navires-en-rade/",
+    "https://djendjen-port.dz/navires-a-quai/",
+    "https://djendjen-port.dz/navires-attendus/"
+   ],
+   "ship_pages_state": "nolist",
+   "passengers": null,
+   "lat": 36.81806,
+   "lon": 5.88806
+  },
+  {
+   "id": "skikda",
+   "name_fr": "Skikda",
+   "name_ar": "سكيكدة",
+   "type": "commercial",
+   "wilaya": "21",
+   "company": "Entreprise portuaire de Skikda",
+   "acronym": "EPS",
+   "locode": "DZSKI",
+   "address": "Petite zone industrielle, près de l’embouchure de l’oued Saf Saf, BP 65, 21000 Skikda",
+   "phones": [
+    "+21339397453",
+    "+21339397630"
+   ],
+   "fax": "+21339395474",
+   "email": "contact@skikda-port.com",
+   "website": "https://skikda-port.com/",
+   "ship_pages": [
+    "https://skikda-port.com/"
+   ],
+   "ship_pages_state": "count0",
+   "passengers": true,
+   "lat": 36.88333,
+   "lon": 6.91667
+  },
+  {
+   "id": "skikda-el-djedida",
+   "name_fr": "Skikda El Djedida",
+   "name_ar": "سكيكدة الجديدة",
+   "type": "oil",
+   "wilaya": "21",
+   "company": "Entreprise portuaire de Skikda",
+   "acronym": "EPS",
+   "locode": null,
+   "address": "Petite zone industrielle, près de l’embouchure de l’oued Saf Saf, BP 65, 21000 Skikda",
+   "phones": [
+    "+21339397630"
+   ],
+   "fax": "+21339395474",
+   "email": "contact@skikda-port.com",
+   "website": "https://skikda-port.com/",
+   "ship_pages": [
+    "https://skikda-port.com/"
+   ],
+   "ship_pages_state": "count0",
+   "passengers": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "annaba",
+   "name_fr": "Annaba",
+   "name_ar": "عنابة",
+   "type": "commercial",
+   "wilaya": "23",
+   "company": "Entreprise portuaire d’Annaba",
+   "acronym": "EPAN",
+   "locode": "DZAAE",
+   "address": "Môle Cigogne, quai Nord, BP 1232, 23000 Annaba",
+   "phones": [
+    "+21338454737",
+    "+21338454738"
+   ],
+   "fax": "+21338454749",
+   "email": "epan@annaba-port.com",
+   "website": "https://annaba-port.com/",
+   "ship_pages": [
+    "https://annaba-port.com/fr/situation-des-navires/rade",
+    "https://annaba-port.com/fr/situation-des-navires/quai",
+    "https://annaba-port.com/fr/situation-des-navires/attendu"
+   ],
+   "ship_pages_state": "list",
+   "passengers": true,
+   "lat": 36.91667,
+   "lon": 7.76667
+  }
+ ],
+ "other_ports": [
+  {
+   "id": "marsat-ben-mhidi",
+   "name_fr": "Marsat Ben M’Hidi",
+   "name_ar": "مرسى بن مهيدي",
+   "town": "Marsa Ben M’Hidi",
+   "wilaya": "13",
+   "locode": null,
+   "lat": 35.08686,
+   "lon": -2.19727
+  },
+  {
+   "id": "honaine",
+   "name_fr": "Honaine",
+   "name_ar": "حنين",
+   "town": "Honaïne",
+   "wilaya": "13",
+   "locode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "beni-saf",
+   "name_fr": "Béni-Saf",
+   "name_ar": "بني صاف",
+   "town": "Béni Saf",
+   "wilaya": "46",
+   "locode": "DZBSF",
+   "lat": 35.3,
+   "lon": -1.38333
+  },
+  {
+   "id": "bouzedjar",
+   "name_fr": "Bouzedjar",
+   "name_ar": "بوزجار",
+   "town": "Bou Zedjar",
+   "wilaya": "46",
+   "locode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "beni-haoua",
+   "name_fr": "Béni-Haoua",
+   "name_ar": "بني حواء",
+   "town": "Béni Haoua",
+   "wilaya": "02",
+   "locode": null,
+   "lat": 36.53557,
+   "lon": 1.58384
+  },
+  {
+   "id": "gouraya",
+   "name_fr": "Gouraya",
+   "name_ar": "قورايا",
+   "town": "Gouraya",
+   "wilaya": "42",
+   "locode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "cherchell",
+   "name_fr": "Cherchell",
+   "name_ar": "شرشال",
+   "town": "Cherchell",
+   "wilaya": "42",
+   "locode": "DZCHE",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "tipaza",
+   "name_fr": "Tipaza",
+   "name_ar": "تيبازة",
+   "town": "Tipaza",
+   "wilaya": "42",
+   "locode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "khemisti",
+   "name_fr": "Khemisti",
+   "name_ar": "خميستي",
+   "town": "Khemisti",
+   "wilaya": "42",
+   "locode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "bou-haroun",
+   "name_fr": "Bou-Haroun",
+   "name_ar": "بوهارون",
+   "town": "Bou Haroun",
+   "wilaya": "42",
+   "locode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "sidi-fredj",
+   "name_fr": "Sidi-Fredj",
+   "name_ar": "سيدي فرج",
+   "town": null,
+   "wilaya": "16",
+   "locode": null,
+   "lat": 36.764,
+   "lon": 2.84683
+  },
+  {
+   "id": "el-djamila",
+   "name_fr": "El-Djamila",
+   "name_ar": "الجميلة",
+   "town": "Aïn Bénian",
+   "wilaya": "16",
+   "locode": null,
+   "lat": 36.8002,
+   "lon": 2.90142
+  },
+  {
+   "id": "tamentfoust",
+   "name_fr": "Tamentfoust",
+   "name_ar": "تامنتفوست",
+   "town": null,
+   "wilaya": "16",
+   "locode": null,
+   "lat": 36.80589,
+   "lon": 3.23048
+  },
+  {
+   "id": "zemmouri-el-bahri",
+   "name_fr": "Zemmouri El-Bahri",
+   "name_ar": "زموري البحري",
+   "town": "Zemmouri",
+   "wilaya": "35",
+   "locode": null,
+   "lat": 36.80336,
+   "lon": 3.56109
+  },
+  {
+   "id": "dellys",
+   "name_fr": "Dellys",
+   "name_ar": "دلس",
+   "town": "Dellys",
+   "wilaya": "35",
+   "locode": "DZDEL",
+   "lat": 36.91526,
+   "lon": 3.91691
+  },
+  {
+   "id": "tigzirt",
+   "name_fr": "Tigzirt",
+   "name_ar": "تيقزيرت",
+   "town": "Tigzirt",
+   "wilaya": "15",
+   "locode": null,
+   "lat": 36.89467,
+   "lon": 4.12158
+  },
+  {
+   "id": "azzefoun",
+   "name_fr": "Azzefoun",
+   "name_ar": "أزفون",
+   "town": "Azzefoun",
+   "wilaya": "15",
+   "locode": null,
+   "lat": 36.90366,
+   "lon": 4.42255
+  },
+  {
+   "id": "ziama-mansouriah",
+   "name_fr": "Ziama Mansouriah",
+   "name_ar": "زيامة منصورية",
+   "town": "Ziamma Mansouriah",
+   "wilaya": "18",
+   "locode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "collo",
+   "name_fr": "Collo",
+   "name_ar": "القل",
+   "town": "Collo",
+   "wilaya": "21",
+   "locode": "DZCOL",
+   "lat": 37.0039,
+   "lon": 6.57187
+  },
+  {
+   "id": "stora",
+   "name_fr": "Stora",
+   "name_ar": "ستورا",
+   "town": null,
+   "wilaya": "21",
+   "locode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "la-marsa",
+   "name_fr": "La Marsa",
+   "name_ar": "المرسى",
+   "town": "El Marsa",
+   "wilaya": "21",
+   "locode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "chetaibi",
+   "name_fr": "Chetaïbi",
+   "name_ar": "شطايبي",
+   "town": "Chetaïbi",
+   "wilaya": "23",
+   "locode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "ain-barbar",
+   "name_fr": "Aïn Barbar",
+   "name_ar": "عين بربار",
+   "town": null,
+   "wilaya": "23",
+   "locode": null,
+   "lat": 36.9922,
+   "lon": 7.5592
+  },
+  {
+   "id": "el-kala",
+   "name_fr": "El-Kala",
+   "name_ar": "القالة",
+   "town": "El Kala",
+   "wilaya": "36",
+   "locode": null,
+   "lat": null,
+   "lon": null
+  }
+ ]
+}
