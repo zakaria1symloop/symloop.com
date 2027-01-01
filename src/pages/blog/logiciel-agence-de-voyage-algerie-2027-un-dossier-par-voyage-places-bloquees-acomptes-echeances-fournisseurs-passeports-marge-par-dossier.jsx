@@ -88,6 +88,7 @@ const CONTENT = {
     cta: { eyebrow: "Dites-nous ce que vous vendez, combien d'agents et combien de départs par saison : nous commençons par relire dix dossiers réels avec vous", title: "Agence où chaque agent a son cahier, soldes que personne ne retrouve, chambre vendue deux fois, échéance fournisseur apprise par téléphone, ou fondateur en France qui lance une offre de voyages avec l'Algérie : nous construisons l'outil autour du dossier", body: "Un dossier par voyage, un stock de places unique, deux échéanciers, les documents et leurs dates, les rappels aux clients, la marge par dossier, la trésorerie à trois semaines, la vente en ligne sur le même stock. Nous travaillons depuis Alger et Sétif, en français, en arabe et en anglais." },
     related: { label: 'À lire aussi', items: [
       { href: '/blog/creer-un-site-de-voyage-algerie-2027-site-touristique-application-guide-circuits-reservation/', kind: '2027', name: 'Créer un site de voyage : circuits, demandes, guide sans réseau' },
+      { href: '/ambassades-en-algerie-liste-adresses-telephones-consulats-alger-oran-annaba-excel-json/', kind: 'Liste', name: 'Ambassades en Algérie : adresses et téléphones' },
       { href: L.omra, kind: '2027', name: 'Agence de Omra : dossier pèlerin, paiement par tranches, groupes' },
       { href: '/logiciels-agence-de-voyage-algerie/', kind: '2027', name: 'Logiciels d’agence de voyage en Algérie : liste vérifiée' },
       { href: '/aeroports-algerie-liste-codes-iata-oaci-wilaya-coordonnees-excel-json/', kind: 'Données', name: 'Aéroports en Algérie : 36 aéroports, codes IATA et OACI, distances' },
@@ -165,6 +166,7 @@ const CONTENT = {
     cta: { eyebrow: "Tell us what you sell, how many agents and how many departures per season: we start by re-reading ten real files with you", title: "An agency where each agent has a notebook, balances nobody can find, a room sold twice, a supplier due date learned by phone, or a founder in France launching a travel offer with Algeria: we build the tool around the file", body: "One file per trip, a single stock of places, two schedules, documents and their dates, reminders to customers, margin per file, cash three weeks ahead, online sales on the same stock. We work from Algiers and Sétif, in French, Arabic and English." },
     related: { label: 'Also read', items: [
       { href: '/blog/creer-un-site-de-voyage-algerie-2027-site-touristique-application-guide-circuits-reservation/', kind: '2027', name: 'Create a travel website: tours, requests, offline guide' },
+      { href: '/ambassades-en-algerie-liste-adresses-telephones-consulats-alger-oran-annaba-excel-json/', kind: 'List', name: 'Embassies in Algeria: addresses and phone numbers' },
       { href: L.omra, kind: '2027', name: 'Umrah agencies: pilgrim file, instalment payments, groups' },
       { href: '/logiciels-agence-de-voyage-algerie/', kind: '2027', name: 'Travel agency software in Algeria: verified list' },
       { href: '/aeroports-algerie-liste-codes-iata-oaci-wilaya-coordonnees-excel-json/', kind: 'Data', name: 'Airports in Algeria: 36 airports, IATA and ICAO codes, distances' },
@@ -242,6 +244,7 @@ const CONTENT = {
     cta: { eyebrow: "قولوا لنا ماذا تبيعون، كم عوناً، وكم رحلة في الموسم: نبدأ بمراجعة عشرة ملفات حقيقية معكم", title: "وكالة لكل عون فيها دفتره، بواقٍ لا يجدها أحد، غرفة بيعت مرتين، أجل مورّد عُرف بالهاتف، أو مؤسس في فرنسا يطلق عرض رحلات مع الجزائر: نبني الأداة حول الملف", body: "ملف لكل رحلة، مخزون واحد للأماكن، جدولا آجال، الوثائق وتواريخها، التذكيرات للزبائن، الهامش لكل ملف، الخزينة لثلاثة أسابيع، والبيع عبر الإنترنت من المخزون نفسه. نعمل من الجزائر العاصمة وسطيف، بالفرنسية والعربية والإنجليزية." },
     related: { label: 'اقرأ أيضاً', items: [
       { href: '/blog/creer-un-site-de-voyage-algerie-2027-site-touristique-application-guide-circuits-reservation/', kind: '2027', name: 'تصميم موقع سياحي: رحلات وطلبات ودليل من غير شبكة' },
+      { href: '/ambassades-en-algerie-liste-adresses-telephones-consulats-alger-oran-annaba-excel-json/', kind: 'قائمة', name: 'السفارات الأجنبية في الجزائر: العناوين وأرقام الهاتف' },
       { href: L.omra, kind: '2027', name: 'وكالة العمرة: ملف المعتمر، الدفع بالأقساط، والأفواج' },
       { href: '/logiciels-agence-de-voyage-algerie/', kind: '2027', name: 'برامج وكالات السياحة والسفر في الجزائر: قائمة موثقة' },
       { href: '/aeroports-algerie-liste-codes-iata-oaci-wilaya-coordonnees-excel-json/', kind: 'بيانات', name: 'المطارات في الجزائر: 36 مطاراً ورموزها والمسافات بينها' },
