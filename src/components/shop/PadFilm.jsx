@@ -35,9 +35,9 @@ export default function PadFilm({ locale }) {
     return () => { document.removeEventListener('keydown', key); document.body.style.overflow = old; before?.focus?.({ preventScroll: true }); };
   }, [on, close, sound]);
   if (!on) return null;
-  const font = getComputedStyle(document.querySelector('.pad-ad') || document.body).fontFamily; // the window sits outside the page, so it takes the page's font
+  const page = getComputedStyle(document.querySelector('.pad-ad') || document.body); const ar = '--font-ibm-plex-arabic'; // the window sits outside the page, so it takes the page's fonts with it
   return createPortal(
-    <div className="pad-film" role="dialog" aria-modal="true" aria-label={`${t.tag}. ${t.v}`} dir={L === 'ar' ? 'rtl' : 'ltr'} style={{ fontFamily: font }} onClick={(e) => { if (!loud) sound(); else if (e.target === e.currentTarget) close(); }}>
+    <div className="pad-film" role="dialog" aria-modal="true" aria-label={`${t.tag}. ${t.v}`} dir={L === 'ar' ? 'rtl' : 'ltr'} style={{ fontFamily: page.fontFamily, [ar]: page.getPropertyValue(ar) }} onClick={(e) => { if (!loud) sound(); else if (e.target === e.currentTarget) close(); }}>
       <div className="box" ref={box} tabIndex={-1}>
         <div className="pic"><video ref={v} src="/shop/manette-pub.mp4" poster="/shop/manette-pub.jpg" playsInline preload="auto" aria-label={t.v} />
           <small>{t.tag}</small>{loud ? null : <span className="snd"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" /><path d="M16.5 8.5a5 5 0 010 7M19 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>{t.s}</span>}</div>
