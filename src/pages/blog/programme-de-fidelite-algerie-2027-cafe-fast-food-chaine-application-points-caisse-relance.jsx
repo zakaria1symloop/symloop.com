@@ -93,6 +93,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Décrivez votre enseigne', title: "Café, fast-food, pâtisserie, supérette, parfumerie, chaîne de magasins ou marque lancée depuis la France : combien de points de vente, combien de tickets par jour, quelle caisse, et qui connaît vos clients aujourd'hui. Nous vous rendons une première version écrite, caisse, règles, relance, tableau de bord, avec le délai et le prix total, avant de commencer.", body: "Symloop construit des applications mobiles, des plateformes et des agents IA pour les entreprises algériennes et les fondateurs de la diaspora : identification à la caisse, points liés au ticket, pass wallet et application à la marque, relance par segment, tableau de bord par point de vente. Ingénieurs seniors à Alger et Sétif, périmètre, délai et prix total écrits avant de commencer." },
     related: { label: 'À lire ensuite', items: [
+      { href: '/blog/application-de-parrainage-algerie-2027-programme-parrainage-client-code-lien-recompense/', kind: '2027', name: 'Application de parrainage : quand la récompense part, et qui a invité qui' },
       { href: '/services/mobile/', kind: 'Service', name: 'Applications mobiles' },
       { href: '/blog/caisse-commerce-algerie-2027-paiement-qr-code-carte-tpe-rapprochement/', kind: '2027', name: 'La caisse en 2027 : QR, carte, rapprochement' },
       { href: '/blog/application-a-ma-marque-ou-super-app-marketplace-algerie-2027/', kind: '2027', name: 'Application à ma marque ou super-app' },
@@ -184,6 +185,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Describe your brand', title: 'Café, fast-food, pastry shop, minimarket, perfumery, chain of shops or brand launched from France: how many outlets, how many receipts a day, which till, and who knows your customers today. We give you back a written first version, till, rules, win-back, dashboard, with the timeline and the total price, before starting.', body: 'Symloop builds mobile apps, platforms and AI agents for Algerian companies and diaspora founders: identification at the till, points tied to the receipt, wallet pass and branded app, win-back per segment, dashboard per outlet. Senior engineers in Algiers and Sétif, scope, timeline and total price written before starting.' },
     related: { label: 'Read next', items: [
+      { href: '/blog/application-de-parrainage-algerie-2027-programme-parrainage-client-code-lien-recompense/', kind: '2027', name: 'Referral program: when the reward leaves, and who invited whom' },
       { href: '/services/mobile/', kind: 'Service', name: 'Mobile apps' },
       { href: '/blog/caisse-commerce-algerie-2027-paiement-qr-code-carte-tpe-rapprochement/', kind: '2027', name: 'The till in 2027: QR, card, reconciliation' },
       { href: '/blog/application-a-ma-marque-ou-super-app-marketplace-algerie-2027/', kind: '2027', name: 'Branded app or super-app' },
@@ -275,6 +277,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'صفوا لنا علامتكم', title: 'مقهى، وجبات سريعة، محل حلويات، سوبيرات، عطور، سلسلة متاجر أو علامة تُطلق من فرنسا: كم نقطة بيع، كم تذكرة في اليوم، أي صندوق، ومن يعرف زبائنكم اليوم. نعيد إليكم نسخة أولى مكتوبة، الصندوق والقواعد والاسترجاع ولوحة المتابعة، مع الأجل والسعر الإجمالي، قبل البدء.', body: 'تبني Symloop تطبيقات الهاتف والمنصات ووكلاء الذكاء الاصطناعي للمؤسسات الجزائرية ومؤسِّسي الجالية: التعريف عند الصندوق، نقاط مرتبطة بالتذكرة، بطاقة المحفظة والتطبيق بالعلامة، استرجاع بالشريحة، لوحة متابعة لكل نقطة بيع. مهندسون كبار في الجزائر العاصمة وسطيف، والنطاق والأجل والسعر الإجمالي مكتوبة قبل البدء.' },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-de-parrainage-algerie-2027-programme-parrainage-client-code-lien-recompense/', kind: '2027', name: 'برنامج الإحالة: متى تُمنح المكافأة، ومن دعا من' },
       { href: '/services/mobile/', kind: 'خدمة', name: 'تطبيقات الهاتف' },
       { href: '/blog/caisse-commerce-algerie-2027-paiement-qr-code-carte-tpe-rapprochement/', kind: '2027', name: 'الصندوق سنة 2027: QR، البطاقة، المطابقة' },
       { href: '/blog/application-a-ma-marque-ou-super-app-marketplace-algerie-2027/', kind: '2027', name: 'تطبيق بعلامتي أم تطبيق شامل' },
