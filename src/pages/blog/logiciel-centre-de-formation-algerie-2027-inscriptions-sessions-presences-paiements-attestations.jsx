@@ -334,6 +334,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre logiciel de centre de formation', title: 'Parlons de vos formations, de vos salles et de vos sessions', body: 'Envoyez trois lignes : le nombre de salles et de formateurs, vos formations principales, et ce qui vous fait perdre le plus de temps. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes au nom de votre entreprise.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/application-pour-apprendre-l-anglais-algerie-2027-parler-au-telephone-ecole-de-langues-ia/', kind: 'Langues', name: 'Application pour apprendre l’anglais : des appels reçus aux phrases dites' },
       { href: L.elearn, kind: 'Formation en ligne', name: 'Créer une plateforme de formation en ligne : paiement, vidéos protégées, quiz, certificat' },
       { href: L.autoecole, kind: 'Auto-école', name: 'Logiciel auto-école : planning des moniteurs, heures comptées, tranches' },
       { href: L.reprise, kind: 'Données', name: 'Reprendre ses données Excel : migration, doublons, bascule' },
@@ -646,6 +647,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your training centre software', title: 'Let’s talk about your courses, your rooms and your sessions', body: 'Send three lines: the number of rooms and trainers, your main courses, and what costs you the most time. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. A written scope before starting, a demo every two weeks, code and accounts in your company’s name.' },
     related: { label: 'Also read', items: [
+      { href: '/blog/application-pour-apprendre-l-anglais-algerie-2027-parler-au-telephone-ecole-de-langues-ia/', kind: 'Languages', name: 'App to learn English: from the calls received to the sentences said' },
       { href: L.elearn, kind: 'Online training', name: 'Creating an online training platform: payment, protected videos, quizzes, certificate' },
       { href: L.autoecole, kind: 'Driving school', name: 'Driving school software: instructors’ timetable, counted hours, instalments' },
       { href: L.reprise, kind: 'Data', name: 'Taking over your Excel data: migration, duplicates, switch-over' },
@@ -958,6 +960,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'برنامج مركز التكوين الخاص بكم', title: 'لنتحدث عن تكويناتكم، وقاعاتكم، ودوراتكم', body: `أرسلوا ثلاثة أسطر: عدد القاعات والمكوِّنين، وتكويناتكم الرئيسية، وما يأخذ أكثر وقتكم. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I(100)} مشروع. نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسم مؤسستكم.` },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-pour-apprendre-l-anglais-algerie-2027-parler-au-telephone-ecole-de-langues-ia/', kind: 'لغات', name: 'تطبيق تعلم الإنجليزية: من المكالمات إلى الجمل المنطوقة' },
       { href: L.elearn, kind: 'التكوين عبر الإنترنت', name: 'إنشاء منصة تكوين عبر الإنترنت: الدفع، والفيديوهات المحمية، والاختبارات، والشهادة' },
       { href: L.autoecole, kind: 'مدرسة السياقة', name: 'برنامج مدرسة تعليم السياقة: جدول المدرّبين، والساعات المحسوبة، والأقساط' },
       { href: L.reprise, kind: 'البيانات', name: `استرجاع بيانات ${I('Excel')}: الترحيل، والتكرارات، والتحوّل` },
