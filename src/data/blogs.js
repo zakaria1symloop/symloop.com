@@ -3,6 +3,21 @@
 // Regions: Algeria, Tunisia, Morocco, MENA
 export const blogs = [
   {
+    id: "465",
+    slug: "application-mesure-surface-distance-algerie-2027-largeur-hauteur-photo-plan-gps-commande-juste",
+    title: "Application de mesure en Algérie (2027) : 34 fenêtres bien mesurées, neuf stores arrivés couchés",
+    subtitle: "Un mètre ruban ou un laser donne déjà une longueur ; ce qu'une entreprise construit, c'est le chemin du nombre : ce qu'il mesure, dans quel sens, dans quelle unité, avec quel outil et dans quelle commande. Des exemples construits : 34 fenêtres notées de quatre façons, de 9 stores couchés à aucun ; une pièce de 24 m² et une erreur de -4 à +4 % sur chaque côté, de 17 à 20 boîtes ; l'écart de position d'un téléphone devant cinq longueurs, de 8 cm à 200 m ; 34 ouvertures mesurées en 1 à 5 points, de 13 stores coincés à aucun ; cinq passages et 68 nombres, de 340 nombres retapés à aucun. Puis les unités, la photo, le plan, le doute, l'IA, une fiche remplie, une fiche vide à copier, douze situations et douze phrases pour le cahier des charges",
+    excerpt: "Deux personnes ont mesuré 34 fenêtres sans se tromper d'un millimètre ; neuf stores sont arrivés couchés, car personne n'avait écrit quel nombre était la largeur. Comment construire une application où la mesure arrive intacte dans le devis, la commande et l'atelier.",
+    category: "Software", author: "Symloop Team", date: "2027-01-01", readTime: "40 min", featured: true,
+    tags: ["application mesure", "application pour mesurer", "application mesurer surface", "application mesure distance", "mesurer avec le téléphone", "application métré", "mesure par photo", "relevé de cotes"],
+    metaTitle: "Application de mesure en Algérie (2027) : largeur ou hauteur ?",
+    metaDescription: "Application de mesure pour entreprise : largeur, hauteur, unité, outil, et une commande sans rien retaper. Cinq figures, fiche vide à copier.",
+    translations: {
+      en: { title: "Measuring app in Algeria (2027): 34 windows measured right, nine blinds arrived sideways", subtitle: "A tape or a laser already gives a length; what a company builds is the path of the number: what it measures, in which direction, in which unit, with which tool and into which order. Constructed examples: 34 windows written down in four ways, from 9 sideways blinds to none; a room of 24 m² and an error of -4 to +4% on each side, from 17 to 20 boxes; the location error of a phone against five lengths, from 8 cm to 200 m; 34 openings measured at 1 to 5 points, from 13 jammed blinds to none; five passages and 68 numbers, from 340 numbers retyped to none. Then units, photos, plans, doubts, AI, a measurement sheet filled in, an empty sheet to copy, twelve situations and twelve sentences for the specification", excerpt: "Two people measured 34 windows, right to the millimetre; nine blinds arrived sideways, because nobody had written which number was the width. How to build an application where the measurement arrives intact in the quote, the order and the workshop." },
+      ar: { title: "تطبيق القياس في الجزائر (2027): 34 فتحة قيست بشكل صحيح، وتسع ستائر وصلت معكوسة", subtitle: "يعطي شريط القياس أو الليزر طولاً منذ اليوم؛ وما تبنيه الشركة هو طريق الرقم: ماذا يقيس، وفي أي اتجاه، وبأي وحدة، وبأي أداة، وفي أي أمر تصنيع. أمثلة مركّبة: 34 فتحة كُتبت بأربع طرق، من تسع ستائر معكوسة إلى لا شيء؛ وغرفة مساحتها 24 متراً مربعاً وخطأ بين نقص 4% وزيادة 4% في كل ضلع، من 17 صندوقاً إلى 20 صندوقاً؛ وخطأ موقع الهاتف أمام خمسة أطوال، من ثمانية سنتيمترات إلى 200 متر؛ و34 فتحة قيست في نقطة واحدة إلى خمس نقاط، من 13 ستارة عالقة إلى لا شيء؛ وخمسة انتقالات و68 رقماً، من 340 رقماً تُعاد كتابتها إلى لا شيء. ثم الوحدات، والصورة، والمخطط، والشك، والذكاء الاصطناعي، وورقة قياس مملوءة، وورقة فارغة للنسخ، واثنتا عشرة حالة، واثنتا عشرة جملة لدفتر الشروط", excerpt: "قاس شخصان 34 فتحة دون خطأ بمليمتر واحد، ووصلت تسع ستائر معكوسة، لأن أحداً لم يكتب أي الرقمين هو العرض. كيف تبني تطبيقاً يصل فيه القياس سليماً إلى عرض السعر وأمر التصنيع والورشة." }
+    }
+  },
+  {
     id: "464",
     slug: "application-meteo-algerie-2027-alerte-pluie-vent-chantier-agriculture-heure-par-heure-decision",
     title: "Application météo en Algérie (2027) : l'icône disait soleil, il a plu une heure sur le toit ouvert",

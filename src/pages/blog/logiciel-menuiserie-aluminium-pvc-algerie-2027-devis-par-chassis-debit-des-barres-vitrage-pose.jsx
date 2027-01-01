@@ -340,6 +340,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Votre logiciel de menuiserie', title: 'Parlons de vos séries, de votre atelier et de vos poses', body: 'Envoyez trois lignes : ce que l’atelier fabrique (aluminium, PVC ou les deux), la façon dont les devis, le débit et les poses sont suivis aujourd’hui, et ce qui vous fait perdre le plus de temps. Symloop, société de logiciel à Alger et à Sétif, a livré plus de 100 projets. Périmètre écrit avant de commencer, une démonstration toutes les deux semaines, code et comptes au nom de votre entreprise.' },
     related: { label: 'À lire aussi', items: [
+      { href: '/blog/application-mesure-surface-distance-algerie-2027-largeur-hauteur-photo-plan-gps-commande-juste/', kind: '2027', name: 'Application de mesure : largeur, hauteur, commande juste' },
       { href: L.btp, kind: 'Bâtiment', name: 'Logiciel pour entreprise de bâtiment : devis, suivi de chantier, situations' },
       { href: L.gpao, kind: 'Production', name: 'GPAO : suivi d’atelier au poste, arrêts, ordres de fabrication' },
       { href: L.cout, kind: 'Fabrication', name: 'Ce que coûte un produit fini : nomenclature, ordre de fabrication, rendement' },
@@ -653,6 +654,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'Your joinery software', title: 'Let’s talk about your series, your workshop and your fittings', body: 'Send three lines: what the workshop makes (aluminium, PVC or both), how quotes, cutting and fitting are followed today, and what costs you the most time. Symloop, a software company in Algiers and Sétif, has delivered more than 100 projects. A written scope before starting, a demo every two weeks, code and accounts in your company’s name.' },
     related: { label: 'Also read', items: [
+      { href: '/blog/application-mesure-surface-distance-algerie-2027-largeur-hauteur-photo-plan-gps-commande-juste/', kind: '2027', name: 'Measuring app: width, height, the right order' },
       { href: L.btp, kind: 'Building', name: 'Software for a building company: quotes, site tracking, progress claims' },
       { href: L.gpao, kind: 'Production', name: 'Production management: station tracking, stoppages, production orders' },
       { href: L.cout, kind: 'Manufacturing', name: 'What a finished product costs: bill of materials, production order, yield' },
@@ -966,6 +968,7 @@ const CONTENT = {
     ],
     cta: { eyebrow: 'برنامج ورشة الألمنيوم الخاصة بكم', title: 'لنتحدث عن سلاسلكم، وورشتكم، ومواعيد تركيبكم', body: `أرسلوا ثلاثة أسطر: ما تصنعه الورشة (ألمنيوم، أو ${I('PVC')}، أو الاثنان)، والطريقة التي تُتابَع بها عروض الأسعار والتقطيع والتركيب اليوم، وما يأخذ أكثر وقتكم. سلّمت ${I('Symloop')}، شركة البرمجيات في الجزائر العاصمة وسطيف، أكثر من ${I(100)} مشروع. نطاق عمل مكتوب قبل البدء، وعرض تجريبي كل أسبوعين، والكود والحسابات باسم مؤسستكم.` },
     related: { label: 'اقرأ أيضاً', items: [
+      { href: '/blog/application-mesure-surface-distance-algerie-2027-largeur-hauteur-photo-plan-gps-commande-juste/', kind: '2027', name: 'تطبيق القياس: العرض والارتفاع وأمر التصنيع الصحيح' },
       { href: L.btp, kind: 'البناء', name: 'برنامج مؤسسة البناء: عروض الأسعار، ومتابعة موقع البناء، والوضعيات' },
       { href: L.gpao, kind: 'الإنتاج', name: 'تسيير الإنتاج: متابعة المراكز، والتوقّفات، وأوامر الصنع' },
       { href: L.cout, kind: 'التصنيع', name: 'كم يكلّف منتَج نهائي: قائمة المكوّنات، وأمر الصنع، والمردود' },
